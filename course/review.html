@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Review · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+.review { max-width: 720px; }
+.review .intro { color: var(--dim); }
+.kit-def { margin: 8px 0 14px; padding: 0 0 0 14px; border-left: 3px solid var(--red); font-size: 17px; line-height: 1.45; }
+.rv-sure { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.rv-card svg { width: 100%; max-width: 420px; height: auto; display: block; }
+.rv-when { color: var(--dim); margin: 10px 0 14px; }
+</style>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap review">
+  <a class="back" id="back" href="index.html">&larr; Course home</a>
+  <h1>Review</h1>
+  <p class="intro">What you have met comes back after a few days, then a week, then a month. Three correct returns and it is secure. Say whether you were sure: a confident miss comes back sooner.</p>
+  <div class="trainer" id="review"></div>
+</main>
+<script src="assets/store.js"></script>
+<script src="assets/course.js"></script>
+<script src="assets/chart.js"></script>
+<script src="assets/diagrams.js"></script>
+<script src="assets/stamps.js"></script>
+<script src="assets/chartgen.js"></script>
+<script src="assets/chartbook.js"></script>
+<script src="assets/trainer.js"></script>
+<script src="assets/drillkit.js"></script>
+<script src="assets/termcards.js"></script>
+<script src="assets/review.js"></script>
+<script>
+// Opened from the course home or the start of a chapter (?from=ch02).
+const q = new URLSearchParams(location.search), from = q.get("from");
+const keep = q.get("today") ? "?today=" + q.get("today") : "";
+const back = from ? "lesson.html?l=" + encodeURIComponent(from) + keep.replace("?", "&") : "index.html" + keep;
+const backEl = document.getElementById("back");
+backEl.href = back; backEl.textContent = from ? "← Back to the chapter" : "← Course home";
+Review.play(document.getElementById("review"), { onExit: () => { location.href = back; }, exitLabel: from ? "Back to the chapter" : "Course home" });
+</script>
+</body>
+</html>

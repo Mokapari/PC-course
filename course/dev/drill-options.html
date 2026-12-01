@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starting Line, Zone diagram and the intro step</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Decision page for Av (5 Nov), same form as standard.html.
+     Notes save to edits/drill-options.json. */
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 70ch; }
+  .sec ul { padding-left: 1.1em; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--mono); white-space: nowrap; }
+  td.dim { color: var(--dim); }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .rec { font-weight: 700; }
+  .notes textarea { min-height: 120px; width: 100%; box-sizing: border-box; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 5 Nov</div><h1>Starting Line, Zone diagram and the intro step</h1>
+    <p class="lede">Options for the three open items from your 30 Oct prototype notes. Nothing here is built.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const SECS = [["Starting Line", "<p>Your note (30 Oct): it is just moving a line to the middle of the zone, and price does not always go to the middle; it can retreat. The book agrees it is a tendency:</p>\n <p><q class=\"hb\" data-p=\"145\">When price breaks through a Battleline and enters a Battlezone, it will “want” to move toward the middle of that zone as quickly as possible.</q> <span class=\"ev\">p. 145</span></p>\n <table><tr><th>Option</th><th>The drill</th><th>For and against</th></tr>\n <tr><td><b>A. Read what happened</b></td><td>A generated chart: price breaks into a zone, then the next candles draw. The student calls it: reached the Starting Line, stalled short of it, or closed back through the line. Then what that means for the trade: take profits or raise the stop, or the thesis is wrong.</td><td>Every outcome is shown, so it trains the tendency and the retreat. Needs a new chartgen pattern, checked against the HB rule.</td></tr>\n <tr><td><b>B. Is there room?</b></td><td>A zone with a break. The student judges whether the distance to the Starting Line is enough for the trade, then the answer shows.</td><td>Closer to the decision, but it needs Ch 8 and Ch 11 first, so it belongs in Module 3 late.</td></tr>\n <tr><td><b>C. Drop it</b></td><td>Edge or middle stays as the only zone drill.</td><td>No work. The \"wants the middle\" rule goes undrilled.</td></tr></table>\n <p class=\"rec\">Recommended: A. It answers your note directly, and retreat becomes part of the skill.</p>\n <p><span class=\"ev\">Sources: HB Ch 10, Battlezone Rules; edits/drills-proto.json; course/assets/chartgen.js has the Battlezone pattern to build on.</span></p>"], ["Zone diagram", "<p>Your note (30 Oct): does not work well. Today it says \"Tap the part of the Battlezone named\" on a drawing.</p>\n <table><tr><th>Option</th><th>The drill</th><th>For and against</th></tr>\n <tr><td><b>A. Drop it</b></td><td>Battlelines and Edge or middle already train the zone on real shapes. The key-term card keeps the labels.</td><td>No work, one fewer drill. Naming parts on a drawing is the weakest kind of practice: the student decides nothing.</td></tr>\n <tr><td><b>B. Tap it on a generated chart</b></td><td>The same names, on a fresh chart, where the student must find them.</td><td>Harder and more useful, but close to what Battlelines already does.</td></tr></table>\n <p class=\"rec\">Recommended: A. The standard says every exercise has the student decide something.</p>"], ["Intro step: the research", "<p>You asked whether the app should open with an experience questionnaire, and to research what apps do.</p>\n <table><tr><th>Finding</th><th>Source</th><th>How far to trust it</th></tr>\n <tr><td>A short commitment step (days, block, minimum) helps completion. Built 4 Nov as step 4 of the welcome.</td><td>learning.md s.1, Cornell CHERI working paper 165</td><td>Randomised trial, in courses</td></tr>\n <tr><td>Keep it to 3 to 5 questions, and each must visibly change the experience.</td><td><a href=\"https://skills.sh/eronred/aso-skills/onboarding-optimization\">Practitioner guide</a></td><td>Rule of thumb, no data</td></tr>\n <tr><td>Two questions on experience and intended use: activation up 21%.</td><td><a href=\"https://www.appcues.com/customer-stories/how-myob-increased-new-user-activation-by-21-with-thoughtful-personalized-onboarding\">MYOB, vendor story</a></td><td>Weak: vendor case, accounting software</td></tr>\n <tr><td>A first lesson before any account request; a placement test only for those who want one.</td><td><a href=\"https://www.appcues.com/blog/the-10-best-user-onboarding-experiences\">Appcues on a language app</a>, <a href=\"https://uxdesign.cc/the-duolingo-diaries-an-honest-ux-review-part-1-onboarding-ed0165d44c58\">UX review</a></td><td>Weak: secondary sources; the 20% lift quoted could not be verified</td></tr></table>\n <p>I found no peer-reviewed study comparing experience questions in learning apps, so this rests on the one trial and on judgement. The book has a view on experience, though:</p>\n <p><q class=\"hb\" data-p=\"49\">No matter their experience, they do not really know what they are doing</q> <span class=\"ev\">p. 49</span></p>"], ["Intro step: the options", "<table><tr><th>Option</th><th>The welcome</th><th>For and against</th></tr>\n <tr><td><b>A. No questionnaire; one real drill first</b></td><td>Welcome, then a short real round, then What the drills train, then practice days.</td><td>The student gets the feel of it before being asked for anything. Everyone starts in the same place, which fits his line above.</td></tr>\n <tr><td><b>B. Keep the welcome as built</b></td><td>No change.</td><td>No work. The first drill still comes after five screens.</td></tr>\n <tr><td><b>C. One question: new to options, or traded them?</b></td><td>The answer only changes which section is suggested first.</td><td>Feels personal, but a question has to change something, and the method wants everyone on the same path.</td></tr></table>\n <p class=\"rec\">Recommended: A. The evidence is weak either way, so this is a judgement, and it is a small change.</p>"]];
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.append(x); return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/drill-options", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/drill-options.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

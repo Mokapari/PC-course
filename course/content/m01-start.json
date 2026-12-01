@@ -1,0 +1,183 @@
+{
+ "id": "m01-start",
+ "number": 0,
+ "title": "Module 1: Brief and Warm-up",
+ "module": "Module 1 · Foundations & Mindset",
+ "unlock": "Days 1 to 30 · no trading",
+ "parts": [
+  {
+   "id": "brief",
+   "kind": "course",
+   "group": "Learn",
+   "title": "Module brief",
+   "source": "New for the course · epigraphs from the Handbook",
+   "note": "Framing lines are new copy for you to test; the chapter lines are the Handbook's epigraphs.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Before charts, before options, this. How I think, and how to keep your head. Everything else stands on it."
+    },
+    {
+     "t": "p",
+     "x": "Module 1 is the foundation the rest of the course stands on. Four chapters, the first four of the Handbook, pages 27 to 84."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Chapter 1, Base Trading Principles: “Price pays.\nStories do not.”",
+      "Chapter 2, Core Trading Rules & Reading Charts Backwards: “The market rewards discipline.\nNot opinions.”",
+      "Chapter 3, A Word on Probability: “Bias is free.\nProbability is earned.”",
+      "Chapter 4, Trading Despite Emotion: “If you fear losing,\nYou do not understand trading.”"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "On the calendar this is days 1 to 30: no trading. Learn the rules before you risk a dollar."
+    },
+    {
+     "t": "p",
+     "x": "The practice with real money the Handbook describes, small amounts to begin with, comes later: from day 31, in Module 4, at 2 contracts."
+    },
+    {
+     "t": "p",
+     "x": "Together the four chapters answer one question before you open a chart: what has to be true before you risk a dollar? A process instead of a feeling, rules that do not bend, odds measured over many trades, and your feelings named so they do not make the call."
+    },
+    {
+     "t": "p",
+     "x": "Four chapters of about 30 minutes each, plus this warm-up and the module test. Each chapter saves your place."
+    }
+   ]
+  },
+  {
+   "id": "warmup",
+   "kind": "practice",
+   "group": "Practice",
+   "title": "Warm-up recall",
+   "source": "From Orientation · answers from the Handbook and Workbook",
+   "exercises": [
+    {
+     "id": "warm",
+     "title": "From Orientation",
+     "level": 1,
+     "count": 5,
+     "cat": "filter",
+     "intro": "Five questions from Orientation, from memory, before the new material.",
+     "pool": [
+      {
+       "type": "cloze",
+       "prompt": "or as I like to say when I coach young people, stop swinging at every freaking _____.",
+       "options": [
+        "pitch",
+        "trade",
+        "story",
+        "level"
+       ],
+       "answer": "pitch",
+       "why": "or as I like to say when I coach young people, stop swinging at every freaking pitch.",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "cloze",
+       "prompt": "There is zero chance they could consciously do this, so they have learned to rely on _____.",
+       "options": [
+        "HABITS",
+        "LUCK",
+        "TIPS",
+        "FEELINGS"
+       ],
+       "answer": "HABITS",
+       "why": "There is zero chance they could consciously do this, so they have learned to rely on HABITS.",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "cloze",
+       "prompt": "Then you must practice in real time with real money, _____ to begin with.",
+       "options": [
+        "small amounts",
+        "large amounts",
+        "paper money",
+        "borrowed money"
+       ],
+       "answer": "small amounts",
+       "why": "Then you must practice in real time with real money, small amounts to begin with.",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "cloze",
+       "prompt": "These _____ are where price might encounter some resistance that could slow down momentum, and knowing where they are ahead of time is as useful as knowing when a bridge is out up ahead.",
+       "options": [
+        "Speedbumps",
+        "Targets",
+        "Stops",
+        "Gaps"
+       ],
+       "answer": "Speedbumps",
+       "why": "These Speedbumps are where price might encounter some resistance that could slow down momentum, and knowing where they are ahead of time is as useful as knowing when a bridge is out up ahead.",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "mc",
+       "prompt": "Your analysis says the trade misses the minimum profit target, but you have a good feeling about it. What do you do?",
+       "options": [
+        "Do not take it",
+        "Take it smaller",
+        "Take it, and set a tight stop"
+       ],
+       "answer": "Do not take it",
+       "why": "For example, if, in my analysis, the trade does not meet a minimum probability of success or a minimum profit target, then I do not take the trade.",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "mc",
+       "prompt": "What does a batter rely on when the pitch leaves the pitcher's hand?",
+       "options": [
+        "Habits built by repetition",
+        "A conscious decision",
+        "Luck"
+       ],
+       "answer": "Habits built by repetition",
+       "why": "There is zero chance they could consciously do this, so they have learned to rely on HABITS.",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "mc",
+       "prompt": "Before a trade, what does he want to know about the road?",
+       "options": [
+        "Any Speedbumps between him and the target",
+        "Who else is driving",
+        "Nothing: just go"
+       ],
+       "answer": "Any Speedbumps between him and the target",
+       "why": "But there is something else I want to know the minute I start on that trip: do I have any obstacles (Speedbumps) between me and my destination?",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "mc",
+       "prompt": "The train station: when does he get on?",
+       "options": [
+        "Once the train has left the station in his direction",
+        "As soon as he likes the train",
+        "Before it arrives"
+       ],
+       "answer": "Once the train has left the station in his direction",
+       "why": "The way I trade is that I wait for the train to actually leave the station so I know it is going in the right direction, that it is headed to my destination, that it has enough fuel, and that the track ahead is clear of obstacles.",
+       "src": "Handbook, Chapter 1"
+      },
+      {
+       "type": "mc",
+       "prompt": "If you follow the methodology on every trade, is every trade profitable?",
+       "options": [
+        "No, but the odds shift in your favor",
+        "Yes",
+        "Only in a bull market"
+       ],
+       "answer": "No, but the odds shift in your favor",
+       "why": "If you follow the same methodology every single trade, there is still no guarantee that trade will be profitable. But the odds shift meaningfully in your favor if you stick to the plan that got you there.",
+       "src": "Handbook, Chapter 1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

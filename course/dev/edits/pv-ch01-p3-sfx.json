@@ -1,0 +1,99 @@
+{
+ "cues": [
+  {
+   "t": 10.394,
+   "kind": "whoosh",
+   "gain": 1
+  },
+  {
+   "t": 38.646,
+   "kind": "whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 30.299,
+   "kind": "tick",
+   "gain": 0.6
+  },
+  {
+   "t": 32.377,
+   "kind": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 33.494,
+   "kind": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 35.119,
+   "kind": "tick",
+   "gain": 0.7
+  },
+  {
+   "t": 47.253,
+   "kind": "tick",
+   "gain": 0.7
+  },
+  {
+   "t": 38.846,
+   "kind": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 54.056,
+   "kind": "whoosh",
+   "gain": 1
+  },
+  {
+   "t": 64.595,
+   "kind": "whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 59.383,
+   "kind": "tick",
+   "gain": 0.6
+  },
+  {
+   "t": 70.982,
+   "kind": "thud",
+   "gain": 1
+  },
+  {
+   "t": 72.617,
+   "kind": "whoosh",
+   "gain": 1
+  },
+  {
+   "t": 104.949,
+   "kind": "whoosh",
+   "gain": 0.7
+  },
+  {
+   "t": 88.146,
+   "kind": "pop",
+   "gain": 0.9
+  },
+  {
+   "t": 101.168,
+   "kind": "tick",
+   "gain": 0.7
+  },
+  {
+   "t": 118.307,
+   "kind": "pop",
+   "gain": 1
+  },
+  {
+   "t": 120.543,
+   "kind": "tick",
+   "gain": 0.7
+  },
+  {
+   "t": 129.607,
+   "kind": "whoosh",
+   "gain": 0.5
+  }
+ ]
+}

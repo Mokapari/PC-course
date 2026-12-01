@@ -1,0 +1,197 @@
+{
+ "title": "Replace Emotion With Methodology",
+ "label": "Chapter 1 · Principle #1",
+ "draft": "companion rewrite, course/dev/scripts-ch01.json new p1 (recorded 3 Nov)",
+ "cues": [
+  {
+   "id": "c0",
+   "say": "One of the hardest transitions you’ll make as a trader is learning to replace emotion with methodology. Most traders get it in their heads. The gap is between knowing what to do and knowing how to do it. That’s what this lesson is for.",
+   "src": "HB 229",
+   "keep": [
+    "learning to replace emotion with methodology"
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "One of the hardest transitions you’ll make as a trader is learning to replace emotion with methodology.",
+    "Most traders get it in their heads.",
+    "The gap is between knowing what to do and knowing how to do it.",
+    "That’s what this lesson is for."
+   ]
+  },
+  {
+   "id": "c1",
+   "say": "When it comes to trading, emotions are THE #1 killer of successful, repeatable trading. Sizing up at exactly the wrong time. Riding a loss past your stop until it’s one you have to explain at home.",
+   "src": "HB 230",
+   "keep": [
+    "emotions are THE #1 killer of successful, repeatable trading"
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "When it comes to trading, emotions are THE #1 killer of successful, repeatable trading.",
+    "Sizing up at exactly the wrong time.",
+    "Riding a loss past your stop until it’s one you have to explain at home."
+   ]
+  },
+  {
+   "id": "c2",
+   "say": "They don’t go away. Not after thirty years, not ever. What changes is what you do with that first jolt. You learn to redirect that emotion into a structured analytical process.",
+   "src": "HB 231",
+   "keep": [
+    "redirect that emotion into a structured analytical process"
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "They don’t go away.",
+    "Not after thirty years, not ever.",
+    "What changes is what you do with that first jolt.",
+    "You learn to redirect that emotion into a structured analytical process."
+   ]
+  },
+  {
+   "id": "c3",
+   "say": "The tool for that is a predefined methodology that serves as your mental checklist. When the market gets loud, it’s your anchor. And it starts with one question. Am I reacting to new stimulus or to new data?",
+   "src": "HB 233",
+   "keep": [
+    "predefined methodology that serves as your mental checklist",
+    "Am I reacting to new stimulus or to new data?"
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "The tool for that is a predefined methodology that serves as your mental checklist.",
+    "When the market gets loud, it’s your anchor.",
+    "And it starts with one question.",
+    "Am I reacting to new stimulus or to new data?"
+   ]
+  },
+  {
+   "id": "c4",
+   "say": "Your feelings? The sample size is one: you. Nobody else in the market knows them, and no one cares. The bots and algos driving the bulk of the price action don’t have any.",
+   "src": "HB 234, 303",
+   "keep": [
+    "no one cares"
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "Your feelings?",
+    "The sample size is one: you.",
+    "Nobody else in the market knows them, and no one cares.",
+    "The bots and algos driving the bulk of the price action don’t have any."
+   ]
+  },
+  {
+   "id": "c5",
+   "say": "Here’s the switch, in real time. A trade goes against you and fear kicks in. Untrained, you sell in a panic before your stop is ever hit. Trained, you review your stop and your size, and you let the stop do its job.",
+   "src": "HB 242",
+   "keep": [],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "Here’s the switch, in real time.",
+    "A trade goes against you and fear kicks in.",
+    "Untrained, you sell in a panic before your stop is ever hit.",
+    "Trained, you review your stop and your size, and you let the stop do its job."
+   ]
+  },
+  {
+   "id": "c6",
+   "say": "A big win, and euphoria. No swinging for the fence. Back to your sizing rules and the #1 rule of trading: PROTECT CAPITAL.",
+   "src": "HB 243",
+   "keep": [
+    "the #1 rule of trading: PROTECT CAPITAL"
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "A big win, and euphoria.",
+    "No swinging for the fence.",
+    "Back to your sizing rules and the #1 rule of trading: PROTECT CAPITAL."
+   ]
+  },
+  {
+   "id": "c7",
+   "say": "A stock spikes and you’re not in it. Does it meet your criteria? No? Move on. There are always other trades.",
+   "src": "HB 244",
+   "keep": [
+    "There are always other trades."
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "A stock spikes and you’re not in it.",
+    "Does it meet your criteria?",
+    "No?",
+    "Move on.",
+    "There are always other trades."
+   ]
+  },
+  {
+   "id": "c8",
+   "say": "Every time you choose the process over the feeling, you’re training your brain. Structure over instinct. Math over hope.",
+   "src": "HB 245",
+   "keep": [],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "Every time you choose the process over the feeling, you’re training your brain.",
+    "Structure over instinct.",
+    "Math over hope."
+   ]
+  },
+  {
+   "id": "c9",
+   "say": "And when nothing meets your rules? You sit on your hands. You do nothing, and you wait. Open your Handbook to Methodology Builds Repetition and read about the five weeks I went without a trade. Truth be told, I hate it. It’s still the job.",
+   "src": "HB 236, 240",
+   "keep": [
+    "Truth be told, I hate it."
+   ],
+   "big": "$SOH",
+   "hb": {
+    "head": "Chapter 1, Methodology Builds Repetition",
+    "line": 240,
+    "page": 30
+   },
+   "beats": [
+    "And when nothing meets your rules?",
+    "You sit on your hands.",
+    "You do nothing, and you wait.",
+    "Open your Handbook to Methodology Builds Repetition and read about the five weeks I went without a trade.",
+    "Truth be told, I hate it.",
+    "It’s still the job."
+   ]
+  },
+  {
+   "id": "c10",
+   "say": "Your turn. Twenty trades, two traders, the same wins and losses. One goes with the feeling. You make the other one’s calls.",
+   "src": "HB 242 to 245 (sets up Two traders, same trades)",
+   "keep": [],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "Your turn.",
+    "Twenty trades, two traders, the same wins and losses.",
+    "One goes with the feeling.",
+    "You make the other one’s calls."
+   ]
+  },
+  {
+   "id": "c11",
+   "say": "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success.",
+   "src": "HB 238",
+   "keep": [
+    "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success."
+   ],
+   "big": null,
+   "hb": null,
+   "beats": [
+    "Trading is not about doing something every day.",
+    "That’s your day job.",
+    "Trading is when I know conditions are suitable for success."
+   ]
+  }
+ ]
+}

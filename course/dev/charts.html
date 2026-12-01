@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charts: the deep review</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (1 Nov): the deep chart review. Every chart on this page
+     is generated live by chartgen.js and drawn by chartbook.js; "Another"
+     draws a fresh seed. Notes save to edits/charts.json. */
+  .wrap { max-width: 1320px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 3fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 76ch; }
+  .sec ul { padding-left: 1.1em; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--mono); white-space: nowrap; }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .notes textarea { min-height: 140px; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 18px; margin: 10px 0 16px; }
+  .fig { background: #f1eee8; padding: 10px; color: #1a1a1a; }
+  .fig .cap { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; margin: 8px 2px 2px; font-size: 14px; }
+  .fig .cap b { font-weight: 700; letter-spacing: .04em; }
+  .fig .cap .rule { color: #444; font-size: 13.5px; line-height: 1.4; margin-top: 4px; }
+  .fig .cap button { background: none; border: 1px solid #1a1a1a; color: #1a1a1a; font: 600 12px/1 Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; padding: 7px 10px; cursor: pointer; white-space: nowrap; }
+  .fig .cap button:hover { background: #1a1a1a; color: #f1eee8; }
+  .style-head { display: flex; justify-content: space-between; align-items: baseline; margin: 18px 0 6px; }
+  .style-head h3 { font-size: 18px; margin: 0; }
+  .rec { color: var(--red); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 12px; }
+  .conf { font-weight: 700; }
+  .conf.hi { color: #6fbf73; } .conf.md { color: #e0b34a; } .conf.lo { color: #e46a5f; }
+  .thumbs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 8px 0 14px; }
+  .thumbs img { width: 100%; display: block; }
+  @media (max-width: 980px) { .sec { grid-template-columns: 1fr; } .grid2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · decision for Av, 1 Nov</div><h1>Charts: what Claude can draw</h1>
+    <p class="lede">The deep review of every chart in the HB and WB epubs (43 HB charts, 6 HB diagrams, 59 WB charts), then the proof: every chart below is <b>generated live</b>, Stock XYZ, illustrative, and checked against the Handbook rule it shows before it is drawn. Press <b>Another</b> on any chart for a fresh one. Four styles to choose from in section 3; the honest confidence statement in sections 5 and 6. Notes save to <code>course/dev/edits/charts.json</code>.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script src="../assets/chartgen.js"></script>
+<script src="../assets/chartbook.js"></script>
+<script>
+// ------------------------------------------------------------------ recipes
+// The annotations each condition gets, in the book's words where the book
+// has them (lowercase, as printed). Built from the generated chart's marks.
+const f2 = p => p.toFixed(2);
+const RECIPES = {
+  uptrend: d => { const m = d.marks, n = d.ohlc.length; const hi = m.swingHighs.slice(-2), lo = m.swingLows.slice(-2);
+    return { ann: [...hi.map((i, k) => ({ t: "callout", i, p: d.ohlc[i][1], text: "higher high", dx: -70, dy: -40 })), ...lo.map(i => ({ t: "callout", i, p: d.ohlc[i][2], below: true, text: "higher low", dx: 50, dy: 48 }))], title: "Uptrend" }; },
+  downtrend: d => { const m = d.marks; const hi = m.swingHighs.slice(-2), lo = m.swingLows.slice(-2);
+    return { volume: true, ann: [...hi.map(i => ({ t: "callout", i, p: d.ohlc[i][1], text: "lower high", dx: 50, dy: -40 })), ...lo.map(i => ({ t: "callout", i, p: d.ohlc[i][2], below: true, text: "lower low", dx: -60, dy: 46 }))], title: "Downtrend" }; },
+  discovery: d => { const m = d.marks, pts = [...m.swingHighs.map(i => [i, d.ohlc[i][1], 0]), ...m.swingLows.map(i => [i, d.ohlc[i][2], 1])].sort((a, b) => a[0] - b[0]).slice(-4);
+    return { ann: pts.flatMap(([i, p, low], k) => [{ t: "level", p, from: i }, ...(k === pts.length - 1 || k === 0 ? [{ t: "callout", i, p, below: !!low, text: "price discovery", dx: low ? 40 : -50, dy: low ? 50 : -36 }] : [])]), title: "Price Discovery" }; },
+  poke: d => { const m = d.marks, L = m.last;
+    return { ann: [{ t: "level", p: m.level, from: m.touches[0] }, { t: "callout", i: m.touches[1], p: m.level, text: "battleline: tested\nand holding", dx: -40, dy: -70 }, { t: "callout", i: L, p: d.ohlc[L][1], text: "through it intraday,\nclosed back under:\na probe, not a break", dx: -130, dy: -66, up: true }], title: "Probe, not a Break", extra: [m.level * 1.04] }; },
+  breakout: d => { const m = d.marks, L = m.last;
+    return { volume: true, ann: [{ t: "level", p: m.level, from: m.touches[0] }, { t: "callout", i: m.touches[2], p: m.level, text: "battleline", dx: -60, dy: -46 }, { t: "callout", i: L, p: d.ohlc[L][1], text: "close above the\nbattleline on volume", dx: -120, dy: -60, up: true }], title: "Breakout", extra: [m.level * 1.05] }; },
+  battlezone: d => { const [i0, i1, lo, hi] = d.marks.zone;
+    return { ann: [{ t: "zone", i0, i1, p0: lo, p1: hi, label: "battlezone", dx: -90, dy: -36 }, { t: "level", p: hi, from: i1, label: "", tag: true }, { t: "level", p: lo, from: i1, tag: true }, { t: "callout", i: i1, p: lo, below: true, text: "battleline", dx: 60, dy: 50 }], title: "Battlelines / Battlezones" }; },
+  ups: d => { const m = d.marks, n = d.ohlc.length;
+    return { ann: [{ t: "level", p: m.up[0].price, from: m.up[0].i }, { t: "level", p: m.up[1].price, from: m.up[1].i }, { t: "level", p: m.dn[0].price, from: m.dn[0].i }, { t: "level", p: m.dn[1].price, from: m.dn[1].i },
+      { t: "callout", i: m.up[0].i, p: m.up[0].price, text: "1Up", dx: 40, dy: -34 }, { t: "callout", i: m.up[1].i, p: m.up[1].price, text: "2Up", dx: 40, dy: -30 },
+      { t: "callout", i: m.dn[0].i, p: m.dn[0].price, below: true, text: "1Dn", dx: 40, dy: 40 }, { t: "callout", i: m.dn[1].i, p: m.dn[1].price, below: true, text: "2Dn", dx: 40, dy: 40 },
+      { t: "measure", i: n - 1, off: 1.2, p0: m.up[0].price, p1: m.up[1].price, text: (m.gu * 100).toFixed(1) + "%" }, { t: "measure", i: n - 1, off: 1.2, p0: m.dn[1].price, p1: m.dn[0].price, text: (m.gd * 100).toFixed(1) + "%" }], title: "1Up & 2Up, 1Down & 2Down", extra: [m.up[1].price * 1.02, m.dn[1].price * .98] }; },
+  gap: d => { const m = d.marks;
+    return { ann: [{ t: "measure", i: m.gap, off: -1.2, p0: m.gapBot, p1: m.gapTop, text: "gap: no price\ntraded here" }, { t: "level", p: m.gapBot, from: m.gap }, { t: "callout", i: m.brk, p: d.ohlc[m.brk][1], text: "trade candle: closes\nback into the gap", dx: -60, dy: -70, up: true }], title: "Gap", extra: [m.gapTop] }; },
+  lcd: d => { const m = d.marks, t = m.trigger, c = m.confirm;
+    return { ann: [{ t: "inset", i0: t - 3, i1: Math.min(d.ohlc.length - 1, c + 1), h: 300, marks: [
+      { t: "level", p: d.ohlc[t][1], from: t }, { t: "callout", i: t, p: d.ohlc[t][2], below: true, text: "lcd trigger candle: the lowest\nlow of a 3 candle downtrend", dx: 70, dy: 34 },
+      { t: "callout", i: c, p: d.ohlc[c][1], text: "confirmation candle\ncloses above the\ntrigger high", dx: 80, dy: -40, up: true }] }], title: "Low Close Doji (LCD)" }; },
+  hcd: d => { const m = d.marks, t = m.trigger, c = m.confirm;
+    return { ann: [{ t: "level", p: d.ohlc[t][2], from: t }, { t: "callout", i: t, p: d.ohlc[t][1], text: "hcd trigger candle: the highest\nhigh of a 3 candle uptrend", dx: -60, dy: -60, up: true }, { t: "callout", i: c, p: d.ohlc[c][2], below: true, text: "confirmation candle closes\nbelow the trigger low", dx: -70, dy: 60 }], title: "High Close Doji (HCD)" }; },
+  trail: d => { const m = d.marks, e = m.entry, x = m.exit;
+    return { ann: [{ t: "callout", i: e, p: d.ohlc[e][2], below: true, text: "entry candle", dx: 60, dy: 50 }, { t: "level", p: m.stop, from: x - 1 }, { t: "callout", i: x, p: d.ohlc[x][2], below: true, text: "closes below the previous\nday's low: the stop", dx: -70, dy: 56 }], title: "Trailing Stop" }; },
+  messy: d => ({ ann: [{ t: "text", y: 400, anchor: "middle", text: "no clean level: highs and lows don't line up" }], title: "Not a Candidate" }),
+  stick: d => { const m = d.marks;
+    return { ann: [{ t: "vline", i: m.open, label: "open" }, { t: "vline", i: m.open + 9, label: "45 min" }, { t: "level", p: m.stop, label: "yesterday's stop", lx: 0 }, { t: "callout", i: m.save, p: d.ohlc[m.save][1], text: "stick save candle", dx: 70, dy: -60 }], title: "Stick Save", extra: [m.stop * 1.004] }; },
+  indicators: d => { const m = d.marks, n = d.ohlc.length;
+    return { macd: true, ann: [{ t: "line", pts: m.m50, color: "#2f6fb0", label: "50dma", at: Math.floor(n * .3) }, { t: "line", pts: m.m200, color: "#7a4aa6", label: "200dma", at: Math.floor(n * .6) }], title: "Daily Moving Average / MACD", extra: m.m200.filter(Boolean) }; },
+  channel: d => { const m = d.marks, n = d.ohlc.length, ch = m.ch, f = ch.from || 0, L = k => d.ohlc.map((_, i) => i < f ? null : ch.a + ch.b * (i - f) + k * ch.sd);
+    const cols = { 2: "#3d9a5a", 1: "#b04aa0", 0: "#3a5fb0" };
+    return { profile: true, ann: [...[2, 1, 0, -1, -2].map(k => ({ t: "line", pts: L(k), color: cols[Math.abs(k)], w: 1.4, label: k % 2 ? null : k ? (k > 0 ? "+" : "-") + Math.abs(k) + "sd" : "mean", at: f + 2 + (2 - k) * 5, above: k >= 0 })),
+      { t: "level", p: m.prof.poc, label: "poc", lx: Math.floor(n * .45) }], title: "Standard Deviation / Point of Control", extra: [ch.a + 2.2 * ch.sd, ch.a + ch.b * (n - f) + 2.2 * ch.sd, ch.a - 2.2 * ch.sd, ch.a + ch.b * (n - f) - 2.2 * ch.sd] }; },
+  weekly: d => ({ ann: [{ t: "timebox", label: d.meta.caption.split("/ ")[1].replace(" Months", " month").toLowerCase() + " time frame" }], title: "Timeframes" }),
+};
+const NAMES = { uptrend: "Uptrend", downtrend: "Downtrend, volume expanding on declines", discovery: "Price discovery levels", poke: "Battleline: probe, not a break", breakout: "Breakout: close beyond, on volume", battlezone: "Battlezone", ups: "1Up, 2Up, 1Dn, 2Dn", gap: "Gap and the trade back into it", lcd: "LCD with the zoom inset", hcd: "HCD", trail: "Trailing stop to exit", messy: "No clean level (skip it)", stick: "Stick save, 5-minute", weekly: "Weekly timeframe", indicators: "50 and 200 DMA, MACD", channel: "SD channel and the POC" };
+const fmtDate = dt => dt ? `${String(dt.getUTCDate()).padStart(2, "0")}/${String(dt.getUTCMonth() + 1).padStart(2, "0")}/${dt.getUTCFullYear()}` : "";
+
+// one generated chart with its recipe, in a style, with an Another button
+function figure(kind, style, seed, o = {}) {
+  const box = document.createElement("div"); box.className = "fig";
+  let s = seed;
+  const render = () => {
+    box.innerHTML = "";
+    const d = PCGen.build(kind, s), r = RECIPES[kind](d);
+    const plot = document.createElement("div"); box.append(plot);
+    const cap = { left: `XYZ ${fmtDate(d.meta.date)} - ${d.meta.caption}`.replace(" - 5 Min", " - 5 Min"), right: r.title, wb: r.title, note: "Illustrative chart, not market data" };
+    if (style === "plate" || style === "mono") cap.left = `Stock XYZ · ${d.meta.caption}`;
+    PCBook.draw(plot, d, { style, ann: r.ann, volume: r.volume, macd: r.macd, profile: r.profile, extra: r.extra, caption: cap, height: o.height });
+    if (o.bare) return;
+    const c = document.createElement("div"); c.className = "cap";
+    const t = document.createElement("div"); t.innerHTML = `<b>${o.name || NAMES[kind]}</b><div class="rule">Checked: ${d.rule} <span style="color:#888">(seed ${d.seed})</span></div>`;
+    const b = document.createElement("button"); b.textContent = "Another"; b.onclick = () => { s = Math.floor(Math.random() * 1e6); render(); };
+    c.append(t, b); box.append(c);
+  };
+  render();
+  return box;
+}
+
+// ------------------------------------------------------------------ sections
+const SECS = [
+["What the books' charts are",
+ `<table><tr><th>Book</th><th>Images</th><th>What they are</th></tr>
+ <tr><td>Handbook</td><td class="num">43 + 6</td><td>43 TradingView charts of real tickers (EOSE, ENVX, AAPL, NVDA, VSAT, UPWK, PPTA, BAC, WDC, TSEM), annotated in Affinity. 6 drawn diagrams: candle anatomy, the three stop-choice worksheets.</td></tr>
+ <tr><td>Workbook</td><td class="num">30 + 29</td><td>30 exercise charts and 29 answer versions in Appendix C. No tickers, labelled Chart A, Trade A and so on. These are already illustrative, so the WB is the precedent for generated charts.</td></tr></table>
+ <table><tr><th>What the HB charts teach</th><th>Charts</th><th>Where</th></tr>
+ <tr><td>Price discovery, Battlelines, Battlezones</td><td class="num">15</td><td>Ch 1, 2, 7, 10</td></tr>
+ <tr><td>Setting stops: three choices, trailing, stick saves</td><td class="num">11 + 5 diagrams</td><td>Ch 14</td></tr>
+ <tr><td>Candles and timeframes (daily, weekly, 5-minute)</td><td class="num">4 + 1 diagram</td><td>Ch 9</td></tr>
+ <tr><td>Indicators: POC, MACD, SD channel, 50 and 200 DMA</td><td class="num">4</td><td>Ch 5</td></tr>
+ <tr><td>Setups: LCD, HCD, Breakout, Gap</td><td class="num">4</td><td>Ch 12</td></tr>
+ <tr><td>1Up and 2Up, 1Down and 2Down</td><td class="num">3</td><td>Ch 11</td></tr>
+ <tr><td>Confirmation strength</td><td class="num">2</td><td>Ch 15</td></tr></table>
+ <p>The WB adds what the HB charts never show: <b>volume panels</b> (13 charts), <b>5-minute mornings</b> (6), trade management on one chart (entry, scales, runner, exit), ranking four trades side by side, and the chart to skip.</p>
+ <p><span class="ev">Source: every image listed by tools/chart_list.py, viewed one by one, 1 Nov.</span></p>`],
+["The house style, as measured",
+ `<p>Both books share one annotation grammar. These are the parts a new chart needs, with the colours sampled from the images.</p>
+ <table><tr><th>Part</th><th>How the book draws it</th><th>Used in</th></tr>
+ <tr><td>Ground</td><td>Warm light grey <code>#F4F0F0</code>, no grid lines, prices on the right, a thin dark frame</td><td>All</td></tr>
+ <tr><td>Candles</td><td>Sage green <code>#C4D48C</code> up, brick red <code>#D85454</code> down, a darker edge; WB a shade lighter</td><td>All</td></tr>
+ <tr><td>Level</td><td>Orange dashed line <code>#F8A458</code> from the candle's end to the axis, a small arrowhead at the candle, the price in an orange tag</td><td>HB 33 of 43</td></tr>
+ <tr><td>Callout</td><td>Lowercase label, black leader that runs flat then angles to the candle, arrowhead</td><td>Nearly all</td></tr>
+ <tr><td>Battlezone</td><td>Dashed rounded box in ink</td><td>HB 6</td></tr>
+ <tr><td>Zoom inset</td><td>Red dashed circle round a few candles, enlarged in a band above, joined by dashed lines</td><td>HB 8 (setups, stops)</td></tr>
+ <tr><td>Measure</td><td>Vertical double arrow with the percent (3%, 3.8% = &lt;4%)</td><td>HB 6, WB 1</td></tr>
+ <tr><td>Caption</td><td>HB: "EOSE 11/07/2025 - Daily / 3 Months" left, the topic right. WB: "Chart A" in a white bar</td><td>All</td></tr></table>
+ <p><span class="ev">Source: colour histograms of HB img3, img5, img22 and WB img31, img44; the review.</span></p>`],
+["Four styles: pick one",
+ `<p>The same two generated charts in each style: an LCD with the zoom inset, and a breakout with volume. <span class="rec">Recommended: 3, the HB grammar on the course plate.</span> It keeps everything a student learns to read in the Handbook (orange level and tag, black callouts, the candle colours) so the book and the course read as one, and sets it in the course's own type and cream plate (your Night grid B decision, 31 Oct).</p>
+ <div id="styles"></div>
+ <p><span class="ev">Basis: the review (sections 1 and 2); cream plates for chart drills and the course type (you, 31 Oct, CLAUDE.md).</span></p>`],
+["Every condition a lesson or drill needs, generated",
+ `<p>Sixteen conditions, each built to order and checked against the HB rule before it shows. Drawn in style 3 for now. Press Another to see the range.</p>
+ <div id="gallery" class="grid2"></div>
+ <p><span class="ev">Rules from HB Ch 2, 5, 7, 9, 10, 11, 12, 14; tools: course/assets/chartgen.js (generator and checks), chartbook.js (drawing).</span></p>`],
+["How confident I am",
+ `<table><tr><th>Condition</th><th>Confidence</th><th>Why</th></tr>
+ <tr><td>Trends, swings, price discovery levels</td><td class="conf hi">High</td><td>Checked: every swing makes a higher high and higher low (or lower). 40 of 40 seeds built.</td></tr>
+ <tr><td>Battlelines, probes, breakouts on volume</td><td class="conf hi">High</td><td>Touches land on the line to the cent; the last candle is checked as a close beyond or a close back.</td></tr>
+ <tr><td>LCD, HCD</td><td class="conf hi">High</td><td>Checked to HB Ch 12: 3-candle trend, trigger at its extreme, close past the trigger within 2 days, no earlier close past it.</td></tr>
+ <tr><td>Gaps and the gap trade</td><td class="conf hi">High</td><td>Checked: nothing trades inside the gap until the trade candle closes back into it.</td></tr>
+ <tr><td>1Up, 2Up, 1Dn, 2Dn</td><td class="conf hi">High</td><td>Found by the HB Ch 11 rule (first level with no candle to its left), not placed by hand.</td></tr>
+ <tr><td>Stops: 1st, 2nd, 3rd choice, trailing, stick save</td><td class="conf hi">High</td><td>Prices follow from the candles; the stop math stays with the Appendix B formulas the trainer already uses.</td></tr>
+ <tr><td>Timeframes: daily, weekly, 5-minute</td><td class="conf hi">High</td><td>Weekly is built from the daily candles, so the two agree.</td></tr>
+ <tr><td>Indicators: DMAs, SD channel, MACD, POC</td><td class="conf md">Medium</td><td>The math is standard and computed from the candles shown. Their settings are mine (12/26/9 MACD, a 2 SD linear channel) until checked against his TradingView setup.</td></tr>
+ <tr><td>Labels placed well on every seed</td><td class="conf md">Medium</td><td>Placement follows the candles, but a label can land on a candle on some seeds. A lesson chart gets a fixed seed and a look; a drill needs the automatic tidy chart.js already has.</td></tr>
+ <tr><td>Looks like a real market</td><td class="conf md">Medium</td><td>Plausible to a trader's eye, not drawn from market statistics. Same standing as the WB charts: illustrative.</td></tr></table>
+ <p><span class="ev">Evidence: 40 seeds per condition, all built (node test, 1 Nov); the gallery above.</span></p>`],
+["What I cannot yet do",
+ `<ul>
+ <li><b>Real market data.</b> Every chart is Stock XYZ, labelled illustrative. A real ticker's chart still means measuring a book image (tools/measure) or a data source you supply.</li>
+ <li><b>Option prices on the chart.</b> WB answers quote option gains (+50% on a 5% move). There is no option model here, so those numbers stay out of generated charts unless a lesson supplies them from the books.</li>
+ <li><b>Intraday detail beyond 5-minute candles.</b> No tick or 1-minute charts, no pre-market.</li>
+ <li><b>Hand-placed callouts at scale.</b> The book's callouts are placed by eye. For drills I place them by rule; on some seeds they need the nudge described in section 5.</li>
+ <li><b>Motion.</b> Charts draw on in sequence in chart.js today; these new ones are still static. Motion comes in the motion pass.</li></ul>
+ <p><span class="ev">Basis: this review; video and motion order (you, 1 Nov review notes).</span></p>`],
+["What this does for the drills",
+ `<ul><li><b>Unlimited fresh charts.</b> Today chart drills reuse two measured book charts, so Battlelines windows repeat within a few rounds (STATE, 16 Oct). The generator makes a new checked chart every round, so no chart is ever seen twice.</li>
+ <li><b>Answer keys come free.</b> The generator knows where the level, trigger and confirmation are, so Find the level, Confirmed?, chart replay and a new "spot the setup" drill can be marked without hand work.</li>
+ <li><b>Course and app share it.</b> One generator, the app's charting section draws on the same conditions.</li>
+ <li><b>The book charts stay</b> for the Handbook chart toggle and where a lesson shows the book's own example.</li></ul>
+ <p>Same data shape chart.js reads today, so nothing in the chart schema changes.</p>
+ <p><span class="ev">Basis: STATE, 16 Oct (two measured charts); app ideas, 1 Nov (a charting section).</span></p>`],
+["Small things noticed in the book charts",
+ `<p>Art glitches only, nothing in the method. For the next book update if you want them.</p>
+ <table><tr><th>Image</th><th>What</th></tr>
+ <tr><td>WB img16, img18, img45, img47</td><td>Stray tick dashes and doubled axis marks on the price axis (−192, −172, 104/100 stacked)</td></tr>
+ <tr><td>WB img33, img34</td><td>Top-left note cut off at the frame; "stop $49.00" label sits on a candle</td></tr>
+ <tr><td>WB img36</td><td>"Rally on moderate volume" note runs into the axis dates</td></tr>
+ <tr><td>HB img10</td><td>Year label cut to "202"</td></tr>
+ <tr><td>HB img32</td><td>Date axis shows "8" twice</td></tr>
+ <tr><td>HB img31, img2.jpg</td><td>Axis prices under the tags read "14.020", "15.00" clipped</td></tr></table>
+ <p><span class="ev">Source: the review, 1 Nov.</span></p>`],
+];
+
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/charts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/charts.json").then(r => r.ok ? r.json() : null).catch(() => null).then(dbs => {
+  if (dbs) DB = dbs; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = k === 2 ? "Which style: 1, 2, 3 or 4, and any change" : "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+  // styles
+  const SN = [["handbook", "1. Handbook, as printed", "Faithful to the HB: Montserrat, frame, the HB caption."], ["workbook", "2. Workbook, as printed", "Lighter candles, thin light labels, no price tags, the Chart A caption."],
+    ["plate", "3. HB grammar on the course plate", "The HB's levels, tags and callouts; cream plate, Inter, D-DIN numbers, the ink rule caption."], ["mono", "4. Swiss mono", "Ink candles, hollow up and solid down; red only for the level that matters. Furthest from the books."]];
+  const sh = document.getElementById("styles");
+  SN.forEach(([s, name, why]) => {
+    const head = el("div", "style-head"); head.append(el("h3", null, name)); if (s === "plate") head.append(el("span", "rec", "Recommended"));
+    const p = el("p", null, why); p.style.margin = "0 0 6px";
+    const g = el("div", "grid2"); g.append(figure("lcd", s, 7, { name: "LCD with the zoom inset" }), figure("breakout", s, 4, { name: "Breakout with volume" }));
+    sh.append(head, p, g);
+  });
+  const gal = document.getElementById("gallery");
+  PCGen.kinds.forEach((k, j) => gal.append(figure(k, "plate", 11 + j)));
+});
+</script>
+</body>
+</html>

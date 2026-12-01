@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Module · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap" id="main"></main>
+<script src="assets/store.js"></script>
+<script src="assets/stamps.js"></script>
+<script src="assets/course.js"></script>
+<script>
+const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (v != null && v !== false) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+const n = new URLSearchParams(location.search).get("m") || "1";
+
+Course.load().then(() => {
+  const m = Course.module(n), main = document.getElementById("main");
+  if (!m || !Course.unlocked(m)) { main.append(h("a", { class: "back", href: Course.link("index.html"), text: "← Course" }), h("div", { class: "page-head" }, h("h1", { text: "This module is not open yet." }))); return; }
+  document.title = m.title + " · Protect Capital";
+  main.append(h("a", { class: "back", href: Course.link("index.html"), text: "← Course" }),
+    h("div", { class: "page-head" },
+      h("div", { class: "label", text: m.n === 0 ? "Start here" : "Module " + m.n + " · " + m.when }),
+      h("h1", { text: m.title }),
+      h("p", { class: "lede", text: m.n === 0 ? "Read this before Chapter 1." : "Chapters in order. Each one: learn, drill, practice, grade." })));
+  // Counts a buyer can check (standard, Av, 31 Oct); worked out by the build.
+  if (m.counts) main.append(h("div", { class: "totals mod-counts" }, m.counts.map(([k, t]) => h("div", {}, h("b", { text: k }), h("span", { text: t })))));
+  if (m.n !== 0 && !m.lessons.some(l => /-start$/.test(l.id))) main.append(h("p", { class: "notice", text: "Module brief and warm-up recall: to be written with MrNotAdvice." }));
+
+  const ul = h("ol", { class: "steps" });
+  m.lessons.forEach(l => {
+    const f = Course.lessonFrac(l.id), gr = l.built ? Store.get(l.id, "_grade", null) : null;
+    const open = Course.lessonOpen(l.id);
+    // Both what is done and the score so far (owner, 18 Oct).
+    const s = !l.built ? "Not built yet" : !open ? "Locked"
+      : h("span", { class: "both" }, h("span", { text: f === 1 ? "Done" : f > 0 ? pctOf(f) + "% done" : "Start" }),
+          gr ? h("span", {}, h("span", { class: "letter", text: gr.letter === "R" ? "Redo" : gr.letter }), gr.pct + "%") : null);
+    const inner = [h("div", { class: "kind", text: /^ch/.test(l.id) ? "Chapter" : /^m\d/.test(l.id) ? "Module" : "Lesson" }), h("div", { class: "t", text: l.title.replace(/^\d+\.\s*/, "") }), h("div", { class: "s" }, s)];
+    ul.append(h("li", { class: open ? "" : "soon" }, open ? h("a", { href: Course.link("lesson.html?l=" + l.id) }, inner) : h("div", { class: "row" }, inner)));
+  });
+  if (m.trainer) {
+    const st = Store.get("trainer-m" + m.n, "state", null);
+    ul.append(h("li", {}, h("a", { href: Course.link("trainer.html?m=" + m.n) },
+      h("div", { class: "kind", text: "Drills" }),
+      h("div", { class: "t" }, "Chart trainer", h("small", { text: "Scored drills from this module, any time" })),
+      h("div", { class: "s", text: st ? `${st.rounds} round${st.rounds === 1 ? "" : "s"}` : "Start" }))));
+    if (!m.lessons.some(l => /-end$/.test(l.id))) ul.append(h("li", { class: "soon" }, h("div", { class: "row" },
+      h("div", { class: "kind", text: "Test" }), h("div", { class: "t", text: "Module test" }), h("div", { class: "s", text: "Not built yet" }))));
+  }
+  main.append(ul);
+  // Redo the module: asks once, then clears the chapter work.
+  if (m.lessons.some(l => l.built && Course.lessonFrac(l.id) > 0)) {
+    const row = h("div", { class: "redo" });
+    const ask = () => { row.innerHTML = ""; row.append(h("p", { text: "Clear your answers and grades in this module's chapters and start again? Drill results and your totals stay, and your pre-trade page keeps your rules until you write new ones." }),
+      Object.assign(h("button", { class: "btn primary", text: "Yes, start the module again" }), { onclick: () => { Course.resetModule(m); location.reload(); } }),
+      Object.assign(h("button", { class: "btn", text: "Cancel" }), { onclick: idle })); };
+    const idle = () => { row.innerHTML = ""; row.append(Object.assign(h("button", { class: "btn", text: "Redo this module" }), { onclick: ask })); };
+    idle(); main.append(row);
+  }
+});
+</script>
+</body>
+</html>

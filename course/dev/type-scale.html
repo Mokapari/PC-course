@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type sizes</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Review page for Av (12 Nov, 1A): each sample in a frame with Before and
+     After, a note beside it. Saves to edits/type-scale.json. */
+  .wrap { max-width: 1500px; }
+  .scale { width: 100%; border-collapse: collapse; margin: 8px 0 36px; }
+  .scale td, .scale th { border-top: 1px solid var(--line); padding: 10px 12px 10px 0; text-align: left; vertical-align: baseline; }
+  .scale th { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+  .scale .n { font-family: var(--big, var(--display)); font-size: 20px; white-space: nowrap; }
+  .scale .was { color: var(--dim); font-size: 14px; }
+  .s { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; border-top: 2px solid var(--ink); padding: 12px 0 28px; }
+  .s h2 { font-size: 20px; margin: 6px 0 4px; }
+  .s .how { color: var(--dim); font-size: 16px; margin: 0 0 12px; }
+  .s .sw { display: flex; gap: 8px; margin-bottom: 12px; }
+  .s iframe { width: 100%; height: 860px; border: 1px solid var(--line); background: #0e0e0e; display: block; }
+  .s textarea { width: 100%; box-sizing: border-box; resize: vertical; font-size: 16px; line-height: 1.4; min-height: 160px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 14px; }
+  @media (max-width: 960px) { .s { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 12 Nov</div><h1>Type sizes</h1>
+    <p class="lede">One set of sizes for the course (your 1A). Flip each sample between Before and After; use the page tabs inside a frame to reach the other pages. Nothing changes for students until you say yes. The frames open with the draft locks off.</p></div>
+
+  <div class="label">The sizes</div>
+  <table class="scale">
+    <tr><th>Size</th><th>Used for</th><th>Before</th></tr>
+    <tr><td class="n">12</td><td>Labels, sources, small print in diagrams</td><td class="was">10, 11, 11.5, 12.5, 13</td></tr>
+    <tr><td class="n">14</td><td>Buttons, notes under a step, HB pointers</td><td class="was">13, 14, 16</td></tr>
+    <tr><td class="n">16</td><td>Body text, plain lines, the rating buttons (Never to Always)</td><td class="was">14, 15, 16</td></tr>
+    <tr><td class="n">18</td><td>Every question, every answer button, the feedback under them, the "This chapter answers" lists</td><td class="was">14, 17, 18, 19, 21</td></tr>
+    <tr><td class="n">20</td><td>Reading, headings inside a part, lead-ins</td><td class="was">18.7, 19, 20, 21</td></tr>
+    <tr><td class="n">22</td><td>Lead lines and his quotes</td><td class="was">22, 23, 24</td></tr>
+    <tr><td class="n">&nbsp;</td><td>Unchanged: page and part titles, big numerals, charts, video</td><td class="was"></td></tr>
+  </table>
+  <p class="intro" style="max-width:70ch">Measured over every part of Chapters 1 to 4 and the home, module, glossary, deck, review and pre-trade pages: 21 sizes in use before, 16 after, and the 16 include the titles and numerals. No button spills its text at phone width (375).</p>
+
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const SAMPLES = [
+  ["begin", "Chapter 1 · Before You Begin", "Your two examples. Page 1: the \"This chapter answers\" list. Page 3 and page 4: the answer buttons, now one size.", "../lesson.html?l=ch01&preview#begin"],
+  ["p1", "Chapter 1 · Principle #1", "Reading, the boss's words and the checks.", "../lesson.html?l=ch01&preview#p1"],
+  ["p4", "Chapter 1 · Principle #4", "The road of six logic steps, with its small labels.", "../lesson.html?l=ch01&preview#p4"],
+  ["practice", "Chapter 1 · Practice", "Questions, answers and the feedback after a pick.", "../lesson.html?l=ch01&preview#practice"],
+  ["recap", "Chapter 1 · Key Takeaways", "", "../lesson.html?l=ch01&preview#recap"],
+  ["glossary", "Glossary", "", "../glossary.html?preview"],
+  ["home", "Course home", "", "../index.html?preview"],
+];
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.append(x); return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/type-scale", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/type-scale.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = Object.assign(DB, d);
+  const host = document.getElementById("host");
+  SAMPLES.forEach(([id, title, how, url]) => {
+    const sec = el("section", "s"), left = el("div"), right = el("div");
+    const frame = el("iframe"); frame.loading = "lazy"; frame.title = title;
+    const go = mode => { const [path, hash] = url.split("#"); frame.src = path + "&type=" + mode + (hash ? "#" + hash : ""); b1.classList.toggle("primary", mode === "old"); b2.classList.toggle("primary", mode === "new"); };
+    const b1 = el("button", "btn", "Before"), b2 = el("button", "btn", "After");
+    b1.onclick = () => go("old"); b2.onclick = () => go("new");
+    left.append(el("h2", null, title), how ? el("p", "how", how) : "", el("div", "sw"), frame);
+    left.querySelector(".sw").append(b1, b2);
+    go("new");
+    const note = el("textarea"); note.placeholder = "Note"; note.value = DB.notes[id] || "";
+    note.oninput = () => { if (note.value.trim()) DB.notes[id] = note.value; else delete DB.notes[id]; save(); };
+    right.append(el("div", "label", "Note"), note);
+    sec.append(left, right); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

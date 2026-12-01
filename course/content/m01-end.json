@@ -1,0 +1,2153 @@
+{
+ "id": "m01-end",
+ "number": 0,
+ "title": "Module 1: Test and Rules Card",
+ "module": "Module 1 · Foundations & Mindset",
+ "unlock": "Days 1 to 30 · no trading",
+ "parts": [
+  {
+   "id": "drillnote",
+   "kind": "course",
+   "group": "Drill",
+   "title": "Module drill",
+   "source": "Chart trainer",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The module drill lives in the Chart trainer: every Module 1 drill, scored, any time. Pass each one to earn the Module 1 trainer stamp."
+    },
+    {
+     "t": "link",
+     "x": "Open the Chart trainer",
+     "href": "trainer.html?m=1"
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "kind": "test",
+   "group": "Proof",
+   "title": "Module test",
+   "source": "New for the course · drawn from the four chapter tests · answers from the Handbook",
+   "levels": [
+    {
+     "level": 1,
+     "name": "Recall",
+     "count": 8,
+     "pool": [
+      {
+       "type": "cloze",
+       "prompt": "you are not _____, you are _____, and you deserve to lose money.",
+       "options": [
+        "trading",
+        "gambling",
+        "investing",
+        "learning"
+       ],
+       "answer": [
+        "trading",
+        "gambling"
+       ],
+       "why": "you are not trading, you are gambling, and you deserve to lose money.",
+       "src": "Handbook, Chapter 1 · p. 37"
+      },
+      {
+       "type": "cloze",
+       "prompt": "Whatever timeframe you come up with for your thesis, _____ IT.",
+       "options": [
+        "DOUBLE",
+        "HALVE",
+        "TRIPLE",
+        "KEEP"
+       ],
+       "answer": "DOUBLE",
+       "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+       "src": "Handbook, Chapter 1 · p. 40"
+      },
+      {
+       "type": "mc",
+       "prompt": "Before you enter any trade, which three must you know?",
+       "options": [
+        "The stop, the target and the timeframe",
+        "The story, the target and the volume",
+        "The entry, the news and the index"
+       ],
+       "answer": "The stop, the target and the timeframe",
+       "why": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+       "src": "Handbook, Chapter 1 · p. 37",
+       "wrong": {
+        "The story, the target and the volume": "You've got the target, but no stop and no timeframe. That isn't a trade.",
+        "The entry, the news and the index": "None of those says where you're wrong, where you're paid or how long you're in."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "What does $SOH stand for?",
+       "options": [
+        "Sit On Hands",
+        "Stop On High",
+        "Size On Hold",
+        "Sell On Highs"
+       ],
+       "answer": "Sit On Hands",
+       "why": "Trading is not about doing something every day. That’s your day job.",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "explain": "Sit On Hands: when no setup meets the rules, do nothing and wait.",
+       "wrong": {
+        "Stop On High": "It isn't a stop rule. It's what you do when nothing qualifies.",
+        "Size On Hold": "Nothing to do with size. It means you do nothing at all.",
+        "Sell On Highs": "Nothing to do with selling. No setup, no trade."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Which data point does the Handbook trust because nobody can argue with it?",
+       "options": [
+        "Price",
+        "Earnings",
+        "Analyst ratings",
+        "The company's story"
+       ],
+       "answer": "Price",
+       "why": "The ability to read price pays you. Stories do not.",
+       "src": "Handbook, Chapter 1 · p. 36",
+       "explain": "Anyone can argue where price is going. Nobody can argue where it closed.",
+       "wrong": {
+        "Earnings": "People argue about earnings every quarter.",
+        "Analyst ratings": "A rating is somebody's opinion.",
+        "The company's story": "Every company has a great story. Stories don't pay you."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "What is your first goal on any trade idea, logic step 1?",
+       "options": [
+        "To not take the trade",
+        "To find the entry",
+        "To size up",
+        "To beat the index"
+       ],
+       "answer": "To not take the trade",
+       "why": "Your first goal should be to not take the trade",
+       "src": "Handbook, Chapter 1 · p. 38",
+       "explain": "Every step of the method is built to kick you out of the trade.",
+       "wrong": {
+        "To find the entry": "Looking for the entry means you've already decided. Start by trying to kick the trade out.",
+        "To size up": "Size comes later, if the trade survives the steps at all.",
+        "To beat the index": "The index is a check on the way through, not the goal."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Why double the timeframe when you use options?",
+       "options": [
+        "Options go down in value as time progresses",
+        "Options pay more the longer you hold",
+        "Brokers require it",
+        "Stocks move faster than options"
+       ],
+       "answer": "Options go down in value as time progresses",
+       "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "explain": "Unlike stocks, options lose value as time passes, so overestimate the timeframe.",
+       "wrong": {
+        "Options pay more the longer you hold": "The opposite. Time works against an option.",
+        "Brokers require it": "Brokers have nothing to do with it. It's your rule, because of time.",
+        "Stocks move faster than options": "Speed isn't the reason. Time is."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Which of these is a binary event to check before entry?",
+       "options": [
+        "Earnings reports",
+        "Yesterday's close",
+        "A company's great story",
+        "A round-number price"
+       ],
+       "answer": "Earnings reports",
+       "why": "Earnings reports.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Yesterday's close": "That's data you already have. A binary event is one you can't know the result of.",
+        "A company's great story": "A story isn't an event. Nothing gets decided on a date.",
+        "A round-number price": "A price isn't an event. Nothing gets announced there."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Bots and algos make up the bulk of price action. What do they trigger off?",
+       "options": [
+        "Price",
+        "Stories",
+        "Analyst notes",
+        "Conference calls"
+       ],
+       "answer": "Price",
+       "why": "What market participants make up the bulk of every day’s price action? Bots and algos.",
+       "src": "Handbook, Chapter 1 · p. 37",
+       "explain": "The machines that make most of each day's volume trade price, not stories.",
+       "wrong": {
+        "Stories": "The machines trade price. A story isn't what sets them off.",
+        "Analyst notes": "Notes are opinions. The machines trigger off price.",
+        "Conference calls": "A call is the company talking. The machines trigger off price."
+       }
+      },
+      {
+       "type": "cloze",
+       "prompt": "Or, in simpler terms: put the _____ in your favor or do not take the trade.",
+       "options": [
+        "odds",
+        "story",
+        "news",
+        "crowd"
+       ],
+       "answer": "odds",
+       "why": "Or, in simpler terms: put the odds in your favor or do not take the trade.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 50"
+      },
+      {
+       "type": "cloze",
+       "prompt": "One of the most important techniques in my methodology is that I read charts _____.",
+       "options": [
+        "backwards",
+        "forwards",
+        "weekly",
+        "slowly"
+       ],
+       "answer": "backwards",
+       "why": "One of the most important techniques in my methodology is that I read charts backwards.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 61"
+      },
+      {
+       "type": "mc",
+       "prompt": "When is a level broken?",
+       "options": [
+        "When a day closes beyond it",
+        "When price trades through it during the day",
+        "When it is touched twice in a week"
+       ],
+       "answer": "When a day closes beyond it",
+       "why": "the only confirmation I accept",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Price trading through it during the day proves nothing. The day has to close beyond it."
+      },
+      {
+       "type": "mc",
+       "prompt": "On a Daily Chart, where does price discovery end?",
+       "options": [
+        "At the high and low of the day",
+        "At the open and the close",
+        "At the moving average"
+       ],
+       "answer": "At the high and low of the day",
+       "why": "price discovery ends where the wicks end",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+       "explain": "The tips of the wicks. That is the line between data and no data."
+      },
+      {
+       "type": "mc",
+       "prompt": "How long a lookback does he open a chart with?",
+       "options": [
+        "No more than 60 to 90 days",
+        "One year",
+        "Five years",
+        "Since the IPO"
+       ],
+       "answer": "No more than 60 to 90 days",
+       "why": "no more than 60-90 days",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+       "explain": "Start short, newest candle first. Older data only feeds the bias."
+      },
+      {
+       "type": "mc",
+       "prompt": "What three questions does he ask anyone who says they are a trader?",
+       "options": [
+        "Target, stop, timeframe",
+        "Broker, platform, account size",
+        "Ticker, story, sector",
+        "Win rate, streak, best trade"
+       ],
+       "answer": "Target, stop, timeframe",
+       "why": "What is your target?",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 51",
+       "explain": "Then the stop, then the timeframe. Vague answers mean nothing is being measured."
+      },
+      {
+       "type": "mc",
+       "prompt": "What are indicators made up of?",
+       "options": [
+        "Data points of price",
+        "Company earnings",
+        "Analyst ratings",
+        "News sentiment"
+       ],
+       "answer": "Data points of price",
+       "why": "Data points of price.",
+       "src": "Handbook, Chapter 2, Derivatives · p. 55",
+       "explain": "Built from price, so they are older than price and not pure."
+      },
+      {
+       "type": "mc",
+       "prompt": "Where does the majority of the daily volume come from?",
+       "options": [
+        "Bots and algos",
+        "Retail traders",
+        "Financial advisors",
+        "Day traders"
+       ],
+       "answer": "Bots and algos",
+       "why": "Retail? Nope. Bots and algos.",
+       "src": "Handbook, Chapter 2, Price Discovery · p. 56",
+       "explain": "The machines bring the volume, so you want to know where they do business."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which rule comes first?",
+       "options": [
+        "PROTECT CAPITAL",
+        "Catching Momentum",
+        "Reading Charts Backwards",
+        "Price Discovery"
+       ],
+       "answer": "PROTECT CAPITAL",
+       "why": "The first and most important rule",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 47",
+       "explain": "Every other rule works for this one."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two trades in a row lose, both taken by the rules. What does that say about the system?",
+       "options": [
+        "Nothing yet: that is variance",
+        "It is broken",
+        "It needs a new indicator"
+       ],
+       "answer": "Nothing yet: that is variance",
+       "why": "variance is just math",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Two trades is a tiny sample. A loss taken by the rules is the math doing what math does."
+      },
+      {
+       "type": "mc",
+       "prompt": "Tier 1 passes; Tier 2 says the weather is poor. What happens to the trade?",
+       "options": [
+        "Tier 1 decides: the trade can stand",
+        "No trade",
+        "It waits for Tier 2 to clear"
+       ],
+       "answer": "Tier 1 decides: the trade can stand",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "Tier 1 decides. Tier 2 only tells you which way the wind is blowing."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is the minimum R-Value a trade must clear?",
+       "options": [
+        "2.0",
+        "1.0",
+        "1.5"
+       ],
+       "answer": "2.0",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Risk a dollar to make at least two. No exceptions."
+      },
+      {
+       "type": "cloze",
+       "prompt": "_____ is the maths and it decides.",
+       "options": [
+        "Tier 1",
+        "Tier 2",
+        "The story",
+        "Seasonality"
+       ],
+       "answer": "Tier 1",
+       "why": "Tier 1 is the maths and it decides.",
+       "src": "Handbook, Chapter 3, Summary · p. 69"
+      },
+      {
+       "type": "cloze",
+       "prompt": "Tier 2 is the _____.",
+       "options": [
+        "weather report",
+        "foundation",
+        "decision",
+        "stop"
+       ],
+       "answer": "weather report",
+       "why": "Tier 2 is the weather report.",
+       "src": "Handbook, Chapter 3, Key Takeaways · p. 70"
+      },
+      {
+       "type": "mc",
+       "prompt": "Which of these is a Tier 2 variable?",
+       "options": [
+        "Seasonality",
+        "The R-Value",
+        "Price discovery levels",
+        "Absolute loss"
+       ],
+       "answer": "Seasonality",
+       "why": "Tier 2 is the weather report.",
+       "src": "Handbook, Chapter 3, Key Takeaways · p. 70",
+       "explain": "Seasonality is a soft data point, the weather. It never decides."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which of these is Tier 1?",
+       "options": [
+        "The R",
+        "Institutional buying",
+        "Seasonality",
+        "Broader momentum"
+       ],
+       "answer": "The R",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "Price discovery levels, the R, the projected gain and loss: measured, and they decide."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is the brain's habit of seeing patterns where none exist called?",
+       "options": [
+        "Pareidolia",
+        "Variance",
+        "Expectancy",
+        "Momentum"
+       ],
+       "answer": "Pareidolia",
+       "why": "no patterns to see",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 66",
+       "explain": "Your brain finds patterns whether or not they exist. It feels natural, and that feeling is the trap."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is R-Value?",
+       "options": [
+        "Estimated gain divided by estimated loss",
+        "Win rate times trades",
+        "Loss divided by gain",
+        "Volume over price"
+       ],
+       "answer": "Estimated gain divided by estimated loss",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Estimated gain over estimated loss. The minimum is 2.0."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is the only metric that matters in trading, in his words?",
+       "options": [
+        "Did you follow the trade rules",
+        "Your win rate",
+        "Your monthly return"
+       ],
+       "answer": "Did you follow the trade rules",
+       "why": "DID YOU FOLLOW THE TRADE RULES",
+       "src": "Handbook, Chapter 4, Exuberance · p. 76",
+       "explain": "Not winning or losing. The rules are the measure."
+      },
+      {
+       "type": "mc",
+       "prompt": "Where does FOMO come from, in his telling?",
+       "options": [
+        "Jealousy",
+        "Boredom",
+        "Bad data"
+       ],
+       "answer": "Jealousy",
+       "why": "It comes from jealousy.",
+       "src": "Handbook, Chapter 4, FOMO and Jealousy · p. 75",
+       "explain": "Seeing others succeed while you aren't. There's no analysis in it."
+      },
+      {
+       "type": "mc",
+       "prompt": "How many contracts does he tell a new trader to start with?",
+       "options": [
+        "Two, whatever the account size",
+        "Ten percent of the account",
+        "As many as the R-Value allows"
+       ],
+       "answer": "Two, whatever the account size",
+       "why": "start trading with two contracts",
+       "src": "Handbook, Chapter 4, Final Note · p. 82",
+       "explain": "Whatever the size of the account. Period."
+      },
+      {
+       "type": "cloze",
+       "prompt": "What is an achievable goal is to learn to trade _____ your emotions.",
+       "options": [
+        "despite",
+        "without",
+        "through",
+        "against"
+       ],
+       "answer": "despite",
+       "why": "What is an achievable goal is to learn to trade despite your emotions.",
+       "src": "Handbook, Chapter 4, Trading Despite Emotion · p. 72"
+      },
+      {
+       "type": "cloze",
+       "prompt": "I do not fear _____.",
+       "options": [
+        "losing",
+        "winning",
+        "trading",
+        "the market"
+       ],
+       "answer": "losing",
+       "why": "I do not fear losing.",
+       "src": "Handbook, Chapter 4, Fear of Losing · p. 73"
+      },
+      {
+       "type": "mc",
+       "prompt": "Which is one of his eight states?",
+       "options": [
+        "Impatience",
+        "Curiosity",
+        "Boredom",
+        "Pride"
+       ],
+       "answer": "Impatience",
+       "why": "Learn your own emotional states by name.",
+       "src": "Handbook, Chapter 4, Key Takeaways · p. 83",
+       "explain": "Fear, FOMO, exuberance, regret, hope, greed, impatience, anger."
+      },
+      {
+       "type": "mc",
+       "prompt": "How long does his switch to the analytical side take now?",
+       "options": [
+        "About five seconds",
+        "About an hour",
+        "Until lunchtime",
+        "A day"
+       ],
+       "answer": "About five seconds",
+       "why": "in about five seconds",
+       "src": "Handbook, Chapter 4, Key Takeaways · p. 83",
+       "explain": "He still feels everything. What changed is how fast the analysis takes over."
+      },
+      {
+       "type": "mc",
+       "prompt": "How many revenge trades did he take in 15 minutes?",
+       "options": [
+        "Over 50",
+        "Two",
+        "Ten",
+        "One"
+       ],
+       "answer": "Over 50",
+       "why": "over 50 revenge trades",
+       "src": "Handbook, Chapter 4, Anger and Revenge Trading · p. 81",
+       "explain": "One night, 15 minutes, and anger doing the trading. The full story is in the book."
+      },
+      {
+       "type": "mc",
+       "prompt": "What does he call paper trading?",
+       "options": [
+        "Pretend trading",
+        "The best practice",
+        "Required first",
+        "Real practice"
+       ],
+       "answer": "Pretend trading",
+       "why": "Paper trading is pretend trading",
+       "src": "Handbook, Chapter 4, Final Note · p. 82",
+       "explain": "No skin in the game, so you never meet the emotions you're here to train."
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "name": "Apply",
+     "count": 8,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "You open a chart with five years of data. What do you do first?",
+       "options": [
+        "Close it and reopen with the correct lookback",
+        "Draw the long-term trendline",
+        "Look for the pattern"
+       ],
+       "answer": "Close it and reopen with the correct lookback",
+       "why": "close it and reopen",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+       "explain": "Don't study it first. Your brain is already hunting for a pattern."
+      },
+      {
+       "type": "mc",
+       "prompt": "A level from a year ago does not line up with any recent daily level. How much does it count?",
+       "options": [
+        "Little: it is not relevant",
+        "Most: it is the oldest",
+        "It replaces the recent levels"
+       ],
+       "answer": "Little: it is not relevant",
+       "why": "a year ago is not relevant",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+       "explain": "Old levels only count when they line up with a recent daily level."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your moving average just turned up. What has it told you?",
+       "options": [
+        "Old news: momentum has already been occurring",
+        "Buy now, early",
+        "The level is confirmed"
+       ],
+       "answer": "Old news: momentum has already been occurring",
+       "why": "that momentum has already been occurring",
+       "src": "Handbook, Chapter 2, What Do I Use to Catch Momentum? · p. 55",
+       "explain": "Built from past price, so it turns after the move has started."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two trades on a sound setup lose in a row. Your move?",
+       "options": [
+        "Keep following the plan",
+        "Change the system",
+        "Double the size to win it back"
+       ],
+       "answer": "Keep following the plan",
+       "why": "Trust big sample sizes only.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 53",
+       "explain": "Two results tell you nothing about the system. Stick to the plan and let the sample grow."
+      },
+      {
+       "type": "mc",
+       "prompt": "Tier 1 clears. Seasonality is against the sector this month. What does that do?",
+       "options": [
+        "Influences how you size it",
+        "Kills the trade",
+        "Nothing at all, ever"
+       ],
+       "answer": "Influences how you size it",
+       "why": "influence how I size it",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 54",
+       "explain": "Tier 2 never makes or breaks the trade. It changes the size. Tier 1 decides."
+      },
+      {
+       "type": "mc",
+       "prompt": "A friend says Stock XYZ has a high probability of working. What is it, most likely?",
+       "options": [
+        "Their gut feeling",
+        "A statistical measurement",
+        "A Tier 1 number"
+       ],
+       "answer": "Their gut feeling",
+       "why": "just their own gut feeling",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 50",
+       "explain": "Anyone can say high probability. If it hasn't been measured, it's a feeling."
+      },
+      {
+       "type": "mc",
+       "prompt": "A trader has no target, but knows the stock is going up. What is behind the trade?",
+       "options": [
+        "No statistical framework",
+        "A strong edge",
+        "A Tier 1 number"
+       ],
+       "answer": "No statistical framework",
+       "why": "no measurable probability",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 51",
+       "explain": "No target means nothing to measure. That's a guess."
+      },
+      {
+       "type": "mc",
+       "prompt": "You are new to real trading. How many contracts do you start with?",
+       "options": [
+        "Two",
+        "As many as you can afford",
+        "Ten, to learn faster"
+       ],
+       "answer": "Two",
+       "why": "students trade only two contracts",
+       "src": "Handbook, Chapter 2, Capital Is Your Ticket to the Game · p. 49",
+       "explain": "After the first thirty days, and it's the same for every student, whatever the size of the account."
+      },
+      {
+       "type": "mc",
+       "prompt": "You want to learn on a sim account first, for months. What does the chapter say?",
+       "options": [
+        "The lessons don't stick without real capital",
+        "Sim first is required",
+        "Paper trade until perfect"
+       ],
+       "answer": "The lessons don't stick without real capital",
+       "why": "paper trades or sim accounts",
+       "src": "Handbook, Chapter 2, Capital Is Your Ticket to the Game · p. 49",
+       "explain": "Without real wins and losses you don't build the muscle memory or the emotional control. Start small, with real money."
+      },
+      {
+       "type": "mc",
+       "prompt": "Price has been flat for weeks. Price on Stock ABC is already moving. Which has the higher probability of movement?",
+       "options": [
+        "The one already moving",
+        "The flat one",
+        "Neither"
+       ],
+       "answer": "The one already moving",
+       "why": "the one where price is already moving",
+       "src": "Handbook, Chapter 2, The Professional Mindset · p. 59",
+       "explain": "Price at rest stays at rest until something acts on it. Price in motion keeps going."
+      },
+      {
+       "type": "mc",
+       "prompt": "Where do the bots and algos see data?",
+       "options": [
+        "Where price discovery has already happened",
+        "Beyond the last high",
+        "Only in the news"
+       ],
+       "answer": "Where price discovery has already happened",
+       "why": "their language is 1s and 0s",
+       "src": "Handbook, Chapter 2, A Note on Timing and Market Beliefs · p. 58",
+       "explain": "Where price has traded, there's data. Past it, there's none."
+      },
+      {
+       "type": "mc",
+       "prompt": "You have found where price discovery ended on the daily. What timeline do you check next?",
+       "options": [
+        "A broader one, say two weeks",
+        "A full year",
+        "Five years"
+       ],
+       "answer": "A broader one, say two weeks",
+       "why": "take a broader timeline, say two weeks",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+       "explain": "Longer than that is an error: the most recent levels are the first to be tested."
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ fell after you bought it. You buy more because the market will see what you see. What is this?",
+       "options": [
+        "FAILURE in the making",
+        "Probability",
+        "Protecting capital"
+       ],
+       "answer": "FAILURE in the making",
+       "why": "FAILURE.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 51",
+       "explain": "That's opinion defending itself. The rules get set beforehand, so you aren't deciding this on the way down."
+      },
+      {
+       "type": "mc",
+       "prompt": "After you find the 1Up, 2Up, 1Down and 2Down and set alerts, what may you do?",
+       "options": [
+        "Open the chart to a longer timeframe",
+        "Delete the levels",
+        "Enter at once"
+       ],
+       "answer": "Open the chart to a longer timeframe",
+       "why": "may you open up the chart",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 63",
+       "explain": "Levels and alerts first, on the recent data. Then widen it, only as far as you need."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is the unit of measurement pros use first?",
+       "options": [
+        "The probability of success over a given period",
+        "Absolute return",
+        "Number of trades"
+       ],
+       "answer": "The probability of success over a given period",
+       "why": "NOT absolute return first",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 52",
+       "explain": "Probability of success over a period first, total return second."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your stop is hit. What does closing the trade do?",
+       "options": [
+        "PROTECTS CAPITAL",
+        "Proves the system broken",
+        "Locks in a mistake"
+       ],
+       "answer": "PROTECTS CAPITAL",
+       "why": "When I respect my stop",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 48",
+       "explain": "Taking the stop is the rule working. It doesn't prove anything is broken."
+      },
+      {
+       "type": "mc",
+       "prompt": "Everything on your screen is derived from one thing. Which?",
+       "options": [
+        "Price",
+        "Volume",
+        "News"
+       ],
+       "answer": "Price",
+       "why": "the purest data point you have",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Every indicator on your screen comes from price. Go to the source."
+      },
+      {
+       "type": "mc",
+       "prompt": "A level holds where price tried to go higher and failed. What do you do?",
+       "options": [
+        "Draw a line at this level",
+        "Ignore it",
+        "Buy at the middle of the range"
+       ],
+       "answer": "Draw a line at this level",
+       "why": "Draw a line at this level.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 60",
+       "explain": "A price where it tried and failed is where price discovery ended. Mark it."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $60 and loses 1 at $300. System B wins 4 at $350 and loses 6 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $60 - 1 x $300 = $240. B: 4 x $350 - 6 x $100 = $800."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 6 at $100 and loses 4 at $300. System B wins 3 at $350 and loses 7 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 6 x $100 - 4 x $300 = $-600. B: 3 x $350 - 7 x $120 = $210."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $80 and loses 1 at $450. System B wins 4 at $350 and loses 6 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $80 - 1 x $450 = $270. B: 4 x $350 - 6 x $100 = $800."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 7 at $80 and loses 3 at $450. System B wins 5 at $200 and loses 5 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 7 x $80 - 3 x $450 = $-790. B: 5 x $200 - 5 x $100 = $500."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 8 at $80 and loses 2 at $400. System B wins 4 at $200 and loses 6 at $80. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 8 x $80 - 2 x $400 = $-160. B: 4 x $200 - 6 x $80 = $320."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $80 and loses 1 at $400. System B wins 5 at $250 and loses 5 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $80 - 1 x $400 = $320. B: 5 x $250 - 5 x $120 = $650."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 1.0, what win rate do you need just to break even?",
+       "options": [
+        "40%",
+        "50%",
+        "60%"
+       ],
+       "answer": "50%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 1.0) = 50%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 1.5, what win rate do you need just to break even?",
+       "options": [
+        "30%",
+        "40%",
+        "50%"
+       ],
+       "answer": "40%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 1.5) = 40%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 2.5, what win rate do you need just to break even?",
+       "options": [
+        "19%",
+        "29%",
+        "39%"
+       ],
+       "answer": "29%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 2.5) = 29%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 3.0, what win rate do you need just to break even?",
+       "options": [
+        "15%",
+        "25%",
+        "35%"
+       ],
+       "answer": "25%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 3.0) = 25%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 4.0, what win rate do you need just to break even?",
+       "options": [
+        "10%",
+        "20%",
+        "30%"
+       ],
+       "answer": "20%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 4.0) = 20%."
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $480, estimated loss $240. Tier 2 says the wind is in your face. Trade or no trade?",
+       "options": [
+        "Take it: Tier 1 clears",
+        "No trade: the wind is wrong",
+        "Wait for better weather"
+       ],
+       "answer": "Take it: Tier 1 clears",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "$480 / $240 = 2.0, so Tier 1 clears. The weather never kicks a trade out."
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $300, estimated loss $200. Seasonality is strong and funds are buying. Trade or no trade?",
+       "options": [
+        "No trade: R is 1.5",
+        "Take it: Tier 2 is great",
+        "Take it at full size"
+       ],
+       "answer": "No trade: R is 1.5",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "$300 / $200 = 1.5, below the 2.0 minimum. Good weather does not change the measurement."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your defined risk is $200. The trade is down $600 and you have not closed it. What has happened?",
+       "options": [
+        "You have broken the model",
+        "Variance",
+        "A buying chance"
+       ],
+       "answer": "You have broken the model",
+       "why": "I have broken the model.",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "$600 is three times the $200 you defined. A loss past the defined risk is no longer variance."
+      },
+      {
+       "type": "mc",
+       "prompt": "You lost three trades in a row, each by the plan. Your move?",
+       "options": [
+        "Keep the process",
+        "Abandon the process",
+        "Trade bigger to catch up"
+       ],
+       "answer": "Keep the process",
+       "why": "variance is just math",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Losses by the plan are variance. The traders who blow up are the ones who abandon the process."
+      },
+      {
+       "type": "mc",
+       "prompt": "A system wins 80% of the time but lets losers run. Over time?",
+       "options": [
+        "It destroys capital",
+        "It compounds",
+        "It breaks even"
+       ],
+       "answer": "It destroys capital",
+       "why": "will eventually destroy your capital",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Winning often means nothing when the losers run. Over time they eat the capital."
+      },
+      {
+       "type": "mc",
+       "prompt": "A system wins 45% of the time and its average winner is much bigger than its average loser. Over time?",
+       "options": [
+        "It compounds",
+        "It destroys capital",
+        "It cannot work below 50%"
+       ],
+       "answer": "It compounds",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "Fewer wins, bigger wins, small losses: the expectancy is what compounds."
+      },
+      {
+       "type": "mc",
+       "prompt": "It is late and the chart has started to look like a yes. What decides?",
+       "options": [
+        "The measurement",
+        "How it looks now",
+        "How long you have stared"
+       ],
+       "answer": "The measurement",
+       "why": "It has always been math.",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "What the chart looks like at the end of a long night is a feeling. The numbers decide."
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ ran 8% yesterday and everyone online is in it. You want in now.",
+       "options": [
+        "FOMO",
+        "Fear",
+        "Hope",
+        "Impatience"
+       ],
+       "answer": "FOMO",
+       "why": "zero analysis and 100% emotion",
+       "src": "Handbook, Chapter 4, FOMO and Jealousy · p. 75",
+       "explain": "Wanting in because everyone else is in. There's no analysis behind it."
+      },
+      {
+       "type": "mc",
+       "prompt": "You keep replaying the trade you passed on last week that would have won.",
+       "options": [
+        "Fear",
+        "Hope",
+        "Impatience",
+        "Regret"
+       ],
+       "answer": "Regret",
+       "why": "Stop looking in the rearview mirror",
+       "src": "Handbook, Chapter 4, Regret · p. 77",
+       "explain": "There are no do-overs. Find what stopped you, fix it, move on."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your trade is past its stop, and you are sure it will come back.",
+       "options": [
+        "FOMO",
+        "Hope",
+        "Impatience",
+        "Regret"
+       ],
+       "answer": "Hope",
+       "why": "you ignore your trading rules",
+       "src": "Handbook, Chapter 4, Hope · p. 78",
+       "explain": "Past the stop is past the plan. Hoping it comes back isn't a trade."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your trade is up nicely. You skip the planned scale because it will keep going.",
+       "options": [
+        "Anger",
+        "Exuberance",
+        "Greed",
+        "Hope"
+       ],
+       "answer": "Greed",
+       "why": "most basic result is adding risk",
+       "src": "Handbook, Chapter 4, Greed · p. 79",
+       "explain": "Skipping the planned scale because you just know is flexing your rules in a winner."
+      },
+      {
+       "type": "mc",
+       "prompt": "You lost on the open and now you want to prove the market wrong.",
+       "options": [
+        "Anger",
+        "FOMO",
+        "Greed",
+        "Regret"
+       ],
+       "answer": "Anger",
+       "why": "You will know revenge trading",
+       "src": "Handbook, Chapter 4, Anger and Revenge Trading · p. 81",
+       "explain": "Proving the market wrong is a revenge trade. Stop and walk away."
+      },
+      {
+       "type": "mc",
+       "prompt": "You have studied for a year and still will not place a real trade.",
+       "options": [
+        "FOMO",
+        "Fear",
+        "Hope",
+        "Impatience"
+       ],
+       "answer": "Fear",
+       "why": "an excuse rooted in fear",
+       "src": "Handbook, Chapter 4, Fear of Losing · p. 74",
+       "explain": "A year of study and no trade is the Pursuit of Perfection. At some point it takes real money, small."
+      },
+      {
+       "type": "mc",
+       "prompt": "A friend posted a big win. You start looking for any trade to match it.",
+       "options": [
+        "Exuberance",
+        "FOMO",
+        "Hope",
+        "Impatience"
+       ],
+       "answer": "FOMO",
+       "why": "It comes from jealousy.",
+       "src": "Handbook, Chapter 4, FOMO and Jealousy · p. 75",
+       "explain": "Someone else's win isn't a reason to trade."
+      },
+      {
+       "type": "mc",
+       "prompt": "You close a winner early so you do not have to watch it turn.",
+       "options": [
+        "FOMO",
+        "Fear",
+        "Impatience",
+        "Regret"
+       ],
+       "answer": "Fear",
+       "why": "not let fear take you out",
+       "src": "Handbook, Chapter 4, Fear of Losing · p. 75",
+       "explain": "Your rules set the stop. Let the data you put in your favor do its job."
+      },
+      {
+       "type": "mc",
+       "prompt": "You follow a guru's trades with real money, because anyone can do it.",
+       "options": [
+        "Anger",
+        "FOMO",
+        "Hope",
+        "Regret"
+       ],
+       "answer": "Hope",
+       "why": "the guru’s trades",
+       "src": "Handbook, Chapter 4, Hope · p. 78",
+       "explain": "Copying a guru with real money is hoping you make money. There's no plan of yours in it."
+      },
+      {
+       "type": "mc",
+       "prompt": "A good month. You start trying new methods because you are on fire.",
+       "options": [
+        "Anger",
+        "Exuberance",
+        "FOMO",
+        "Greed"
+       ],
+       "answer": "Exuberance",
+       "why": "Superman Effect",
+       "src": "Handbook, Chapter 4, Exuberance · p. 76",
+       "explain": "A good run doesn't make you king of the world. New methods because you're on fire is ego."
+      },
+      {
+       "type": "mc",
+       "prompt": "You add more money to a winning trade.",
+       "options": [
+        "Fear",
+        "Greed",
+        "Impatience",
+        "Regret"
+       ],
+       "answer": "Greed",
+       "why": "do not add risk",
+       "src": "Handbook, Chapter 4, Greed · p. 79",
+       "explain": "Adding money to a winner destroys the trade structure you sized."
+      },
+      {
+       "type": "mc",
+       "prompt": "You spend an hour on the autopsy of yesterday's loss.",
+       "options": [
+        "Anger",
+        "FOMO",
+        "Greed",
+        "Regret"
+       ],
+       "answer": "Regret",
+       "why": "beyond five to ten minutes",
+       "src": "Handbook, Chapter 4, Regret · p. 77",
+       "explain": "Find the mistake and move on. Eyes forward."
+      },
+      {
+       "type": "mc",
+       "prompt": "Doing nothing for two weeks feels like falling behind.",
+       "options": [
+        "Exuberance",
+        "Fear",
+        "Greed",
+        "Impatience"
+       ],
+       "answer": "Impatience",
+       "why": "started to feel like falling behind",
+       "src": "Handbook, Chapter 4, Impatience · p. 79",
+       "explain": "Doing nothing while nothing qualifies is the method working."
+      },
+      {
+       "type": "mc",
+       "prompt": "At the last second, news you had not thought about talks you out of the trade.",
+       "options": [
+        "Exuberance",
+        "Fear",
+        "Hope",
+        "Impatience"
+       ],
+       "answer": "Fear",
+       "why": "Deer in the Headlights",
+       "src": "Handbook, Chapter 4, Fear of Losing · p. 74",
+       "explain": "A Failure to Launch: you did the work, then found a reason at the button."
+      },
+      {
+       "type": "mc",
+       "prompt": "You hold a loser because you put so much work into the trade.",
+       "options": [
+        "FOMO",
+        "Fear",
+        "Impatience",
+        "Regret"
+       ],
+       "answer": "Fear",
+       "why": "does not care how much work",
+       "src": "Handbook, Chapter 4, Fear of Losing · p. 74",
+       "explain": "Effort doesn't equal results in trading. Close it by your rules."
+      },
+      {
+       "type": "mc",
+       "prompt": "You hit a stop. What now?",
+       "options": [
+        "Turn off the platform and walk away if anger shows up",
+        "Take the next trade right away",
+        "Double up"
+       ],
+       "answer": "Turn off the platform and walk away if anger shows up",
+       "why": "your platform and call it a day",
+       "src": "Handbook, Chapter 4, Final Note · p. 81",
+       "explain": "A stop is the plan working. If anger shows up, you're done for the day."
+      },
+      {
+       "type": "mc",
+       "prompt": "A winning trade is up. You want to give it more time past your timeframe. Which state?",
+       "options": [
+        "Greed",
+        "Fear",
+        "Regret"
+       ],
+       "answer": "Greed",
+       "why": "do not add risk by adding time",
+       "src": "Handbook, Chapter 4, Greed · p. 79",
+       "explain": "More time on a winner is more risk. That's greed."
+      },
+      {
+       "type": "mc",
+       "prompt": "You missed a winner. How long should the review take?",
+       "options": [
+        "Five to ten minutes at most",
+        "A full day",
+        "Until you feel better"
+       ],
+       "answer": "Five to ten minutes at most",
+       "why": "beyond five to ten minutes",
+       "src": "Handbook, Chapter 4, Regret · p. 77",
+       "explain": "Find what stopped you, fix it, eyes forward."
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "name": "Judge",
+     "count": 8,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "Long Stock XYZ. Your doubled timeframe is 20 days and earnings land on day 6. You cannot measure how much risk the report adds. Trade or no trade?",
+       "options": [
+        "Take it: earnings are a catalyst",
+        "No trade",
+        "Take it with a wider stop"
+       ],
+       "answer": "No trade",
+       "why": "If they do, do not take the trade.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "explain": "You cannot know how a binary event inside your window turns out. If you cannot measure the risk it adds, there is no trade.",
+       "wrong": {
+        "Take it: earnings are a catalyst": "A catalyst that can go either way is a coin flip. You can't measure it, so it's out.",
+        "Take it with a wider stop": "A wider stop doesn't measure the risk. It only adds to it."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Long Stock XYZ. SPY is strong and trending up. Every other step passes. What does the index check say?",
+       "options": [
+        "Fine: you are trading in trend",
+        "Stop: never trade when SPY is strong",
+        "Skip the check, the setup is clean"
+       ],
+       "answer": "Fine: you are trading in trend",
+       "why": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Stop: never trade when SPY is strong": "You're long. A strong index is the trend on your side.",
+        "Skip the check, the setup is clean": "Clean setups still get every step. The check is how you know it's fine."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Short Stock XYZ while SPY rallies hard. You cannot name a reason your stock will move against the index. Trade or no trade?",
+       "options": [
+        "Take it: shorts work in any market",
+        "No trade",
+        "Take it at half size"
+       ],
+       "answer": "No trade",
+       "why": "If you are going short and SPY is rallying, you better have a good reason why you think your stock will be able to move counter-trend.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Take it: shorts work in any market": "Against a rallying index you need a reason your stock goes the other way. You don't have one.",
+        "Take it at half size": "Half size doesn't give you the reason you're missing."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $300, estimated loss $200. Trade or no trade?",
+       "options": [
+        "Take it: it makes more than it risks",
+        "Move on: R is 1.5",
+        "Take it if the story is strong"
+       ],
+       "answer": "Move on: R is 1.5",
+       "why": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+       "src": "Handbook, Chapter 1 · p. 34",
+       "wrong": {
+        "Take it: it makes more than it risks": "More than it risks isn't the bar. $300 / $200 is 1.5, and the minimum is 2.0.",
+        "Take it if the story is strong": "The story doesn't change the math. 1.5 is under 2.0."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $540, estimated loss $240. What does step 5 of the process say?",
+       "options": [
+        "R is 2.25: it clears the minimum",
+        "R is 1.8: move on",
+        "R does not matter if you feel confident"
+       ],
+       "answer": "R is 2.25: it clears the minimum",
+       "why": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+       "src": "Handbook, Chapter 1 · p. 34",
+       "explain": "$540 / $240 = 2.25, above the 2.0 minimum.",
+       "wrong": {
+        "R is 1.8: move on": "Check the division. $540 / $240 is 2.25, not 1.8.",
+        "R does not matter if you feel confident": "How you feel isn't in the decision. The R always is."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "A friend says Stock XYZ's new CEO will turn it around. The price has fallen for months. What weighs most?",
+       "options": [
+        "The CEO's track record",
+        "The price action",
+        "How many people agree"
+       ],
+       "answer": "The price action",
+       "why": "If the stock is going down, there is probably a good reason for it.",
+       "src": "Handbook, Chapter 1 · p. 35",
+       "wrong": {
+        "The CEO's track record": "That's the story again. The price has been telling you something for months.",
+        "How many people agree": "Agreement isn't data. Price is."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You hold Stock XYZ for its story. It keeps falling, and you want to buy more because it is on sale. What is the price telling you?",
+       "options": [
+        "It is a bargain: lower your average",
+        "There is probably a good reason it is falling",
+        "Nothing: the story has not changed"
+       ],
+       "answer": "There is probably a good reason it is falling",
+       "why": "If the stock is going down, there is probably a good reason for it.",
+       "src": "Handbook, Chapter 1 · p. 35",
+       "wrong": {
+        "It is a bargain: lower your average": "Cheaper isn't a bargain. You'd be adding money to what's already going wrong.",
+        "Nothing: the story has not changed": "The story can stay the same while the price falls. Read the price."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You just closed a big winner. You want to double the size of the next trade. The process move?",
+       "options": [
+        "Double it while you are hot",
+        "Keep your standard sizing",
+        "Skip the stop this time"
+       ],
+       "answer": "Keep your standard sizing",
+       "why": "you return to your capital risk allocation rules",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "explain": "A big win changes the feeling, not the rules. The size stays what the rules say.",
+       "wrong": {
+        "Double it while you are hot": "One big win doesn't earn a bigger next trade. The rules set the size.",
+        "Skip the stop this time": "Never. The next trade gets a stop like every other trade."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ is moving against you and nearing your stop. The process move?",
+       "options": [
+        "Move the stop further away",
+        "Review your stop and position size and wait",
+        "Buy more to lower the average"
+       ],
+       "answer": "Review your stop and position size and wait",
+       "why": "you review your stop and position size",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "explain": "Fear asks you to act. The process has already decided: the stop is set, the size is set, so you wait.",
+       "wrong": {
+        "Move the stop further away": "That's fear rewriting the plan. The stop was set for a reason.",
+        "Buy more to lower the average": "That adds money to a trade going against you. The plan didn't say that."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "For weeks the market has moved on every headline out of Washington. No setup looks like anything in your trade history. What do you do?",
+       "options": [
+        "Trade smaller",
+        "Sit on your hands",
+        "Trade the headlines"
+       ],
+       "answer": "Sit on your hands",
+       "src": "Handbook, Chapter 1",
+       "explain": "Conditions outside anything your trade history can measure are a reason to sit on your hands, however long it lasts.",
+       "wrong": {
+        "Trade smaller": "Small size doesn't make the conditions measurable.",
+        "Trade the headlines": "Headlines are stimulus. You have nothing in your history to measure them against."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Your thesis says the move takes 10 days. You find an option with 14 days left. Is it long enough?",
+       "options": [
+        "Fine: 14 is more than 10",
+        "Too short: double the timeframe",
+        "Fine if the R is high"
+       ],
+       "answer": "Too short: double the timeframe",
+       "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Fine: 14 is more than 10": "The number to beat is 20, not 10. Double it first.",
+        "Fine if the R is high": "A high R doesn't buy you time. You still plan for 20 days."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Three days in, Stock XYZ has gone nowhere and the trade is not working. What do you do?",
+       "options": [
+        "Close it",
+        "Give it another week",
+        "Add to it"
+       ],
+       "answer": "Close it",
+       "why": "This means that if the trade is not working in my favor within three days, I close it.",
+       "src": "Handbook, Chapter 1 · p. 39",
+       "wrong": {
+        "Give it another week": "That's hope. Your rule says three days.",
+        "Add to it": "You'd be adding money to something that isn't working."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You found five videos that all agree with your trade on Stock XYZ. What is this most likely?",
+       "options": [
+        "Confirmation bias",
+        "Price discovery",
+        "Due diligence",
+        "Probability"
+       ],
+       "answer": "Confirmation bias",
+       "why": "Trading inside an echo chamber always leads to failure.",
+       "src": "Handbook, Chapter 1 · p. 32",
+       "explain": "Collecting what agrees with you is confirmation bias. Agreement is not data.",
+       "wrong": {
+        "Price discovery": "That's about where price has traded. Videos aren't price.",
+        "Due diligence": "You only went looking for what agrees. That isn't checking anything.",
+        "Probability": "Five opinions don't add up to a probability. Nothing was measured."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ has great technology and a great story. The price has not moved in a year. Which decides the trade?",
+       "options": [
+        "The story",
+        "The price",
+        "Both equally"
+       ],
+       "answer": "The price",
+       "why": "Allow me to make this very simple for you: the ability to read price pays you. Stories do not.",
+       "src": "Handbook, Chapter 1 · p. 36",
+       "wrong": {
+        "The story": "A year of nothing says the market isn't paying for the story.",
+        "Both equally": "They aren't equal. Price pays you. A story doesn't."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You are sure Stock XYZ will make money, so you skip the R-Value. Is your confidence part of the decision?",
+       "options": [
+        "Yes, conviction matters",
+        "No",
+        "Only on large trades"
+       ],
+       "answer": "No",
+       "why": "If the above is acceptable, I proceed to enter the trade. If it is not, I move on.",
+       "src": "Handbook, Chapter 1 · p. 34",
+       "explain": "How confident he is sits on his list of what is not in the decision. The numbers decide.",
+       "wrong": {
+        "Yes, conviction matters": "Conviction isn't a number. Run the R-Value.",
+        "Only on large trades": "Trade size doesn't change it. Confidence stays out on every trade."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ pokes through the level on huge volume and closes just under it. Your friend says it is obviously breaking out. Trade or no trade?",
+       "options": [
+        "Enter: the volume says so",
+        "Wait: no daily close beyond it",
+        "Enter half"
+       ],
+       "answer": "Wait: no daily close beyond it",
+       "why": "the only confirmation I accept",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Volume doesn't change the rule, and neither does your friend. It closed under the level. No confirmation."
+      },
+      {
+       "type": "mc",
+       "prompt": "A chart looks bullish over two years. On 60 days it sits under a level that has stopped price twice. What weighs most?",
+       "options": [
+        "The two-year trend",
+        "The recent level",
+        "Both equally"
+       ],
+       "answer": "The recent level",
+       "why": "The most recent data",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+       "explain": "Two years of trend is a story your eye tells you. The level that stopped price twice is what's in front of you."
+      },
+      {
+       "type": "mc",
+       "prompt": "You love the chart, but the R does not clear and the Tier 1 numbers fail. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it on conviction",
+        "Take it with a tight stop"
+       ],
+       "answer": "No trade",
+       "why": "Tier 1 numbers first",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Loving the chart isn't a number. If Tier 1 fails, you're finished with that trade."
+      },
+      {
+       "type": "mc",
+       "prompt": "You lost a week of trades and want to quit the method for a new indicator. What does the chapter say?",
+       "options": [
+        "Trust large samples, not two losses",
+        "Switch: the method failed",
+        "Use both at once"
+       ],
+       "answer": "Trust large samples, not two losses",
+       "why": "Trust large sample sizes only.",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "A week is a tiny sample. Switching now is the hitter changing his swing after a strikeout."
+      },
+      {
+       "type": "mc",
+       "prompt": "Nothing has met your rules for a month. You want to trade anyway, to stay in the game. Trade or no trade?",
+       "options": [
+        "Sit out",
+        "Trade small",
+        "Trade the news"
+       ],
+       "answer": "Sit out",
+       "why": "sit out a week, or five of them",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Capital is your ticket. Nothing meets the rules, so you sit. Trading to stay busy is paying to play."
+      },
+      {
+       "type": "mc",
+       "prompt": "A research report makes a great case for Stock XYZ. Price has not confirmed. Trade or no trade?",
+       "options": [
+        "Wait for price",
+        "Buy on the report",
+        "Buy half now"
+       ],
+       "answer": "Wait for price",
+       "why": "in a research report",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 48",
+       "explain": "A report is somebody's story. Price hasn't confirmed, so there's nothing to do yet."
+      },
+      {
+       "type": "mc",
+       "prompt": "You want to call the bottom on Stock XYZ before price prints one. Trade or no trade?",
+       "options": [
+        "Wait for price to confirm",
+        "Buy the bottom early",
+        "Short it"
+       ],
+       "answer": "Wait for price to confirm",
+       "why": "before price has actually printed one",
+       "src": "Handbook, Chapter 2, Core Trading Rule #3: Catching Momentum · p. 54",
+       "explain": "There's no contest and no prize for being early. Wait for the train to leave."
+      },
+      {
+       "type": "mc",
+       "prompt": "A rule feels like it is holding you back today. What are rules for?",
+       "options": [
+        "Guardrails that keep you in your lane",
+        "Suggestions for slow days",
+        "Beginners only"
+       ],
+       "answer": "Guardrails that keep you in your lane",
+       "why": "Rules are guardrails.",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "They keep you in your lane, most of all on the days it feels like they're holding you back."
+      },
+      {
+       "type": "mc",
+       "prompt": "You hold a position past your timeframe because it might come back. Is that PROTECTING CAPITAL?",
+       "options": [
+        "No",
+        "Yes",
+        "Only if it is green"
+       ],
+       "answer": "No",
+       "why": "Knowing what your holding timeframe is",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 47",
+       "explain": "A timeframe you stretch isn't a timeframe. \"It might come back\" is hope, not a plan."
+      },
+      {
+       "type": "mc",
+       "prompt": "Someone calls the levels support and resistance and says they are the same thing. What does he say?",
+       "options": [
+        "He does not call them that; they are price discovery levels",
+        "Agree, same thing",
+        "Levels do not matter"
+       ],
+       "answer": "He does not call them that; they are price discovery levels",
+       "why": "support and resistance levels",
+       "src": "Handbook, Chapter 2, A Note on Timing and Market Beliefs · p. 58",
+       "explain": "He doesn't use that name. These are the levels where price discovery ended."
+      },
+      {
+       "type": "mc",
+       "prompt": "You think price ought to go to $60. The nearest level where price discovery ended is $54. Where do you do business?",
+       "options": [
+        "At the level",
+        "At $60",
+        "Halfway"
+       ],
+       "answer": "At the level",
+       "why": "where I think price ought to go",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "The level is a fact. $60 is your opinion."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two indicators on your screen both say buy. Price has not reached a level. Trade or no trade?",
+       "options": [
+        "Go to the source: price",
+        "Buy: two indicators agree",
+        "Add a third indicator"
+       ],
+       "answer": "Go to the source: price",
+       "why": "the purest data point you have",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Two derivatives agreeing is still old data. Go to price."
+      },
+      {
+       "type": "mc",
+       "prompt": "A level has not been closed beyond. Has it been decided?",
+       "options": [
+        "No",
+        "Yes",
+        "Only if volume is high"
+       ],
+       "answer": "No",
+       "why": "has not been decided",
+       "src": "Handbook, Chapter 2, Summary · p. 63",
+       "explain": "It stays open until a daily close settles it."
+      },
+      {
+       "type": "mc",
+       "prompt": "You find the level you want to find on a five-year chart. What is likely at work?",
+       "options": [
+        "Bias from old data",
+        "A strong edge",
+        "Probability"
+       ],
+       "answer": "Bias from old data",
+       "why": "finding what I want to find",
+       "src": "Handbook, Chapter 2, Summary · p. 63",
+       "explain": "The longer the lookback, the easier it is to see what you hoped for. That's bias."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two wins in a row and you feel like a genius. What is it?",
+       "options": [
+        "Variance",
+        "Skill, proven",
+        "A new system"
+       ],
+       "answer": "Variance",
+       "why": "That is variance.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 53",
+       "explain": "Two wins is a tiny sample. Nothing has been proven."
+      },
+      {
+       "type": "mc",
+       "prompt": "You love the setup on Stock XYZ. Tier 1 does not clear. A friend says the chart is too good to pass. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it small",
+        "Take it on conviction"
+       ],
+       "answer": "No trade",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "If Tier 1 does not clear, there is no trade, however good the setup looks."
+      },
+      {
+       "type": "mc",
+       "prompt": "A guru's trade wins 9 of 10 times. The one loss is fifteen times the size of a win, and nobody mentions it. Worth copying?",
+       "options": [
+        "Not before measuring expectancy",
+        "Yes: 90% wins",
+        "Yes, at half size"
+       ],
+       "answer": "Not before measuring expectancy",
+       "why": "what happens to my capital?",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Nine wins of 1 and one loss of 15 is a net loss of 6. Measure before you copy."
+      },
+      {
+       "type": "mc",
+       "prompt": "You see a gap on the chart and are sure where price is going. What is missing?",
+       "options": [
+        "Whether the timing is right and the trade pays enough",
+        "Nothing",
+        "A second gap"
+       ],
+       "answer": "Whether the timing is right and the trade pays enough",
+       "why": "if the timing is right",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 67",
+       "explain": "Direction is the easy part. Is it the right time, and does it pay you enough if it works?"
+      },
+      {
+       "type": "mc",
+       "prompt": "After a perfect, rule-following loss, you want to rebuild the method. What does he say?",
+       "options": [
+        "That is variance; keep the process",
+        "Rebuild it",
+        "Add an indicator"
+       ],
+       "answer": "That is variance; keep the process",
+       "why": "variance is just math",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "You did everything right and lost. That's a trader's day, not a broken method. Abandoning the process is what blows people up."
+      },
+      {
+       "type": "mc",
+       "prompt": "You are down for the month and want a big win to catch up. What does he say?",
+       "options": [
+        "Catch-up trading is how accounts die",
+        "Swing bigger",
+        "Skip the stop this once"
+       ],
+       "answer": "Catch-up trading is how accounts die",
+       "why": "Catch-up trading is how accounts die",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Swinging bigger to get it back breaks the model. Stay at the plan's size."
+      },
+      {
+       "type": "mc",
+       "prompt": "A research report rates Stock XYZ a strong buy. Where does it sit?",
+       "options": [
+        "The wrong data point to decide on",
+        "Tier 1",
+        "The final word"
+       ],
+       "answer": "The wrong data point to decide on",
+       "why": "the wrong data points",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 67",
+       "explain": "A report is open to opinion, and so to bias. It doesn't decide anything."
+      },
+      {
+       "type": "mc",
+       "prompt": "Institutional buying is strong, seasonality is strong, and the R is 1.6. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it",
+        "Take it with a wider stop"
+       ],
+       "answer": "No trade",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "1.6 is below the 2.0 minimum. Tier 2 cannot lift a trade over it."
+      },
+      {
+       "type": "mc",
+       "prompt": "You feel clever this morning and want to take an R of 1.8. Trade or no trade?",
+       "options": [
+        "No: minimum R is 2.0",
+        "Yes, once",
+        "Yes if Tier 2 agrees"
+       ],
+       "answer": "No: minimum R is 2.0",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "The minimum has no exceptions for a good mood."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which question decides whether a setup is worth trading?",
+       "options": [
+        "What happens to my capital if I take it one hundred times?",
+        "Will this one win?",
+        "Do I like the chart?"
+       ],
+       "answer": "What happens to my capital if I take it one hundred times?",
+       "why": "what happens to my capital?",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "One trade tells you nothing. Expectancy over many trades is the question."
+      },
+      {
+       "type": "mc",
+       "prompt": "A trade has a 90% chance of a small win and a 10% chance of a huge loss. Is it automatically good?",
+       "options": [
+        "No",
+        "Yes",
+        "Only on options"
+       ],
+       "answer": "No",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A high chance of success says nothing on its own. The size of the loss decides whether the odds are worth playing."
+      },
+      {
+       "type": "mc",
+       "prompt": "Why complete every logic step before entry?",
+       "options": [
+        "They stack, putting data points in your favor",
+        "To feel ready",
+        "Brokers ask for it"
+       ],
+       "answer": "They stack, putting data points in your favor",
+       "why": "I call these “micro-data points” or “micro-decisions.”",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 66",
+       "explain": "Each step adds a small data point in your favor. By the entry, they have stacked."
+      },
+      {
+       "type": "mc",
+       "prompt": "The wind is at your back on every Tier 2 variable. Tier 1 is borderline and does not clear. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it: the wind will carry it",
+        "Take it small"
+       ],
+       "answer": "No trade",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "Borderline is not clear. Tier 2 can't carry a trade over Tier 1."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two wins in a row on a new idea. Is it proven?",
+       "options": [
+        "No: trust large samples",
+        "Yes",
+        "Yes, size up"
+       ],
+       "answer": "No: trust large samples",
+       "why": "what happens to my capital?",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Two wins are a sample of two. Only many trades show what an idea does to capital."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your pattern has never been measured but it feels reliable. Why distrust the feeling?",
+       "options": [
+        "The brain sees patterns that are not there",
+        "Feelings are always wrong",
+        "Patterns are illegal"
+       ],
+       "answer": "The brain sees patterns that are not there",
+       "why": "no patterns to see",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 66",
+       "explain": "A pattern feels natural, so it feels safe. That is pareidolia, and it gives a false sense of safety."
+      },
+      {
+       "type": "mc",
+       "prompt": "Seasonality is weak. How does Tier 2 count in the decision to take a trade that clears Tier 1?",
+       "options": [
+        "It does not disqualify it",
+        "It kills it",
+        "It doubles the R"
+       ],
+       "answer": "It does not disqualify it",
+       "why": "Tier 2 is the weather report.",
+       "src": "Handbook, Chapter 3, Key Takeaways · p. 70",
+       "explain": "Tier 2 never rules a trade out. It is the weather, and Tier 1 has already decided."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your best month ever. You want to trade more often and bigger. What do you do?",
+       "options": [
+        "Stick to the plan's size and frequency",
+        "Size up: you are hot",
+        "Try a new method"
+       ],
+       "answer": "Stick to the plan's size and frequency",
+       "why": "beyond what your trade plan defines",
+       "src": "Handbook, Chapter 4, Exuberance · p. 76",
+       "explain": "A good month doesn't change the plan. Size and frequency stay where it put them."
+      },
+      {
+       "type": "mc",
+       "prompt": "A big winner. Did you succeed?",
+       "options": [
+        "Only if you followed the trade rules",
+        "Yes, the money says so",
+        "Yes, if it beat the index"
+       ],
+       "answer": "Only if you followed the trade rules",
+       "why": "DID YOU FOLLOW THE TRADE RULES",
+       "src": "Handbook, Chapter 4, Exuberance · p. 76",
+       "explain": "The money doesn't answer that. The rules do."
+      },
+      {
+       "type": "mc",
+       "prompt": "You want to paper trade for a year before real money. What does he say?",
+       "options": [
+        "Start real, with two contracts",
+        "Paper first is safest",
+        "Wait until perfect"
+       ],
+       "answer": "Start real, with two contracts",
+       "why": "start with very small size",
+       "src": "Handbook, Chapter 4, Final Note · p. 82",
+       "explain": "You have to feel it with real money. Small size, so a mistake can't blow you up."
+      },
+      {
+       "type": "mc",
+       "prompt": "A loss stings. You feel the urge to get it back today. What do you do?",
+       "options": [
+        "Stop and walk away",
+        "Trade until even",
+        "Trade double size once"
+       ],
+       "answer": "Stop and walk away",
+       "why": "If you start feeling it, stop.",
+       "src": "Handbook, Chapter 4, Anger and Revenge Trading · p. 81",
+       "explain": "Getting it back today is revenge trading. Walk away first."
+      },
+      {
+       "type": "mc",
+       "prompt": "You have studied for months and always find one more reason not to start. What is it?",
+       "options": [
+        "Fear, wearing a respectable coat",
+        "Good discipline",
+        "Patience"
+       ],
+       "answer": "Fear, wearing a respectable coat",
+       "why": "fear wearing a more respectable coat",
+       "src": "Handbook, Chapter 4, Key Takeaways · p. 84",
+       "explain": "Always one more reason is still fear, however sensible it sounds."
+      },
+      {
+       "type": "mc",
+       "prompt": "You feel nothing at all about trades anymore. Is that the goal?",
+       "options": [
+        "No: the goal is trading despite emotion",
+        "Yes",
+        "Only for pros"
+       ],
+       "answer": "No: the goal is trading despite emotion",
+       "why": "trading despite it",
+       "src": "Handbook, Chapter 4, Key Takeaways · p. 83",
+       "explain": "Emotion doesn't go away. You learn to trade despite it."
+      },
+      {
+       "type": "mc",
+       "prompt": "A trade did everything right and still lost. What do you regret?",
+       "options": [
+        "Nothing: welcome to the real world",
+        "Taking it",
+        "The stop"
+       ],
+       "answer": "Nothing: welcome to the real world",
+       "why": "Welcome to the real world.",
+       "src": "Handbook, Chapter 4, Regret · p. 77",
+       "explain": "No mistakes and it still lost. That's trading. There's nothing to regret."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your trade is past the stop. You hope it comes back. What has hope become?",
+       "options": [
+        "It is costing you money now",
+        "Patience",
+        "A plan"
+       ],
+       "answer": "It is costing you money now",
+       "why": "It is costing you money now.",
+       "src": "Handbook, Chapter 4, Key Takeaways · p. 84",
+       "explain": "Hope that overrides the rules isn't hope anymore."
+      },
+      {
+       "type": "mc",
+       "prompt": "You keep sabotaging trades and struggling with the same state. What does he say?",
+       "options": [
+        "Stop trading and work through it",
+        "Trade more to fix it",
+        "Ignore it"
+       ],
+       "answer": "Stop trading and work through it",
+       "why": "stop trading. Work through it.",
+       "src": "Handbook, Chapter 4, Regret · p. 77",
+       "explain": "If the same state keeps beating you, the fix isn't more trades. Talk to someone you respect."
+      },
+      {
+       "type": "mc",
+       "prompt": "Nothing has met your rules for weeks. Is that failure?",
+       "options": [
+        "No: that is the methodology doing its job",
+        "Yes",
+        "Only if the market went up"
+       ],
+       "answer": "No: that is the methodology doing its job",
+       "why": "the methodology doing its job",
+       "src": "Handbook, Chapter 4, Impatience · p. 80",
+       "explain": "It's keeping you out of stupid trades. Sit on your hands."
+      },
+      {
+       "type": "mc",
+       "prompt": "A student has $250 million. How do they start?",
+       "options": [
+        "Two contracts",
+        "Full size",
+        "A tenth of the account"
+       ],
+       "answer": "Two contracts",
+       "why": "start trading with two contracts",
+       "src": "Handbook, Chapter 4, Final Note · p. 82",
+       "explain": "No matter the size of the account. There's no rush."
+      },
+      {
+       "type": "mc",
+       "prompt": "Greed, hope and overconfidence. How do they arrive?",
+       "options": [
+        "Often together",
+        "Never together",
+        "Only in bear markets"
+       ],
+       "answer": "Often together",
+       "why": "often come to the party together",
+       "src": "Handbook, Chapter 4, Greed · p. 79",
+       "explain": "One leads to another, or makes the others worse."
+      },
+      {
+       "type": "mc",
+       "prompt": "A winning trade makes you anxious, so you sell it early. What does he say?",
+       "options": [
+        "Do not let fear take you out of a trade that is winning",
+        "Take the money and run",
+        "Sell half"
+       ],
+       "answer": "Do not let fear take you out of a trade that is winning",
+       "why": "not let fear take you out",
+       "src": "Handbook, Chapter 4, Fear of Losing · p. 75",
+       "explain": "Rely on the data you put in your favor before you entered."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which costs the most of the eight states?",
+       "options": [
+        "Anger and revenge trading",
+        "Regret",
+        "Hope"
+       ],
+       "answer": "Anger and revenge trading",
+       "why": "cost more than anything else on this list",
+       "src": "Handbook, Chapter 4, Key Takeaways · p. 84",
+       "explain": "Anger clouds every decision. Close the platform and walk away."
+      },
+      {
+       "type": "mc",
+       "prompt": "Who succeeds, in his experience?",
+       "options": [
+        "Those who feel all of it and follow the methodology anyway",
+        "Those who never feel fear",
+        "Those with the most capital"
+       ],
+       "answer": "Those who feel all of it and follow the methodology anyway",
+       "why": "feel all of it",
+       "src": "Handbook, Chapter 4, Final Note · p. 82",
+       "explain": "Not the ones who never feel fear, greed or anger."
+      }
+     ]
+    }
+   ],
+   "closing": "That’s the foundation: how I think, and how I keep my head. You worked it through on the test. Keep it.",
+   "notYet": "Not this time. That’s what a test is for. Go back to what you missed, and take it again."
+  },
+  {
+   "id": "rulescard",
+   "kind": "rulescard",
+   "group": "Proof",
+   "title": "Your pre-trade page",
+   "source": "The six logic steps and your four Commitments",
+   "lessons": [
+    "ch01",
+    "ch02",
+    "ch03",
+    "ch04"
+   ],
+   "titles": [
+    "Chapter 1: Base Trading Principles",
+    "Chapter 2: Core Trading Rules & Reading Charts Backwards",
+    "Chapter 3: A Word on Probability",
+    "Chapter 4: Trading Despite Emotion"
+   ],
+   "steps": [
+    "PROTECT CAPITAL",
+    "Know How Much You Could Lose: the Stop",
+    "Estimate the Possible Gain: the Target",
+    "Establish the Timeframe",
+    "Identify All Known Possible Binary Events Within Your Trade Thesis Timeframe",
+    "Review Related Index Trends"
+   ],
+   "stepsSource": "Handbook, Chapter 1, Principle #4"
+  }
+ ]
+}

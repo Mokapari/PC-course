@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching Ideas</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<style>
+  /* Draft page for Av (19 Oct): the strongest findings from the research
+     reports, then new ideas for this course, each with a notes field. */
+  .wrap { max-width: 1280px; }
+  .sec { border-top: 1px solid var(--line); padding: 40px 0; }
+  .sec h2 { font-size: 24px; font-weight: 700; margin-bottom: 10px; }
+  .rules { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .rules li { background: var(--ground); padding: 18px 20px; }
+  .rules b { display: block; font-family: var(--serif); font-size: 21px; font-weight: 500; line-height: 1.3; margin-bottom: 8px; }
+  .rules span { font-size: 13px; opacity: .65; }
+  .idea { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+  .idea h3 { font-size: 21px; font-weight: 700; margin: 0 0 6px; }
+  .idea .n { font: 500 13px var(--mono); opacity: .55; margin-right: 10px; }
+  .idea p { font-family: var(--serif); font-size: 19px; line-height: 1.5; margin: 0 0 10px; max-width: 66ch; }
+  .idea .why { font-family: var(--display); font-size: 14px; opacity: .75; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tags span { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--line); padding: 3px 8px; }
+  .tags .ask { border-color: var(--red); color: var(--red); }
+  .notes textarea { width: 100%; min-height: 120px; resize: vertical; font: inherit; font-size: 15px; line-height: 1.45;
+    background: #1b1b1b; color: #eee; border: 1px solid #333; padding: 10px 12px; }
+  .notes textarea:focus { outline: none; border-color: var(--red); }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .8; }
+  @media print { .st, .notes { display: none; } .idea { grid-template-columns: 1fr; } .idea, .rules li { break-inside: avoid; } }
+  @media (max-width: 860px) { .rules { grid-template-columns: 1fr; } .idea { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 19 Oct</div><h1>Teaching ideas</h1>
+    <p class="lede">What the research says works best, then ideas built on it for this course. Notes save on their own to <code>course/dev/edits/ideas.json</code>. Nothing here is built until you pick it.</p></div>
+
+  <section class="sec">
+    <h2>What the research says works</h2>
+    <p class="intro">The strongest findings from the five reports in <code>research/reports/</code>, the full write up with sources on the <a href="methods.html">methods page</a>.</p>
+    <ul class="rules">
+      <li><b>Hold the answer back until the student has picked one.</b><span>Predicting first changes how the answer is remembered. Moderate evidence: Brod 2021; Schwartz and Bransford 1998.</span></li>
+      <li><b>Explain every wrong answer, then give his line.</b><span>Right or wrong alone does almost nothing (0.05); an explanation does most (0.49). Strong: Van der Kleij et al. 2015.</span></li>
+      <li><b>Score the decision before showing what price did.</b><span>People judge a decision by its outcome even when they say they should not. Strong: Baron and Hershey 1988, replicated.</span></li>
+      <li><b>Show probability as many trades, with the bad run in view.</b><span>Seeing whole account paths, not final numbers, is what changed behaviour. Moderate: Bradbury et al.</span></li>
+      <li><b>Words with a meaningful picture, for every student.</b><span>Learning styles are not supported; words plus pictures is among the best supported findings. Strong.</span></li>
+      <li><b>Short narrated video, then the exercise it sets up.</b><span>Short, personal, drawn videos hold attention best; keep video and exercise as separate steps. Moderate: Guo et al. 2014.</span></li>
+      <li><b>If-then plans for the moments that test the rules.</b><span>d = 0.65 across 94 tests on reaching goals. Strong: Gollwitzer and Sheeran 2006. Untested for trading.</span></li>
+      <li><b>Nothing important hidden behind a click.</b><span>Most readers do not interact. Every diagram should teach in its still state. Secondary: NYT via Patel.</span></li>
+    </ul>
+  </section>
+
+  <section class="sec" id="ideas">
+    <h2>Ideas for this course</h2>
+    <p class="intro">Each one names what the student does, why it should work, where it fits and its size. Marked "Av's OK" where it touches results or claims.</p>
+  </section>
+</main>
+<div class="st" id="st">Ready</div>
+<script>
+const IDEAS = [
+  ["Your hours at work",
+   "The student enters their hourly pay once, kept on their own device. From then on every dollar at risk in a drill or a plan shows beside it as hours of work.",
+   "Straight from the book: take the amount you are thinking of risking and work out how many hours at your job it took to earn it (HB Ch 1, step one). Makes risk personal without any claim.",
+   ["Ch 1 P4, then every drill", "small"]],
+  ["Pause and place",
+   "The video stops on a chart scene. The student drags the stop or the level onto the picture. The video carries on and shows where he puts it.",
+   "Prediction before the answer, inside the video itself. Interactive video beat plain video in one study (Zhang 2006, abstract only). Builds on the new scene holds.",
+   ["Ch 1 P4, Ch 2", "medium"]],
+  ["Draw the recovery",
+   "Before the loss recovery scene, the student draws the curve of the gain needed to get back from each loss. Then the real curve, from Workbook Appendix B, draws over theirs.",
+   "\"You draw it\" from interactive journalism: drawing first improved recall (Kim, Reinecke and Hullman 2017, moderate). The gap between the two curves is the lesson.",
+   ["Ch 1 P4", "small to medium"]],
+  ["The card deck",
+   "Every board the student has been tested on becomes a card in their deck. Front: the board. Back: his line and the page. Flip to test yourself. The deck only grows.",
+   "Self-testing is one of the strongest findings in learning research. A total that never goes down. The first draft of the learning trading cards.",
+   ["Every chapter", "medium"]],
+  ["Speedbump road",
+   "The six logic steps drawn as a road. The student's trade drives it; any step that fails throws up a speedbump and the trade is out. No trade is a finish, not a failure.",
+   "His own pictures, the trip and the Speedbumps (HB Ch 1). A checklist the student runs, with no trade counted as a right answer (checklist evidence, moderate).",
+   ["Ch 1 P4, Module 1 plans", "medium"]],
+  ["The checklist gate",
+   "In the plan builder, Enter stays locked until each step is ticked. No trade is open all the time.",
+   "His takeaway: build a process that runs faster than your emotions and let it decide (HB Ch 1 takeaway 1). Rehearses the habit, not a result.",
+   ["Plan builder, Ch 4", "small"]],
+  ["Two traders, same trades",
+   "Side by side: one trader acts on feeling (sizes up after a win, ignores a stop), the other follows the rules. The student decides for the second. Both accounts draw as paths.",
+   "Contrasting cases plus whole account paths, the two strongest ideas for teaching risk. Illustrative only. Pairs with end card option B.",
+   ["Ch 1 P1, Ch 4", "medium to large", "ask"]],
+  ["Red pen",
+   "The student's trade plan comes back marked up: a red note on the step that failed, in the course's words, with his line and the page.",
+   "Feedback on each step does most of what a tutor does (VanLehn 2011, strong). The builder already has the steps; this changes how the feedback looks.",
+   ["Plan builder", "small to medium"]],
+  ["Find the feeling",
+   "A short trader's diary, placeholder trades on Stock XYZ. The student taps the sentence where the feeling took over and names it: fear, euphoria, FOMO.",
+   "Practice spotting the moment, with feedback on each answer (Morewedge 2015, moderate). Written in his voice from HB Ch 1 and Ch 4.",
+   ["Ch 1 P1, Ch 4", "medium"]],
+  ["$SOH calendar",
+   "In the chart replay, every day the student rightly sits on hands stamps the calendar $SOH. The month fills up with them; a trade is the rare red mark.",
+   "Rewards no trade as a choice, not an absence. Uses the $SOH key term picture already built.",
+   ["Ch 2 replay", "small"]],
+  ["The pre-trade page",
+   "One page to keep open when trading for real: the six steps, the student's own rule from each chapter and their if-then plans.",
+   "What is learned fades unless it is there at the moment of use (Kaiser and Menkhoff 2017, strong). Feeds the reference card.",
+   ["End of Module 1", "small"]],
+  ["Worst run first",
+   "In One hundred trades, the worst path draws first, before the typical one.",
+   "Sampling alone teaches that it usually works out; the bad run has to be put in view (Bradbury et al.). A small change to what is built.",
+   ["Ch 3", "small"]],
+];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/ideas", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/ideas.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("ideas");
+  IDEAS.forEach(([title, what, why, tags], k) => {
+    const key = "idea-" + (k + 1), row = el("div", "idea"), main = el("div"), h3 = el("h3");
+    h3.append(el("span", "n", String(k + 1).padStart(2, "0")), title);
+    const tg = el("div", "tags");
+    tags.forEach(x => tg.append(x === "ask" ? el("span", "ask", "Av's OK") : el("span", "", x)));
+    main.append(h3, el("p", "", what), el("p", "why", why), tg);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Notes, or pick it"; ta.value = DB.notes[key] || "";
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    if (DB.notes[key]) ta.value = DB.notes[key].replace(title + ": ", "");
+    box.append(el("div", "label", "Notes"), ta);
+    row.append(main, box); host.append(row);
+  });
+});
+</script>
+</body>
+</html>

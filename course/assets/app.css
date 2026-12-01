@@ -1,0 +1,212 @@
+/* PC The Drills: the phone app. Same drills, same trainer as the course
+   (content/drills.json, assets/trainer.js); this file only lays it out
+   for a phone: top bar, one column, tabs at the foot. */
+body.app { min-height: 100dvh; padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+.app-top { position: sticky; top: 0; z-index: 5; background: var(--black); border-bottom: 1px solid var(--line); display: flex; align-items: baseline; gap: 10px; padding: calc(12px + env(safe-area-inset-top, 0px)) 16px 12px; }
+.app-top b { font: 800 22px/1 var(--display); letter-spacing: -.02em; }
+.app-top b i { font-style: normal; color: var(--red); }
+.app-top span { font: 700 12px var(--display); letter-spacing: .2em; text-transform: uppercase; color: var(--dim); }
+.app-main { max-width: 560px; margin: 0 auto; padding: 0 16px 24px; }
+
+.app-tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); background: var(--black); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.app-tabs button { all: unset; cursor: pointer; text-align: center; font: 600 10px var(--display); letter-spacing: .02em; text-transform: uppercase; color: var(--dim); padding: 20px 0 22px; border-top: 2px solid transparent; margin-top: -1px; }
+.app-tabs button.on { color: var(--ink); border-top-color: var(--red); }
+body.playing .app-tabs { display: none; }
+body.playing { padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+/* module chips, scroll sideways */
+.app-mods { display: flex; gap: 8px; overflow-x: auto; margin: 16px -16px 0; padding: 0 16px 4px; scrollbar-width: none; }
+.app-mods::-webkit-scrollbar { display: none; }
+.app-mods button { all: unset; cursor: pointer; flex: none; font: 600 13px var(--display); color: var(--dim); border: 1px solid var(--line); padding: 9px 14px; }
+.app-mods button.on { color: var(--ink); border-color: var(--ink); }
+.app-modtitle { font-size: 22px; font-weight: 700; margin: 18px 0 4px; }
+
+/* one column of drill rows */
+.app .tr-cat { margin: 26px 0 8px; font-size: 12px; }
+.app-list { display: grid; border-top: 1px solid var(--line); }
+.app-row { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.app-row h3 { font-size: 17px; font-weight: 700; }
+.app-row p { grid-column: 1; margin: 0; color: var(--dim); font-size: 13px; }
+.app-row .tr-best { white-space: nowrap; grid-column: 2; grid-row: 1 / 3; margin: 0; text-align: right; font-size: 12px; }
+.app-row:active { background: var(--raised); }
+
+/* the trainer's own screens, tightened for a phone */
+.app .tr-head { padding-top: 14px; }
+.app .tr-prompt { font-size: 19px; }
+.app .tr-q .opts { grid-template-columns: 1fr; }
+.app .btn.big { font-size: 17px; padding: 15px 18px; }
+.app .tr-feedback .btn.primary { width: 100%; justify-content: center; }
+.app .tr-done .opts { flex-direction: column; align-self: stretch; }
+.app .tr-done .opts .btn { justify-content: center; }
+.app .totals { margin: 16px 0 0; grid-template-columns: repeat(2, 1fr); }
+.app .totals > div { padding: 14px 16px; }
+.app .totals b { font-size: 22px; }
+
+.app-stub { padding: 40px 0; }
+.app-stub h1 { font-size: 22px; margin-bottom: 8px; }
+.app-stub p { color: var(--dim); margin: 0; }
+
+/* Module 1 free, the rest with the full set */
+.app-unlock { margin: 14px 0 0; padding: 12px 0 0; border-top: 2px solid var(--red); }
+.app-unlock b { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+.app-unlock p { margin: 4px 0 0; color: var(--dim); font-size: 14px; }
+
+/* first run (welcome.js): the cover, then three pages */
+body.welcoming { overflow: hidden; }
+.wl { position: fixed; inset: 0; z-index: 20; background: #000; overflow-y: auto; display: flex; flex-direction: column; }
+.wl-body { flex: 1; max-width: 560px; width: 100%; margin: 0 auto; padding: calc(24px + env(safe-area-inset-top, 0px)) 20px 8px; box-sizing: border-box; }
+.wl-foot { position: sticky; bottom: 0; background: #000; max-width: 560px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 12px 20px calc(16px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 8px; }
+.wl-foot .btn { justify-content: center; }
+.wl-skip { color: var(--dim); border-color: transparent; }
+.wl-nav { display: flex; justify-content: center; gap: 8px; }
+.wl-nav .btn { flex: 1; }
+.wl-h2 { font: 700 19px/1.25 var(--display); margin: 24px 0 8px; }
+.wl-dots { display: flex; gap: 6px; justify-content: center; margin-bottom: 6px; }
+.wl-dots i { width: 6px; height: 6px; background: var(--line); }
+.wl-dots i.on { background: var(--red); }
+.wl-cover { display: flex; flex-direction: column; align-items: center; text-align: center; min-height: 100%; }
+.wl-title { display: grid; color: var(--red); }
+.wl-title b { font: 800 clamp(46px, 15vw, 72px)/.92 var(--display); letter-spacing: -.01em; }
+.wl-title span { font: 700 20px var(--display); letter-spacing: .14em; text-transform: uppercase; margin-top: 12px; }
+.wl-sub { font-variant-caps: all-small-caps; font-size: 19px; line-height: 1.2; letter-spacing: .04em; margin: 14px 0 0; max-width: 300px; color: var(--ink); }
+.wl-cover img { width: min(78%, 340px); margin: 10px 0 0; }
+.wl-name { font: 800 30px var(--display); color: var(--red); margin-top: -24px; }
+.wl-page h1 { font-size: 28px; line-height: 1.15; margin: 8px 0 18px; }
+.wl-page p, .wl-list li { font-size: 17px; line-height: 1.55; }
+.wl-quote { margin: 0 0 16px; border-top: 2px solid var(--red); padding-top: 10px; }
+.wl-quote blockquote { margin: 0; font-size: 21px; font-weight: 700; line-height: 1.3; }
+.wl-quote figcaption { margin-top: 6px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+.wl-list { padding-left: 1.1em; margin: 0 0 18px; }
+.wl-list li { margin-bottom: 8px; }
+.wl-fine { color: var(--dim); font-size: 13px !important; }
+.wl-family { display: grid; border-top: 2px solid var(--ink); margin: 18px 0; }
+.wl-item { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.wl-item h3 { font-size: 16px; font-weight: 700; margin: 0 0 2px; }
+.wl-item p { margin: 0; color: var(--dim); font-size: 14px !important; line-height: 1.45; }
+.wl-more { padding-bottom: 24px; }
+.wl-item a { display: inline-block; margin-top: 8px; }
+.wl-more > .btn { margin: 4px 0 8px; }
+.wl-plan .pl-line { margin: 0 0 14px; line-height: 1.45; }
+.wl-more > .wl-fine { margin-top: 18px; }
+
+/* Sections (Av, 3 Nov) and the drills from the phone prototypes. */
+.app-back { margin-top: 14px; }
+.app-blurb { color: var(--dim); margin: 0 0 4px; font-size: 15px; }
+.app-search { width: 100%; box-sizing: border-box; font: 500 16px var(--display); padding: 12px 14px; background: transparent; color: var(--ink); border: 1px solid var(--line); margin: 0 0 6px; }
+.app-gloss { margin: 0; border-top: 1px solid var(--line); }
+.app-gloss dt { font-weight: 700; font-size: 17px; padding: 14px 0 2px; }
+.app-gloss dd { margin: 0; padding: 0 0 14px; border-bottom: 1px solid var(--line); display: grid; gap: 4px; font-size: 15px; line-height: 1.45; }
+.app-gloss dd .src { color: var(--dim); font-size: 12px; letter-spacing: .04em; }
+.app-gloss dd .plain { margin: 4px 0 2px; padding-left: 12px; border-left: 2px solid var(--red); }
+.app-gloss dd .plain::before { content: "Plainly: "; font-weight: 700; }
+.kit-fig { background: #f1eee8; margin: 12px 0 10px; padding: 6px; }
+.kit-fig svg { display: block; width: 100%; height: auto; }
+.kit-fig svg:focus { outline: 2px solid var(--red); outline-offset: 2px; }
+.kit-def { margin: 8px 0 14px; padding: 0 0 0 14px; border-left: 3px solid var(--red); font-size: 17px; line-height: 1.45; }
+.kit-sure { grid-template-columns: 1fr 1fr; margin-top: 10px; }
+.opts.two { grid-template-columns: 1fr 1fr; }
+.opts.three { grid-template-columns: 1fr 1fr 1fr; }
+.kit-lock { margin-top: 6px; width: 100%; }
+
+/* stamps (Av, 3 Nov): grade on every round, section and module for completion */
+.app .tr-grade { width: 168px; margin: 0 auto 8px; }
+.app-earned { margin: 28px 0 0; text-align: center; }
+.app-sechead { display: grid; grid-template-columns: 1fr 96px; gap: 14px; align-items: start; }
+.app-secstamp { width: 96px; margin-top: 14px; }
+.app-count { margin: 6px 0 0; font-size: 13px; color: var(--dim); }
+.stamp-box.unearned .stamp { opacity: .16; filter: grayscale(1); }
+.app-stamps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 14px; margin: 12px 0 0; }
+.app-stamps .stamp-box { width: auto; text-align: center; }
+.app-stamps .stamp-box span { display: block; margin-top: 6px; font: 500 12px var(--mono); color: var(--dim); }
+.app-row h3 { display: flex; align-items: center; gap: 8px; }
+.app-mini { display: inline-block; width: 26px; flex: none; }
+.app-grade { display: inline-block; min-width: 18px; margin-right: 8px; padding: 1px 5px; border: 1.5px solid var(--red); color: var(--red); font: 800 11px var(--display); text-align: center; letter-spacing: .04em; }
+.app-grade.redo { border-color: var(--dim); color: var(--dim); }
+.app .tr-done .tr-stamp { width: 168px; justify-self: center; }
+.app-earned { justify-self: center; }
+.app-row .tr-best { display: flex; align-items: center; justify-content: flex-end; }
+
+/* Review tab (Av, 4 Nov) */
+.app-due { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 14px 0 8px; padding: 14px 0; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+.app-due b { font-size: 20px; }
+.app-due span { color: var(--dim); flex-basis: 100%; }
+.app-today { margin-bottom: 18px; }
+.app-today .app-due { margin-top: 0; border-top: 0; padding-top: 4px; }
+.app-back-line { margin: 10px 0 0; font-size: 17px; }
+.app-ifthen { margin: 18px 0 0; font-size: 17px; }
+.app-ifthen .label { display: block; margin-bottom: 4px; }
+.rv-card svg { width: 100%; height: auto; display: block; }
+.rv-when { color: var(--dim); margin: 10px 0 14px; }
+
+/* Draft notes beside the app, wide windows on the local server only (app-notes.js). */
+.an, .an-show { display: none; }
+@media (min-width: 900px) {
+  body.has-notes:not(.notes-hidden) { padding-right: 380px; }
+  body.has-notes:not(.notes-hidden) .app-tabs, body.has-notes:not(.notes-hidden) .wl { right: 380px; }
+  body.has-notes:not(.notes-hidden) .an { display: flex; }
+  body.has-notes.notes-hidden .an-show { display: block; }
+}
+.an { position: fixed; top: 0; right: 0; bottom: 0; width: 380px; box-sizing: border-box; z-index: 30; flex-direction: column; gap: 10px; padding: 16px; background: #0e0e0e; border-left: 2px solid var(--ink); overflow-y: auto; }
+.an-head { display: flex; justify-content: space-between; align-items: baseline; }
+.an-head b { font: 700 12px var(--display); letter-spacing: .2em; text-transform: uppercase; color: var(--red); }
+.an-head button, .an-list button { all: unset; cursor: pointer; font-size: 12px; color: var(--dim); text-decoration: underline; }
+.an-where { font: 500 13px var(--mono); background: #000; border: 1px solid var(--line); padding: 8px 10px; min-height: 18px; }
+.an-box { width: 100%; min-height: 130px; flex: none; box-sizing: border-box; resize: vertical; background: #000; color: var(--ink); border: 1px solid var(--line); padding: 10px 12px; font: 15px/1.5 var(--display); }
+.an-box:focus { outline: none; border-color: var(--red); }
+.an-row { display: flex; align-items: center; gap: 10px; }
+.an-row .btn { font-size: 13px; padding: 7px 12px; }
+.an-status { font-size: 12px; color: var(--dim); }
+.an-list { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; }
+.an-list li { border-left: 3px solid var(--red); padding: 2px 0 2px 10px; }
+.an-at { font: 500 12px var(--mono); color: var(--dim); margin-right: 8px; }
+.an-list p { margin: 3px 0 0; font-size: 14px; white-space: pre-wrap; }
+.an-link { margin-top: auto; padding-top: 8px; font-size: 13px; color: var(--dim); }
+.an-show { position: fixed; right: 16px; bottom: 84px; z-index: 30; font: 600 12px var(--display); color: var(--ink); background: #000; border: 1px solid var(--line); padding: 8px 12px; cursor: pointer; }
+
+/* Best time then grade, grades in one column (Av, 6 Nov) */
+.app-row .tr-best { gap: 8px; }
+.app-time { min-width: 44px; text-align: right; }
+.app-gradecell { display: inline-block; width: 44px; text-align: right; }
+.app-gradecell .app-grade { margin-right: 0; }
+/* Training */
+.tn-flash { min-height: 190px; }
+.tn-flash.gone svg { visibility: hidden; }
+.tn-flash.gone { background: var(--raised, #171717); }
+.reset-box { margin-top: 14px; }
+.reset-box p { margin: 0 0 14px; }
+.app-ifask { margin-top: 22px; display: grid; gap: 10px; }
+.app-ifask p { margin: 0; color: var(--dim); }
+.app-ifask .tr-cat { margin: 0; }
+.app-ifask .pl-ifthen { display: grid; gap: 8px; }
+.app-ifask .pl-ifthen label { display: grid; grid-template-columns: 3.2em 1fr; align-items: center; gap: 6px; }
+.app-ifask input { font: 500 16px var(--display); padding: 10px 12px; background: transparent; color: var(--ink); border: 1px solid var(--line); min-width: 0; }
+.app-ifask .btn { justify-self: start; }
+.tr-feedback .app-ifthen { margin: 18px 0 6px; padding-left: 12px; border-left: 2px solid var(--red); }
+.app-row.locked h3, .app-row.locked p { opacity: .6; }
+.app-lock { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); border: 1px solid var(--line); padding: 3px 7px; }
+.app-unlock .btn { margin: 12px 8px 0 0; }
+.unlock-draft { font-size: 13px; padding: 8px 12px; }
+.unlock-sheet { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.7); display: flex; align-items: flex-end; justify-content: center; }
+.unlock-box { background: var(--black, #0e0e0e); border-top: 2px solid var(--red); width: 100%; max-width: 560px; box-sizing: border-box; padding: 22px 20px calc(22px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 10px; }
+.unlock-box h2 { margin: 0; font-size: 22px; line-height: 1.2; }
+.unlock-box p { margin: 0; font-size: 15px; line-height: 1.5; }
+.unlock-box .unlock-price { font-family: var(--mono); font-size: 17px; }
+.unlock-box .btn { justify-content: center; }
+.unlock-box .btn[disabled] { opacity: .55; cursor: default; }
+
+/* ------------------------------------------------------------ type scale
+   The drill app on the course's one set of sizes (Av, 20 Nov, yes): 12 labels,
+   14 small UI, 16 body, 18 questions, answers and list titles, 20 reading
+   heads, 22 lead lines. Set by theme.js (data-type="scale"); ?type=old shows
+   the sizes before. The draft notes panel (.an-*) is dev only and left as is. */
+html[data-type="scale"] .app-tabs button { font-size: var(--t-label); letter-spacing: -.02em; }   /* six tabs fit 375 wide at 12px */
+html[data-type="scale"] :is(.app-grade, .app-lock) { font-size: var(--t-label); }
+html[data-type="scale"] :is(.app-mods button, .app-row p, .app-count, .unlock-draft) { font-size: var(--t-ui); }
+html[data-type="scale"] .wl-fine { font-size: var(--t-ui) !important; }
+html[data-type="scale"] :is(.app-blurb, .app-gloss dd, .unlock-box p) { font-size: var(--t-body); }
+html[data-type="scale"] :is(.app-row h3, .app .tr-prompt, .app .btn.big, .wl-page p, .wl-list li, .app-gloss dt, .kit-def,
+  .app-back-line, .app-ifthen, .unlock-box .unlock-price) { font-size: var(--t-q); }
+html[data-type="scale"] :is(.wl-h2, .wl-sub) { font-size: var(--t-read); }
+html[data-type="scale"] .wl-quote blockquote { font-size: var(--t-lead); }
+/* Reload in the header (Av, 20 Nov): undo the header's label style on its symbol. */
+.app-top .pc-reload span { font: 400 15px/1 var(--display); letter-spacing: 0; text-transform: none; color: inherit; }

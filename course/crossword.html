@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Crossword · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+/* Trial page (Av, 1 Nov): the 52-week series, content/crosswords.json (tools/crossword/build.py). */
+.xw-nav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 4px; }
+.xw-nav button { background: none; color: var(--ink); border: 2px solid var(--line); padding: 7px 12px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+.xw-nav button:hover:not(:disabled) { border-color: var(--ink); }
+.xw-nav button:disabled { opacity: .35; cursor: default; }
+.xw-nav select { background: var(--ground); color: var(--ink); border: 2px solid var(--line); padding: 6px 8px; font: 500 13px Inter, sans-serif; }
+.xw-pos { font-family: var(--mono); color: var(--dim); }
+.xw-wrap { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 20px; }
+@media (max-width: 860px) { .xw-wrap { grid-template-columns: 1fr; } }
+.xw-plate { background: #f3eee4; padding: 14px; }
+.xw-grid { display: grid; gap: 0; width: 100%; aspect-ratio: 1; }
+.xw-cell { position: relative; }
+.xw-cell.on { background: #fff; outline: 2px solid #000; outline-offset: -1px; }
+.xw-cell.on.word { background: #f7dcdd; }
+.xw-cell.on.cur { background: #f2b6b8; }
+.xw-cell input { all: unset; position: absolute; inset: 0; text-align: center; font: 700 clamp(13px, 3.4vw, 24px)/1 Inter, sans-serif; color: #000; text-transform: uppercase; caret-color: transparent; cursor: pointer; }
+.xw-cell.bad input { color: #C72026; text-decoration: line-through; }
+.xw-cell.shown input { color: #C72026; }
+.xw-cell.on.ok { background: #dfe8c4; }
+.xw-clues li.ok span::after { content: "  \2713"; color: var(--ink); font-weight: 700; }
+.xw-msg.say { color: var(--ink); }
+.xw-timer { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; }
+.xw-timer b { font: 700 26px/1 var(--big, "D-DIN Condensed"); min-width: 64px; text-align: right; }
+.xw-timer.hid b { visibility: hidden; }
+.xw-best { color: var(--dim); font-size: 13px; }
+.xw-done { border-top: 2px solid var(--ink); margin-top: 14px; padding-top: 10px; }
+.xw-done b { font: 700 30px/1 var(--big, "D-DIN Condensed"); }
+.xw-done .tag { display: inline-block; margin-left: 10px; font: 700 11px Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: 2px 6px; vertical-align: 4px; }
+.xw-done .tag.best { border-color: var(--red); color: var(--red); }
+.xw-cell .n { position: absolute; left: 2px; top: 1px; font: 400 clamp(7px, 1.6vw, 11px)/1 "D-DIN", sans-serif; color: #000; pointer-events: none; }
+.xw-cur { margin: 12px 0 0; min-height: 2.6em; font-size: 15px; }
+.xw-cur b { color: var(--red); font-family: var(--mono); margin-right: 6px; }
+.xw-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+.xw-btns button { background: none; color: var(--ink); border: 2px solid var(--line); padding: 7px 12px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+.xw-btns button:hover { border-color: var(--ink); }
+.xw-clues h2 { font-size: 13px; letter-spacing: .14em; color: var(--red); border-top: 2px solid var(--ink); padding-top: 10px; margin: 0 0 8px; }
+.xw-clues ol { list-style: none; padding: 0; margin: 0 0 22px; }
+.xw-clues li { display: flex; gap: 10px; padding: 5px 6px; cursor: pointer; font-size: 15px; line-height: 1.4; }
+.xw-clues li b { font-family: var(--mono); min-width: 20px; color: var(--dim); }
+.xw-clues li.cur { background: var(--raised); }
+.xw-clues li.done { color: var(--dim); }
+.xw-msg { margin-top: 10px; color: var(--dim); font-size: 14px; min-height: 1.4em; }
+</style>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap">
+  <p><a class="sub" href="index.html">← The course</a></p>
+  <div class="kicker">PROTECT CAPITAL</div>
+  <h1 id="xw-title">Crossword</h1>
+  <div class="xw-nav"><button id="prev">&larr; Previous</button><span class="xw-pos" id="pos"></span><button id="next">Next &rarr;</button><select id="pick" aria-label="Choose a crossword"></select>
+    <span class="xw-timer" id="timer"><span class="xw-best" id="best"></span><b id="clock">0:00</b><button id="tpause">Pause</button><button id="thide">Hide timer</button></span></div>
+  <p class="intro">For fun, not graded. The timer starts with your first letter; solve it without Reveal for a clean solve. Tap a square to start; tap it again to switch between across and down. Clues marked HB come from the Handbook.</p>
+  <div class="xw-wrap">
+    <div>
+      <div class="xw-plate"><div class="xw-grid" id="grid"></div></div>
+      <p class="xw-cur" id="cur"></p>
+      <div class="xw-btns">
+        <button data-act="checkword">Check word</button><button data-act="check">Check puzzle</button><button data-act="word">Reveal word</button><button data-act="all">Reveal all</button><button data-act="clear">Clear</button>
+      </div>
+      <p class="xw-msg" id="msg"></p>
+      <div class="xw-done" id="done" hidden></div>
+    </div>
+    <div class="xw-clues"><h2>ACROSS</h2><ol id="across"></ol><h2>DOWN</h2><ol id="down"></ol></div>
+  </div>
+</main>
+<script>
+fetch("content/crosswords.json").then(r => r.json()).then(S => {
+  const P = S.puzzles, want = Number(new URLSearchParams(location.search).get("n")) || Number(localStorage.getItem("pc-xw-last")) || 1;
+  const X = P.find(p => p.n === want) || P[0];
+  localStorage.setItem("pc-xw-last", X.n);
+  const N = X.size, KEY = "pc-xw-s" + X.n, grid = document.getElementById("grid");
+  document.getElementById("xw-title").textContent = X.title;
+  document.title = X.title + " · Protect Capital";
+  document.getElementById("pos").textContent = `${X.n} of ${P.length} · ${X.difficulty}`;
+  const go = n => { location.search = "?n=" + n; };
+  const prev = document.getElementById("prev"), next = document.getElementById("next"), pick = document.getElementById("pick");
+  prev.disabled = X.n === P[0].n; next.disabled = X.n === P[P.length - 1].n;
+  prev.onclick = () => go(X.n - 1); next.onclick = () => go(X.n + 1);
+  P.forEach(p => { const o = document.createElement("option"); o.value = p.n; o.textContent = `${p.n}. ${p.theme} (${p.difficulty})`; if (p === X) o.selected = true; pick.append(o); });
+  pick.onchange = () => go(pick.value);
+  grid.style.gridTemplateColumns = `repeat(${N}, 1fr)`;
+  const sol = {}, cells = {}, wordsAt = {};
+  X.words.forEach(w => { w.cells = [...w.answer].map((ch, i) => { const k = w.dir === "A" ? `${w.r},${w.c + i}` : `${w.r + i},${w.c}`; sol[k] = ch; (wordsAt[k] = wordsAt[k] || []).push(w); return k; }); });
+  const saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+    const k = `${r},${c}`, d = document.createElement("div");
+    d.className = "xw-cell" + (sol[k] ? " on" : "");
+    if (sol[k]) {
+      const start = X.words.find(w => w.r === r && w.c === c);
+      if (start) { const n = document.createElement("span"); n.className = "n"; n.textContent = start.n; d.append(n); }
+      const inp = document.createElement("input"); inp.value = saved[k] || ""; inp.setAttribute("aria-label", `Row ${r + 1}, column ${c + 1}`);
+      inp.autocomplete = "off"; inp.autocapitalize = "characters"; inp.spellcheck = false;
+      d.append(inp); cells[k] = { d, inp };
+      inp.addEventListener("pointerdown", e => { e.preventDefault(); if (cur.k === k) toggle(); else select(k); });
+      inp.addEventListener("keydown", e => key(e, k));
+      inp.addEventListener("focus", () => inp.select());
+      inp.addEventListener("input", () => { const v = inp.value.replace(/[^a-z]/gi, "").slice(-1).toUpperCase(); inp.value = v; d.classList.remove("bad", "shown"); unOk(k); save(); if (v) step(1); refresh(); });
+    }
+    grid.append(d);
+  }
+  const lists = { A: document.getElementById("across"), D: document.getElementById("down") };
+  X.words.forEach(w => { w.li = document.createElement("li"); w.li.innerHTML = `<b>${w.n}</b><span></span>`; w.li.querySelector("span").textContent = `${w.clue} (${w.answer.length})`; w.li.onclick = () => { cur.w = w; select(w.cells.find(k => !cells[k].inp.value) || w.cells[0], w); }; lists[w.dir].append(w.li); });
+  const cur = { k: null, w: null };
+  function select(k, w) {
+    const opts = wordsAt[k];
+    cur.k = k; cur.w = w || (cur.w && opts.includes(cur.w) ? cur.w : opts.find(o => o.dir === (cur.w ? cur.w.dir : "A")) || opts[0]);
+    cells[k].inp.focus({ preventScroll: true }); refresh();
+  }
+  function toggle() { const o = wordsAt[cur.k].find(w => w !== cur.w); if (o) { cur.w = o; refresh(); } }
+  function step(dir) { const i = cur.w.cells.indexOf(cur.k) + dir; if (i >= 0 && i < cur.w.cells.length) select(cur.w.cells[i], cur.w); }
+  function key(e, k) {
+    const mv = { ArrowRight: [0, 1, "A"], ArrowLeft: [0, -1, "A"], ArrowDown: [1, 0, "D"], ArrowUp: [-1, 0, "D"] }[e.key];
+    if (mv) { e.preventDefault(); let [r, c] = k.split(",").map(Number); r += mv[0]; c += mv[1]; while (r >= 0 && c >= 0 && r < N && c < N && !sol[`${r},${c}`]) { r += mv[0]; c += mv[1]; } if (sol[`${r},${c}`]) { const nk = `${r},${c}`; cur.w = wordsAt[nk].find(w => w.dir === mv[2]) || wordsAt[nk][0]; select(nk, cur.w); } }
+    else if (/^[a-z]$/i.test(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); const c = cells[k]; c.inp.value = e.key.toUpperCase(); c.d.classList.remove("bad", "shown"); unOk(k); save(); step(1); refresh(); }
+    else if (e.key === "Delete") { e.preventDefault(); cells[k].inp.value = ""; cells[k].d.classList.remove("bad", "shown"); save(); refresh(); }
+    else if (e.key === "Backspace" && !cells[k].inp.value) { e.preventDefault(); step(-1); cells[cur.k].inp.value = ""; save(); refresh(); }
+    else if (e.key === " " ) { e.preventDefault(); toggle(); }
+    else if (e.key === "Tab") { e.preventDefault(); const i = X.words.indexOf(cur.w), w = X.words[(i + (e.shiftKey ? -1 : 1) + X.words.length) % X.words.length]; select(w.cells[0], w); }
+  }
+  // A word marked correct loses the mark as soon as one of its letters changes.
+  function unOk(k) { (wordsAt[k] || []).forEach(w => { w.cells.forEach(x => cells[x].d.classList.remove("ok")); w.li.classList.remove("ok"); }); }
+  const label = w => `${w.n} ${w.dir === "A" ? "Across" : "Down"}`;
+  const say = t => { const m = document.getElementById("msg"); m.textContent = t; m.classList.add("say"); clearTimeout(say.t); say.t = setTimeout(() => { m.classList.remove("say"); refresh(); }, 4000); };
+  // Check one word: empty, correct, or which letters are wrong.
+  function checkWord(w, quiet) {
+    const empty = w.cells.filter(k => !cells[k].inp.value).length;
+    const wrong = w.cells.filter(k => cells[k].inp.value && cells[k].inp.value !== sol[k]);
+    wrong.forEach(k => cells[k].d.classList.add("bad"));
+    const right = !empty && !wrong.length;
+    if (right) { w.cells.forEach(k => cells[k].d.classList.add("ok")); w.li.classList.add("ok"); }
+    if (!quiet) say(right ? `${label(w)}: correct.` : wrong.length ? `${label(w)}: ${wrong.length} letter${wrong.length > 1 ? "s" : ""} wrong, struck through.${empty ? ` ${empty} still empty.` : ""}` : `${label(w)}: no wrong letters so far, ${empty} square${empty > 1 ? "s" : ""} still empty.`);
+    return { right, wrong: wrong.length, empty };
+  }
+  // Timer and clean solve (Av, 1 Nov, option 1): optional, pausable, hideable.
+  // Starts with the first letter; a solve without Reveal is a clean solve; best time per puzzle is kept.
+  const SK = "pc-xw-st" + X.n, BK = "pc-xw-best" + X.n;
+  const st = Object.assign({ t: 0, checks: 0, reveals: 0, solved: false }, JSON.parse(localStorage.getItem(SK) || "{}"));
+  let runAt = null, tick = null;
+  const fmt = ms => { const x = Math.floor(ms / 1000), hh = Math.floor(x / 3600), mm = Math.floor(x / 60) % 60, ss = x % 60; return (hh ? hh + ":" + String(mm).padStart(2, "0") : mm) + ":" + String(ss).padStart(2, "0"); };
+  const elapsed = () => st.t + (runAt ? Date.now() - runAt : 0);
+  const putSt = () => localStorage.setItem(SK, JSON.stringify(Object.assign({}, st, { t: elapsed() })));
+  const showClock = () => { document.getElementById("clock").textContent = fmt(elapsed()); };
+  const pauseBtn = document.getElementById("tpause"), timerBox = document.getElementById("timer");
+  function run() { if (runAt || st.solved) return; runAt = Date.now(); tick = setInterval(showClock, 500); pauseBtn.textContent = "Pause"; }
+  function pause() { if (!runAt) return; st.t = elapsed(); runAt = null; clearInterval(tick); putSt(); showClock(); pauseBtn.textContent = "Resume"; }
+  pauseBtn.onclick = () => { if (st.solved) return; runAt ? pause() : run(); };
+  const hideBtn = document.getElementById("thide");
+  const setHide = hid => { timerBox.classList.toggle("hid", hid); hideBtn.textContent = hid ? "Show timer" : "Hide timer"; localStorage.setItem("pc-xw-hide", hid ? "1" : ""); };
+  hideBtn.onclick = () => setHide(!timerBox.classList.contains("hid"));
+  setHide(!!localStorage.getItem("pc-xw-hide"));
+  document.addEventListener("visibilitychange", () => { if (document.hidden) pause(); });
+  const showBest = () => { const b = JSON.parse(localStorage.getItem(BK) || "null"); document.getElementById("best").textContent = b ? `Best ${fmt(b.t)}${b.clean ? ", clean" : ""}` : ""; };
+  function finishLine(newBest) {
+    const d = document.getElementById("done"); d.hidden = false; d.innerHTML = "";
+    const n = (k, w) => `${k ? k : "no"} ${w}${k === 1 ? "" : "s"}`;
+    d.append(Object.assign(document.createElement("b"), { textContent: `Solved in ${fmt(st.t)}` }));
+    if (!st.reveals) d.append(Object.assign(document.createElement("span"), { className: "tag", textContent: "Clean solve" }));
+    if (newBest) d.append(Object.assign(document.createElement("span"), { className: "tag best", textContent: "New best" }));
+    d.append(Object.assign(document.createElement("p"), { className: "xw-best", textContent: `${n(st.checks, "check")}, ${n(st.reveals, "reveal")}.` }));
+  }
+  function finish() {
+    pause(); st.solved = true; putSt(); pauseBtn.disabled = true; pauseBtn.textContent = "Solved";
+    const b = JSON.parse(localStorage.getItem(BK) || "null");
+    const clean = !st.reveals;
+    // A clean solve always beats a solve with reveals; otherwise the faster time wins.
+    const better = !b || (clean && !b.clean) || (clean === !!b.clean && st.t < b.t);
+    if (better) localStorage.setItem(BK, JSON.stringify({ t: st.t, clean }));
+    showBest(); finishLine(better && !!b);
+  }
+  function resetTimer() { pause(); Object.assign(st, { t: 0, checks: 0, reveals: 0, solved: false }); putSt(); pauseBtn.disabled = false; pauseBtn.textContent = "Pause"; document.getElementById("done").hidden = true; showClock(); }
+  showClock(); showBest();
+  if (st.solved) { pauseBtn.disabled = true; pauseBtn.textContent = "Solved"; finishLine(false); } else if (st.t) pauseBtn.textContent = "Resume";
+  function refresh() {
+    Object.entries(cells).forEach(([k, o]) => { o.d.classList.toggle("word", !!cur.w && cur.w.cells.includes(k)); o.d.classList.toggle("cur", k === cur.k); });
+    X.words.forEach(w => { w.li.classList.toggle("cur", w === cur.w); w.li.classList.toggle("done", w.cells.every(k => cells[k].inp.value)); });
+    document.getElementById("cur").innerHTML = cur.w ? `<b>${cur.w.n} ${cur.w.dir === "A" ? "Across" : "Down"}</b>` : "";
+    if (cur.w) document.getElementById("cur").append(cur.w.clue);
+    const all = Object.keys(sol), filled = all.filter(k => cells[k].inp.value).length;
+    const right = all.every(k => cells[k].inp.value === sol[k]);
+    if (right && !st.solved) finish();
+    if (!document.getElementById("msg").classList.contains("say")) document.getElementById("msg").textContent = right ? "Solved. Every square is right." : `${filled} of ${all.length} squares filled.`;
+  }
+  function save(fromKey) { if (fromKey !== false && !st.solved && Object.values(cells).some(c => c.inp.value)) run(); else if (st.solved) {} const o = {}; Object.entries(cells).forEach(([k, c]) => { if (c.inp.value) o[k] = c.inp.value; }); localStorage.setItem(KEY, JSON.stringify(o)); }
+  document.querySelectorAll(".xw-btns button").forEach(b => b.onclick = () => {
+    const act = b.dataset.act;
+    if (act === "checkword" || act === "check") { st.checks++; putSt(); }
+    if (act === "word" || act === "all") { st.reveals++; putSt(); }
+    if (act === "checkword") { if (cur.w) checkWord(cur.w); else say("Tap a square first, then Check word."); }
+    if (act === "check") {
+      let right = 0; X.words.forEach(w => { if (checkWord(w, true).right) right++; });
+      const wrong = Object.keys(sol).filter(k => cells[k].inp.value && cells[k].inp.value !== sol[k]).length;
+      const empty = Object.keys(sol).filter(k => !cells[k].inp.value).length;
+      say(right === X.words.length ? "Every word is correct." : `${right} of ${X.words.length} words correct. ${wrong} letter${wrong === 1 ? "" : "s"} wrong${empty ? `, ${empty} square${empty === 1 ? "" : "s"} empty` : ""}.`);
+    }
+    if (act === "word" && cur.w) cur.w.cells.forEach(k => { if (cells[k].inp.value !== sol[k]) { cells[k].inp.value = sol[k]; cells[k].d.classList.add("shown"); cells[k].d.classList.remove("bad"); } });
+    if (act === "all") Object.entries(cells).forEach(([k, c]) => { if (c.inp.value !== sol[k]) { c.inp.value = sol[k]; c.d.classList.add("shown"); c.d.classList.remove("bad"); } });
+    if (act === "clear") { Object.values(cells).forEach(c => { c.inp.value = ""; c.d.classList.remove("bad", "shown", "ok"); }); X.words.forEach(w => w.li.classList.remove("ok")); resetTimer(); }
+    save(act !== "clear"); refresh(); if (cur.k) cells[cur.k].inp.focus({ preventScroll: true });
+  });
+  refresh();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where this course fits: six samples</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (2 Nov): six samples of the Orientation diagram
+     "Where this course fits". Built in HTML, not SVG, so the words stay
+     at reading size and reflow on a phone. Notes save to
+     edits/fits-samples.json. */
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 3fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 32px; margin-top: 8px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 8px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec .idea { font-size: 17px; line-height: 1.5; max-width: 70ch; margin: 0 0 16px; color: var(--dim); }
+  .sec .idea b { color: var(--ink); }
+  .rec { display: inline-block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; border: 1px solid #C72026; padding: 2px 8px; margin-left: 8px; vertical-align: middle; }
+  .notes textarea { min-height: 120px; resize: vertical; font-size: 15px; line-height: 1.45; width: 100%; }
+  .notes { position: sticky; top: 16px; align-self: start; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  .wbtn { margin: 0 0 12px; }
+  .wbtn .btn { font-size: 13px; padding: 6px 12px; }
+  .wbtn .btn.on { background: var(--ink); color: #000; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } .notes { position: static; } }
+
+  /* ------------------------------------------------ the plate, shared */
+  .plate { container-type: inline-size; background: #f1ede6; color: #151413; padding: 32px; font-family: var(--display); margin: 0 auto; }
+  .plate .k { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+  .plate .it { font-size: 18px; line-height: 1.3; }
+  .plate .here { color: #C72026; font-weight: 700; }
+  .plate .here::after { content: "you are here"; display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; margin-top: 2px; }
+  .plate .pc { background: #C72026; color: #fff; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+  .plate .quote { font-size: 15px; color: #57534d; }
+  .plate ul { list-style: none; margin: 0; padding: 0; }
+  @container (max-width: 560px) { .plate .it { font-size: 17px; } }
+
+  /* 1 Grows from the rule */
+  .s1 .cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 20px; }
+  .s1 .col { border-left: 2px solid #151413; padding: 0 0 28px 14px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .s1 .col .k { margin-bottom: 12px; }
+  .s1 .col li { margin-top: 10px; }
+  .s1 .ground { padding: 16px 20px; font-size: 22px; text-align: center; }
+  .s1 .quote { margin-top: 10px; text-align: center; }
+  @container (max-width: 560px) { .s1 .cols { grid-template-columns: 1fr 1fr; gap: 24px 16px; } }
+
+  /* 2 The rule runs through it */
+  .s2 .grid { display: grid; grid-template-columns: 1fr 64px 1fr; grid-template-rows: auto 64px auto; }
+  .s2 .q { padding: 18px 20px; }
+  .s2 .q li { margin-top: 8px; }
+  .s2 .q .k { margin-bottom: 4px; }
+  .s2 .v { grid-column: 2; grid-row: 1 / 4; display: grid; place-items: center; }
+  .s2 .v span { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 20px; }
+  .s2 .h { grid-column: 1 / 4; grid-row: 2; display: grid; place-items: center; font-size: 22px; }
+  .s2 .q1 { grid-column: 1; grid-row: 1; } .s2 .q2 { grid-column: 3; grid-row: 1; }
+  .s2 .q3 { grid-column: 1; grid-row: 3; } .s2 .q4 { grid-column: 3; grid-row: 3; }
+  .s2 .v, .s2 .h { z-index: 1; }
+  .s2 .h { z-index: 2; }
+  @container (max-width: 560px) {
+    .s2 .grid { grid-template-columns: 1fr; grid-template-rows: none; border-left: 14px solid #C72026; }
+    .s2 .v { display: none; }
+    .s2 .h { grid-column: 1; grid-row: 1; padding: 12px; font-size: 18px; }
+    .s2 .q1, .s2 .q2, .s2 .q3, .s2 .q4 { grid-column: 1; grid-row: auto; padding: 14px 16px; border-top: 2px solid #151413; }
+  }
+
+  /* 3 A contents page */
+  .s3 .top { border-bottom: 2px solid #151413; padding-bottom: 18px; margin-bottom: 8px; }
+  .s3 .top .t { font-size: 40px; font-weight: 800; letter-spacing: .04em; color: #C72026; line-height: 1; margin: 6px 0 8px; }
+  .s3 .top .quote { font-size: 17px; }
+  .s3 .sect { display: grid; grid-template-columns: 56px 1fr; border-bottom: 1px solid #c9c2b6; padding: 14px 0; }
+  .s3 .sect .num { font: 700 30px/1 var(--big); }
+  .s3 .sect ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; margin-top: 8px; }
+  .s3 .sect .here::after { display: inline; margin-left: 10px; }
+  @container (max-width: 560px) { .s3 .top .t { font-size: 30px; } .s3 .sect ul { grid-template-columns: 1fr; } .s3 .sect { grid-template-columns: 40px 1fr; } }
+
+  /* 4 A Swiss index */
+  .s4 .row { display: grid; grid-template-columns: 200px 1fr 1.4fr; gap: 20px; border-top: 2px solid #151413; padding: 16px 0; }
+  .s4 .row .g { font-size: 30px; font-weight: 800; line-height: 1; letter-spacing: -.01em; }
+  .s4 .row .d { font-size: 15px; color: #57534d; line-height: 1.4; }
+  .s4 .row li { margin-bottom: 6px; }
+  .s4 .foot { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; font-size: 20px; gap: 16px; flex-wrap: wrap; }
+  .s4 .foot small { font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 15px; }
+  @container (max-width: 560px) { .s4 .row { grid-template-columns: 1fr; gap: 6px; } .s4 .row .g { font-size: 26px; } }
+
+  /* 5 Four suits */
+  .s5 .table { background: #151413; padding: 24px; }
+  .s5 .table .cap { color: #f1ede6; text-align: center; margin-bottom: 18px; }
+  .s5 .table .cap .pc { display: inline-block; padding: 6px 14px; font-size: 18px; }
+  .s5 .table .cap .quote { color: #b9b3a9; margin-top: 8px; }
+  .s5 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .s5 .card { background: #f1ede6; border-radius: 0; padding: 14px 14px 18px; position: relative; min-height: 230px; }
+  .s5 .card .suit { font-size: 34px; line-height: 1; }
+  .s5 .card .suit.red { color: #C72026; }
+  .s5 .card .k { margin: 6px 0 10px; }
+  .s5 .card li { margin-top: 8px; font-size: 16px; }
+  .s5 .card .corner { position: absolute; right: 12px; bottom: 8px; font-size: 22px; transform: rotate(180deg); }
+  @container (max-width: 560px) { .s5 .cards { grid-template-columns: 1fr 1fr; } .s5 .table { padding: 14px; } .s5 .card { min-height: 0; } }
+
+  /* 6 Under one rule */
+  .s6 .roof { padding: 18px 20px; text-align: center; font-size: 24px; clip-path: polygon(0 100%, 6% 0, 94% 0, 100% 100%); }
+  .s6 .eave { text-align: center; margin: 8px 0 0; }
+  .s6 .rooms { display: grid; grid-template-columns: repeat(4, 1fr); border: 2px solid #151413; border-top: 0; margin: 0 3%; }
+  .s6 .room { padding: 16px 14px 20px; border-left: 2px solid #151413; }
+  .s6 .room:first-child { border-left: 0; }
+  .s6 .room li { margin-top: 8px; }
+  .s6 .floor { height: 10px; background: #151413; margin: 0 1%; }
+  @container (max-width: 560px) { .s6 .rooms { grid-template-columns: 1fr 1fr; } .s6 .room:nth-child(3) { border-left: 0; } .s6 .room:nth-child(n+3) { border-top: 2px solid #151413; } .s6 .roof { font-size: 18px; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · Orientation diagram for Av, 2 Nov</div><h1>Where this course fits: six samples</h1>
+    <p class="lede">Six ways to draw the same map: the four groups and their 14 parts, with this course marked. Kept from before: everything rests on PROTECT CAPITAL (HB Ch 22: "The whole thing rests on one rule I never bend: PROTECT CAPITAL first, and let every other decision grow from there."), it is not a path, nothing sits in the centre as the main product, no free or paid labels, no prices, and the program is "the full self-study program". New here: each sample is built from text, not drawn as a picture. The words stay full size on a phone and the layout restacks, where the current drawing shrinks. Use the Phone width button on any sample to see that. Notes save to <code>course/dev/edits/fits-samples.json</code>.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+// The groups and items as the Orientation has them (course/content/orientation.json).
+const G = [
+  { g: "Learn", d: "The method, explained, tested and practised", items: ["The Handbook", "The Workbook", "This course", "The full self-study program", "Video Lessons and the AI Agent"] },
+  { g: "Practice", d: "Tools built on the method, for members", items: ["The Fight Club Platform", "The Trading Bot"] },
+  { g: "Trade alongside", d: "Watch the method used with real money", items: ["Morning Live Trading Sessions", "Daily Trade Ideas", "FightClub Mentoring"] },
+  { g: "Community", d: "Ask questions, follow along", items: ["Discord", "Substack", "YouTube", "X"] },
+];
+const QUOTE = "PROTECT CAPITAL first, and let every other decision grow from there.";
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const list = items => { const u = el("ul"); items.forEach(t => u.append(el("li", "it" + (t === "This course" ? " here" : ""), t))); return u; };
+const H = (cls, html) => { const d = el("div", "plate " + cls); d.innerHTML = html; return d; };
+
+const SAMPLES = [
+  ["Grows from the rule",
+   "<b>The HB's own picture.</b> PROTECT CAPITAL is the ground. Each group is a stem rising from it, all the same height, side by side. Nothing comes first and nothing sits in the middle. It reads bottom up, the way the HB sentence does.",
+   () => { const p = H("s1", ""); const c = el("div", "cols");
+     G.forEach(b => { const col = el("div", "col"); col.append(el("div", "k", b.g), list(b.items)); c.append(col); });
+     p.append(c, el("div", "pc ground", "PROTECT CAPITAL"), el("div", "quote", QUOTE)); return p; }],
+  ["The rule runs through it",
+   "<b>One rule touching every part equally.</b> A red cross, PROTECT CAPITAL on its crossbar, divides the four groups into quadrants. Each group borders the rule. There is no top, no bottom and no order. On a phone the cross becomes a red rule down the left edge.",
+   () => { const p = H("s2", ""); const gr = el("div", "grid");
+     G.forEach((b, k) => { const q = el("div", "q q" + (k + 1)); q.append(el("div", "k", b.g), list(b.items)); gr.append(q); });
+     const v = el("div", "v pc"); const h = el("div", "h pc", "PROTECT CAPITAL");
+     gr.append(v, h); p.append(gr); return p; }],
+  ["A contents page",
+   "<b>It looks like the book they have open.</b> The rule is the title. The four groups are numbered sections, like the HB's contents, and the numbers are only for reading order. This course is marked in its section. It is the quietest of the six and the closest to the active companion idea.",
+   () => { const p = H("s3", "");
+     const top = el("div", "top"); top.append(el("div", "k", "The MrNotAdvice ecosystem · Handbook, Chapter 22"), el("div", "t", "PROTECT CAPITAL"), el("div", "quote", "first, and let every other decision grow from there."));
+     p.append(top);
+     G.forEach((b, k) => { const s = el("div", "sect"); s.append(el("div", "num", String(k + 1).padStart(2, "0"))); const r = el("div"); r.append(el("div", "k", b.g), list(b.items)); s.append(r); p.append(s); });
+     return p; }],
+  ["A Swiss index",
+   "<b>The course's own look.</b> Night grid B as a map: one row per group, a big group word, a line on what the group is for, and its parts, all on 2px ink rules. The rule closes it as a red foot bar. It is the plainest to read and adds a sentence for each group. Those sentences are new copy for you to test.",
+   () => { const p = H("s4", "");
+     G.forEach(b => { const r = el("div", "row"); r.append(el("div", "g", b.g), el("div", "d", b.d), list(b.items)); p.append(r); });
+     const f = el("div", "pc foot"); f.append(el("span", null, "PROTECT CAPITAL")); f.append(el("small", null, "The one rule under all of it.")); p.append(f); return p; }],
+  ["Four suits",
+   "<b>Fun, and on brand.</b> Each group is a playing card with its own suit, laid on the table under PROTECT CAPITAL. It ties to the suit mark on the course home and the trading card deck. Four cards in a row have no order and no centre. Which suit goes with which group is my pick.",
+   () => { const p = H("s5", ""); const t = el("div", "table"); const cap = el("div", "cap"); cap.append(el("div", "pc", "PROTECT CAPITAL"), el("div", "quote", "first, and let every other decision grow from there.")); t.append(cap);
+     const SU = [["♠", ""], ["♥", "red"], ["♦", "red"], ["♣", ""]]; const cs = el("div", "cards");
+     G.forEach((b, k) => { const c = el("div", "card"); c.append(el("div", "suit " + SU[k][1], SU[k][0]), el("div", "k", b.g), list(b.items)); const cr = el("div", "corner suit " + SU[k][1], SU[k][0]); c.append(cr); cs.append(c); });
+     t.append(cs); p.append(t); return p; }],
+  ["Under one rule",
+   "<b>The rule as a roof, not a floor.</b> PROTECT CAPITAL covers everything, and the four groups are rooms under it, side by side. It carries the \"protect\" in the name, and the shelter idea suits a newcomer. The catch: it says \"over\" where the HB says \"rests on\".",
+   () => { const p = H("s6", ""); p.append(el("div", "pc roof", "PROTECT CAPITAL")); const r = el("div", "rooms");
+     G.forEach(b => { const m = el("div", "room"); m.append(el("div", "k", b.g), list(b.items)); r.append(m); });
+     p.append(r, el("div", "floor"), el("div", "quote eave", "One rule over all of it.")); return p; }],
+];
+
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/fits-samples", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+const REC = 1;  // index of the recommended sample
+fetch("edits/fits-samples.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SAMPLES.forEach(([title, idea, make], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    if (k === REC) h2.append(el("span", "rec", "Recommended"));
+    const p = el("p", "idea"); p.innerHTML = idea;
+    const plate = make();
+    const wb = el("div", "wbtn"), full = el("button", "btn on", "Full width"), ph = el("button", "btn", "Phone width");
+    full.onclick = () => { plate.style.maxWidth = ""; full.classList.add("on"); ph.classList.remove("on"); };
+    ph.onclick = () => { plate.style.maxWidth = "358px"; ph.classList.add("on"); full.classList.remove("on"); };
+    wb.append(full, ph);
+    main.append(h2, p, wb, plate);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Pick, change, or a question";
+    ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

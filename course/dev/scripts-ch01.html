@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ch 1 video scripts: companion rewrite</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (2 Nov): the Ch 1 scripts rewritten as HB companions
+     (option 2). Data from tools/scripts_ch01_draft.py, written to
+     scripts-ch01.json. Notes save to edits/scripts-ch01.json. */
+  .wrap { max-width: 1280px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+  .filters .btn.on { background: var(--ink); color: #000; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec[hidden] { display: none; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 70ch; }
+  .sec ul, .sec ol { padding-left: 1.1em; margin: 0 0 12px; }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; border: 1px solid var(--line); padding: 2px 8px; margin-right: 8px; }
+  .tag.Decide { border-color: #C72026; color: #fff; }
+  .rec { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--num, inherit); white-space: nowrap; }
+  .cue { border-top: 1px solid var(--line); padding: 10px 0 12px; }
+  .cue .say { font-size: 18px; line-height: 1.55; max-width: 68ch; }
+  .cue .say mark { background: none; color: inherit; border-bottom: 2px solid #C72026; }
+  .cue .meta { font-size: 12px; letter-spacing: .06em; color: var(--dim); margin-top: 6px; }
+  .cue .meta span { margin-right: 14px; }
+  .cue .hbtag { display: inline-block; margin-top: 8px; border: 2px solid var(--ink); padding: 4px 10px; font-size: 13px; font-weight: 600; }
+  .cue .new { display: inline-block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #C72026; margin-bottom: 4px; }
+  details.old { margin-top: 18px; }
+  details.old summary { cursor: pointer; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+  details.old .cue .say { font-size: 15px; color: var(--dim); }
+  .notes textarea { min-height: 140px; resize: vertical; font-size: 15px; line-height: 1.45; width: 100%; }
+  .notes .label { margin-bottom: 6px; }
+  .notes { position: sticky; top: 16px; align-self: start; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } .notes { position: static; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · Ch 1 video scripts for Av, 2 Nov</div><h1>Ch 1 video scripts: the companion rewrite</h1>
+    <p class="lede">Option 2. The student has the Handbook open, so each video states the principle in his voice, keeps his signature lines, and sends them to the HB for the stories instead of telling them. The time saved goes on one worked moment that sets up the Try it page. $EOSE stays told, because the case study picks it up. Same scenes as now, none new. Nothing is in the build yet: once you approve the scripts here, they go in and the stand-in voice is rendered again. Notes save to <code>course/dev/edits/scripts-ch01.json</code>.</p>
+    <p class="lede">How to read the scripts: <mark style="background:none;color:inherit;border-bottom:2px solid #C72026">underlined</mark> = his line, word for word from the HB. A boxed tag = what shows on screen when the video sends them to the Handbook. Red label = a new kind of cue (story sent to the HB, worked moment, bridge to Try it). The old script is folded under each video.</p></div>
+  <div class="filters" id="filters"></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const esc = s => s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+const WPM = 172;  // the stand-in voice: 2,137 words in 746 s across the four current takes
+const min = w => (w / WPM).toFixed(1);
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/scripts-ch01", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+function cueEl(q, old) {
+  const d = el("div", "cue");
+  if (q.new && !old) d.append(el("div", "new", q.new));
+  let h = esc(q.say);
+  (q.keep || []).forEach(k => { const e = esc(k); h = h.replace(e, `<mark>${e}</mark>`); });
+  const s = el("div", "say"); s.innerHTML = h; d.append(s);
+  if (q.hb && !old) d.append(el("div", "hbtag", `Handbook · ${q.hb.head} · p. ${q.hb.page}`));
+  const m = el("div", "meta");
+  m.append(el("span", null, "Source: " + (q.src || "verbatim")));
+  if (q.act) m.append(el("span", null, "Picture: " + q.act));
+  d.append(m);
+  return d;
+}
+Promise.all([
+  fetch("scripts-ch01.json", { cache: "no-store" }).then(r => r.json()),
+  fetch("edits/scripts-ch01.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null)
+]).then(([D, saved]) => {
+  if (saved) DB = saved; DB.notes = DB.notes || {};
+  const T = D.totals;
+  const rows = D.videos.map(v => `<tr><td>${v.label.replace("Chapter 1 · ", "")}: ${v.title}</td><td class="num">${v.old.words} → ${v.new.words}</td><td class="num">${min(v.old.words)} → ${min(v.new.words)} min</td><td class="num">${v.old.verbatim}% → ${v.new.verbatim}%</td></tr>`).join("");
+  const SECS = [
+    ["Decide", "Length and what you are deciding",
+     `<table><tr><th>Video</th><th>Words</th><th>Speech, stand-in pace</th><th>HB word for word</th></tr>${rows}
+      <tr><td><b>All four</b></td><td class="num"><b>${T.oldWords} → ${T.newWords}</b></td><td class="num"><b>${min(T.oldWords)} → ${min(T.newWords)} min</b></td><td class="num"><b>${T.oldVerbatim}% → ${T.newVerbatim}%</b></td></tr></table>
+      <p>Speech time only. The player also holds about 1.5 s at each new scene, plus time to read it, so each video plays a little longer. A recorded voice is likely slower than the stand-in.</p>
+      <p>Most of the word for word share left is his signature lines, which are kept on purpose. In words copied from the HB, the videos go from about 750 to about 390. That should bring the chapter's course text from 24% to about 22% (estimate: I measure it after the build).</p>
+      <p><b>On length</b> (for you and the boss): shorter videos with informal delivery held attention better across 6.9 million edX sessions (Guo, Kim and Rubin 2014, <i>Course teaching and structure</i>). People average an offer rather than add it up, so padding lowers its value (Weaver, Garcia and Schwarz 2012, <i>Intro length and module pricing</i>). Work that looks like it took effort is rated higher, but that finding is only partly replicated (same report). No source gives an ideal length for a paid course. The value is in the whole segment: video, then the Handbook open, then Try it.</p>
+      <p><b>Decide:</b></p><ol>
+      <li><b>Approve the scripts</b> as they are, or with your notes on each video below. <span class="rec">Recommended: approve with notes, then I build.</span></li>
+      <li><b>Handbook tag on screen.</b> When a video sends them to the HB, show the heading and print page in a box over the scene (as drafted below). This needs a small change in the player. <span class="rec">Recommended: yes.</span></li>
+      <li><b>Scenes left out.</b> P1: plan, wait. P2: filter, litmus, odds, repeat. P3: gigo. P4: none. They stay in the storyboards and come back only if a line needs them. <span class="rec">Recommended: leave them out.</span></li></ol>
+      <p>When the scripts go in, the stepper questions move to the new scene numbers (P1 6, 7, 10 become 5, 6, 10; P2 5, 12 become 3, 7; P3 6, 10 become 5, 10; P4 6, 9, 11 become 5, 8, 10). The questions themselves stay the same.</p>`],
+    ...D.videos.map(v => ["Script", `${v.label.replace("Chapter 1 · ", "")}: ${v.title}`, v])
+  ];
+  const host = document.getElementById("host"), secs = [];
+  SECS.forEach(([tag, title, body], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    sec.dataset.tag = tag;
+    h2.append(el("span", "n", String(k + 1)), el("span", "tag " + tag, tag), title);
+    main.append(h2);
+    if (typeof body === "string") { const b = el("div"); b.innerHTML = body; main.append(b); }
+    else {
+      main.append(el("p", "ev", `${body.new.words} words, about ${min(body.new.words)} min of speech (was ${body.old.words}, ${min(body.old.words)} min). HB word for word ${body.new.verbatim}% (was ${body.old.verbatim}%).`));
+      body.new.cues.forEach(q => main.append(cueEl(q)));
+      const det = el("details", "old"); det.append(el("summary", null, `The current script (${body.old.cues.length} cues)`));
+      body.old.cues.forEach(q => det.append(cueEl(q, true)));
+      main.append(det);
+    }
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = tag === "Decide" ? "1, 2, 3: yes, no, or a note" : "Approve, change a line, or a question";
+    ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec); secs.push(sec);
+  });
+  const bar = document.getElementById("filters");
+  const pick = tg => { bar.querySelectorAll(".btn").forEach(b => b.classList.toggle("on", b.dataset.tag === tg)); secs.forEach(s => s.hidden = tg !== "All" && s.dataset.tag !== tg); };
+  ["All", "Decide", "Script"].forEach(tg => { const n = tg === "All" ? secs.length : secs.filter(s => s.dataset.tag === tg).length; const b = el("button", "btn", `${tg} · ${n}`); b.dataset.tag = tg; b.onclick = () => pick(tg); bar.append(b); });
+  pick("All");
+});
+</script>
+</body>
+</html>

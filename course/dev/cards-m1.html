@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ch 2 to 4 cards: keep or cut</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (1 Nov): every Ch 2 to 4 card, keep or cut, with the
+     reason. A cut card moves to the card bank, never deleted. Choices and
+     notes save to edits/cards-m1.json. */
+  .wrap { max-width: 1280px; }
+  .sum { display: flex; flex-wrap: wrap; gap: 28px; margin: 24px 0 0; font: 600 13px var(--display); letter-spacing: .08em; text-transform: uppercase; }
+  .sum b { font: 700 28px var(--mono); display: block; letter-spacing: 0; }
+  .sec { border-top: 2px solid var(--ink); margin-top: 48px; padding-top: 12px; }
+  .sec > h2 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+  .ev { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin: 4px 0 0; }
+  .seg { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 3fr); gap: 28px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .seg h3 { font-size: 20px; font-weight: 700; margin: 0 0 4px; }
+  .seg .n { font: 700 13px var(--mono); color: var(--dim); margin-right: 10px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 15px; line-height: 1.45; }
+  th { text-align: left; font: 600 11px var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); }
+  td { vertical-align: top; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); }
+  td.t { font-weight: 700; width: 18%; }
+  td.q { width: 34%; }
+  td.q i { color: var(--dim); display: block; margin-top: 4px; font-style: normal; font-size: 14px; }
+  td.r { width: 32%; color: var(--dim); }
+  td.r .bank { display: block; margin-top: 4px; color: var(--ink); font-size: 13px; }
+  .tog { display: flex; gap: 0; }
+  .tog button { font: 600 11px var(--display); letter-spacing: .1em; text-transform: uppercase; background: none; color: inherit; border: 1px solid var(--line); padding: 6px 10px; cursor: pointer; }
+  .tog button.on.keep { background: var(--ink); color: var(--black); border-color: var(--ink); }
+  .tog button.on.cut { background: var(--red); color: #fff; border-color: var(--red); }
+  .rec { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-top: 6px; }
+  tr.isCut td.t, tr.isCut td.q { opacity: .55; }
+  .notes textarea { min-height: 110px; resize: vertical; font-size: 15px; line-height: 1.45; width: 100%; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 860px) { .seg { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 1 Nov</div><h1>Ch 2 to 4 cards: keep or cut</h1>
+    <p class="lede">Your review (content-2): aim for about half of each HB chapter, teach the rule and its use, leave his stories, examples and the second half of each argument to the book. Ch 1 went from 20 cards to 15. Below is every Ch 2 to 4 card with my call and the reason; flip any switch. A cut card is not deleted: it moves to the card bank (<code>course/content/card-bank.json</code>) with where it could go next, another chapter or the trading card deck. Nothing changes in the course until you say go. Choices and notes save on their own to <code>course/dev/edits/cards-m1.json</code>.</p>
+    <p class="ev">Evidence: your review notes, 1 Nov (content-2, yes to the recommendation) · research/reports/Course chapter value.md · Ch 1 cut, 31 Oct</p></div>
+  <div class="sum" id="sum"></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Choices save as you click</div>
+<script>
+// [chapter, segment id, card index]: [call, reason, bank destination (cuts only)]
+const CALL = {
+  "ch02-p1-0": ["cut", "His five years before the mentor: a story. The book tells it better.", "Trading card: his origin story; the About page"],
+  "ch02-p1-1": ["keep", "Introduces the five rules as guardrails; the five rules diagram follows it."],
+  "ch02-p1-2": ["keep", "The rule's use: risk, loss, return and timeframe decided before the trade."],
+  "ch02-p1-3": ["keep", "The one question every step is filtered through. The rule's core."],
+  "ch02-p1-4": ["cut", "Two contracts and real money: Ch 4, Two contracts, teaches the same and more fully.", "Ch 4 Two contracts (merge the ticket line); trading card"],
+  "ch02-p2-0": ["keep", "The rule in one line."],
+  "ch02-p2-1": ["keep", "Its use: the questions that show a trade has no framework behind it."],
+  "ch02-p2-2": ["cut", "Probability, not opinion: the argument's second half, carried by the first card.", "Ch 3 p1 The filter (one line); trading card"],
+  "ch02-p2-3": ["keep", "Big samples only. The batting average makes it stick."],
+  "ch02-p2-4": ["cut", "The two layers (headwind) are Ch 3's Two tiers. Taught there in full.", "Ch 3 p1 Two tiers (the headwind line)"],
+  "ch02-p3-0": ["keep", "The rule in one line: wait for the train to leave the station."],
+  "ch02-p3-1": ["keep", "Its use: more buyers than sellers, read in price and volume."],
+  "ch02-p3-2": ["keep", "Price is the purest data point: why he trusts price over indicators."],
+  "ch02-p3-3": ["cut", "Bots and algos make the volume: Ch 7 Bots & Algos is the whole chapter on it, and Ch 1 already asks it.", "Ch 7 Bots & Algos"],
+  "ch02-p3-4": ["cut", "Price in motion says what Derivatives says.", "Ch 5 Charts & Indicators"],
+  "ch02-p4-0": ["keep", "Where the levels are: the high and low of the day."],
+  "ch02-p4-1": ["cut", "1s and 0s: the bots again, ahead of Ch 7.", "Ch 7 Bots & Algos"],
+  "ch02-p4-2": ["cut", "The final score: an image for the first card's rule.", "Trading card: price discovery levels"],
+  "ch02-p4-3": ["keep", "The use: find the failed level, draw the line."],
+  "ch02-p4-4": ["keep", "Not a guarantee. Keeps the rule honest."],
+  "ch02-p5-0": ["keep", "The rule: read charts backwards."],
+  "ch02-p5-1": ["cut", "The wrong timeframe: the argument's second half, and the HB tells it with his examples.", "Ch 9 Intro to Charting"],
+  "ch02-p5-2": ["keep", "Sixty to ninety days: the rule's measure."],
+  "ch02-p5-3": ["keep", "Newest candle first: the rule's use, every time a chart opens."],
+  "ch03-p1-0": ["keep", "Probability is the filter every rule runs through. The chapter's idea."],
+  "ch03-p1-1": ["cut", "Micro-decisions: a name the course does not use again.", "Ch 20 to 23, the routine; trading card"],
+  "ch03-p1-2": ["keep", "Rules put in place so the odds of something stupid are low."],
+  "ch03-p1-3": ["keep", "Two tiers: Tier 1 is the maths and it decides."],
+  "ch03-p2-0": ["keep", "Pareidolia: why patterns are not an edge."],
+  "ch03-p2-1": ["cut", "His dogs and the gap: a joke that makes the point the next card states.", "Trading card: his voice, the dogs line"],
+  "ch03-p2-2": ["keep", "Timing and the pay: where probability comes in."],
+  "ch03-p2-3": ["keep", "The wrong data points: indicators, gurus, reports."],
+  "ch03-p3-0": ["keep", "Right, and still a loss: variance."],
+  "ch03-p3-1": ["cut", "A house edge: the image for Expectancy, which follows.", "Trading card: house edge, not a crystal ball"],
+  "ch03-p3-2": ["keep", "Expectancy: one hundred trades, the only question worth answering."],
+  "ch03-p3-3": ["keep", "80% or 45%: win rate is not the number."],
+  "ch03-p3-4": ["keep", "Minimum 2.0. A rule the student trades by."],
+  "ch04-p1-0": ["keep", "Despite, not without: the chapter's idea."],
+  "ch04-p1-1": ["cut", "Five seconds: his story of counting.", "Trading card: five seconds"],
+  "ch04-p1-2": ["keep", "Fear of losing, answered by the stop."],
+  "ch04-p1-3": ["cut", "The Pursuit of Perfection: a named state the chapter's drill does not use.", "Ch 21 or 23, the routine and the review"],
+  "ch04-p1-4": ["keep", "The F it stage: stop, turn it off, walk away. A rule."],
+  "ch04-p2-0": ["keep", "FOMO. Each named state is what the drill asks the student to name."],
+  "ch04-p2-1": ["keep", "Exuberance, and the only metric: did you follow the rules."],
+  "ch04-p2-2": ["cut", "Regret: one line, eyes forward. The thinnest of the five.", "Trading card: eyes forward"],
+  "ch04-p2-3": ["keep", "Hope, and ignoring the rules."],
+  "ch04-p2-4": ["keep", "Greed: no added time or money in a winner."],
+  "ch04-p3-0": ["keep", "Impatience with a brokerage account."],
+  "ch04-p3-1": ["cut", "$SOH is a position: taught in Ch 1.", "Ch 1 recap; trading card: $SOH"],
+  "ch04-p3-2": ["keep", "Anger and revenge: walk away for four hours."],
+  "ch04-p3-3": ["keep", "No paper trading."],
+  "ch04-p3-4": ["keep", "Two contracts, and it takes the Ch 2 ticket line."],
+};
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { pick: {}, notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/cards-m1", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+const pick = k => DB.pick[k] || CALL[k][0];
+const TITLES = { ch02: "Chapter 2: Core Trading Rules & Reading Charts Backwards", ch03: "Chapter 3: A Word on Probability", ch04: "Chapter 4: Trading Despite Emotion" };
+Promise.all([fetch("edits/cards-m1.json").then(r => r.ok ? r.json() : null).catch(() => null),
+  ...Object.keys(TITLES).map(c => fetch(`../content/${c}.json?v=${Date.now()}`).then(r => r.json()))]).then(([d, ...chs]) => {
+  if (d) DB = Object.assign(DB, d);
+  const host = document.getElementById("host"), sumEl = document.getElementById("sum");
+  const sum = () => {
+    sumEl.textContent = "";
+    Object.keys(TITLES).forEach(c => {
+      const keys = Object.keys(CALL).filter(k => k.startsWith(c)), kept = keys.filter(k => pick(k) === "keep").length;
+      const b = el("div"); b.append(el("b", "", `${keys.length} → ${kept}`), document.createTextNode(c.replace("ch0", "Ch ") + " cards")); sumEl.append(b);
+    });
+    const cut = Object.keys(CALL).filter(k => pick(k) === "cut").length, b = el("div");
+    b.append(el("b", "", String(cut)), document.createTextNode("to the card bank")); sumEl.append(b);
+  };
+  chs.forEach((ch, ci) => {
+    const c = Object.keys(TITLES)[ci], sec = el("section", "sec");
+    sec.append(el("h2", "", TITLES[c]));
+    ch.parts.filter(p => p.kind === "segment").forEach((p, si) => {
+      const row = el("div", "seg"), main = el("div"), h3 = el("h3");
+      h3.append(el("span", "n", String(si + 1).padStart(2, "0")), p.title);
+      main.append(h3);
+      const tb = el("table"), hd = el("tr");
+      ["Card", "What it asks · the line", "Why", "Keep or cut"].forEach(x => hd.append(el("th", "", x)));
+      tb.append(hd);
+      p.cards.forEach((card, k) => {
+        const key = `${c}-${p.id}-${k}`, call = CALL[key] || ["keep", "(no call)"], tr = el("tr");
+        const q = el("td", "q", card.try ? card.try.prompt : ""); q.append(el("i", "", card.key || ""));
+        const r = el("td", "r", call[1]); if (call[2]) r.append(el("span", "bank", "Bank: " + call[2]));
+        const tg = el("td"), sw = el("div", "tog");
+        const paint = () => { sw.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.v === pick(key))); tr.classList.toggle("isCut", pick(key) === "cut"); };
+        ["keep", "cut"].forEach(v => { const b = el("button", v, v === "keep" ? "Keep" : "Cut"); b.dataset.v = v;
+          b.onclick = () => { if (v === call[0]) delete DB.pick[key]; else DB.pick[key] = v; paint(); sum(); save(); }; sw.append(b); });
+        tg.append(sw, el("div", "rec", "Recommended: " + call[0])); paint();
+        tr.append(el("td", "t", card.title), q, r, tg); tb.append(tr);
+      });
+      main.append(tb);
+      const nk = `${c}-${p.id}`, box = el("div", "notes"), ta = el("textarea");
+      ta.placeholder = "Notes, or 'go'"; ta.value = DB.notes[nk] || "";
+      ta.oninput = () => { if (ta.value.trim()) DB.notes[nk] = ta.value; else delete DB.notes[nk]; save(); };
+      box.append(el("div", "label", "Notes"), ta);
+      row.append(main, box); sec.append(row);
+    });
+    host.append(sec);
+  });
+  sum();
+});
+</script>
+</body>
+</html>

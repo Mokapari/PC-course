@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video: Replace Emotion With Methodology</title>
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="../../assets/course.css">
+<link rel="stylesheet" href="../../assets/theme-ng.css">
+<script src="../../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (3 Nov): Ch 1 P1, the finished version. */
+  .wrap { max-width: 1280px; }
+  .notes-g { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); margin-top: 24px; padding-top: 14px; }
+  .notes-g p, .notes-g li { font-size: 16px; line-height: 1.55; max-width: 72ch; }
+  .notes-g textarea { width: 100%; min-height: 160px; font-size: 15px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 860px) { .notes-g { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · Ch 1 video for Av, 3 Nov</div><h1>Replace Emotion With Methodology: Ch 1 P1, finished</h1>
+    <p class="lede">Chapter 1, Principle #1, from the companion script, voiced by your take (<code>reference/voice/P1.mp3</code>) until the boss records. Space plays or pauses, the arrow keys jump 5 seconds, the step buttons move scene by scene, and the red ticks are the three questions. Answers here are not saved; in the lesson they are.</p>
+    <p><button class="btn" id="savecues">Save sound cues</button> <span class="dim" style="font-size:13px">Dev: writes the cue times for <code>python3 tools/proto_mix.py p1</code>.</span></p></div>
+  <div id="host"></div>
+  <div class="notes-g">
+    <div>
+      <p><b>The same video as an MP4.</b> Rendered from the same scene code: 1920 x 1080, 30 fps, 2:12, about 10 MB, sound at -16 LUFS. For samples, Substack or offline; the questions are in the lesson player only.</p>
+      <video src="p1.mp4" controls preload="metadata" style="width:100%;display:block;background:#000"></video>
+    </div>
+    <div></div>
+  </div>
+  <div class="notes-g">
+    <div>
+      <p><b>What makes this the finished version.</b></p>
+      <ul>
+        <li><b>Every picture lands on its words.</b> Scenes change on sentence boundaries found in your take; inside a sentence, things arrive on the phrase that names them, timed against the take's own pauses.</li>
+        <li><b>Three questions in the video.</b> The same three as before (sample size, the fear switch, $SOH), asked before the scene that answers them. One answer each, kept with the lesson.</li>
+        <li><b>Scene by scene.</b> Step buttons and a tick per scene on the track, so a student can go back one idea at a time.</li>
+        <li><b>Sound at one level.</b> -16 LUFS, peaks under -1 dB, soft cues on key moments only, no music.</li>
+        <li><b>Captions on by default, under the picture on a phone held upright.</b></li>
+        <li><b>Checked against HB Ch 1.</b> The checklist rows are the HB's "no defined stop, no defined target, no defined timeframe"; the fear scene shows the stop "triggered or not" (HB 242); no prices anywhere; the 20 trades in Your turn are a pattern, not a result; the Handbook card points to Methodology Builds Repetition, p. 30.</li>
+      </ul>
+      <p><b>Still to come:</b> the boss's voice (then the times are marked again from his take).</p>
+    </div>
+    <div><div class="label">Notes</div><textarea id="notes" placeholder="Anything early, late or wrong? A timestamp helps."></textarea></div>
+  </div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script src="../../assets/pv.js"></script>
+<script src="../../assets/pv-ch01-p1.js"></script>
+<script>
+window.PL = null;
+fetch("../../content/videos.json", { cache: "no-store" }).then(r => r.json()).then(V => buildP1(document.getElementById("host"), "../../", { asks: V.ch01.p1.asks })).then(p => { window.PL = p; }).catch(e => { document.getElementById("host").textContent = "Could not build: " + e.message; console.error(e); });
+const ta = document.getElementById("notes"), st = document.getElementById("st");
+let tm = null;
+fetch("../edits/video-p1.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => { if (d) ta.value = d.notes || ""; });
+ta.oninput = () => { st.textContent = "Saving"; clearTimeout(tm); tm = setTimeout(() => fetch("/dev-save/video-p1", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ notes: ta.value, saved: new Date().toISOString() }) }).then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; }), 500); };
+document.getElementById("savecues").onclick = () => fetch("/dev-save/pv-ch01-p1-sfx", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ cues: window.PL.sfx }) }).then(r => { st.textContent = r.ok ? "Cues saved" : "Not saved"; });
+</script>
+</body>
+</html>

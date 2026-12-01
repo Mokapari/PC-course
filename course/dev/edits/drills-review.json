@@ -1,0 +1,166 @@
+{
+ "general": "",
+ "sections": {},
+ "screens": [
+  {
+   "at": "6 Nov 19:42",
+   "where": "Welcome · step 1 of 7 · Title page",
+   "text": "good"
+  },
+  {
+   "at": "6 Nov 19:59",
+   "where": "Welcome · step 2 of 7 · The #1 rule of trading",
+   "text": "good"
+  },
+  {
+   "at": "6 Nov 20:01",
+   "where": "Welcome · step 3 of 7 · Three real calls",
+   "text": "not the best example exercise for a try it. and is it too soon in the intro?"
+  },
+  {
+   "at": "6 Nov 20:17",
+   "where": "Welcome · step 4 of 7 · Drills for the calls you make before every trade",
+   "text": "'Trading drills'  rather than 'Drills'. \n\nthe should be a better framing, it makes reference to the HB but the app should be better positioned in relation to it, a better HB intro first.\n\na more general def of an option, maybe better for it to be a broader options trading definition"
+  },
+  {
+   "at": "6 Nov 20:20",
+   "where": "Welcome · step 5 of 7 · Where things are",
+   "text": "awkwardly worded. rework this."
+  },
+  {
+   "at": "6 Nov 20:28",
+   "where": "Welcome · step 6 of 7 · When will you practice?",
+   "text": "thinner box lines, i think it'll be a bit more sophisticated. \n\ngeneral comment, language is too ai feeling."
+  },
+  {
+   "at": "6 Nov 20:32",
+   "where": "Welcome · step 7 of 7 · Paper Trader is free",
+   "text": "free paper trader is too much to give away.\n\nagain, language is too ai feeling\n\nnot PC but PROTECT CAPITAL\n\nYou reference 'his' words but there's no bio on MrNotAdvice, needs one\n\nthere should be a reference to the substack, discord, youtube for end of day / end of week market anaylsis.  and the one-on-one mentoring"
+  },
+  {
+   "at": "6 Nov 20:34",
+   "where": "Drills",
+   "text": "not 'new here' but 'New to trading?'\n\noh i see, you're saying paper trader is module one.  agreed"
+  },
+  {
+   "at": "6 Nov 20:51",
+   "where": "Drills · Paper Trader",
+   "text": "there's conflicting structures, either it's module based matching the course or it's free/easy/hard. i think module is better.  and then module 1 is free."
+  },
+  {
+   "at": "6 Nov 20:57",
+   "where": "Loss recovery · 3 of 5 · You lose 45% on a trade. What gain do you need just to get back to even?",
+   "text": "make sure there's either a deep range or exercises or a formula that creates endless possibilities, depending on the exercise (whatever is appropriate)."
+  },
+  {
+   "at": "6 Nov 21:07",
+   "where": "Welcome · step 4 of 7 · Drills for the calls you make before every trade",
+   "text": "my note re: going with the module structure, there's should be something relating it to the course."
+  },
+  {
+   "at": "6 Nov 21:08",
+   "where": "Trading or gambling? · 1 of 5 · Stock XYZ at $46.23. Stop: $45.31. Target: not set. Timeframe: 10 days. Trading or gamblin",
+   "text": "'Count what the plan knows before entry. All three, or it is not a trade.' again, language is too ai."
+  },
+  {
+   "at": "6 Nov 21:22",
+   "where": "Loss recovery · 1 of 5 · Your $40,000 model portfolio is down to $26,000. What gain gets it back to $40,000?",
+   "text": "some exercises are too hard if they're math based / require a calculation, otherwise it's just guessing.  there should at least be the math formula w/o the answer."
+  },
+  {
+   "at": "6 Nov 21:25",
+   "where": "Loss recovery · 1 of 5 · Your $40,000 model portfolio is down to $26,000. What gain gets it back to $40,000?",
+   "text": "and an answer with 43% and 44% is too hard, esp for paper trader, and for what are math calculations where user are more likely to guess"
+  },
+  {
+   "at": "6 Nov 21:36",
+   "where": "Name the emotion · 3 of 6 · _____ clouds your decision-making matrix and is as strong as the _____ response in us.",
+   "text": "some questions can have multiple correct answers, should be clearer it can only be one correct answer"
+  },
+  {
+   "at": "6 Nov 21:39",
+   "where": "R-Value · 1 of 5 · Option XYZ: entry $4.00. Estimated value at target $6.24. Estimated value at stop $3.20. W",
+   "text": "again, for answers that require a math calculation, there should be formula in the insider info."
+  },
+  {
+   "at": "6 Nov 21:45",
+   "where": "Pass or fail · 1 of 8 · Option XYZ. Estimated gain $1.65. Estimated loss $0.75. Take it, or no trade?",
+   "text": "there needs to be more here, too thin / vague."
+  },
+  {
+   "at": "6 Nov 21:46",
+   "where": "Break-even win rate · 1 of 5 · At an R-Value of 3.5, what win rate do you need to break even?",
+   "text": "again to vague. and is the % relative to the other factors?"
+  },
+  {
+   "at": "6 Nov 21:47",
+   "where": "Tier 1 or Tier 2? · 3 of 8 · A “soft” data point",
+   "text": "again, a bit more of a description"
+  },
+  {
+   "at": "6 Nov 22:15",
+   "where": "Find the level · 1 of 5 · Tap the candle where price stopped going up: the highest high in view.",
+   "text": "aspect ratio is odd, should be approximate to the HB."
+  },
+  {
+   "at": "6 Nov 22:33",
+   "where": "Find the level · 2 of 5 · Tap the candle where price stopped going up: the highest high in view.",
+   "text": "the orange arrow is flipped i think, but it covers the wick\n\nand the text is right next to the boarder. \n\nthe 'here' arrow doesn't point quite correctly to the candle"
+  },
+  {
+   "at": "6 Nov 22:36",
+   "where": "Find the level · 4 of 5 · Tap the candle where price stopped going up: the highest high in view.",
+   "text": "some of these charts have multiple candles at the same level, for this exercise I would avoid that"
+  },
+  {
+   "at": "6 Nov 22:38",
+   "where": "Drills · Paper Trader",
+   "text": "I'd have all grade marks aligned, you could flip the grade and the seconds. and i'd flip to minutes and seconds once at 60 sec"
+  },
+  {
+   "at": "6 Nov 22:44",
+   "where": "Terms · 1 of 7 · Which term is this?",
+   "text": "the insider information should provide hints, below doesn't.\n\n'Read the whole definition before you pick. Then say whether you were sure.'"
+  },
+  {
+   "at": "6 Nov 22:49",
+   "where": "Terms · 1 of 7 · Which term is this?",
+   "text": "when you rewrite to remove any ai feeling text, also make sure the descriptions are clear"
+  },
+  {
+   "at": "6 Nov 22:54",
+   "where": "Terms · 7 of 7 · Which term is this?",
+   "text": "make sure there's a well of questions / answers that rotate so is minimizes repeated ones"
+  },
+  {
+   "at": "7 Nov 10:33",
+   "where": "Welcome · step 3 of 7 · MrNotAdvice",
+   "text": "wording is off\nI teach people to fish...."
+  },
+  {
+   "at": "7 Nov 10:35",
+   "where": "Welcome · step 4 of 7 · It starts with the book",
+   "text": "1st person or 3rd?\n\nOptions Trading definition and explanation is off"
+  },
+  {
+   "at": "7 Nov 10:36",
+   "where": "Welcome · step 5 of 7 · What's in here",
+   "text": "taking what course? should be clearer, PROTECT CAPITAL The Course, companion to the HB"
+  },
+  {
+   "at": "7 Nov 10:39",
+   "where": "Find the level · 1 of 3 · Tap the candle where price stopped going up: the highest high in view.",
+   "text": "the 'here' arrow is still off in its pointing"
+  },
+  {
+   "at": "7 Nov 10:39",
+   "where": "Find the level · 1 of 3 · Tap the candle where price stopped going up: the highest high in view.",
+   "text": "see screen shot in pc-app folder"
+  },
+  {
+   "at": "7 Nov 10:54",
+   "where": "More · The PROTECT CAPITAL family",
+   "text": "spacing / layout is a bit congested in some cases, see screenshot"
+  }
+ ]
+}

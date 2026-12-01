@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Your Deck · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap deck">
+  <p><a class="sub" id="back" href="index.html">← The course</a></p>
+  <div class="kicker">PROTECT CAPITAL</div>
+  <h1>Your deck</h1>
+  <p class="intro">Every board you answer a question on becomes a card. The front is a board on the idea; the back is his line and the Handbook page. Look at the front, say the idea out loud, then flip it to check.</p>
+  <div class="dk-top"><span class="dk-count" id="count"></span><button class="btn primary" id="test" hidden>Test yourself</button></div>
+  <div id="drill" hidden></div>
+  <div id="deck"></div>
+</main>
+<script src="assets/store.js"></script>
+<script src="assets/course.js"></script>
+<script src="assets/chart.js"></script>
+<script src="assets/diagrams.js"></script>
+<script src="assets/video.js"></script>
+<script>
+// The card deck (Av, 20 Oct): its own page, the whole course in one deck.
+// A card is earned when the student answers the question that leads into
+// a board, in Step through it or in the video. The deck only grows.
+const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null && v !== false) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+document.getElementById("back").href = Course.link("index.html");
+
+// His line: the sentence that carries his kept phrase, whole; a scene with
+// no kept phrase gives its first sentence.
+const sentences = t => t.split(/(?<=[.?!]["”)]?)\s+/).map(x => x.trim()).filter(Boolean);
+const lineOf = sc => {
+  for (const c of sc.cues) for (const [i, k] of (c.keep || []).entries()) {
+    const s = sentences(c.say).find(x => x.includes(k)) || (c.say.includes(k) && /^[A-Z]/.test(k) ? k : null);
+    if (s) return { text: s, page: (c.pages || [])[i] };
+  }
+  return { text: sentences(sc.lines[0])[0], page: null };
+};
+// The printed page of his kept line (build_content.py); none for a script line.
+const pages = n => n ? "Handbook, page " + n : "";
+
+Video.load("").then(V => {
+  const cards = [], left = {};
+  Object.entries(V).forEach(([ch, vids]) => Object.entries(vids).forEach(([vid, spec]) => {
+    const scenes = Video.scenes(spec);
+    (spec.asks || []).forEach(a => {
+      const sc = scenes[a.before], v = sc && (spec.visuals || {})[sc.name];
+      if (!v || v.type !== "diagram") return;
+      const got = Course.preview || Store.get(ch, "ask/" + spec.take + "/" + a.before, { pick: null }).pick !== null || Store.get(ch, "place/" + spec.take + "/" + a.before, null) !== null;
+      const where = spec.label.replace(/Principle #/, "P");
+      if (got) cards.push({ v, where, title: spec.title, line: a.card || lineOf(sc), href: Course.link(`lesson.html?l=${ch}`) });
+      else left[ch] = (left[ch] || 0) + 1;
+    });
+  }));
+
+  const total = cards.length + Object.values(left).reduce((a, b) => a + b, 0);
+  document.getElementById("count").textContent = `${cards.length} of ${total} cards` + (Course.preview ? " · preview shows them all" : "");
+  const card = c => {
+    const el = h("button", { class: "dk-card", "aria-label": "Flip the card" },
+      h("div", { class: "dk-face dk-front" }, Diagrams.make(c.v.name, c.v)),
+      h("div", { class: "dk-face dk-back" }, h("blockquote", { text: c.line.text }), h("span", { class: "s", text: pages(c.line.page) }), h("span", { class: "dk-where", text: c.where })));
+    el.onclick = () => el.classList.toggle("flipped");
+    return el;
+  };
+
+  const deck = document.getElementById("deck");
+  if (!cards.length) deck.append(h("p", { class: "dk-empty", text: "No cards yet. Answer a question in a chapter's video and the board it leads into lands here." }));
+  let last = "";
+  cards.forEach(c => {
+    if (c.where !== last) deck.append(h("h2", { class: "dk-head" }, h("a", { href: c.href, text: c.where }), h("span", { class: "dim", text: " · " + c.title })));
+    if (c.where !== last) deck.append(h("div", { class: "dk-grid" }));
+    deck.lastElementChild.append(card(c));
+    last = c.where;
+  });
+  const more = Object.entries(left);
+  if (more.length && cards.length) deck.append(h("p", { class: "dk-empty", text: "Still to earn: " + more.map(([ch, n]) => `${n} in Chapter ${+ch.slice(2)}`).join(", ") + "." }));
+
+  // Test yourself: the whole deck shuffled, one card at a time.
+  const test = document.getElementById("test"), drill = document.getElementById("drill");
+  test.hidden = cards.length < 2;
+  test.onclick = () => {
+    const order = cards.map(c => c).sort(() => Math.random() - 0.5);
+    let k = 0;
+    deck.hidden = true; drill.hidden = false; test.hidden = true;
+    const show = () => {
+      drill.innerHTML = "";
+      if (k >= order.length) {
+        drill.append(h("p", { class: "dk-empty", text: `All ${order.length} cards, once through.` }), h("button", { class: "btn", text: "Back to the deck", onclick: stop }));
+        return;
+      }
+      const el = card(order[k]);
+      el.classList.add("dk-one");
+      const next = h("button", { class: "btn primary", text: k + 1 < order.length ? "Next card" : "Finish", onclick: () => { k++; show(); } });
+      drill.append(h("div", { class: "label", text: `Card ${k + 1} of ${order.length}` }), el, h("div", { class: "dk-ctl" }, h("button", { class: "btn", text: "Back to the deck", onclick: stop }), next));
+    };
+    const stop = () => { drill.hidden = true; deck.hidden = false; test.hidden = false; };
+    show();
+  };
+});
+</script>
+</body>
+</html>

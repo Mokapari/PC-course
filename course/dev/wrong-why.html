@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why each wrong option is wrong</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Review page for Av (6 Nov): the question on the left, an edit field per
+     wrong option and a note on the right. Saves to edits/wrong-why.json. */
+  .wrap { max-width: 1280px; }
+  .q { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 22px; }
+  .q .prompt { font-size: 18px; font-weight: 700; line-height: 1.4; margin: 6px 0 10px; }
+  .q .ans { font-size: 15px; color: var(--dim); }
+  .q .src { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-top: 8px; }
+  .opt { font-size: 14px; color: var(--dim); margin: 0 0 4px; }
+  textarea { width: 100%; box-sizing: border-box; resize: vertical; font-size: 15px; line-height: 1.4; margin-bottom: 10px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; }
+  @media (max-width: 860px) { .q { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 6 Nov</div><h1>Why each wrong option is wrong</h1>
+    <p class="lede" id="lede">Chapter 1, to judge the voice before Chapters 2 to 4 follow. A student sees one of these lines only when they pick that option. Change a line in its field, or leave a note.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Edits save as you type</div>
+<script>
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.append(x); return e; };
+const st = document.getElementById("st");
+let DB = { edits: {}, notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/wrong-why", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+Promise.all([fetch("wrong-why.json", { cache: "no-store" }).then(r => r.json()),
+  fetch("edits/wrong-why.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null)]).then(([rows, d]) => {
+  if (d) DB = Object.assign(DB, d);
+  const host = document.getElementById("host");
+  rows.forEach(r => {
+    const sec = el("section", "q"), left = el("div"), right = el("div");
+    left.append(el("div", "label", r.ch.replace("ch0", "Chapter ")), el("p", "prompt", r.prompt), el("p", "ans", "Right answer: " + r.answer), el("div", "src", r.src));
+    Object.entries(r.wrong).forEach(([opt, line]) => {
+      const key = r.prompt + " | " + opt, ta = el("textarea");
+      ta.rows = 2; ta.value = DB.edits[key] || line;
+      ta.oninput = () => { if (ta.value.trim() && ta.value !== line) DB.edits[key] = ta.value; else delete DB.edits[key]; save(); };
+      right.append(el("p", "opt", "If they pick: " + opt), ta);
+    });
+    const note = el("textarea");
+    note.rows = 1; note.placeholder = "Note"; note.value = DB.notes[r.prompt] || "";
+    note.oninput = () => { if (note.value.trim()) DB.notes[r.prompt] = note.value; else delete DB.notes[r.prompt]; save(); };
+    right.append(note);
+    sec.append(left, right); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

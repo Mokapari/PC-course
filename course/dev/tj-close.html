@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal sessions and close</title>
+<!-- The trade journal: the Alert Session page (two a week, a spread after the Week Open)
+     and the Week Close (two pages, after Friday) (Av, 9 Nov). Rules before money, as on
+     every summary page; no "capital preserved" line (tj-spec section 7). Shared look in
+     tj.css, shared parts in tj.js. Notes save to edits/tj-close.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="pagesize">@page { size: 8.5in 11in; margin: 0; }</style>
+<link rel="stylesheet" href="tj.css">
+<style>
+.box { border: .75pt solid var(--ink); padding: 5pt 8pt; margin-top: 6pt; }
+.box .t { font: 800 .86em var(--sans); letter-spacing: .13em; text-transform: uppercase; margin-bottom: 3pt; display: flex; justify-content: space-between; }
+.box .t span { font: 500 .86em var(--sans); letter-spacing: .08em; color: var(--faint); }
+.tiles { display: grid; gap: 0 10pt; }
+.tiles.t4 { grid-template-columns: repeat(4, 1fr); } .tiles.t3 { grid-template-columns: repeat(3, 1fr); } .tiles.t8 { grid-template-columns: repeat(8, 1fr); gap: 0 6pt; }
+.tiles div { border-bottom: 1px solid var(--ink); height: calc(var(--wl) * 1.35); display: flex; align-items: flex-start; justify-content: space-between; }
+.tiles div span { font: 600 .68em/1.2 var(--sans); letter-spacing: .07em; text-transform: uppercase; color: var(--faint); }
+.tiles div b { font: 700 .8em var(--num); color: var(--faint); }
+td.o { font: 600 .74em var(--sans); letter-spacing: .02em; white-space: nowrap; }
+td.n { font: 700 .8em var(--num); color: var(--faint); width: 2em; border-right: 0; }
+.spread.right { justify-content: flex-start; padding-left: 50%; }
+@media print { .spread.right { padding: 0 !important; } }
+.part { max-width: 1500px; margin: 8px auto 0; padding: 0 24px; font: 800 18px var(--ui); }
+</style>
+</head>
+<body data-head="the week">
+<div class="top">
+  <h1>Trade journal: Alert Session and Week Close</h1>
+  <p>Draft for Av, 9 Nov. The two alert session pages sit after the Week Open spread, one for each session, so they face each other. The Week Close follows Friday: rules first, then the days not traded as wins, then the money, then time, the trades passed on, and the one change that carries to next week's Week Open. Print: Cmd+P, margins none, background graphics on, at the size shown.</p>
+  <div class="btns"><a href="?size=8.5x11" id="b85">8.5 × 11</a><a href="?size=7x10" id="b7">7 × 10</a> <a href="tj-spread.html">Trading day</a> <a href="tj-week.html">Week Open and Friday</a> <a href="tj-ledger.html">Trade Record and Money Ledger</a></div>
+</div>
+<div class="fit" id="fit"></div>
+
+<div class="part">Alert sessions, a spread (session 1 left, session 2 right)</div>
+<div class="spread" id="alerts"></div>
+
+<template id="alert">
+<section class="pg">
+  <div class="hd"><h1>Alert Session</h1><div class="meta">Week <span class="fl" style="width:.35in"></span> · Session <b class="k"></b> of 2<br>Date <span class="fl" style="width:1in"></span></div></div>
+  <div class="kick"><span>30 minutes, hard stop · 5 to 10 charts</span><span>HB Ch 18</span></div>
+
+  <div class="box"><div class="t">Pre-screen · all five before you open a chart <span>HB Ch 18</span></div>
+    <div class="checks"><span><span class="cb"></span>Price above $10</span><span><span class="cb"></span>Average volume above 1 million shares a day</span><span><span class="cb"></span>Optionable</span><span><span class="cb"></span>No earnings in the next 8 days</span><span><span class="cb"></span>No gap-prone ADRs</span></div>
+  </div>
+
+  <div class="sec"><div class="h"><h2>Where I looked</h2><span class="src">HB Ch 18</span></div>
+    <div class="checks"><span><span class="cb"></span>Finviz or a screener</span><span><span class="cb"></span>52-week or all-time highs</span><span><span class="cb"></span>Gappers</span><span><span class="cb"></span>Volume movers</span><span><span class="cb"></span>Biggest losers on a green day</span><span><span class="cb"></span>Biggest gainers on a red day</span><span><span class="cb"></span>Heard it somewhere</span></div>
+    <p class="rule">It does not matter where the idea came from. You are looking for levels, not stories.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2>Alerts set this session</h2><span class="src">Triggered on the daily close only</span></div>
+    <table><tr><th style="width:5%"></th><th style="width:20%">Symbol</th><th style="width:18%">2Up alert</th><th style="width:18%">2Down alert</th><th style="width:20%">Level clear in seconds?</th><th>In the register</th></tr>
+      <tr><td class="n">1</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">2</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">3</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">4</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">5</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">6</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">7</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">8</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">9</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr>
+      <tr><td class="n">10</td><td></td><td></td><td></td><td class="o">Y · N</td><td><span class="cb"></span></td></tr></table>
+    <p class="rule">If you cannot see a clean level within a few seconds, move on. A chart that needs ten minutes of staring is not ready. There are always other charts.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2>Cleaning · dead alerts out</h2><span class="src">Every session</span></div>
+    <table><tr><th style="width:20%">Symbol</th><th style="width:18%">Level removed</th><th>Why it is dead</th></tr>
+      <tr><td></td><td></td><td class="o">blew through it · chart changed</td></tr>
+      <tr><td></td><td></td><td class="o">blew through it · chart changed</td></tr>
+      <tr><td></td><td></td><td class="o">blew through it · chart changed</td></tr>
+      <tr><td></td><td></td><td class="o">blew through it · chart changed</td></tr></table>
+    <p class="rule">Dead: price blew through it in the wrong direction with no sign of returning, or the chart changed so much the level means nothing now. Removing dead alerts takes less time than adding new ones.</p>
+  </div>
+
+  <div class="sec"><div class="tiles t4"><div><span>Alerts set</span></div><div><span>Alerts cleaned</span></div><div><span>Live in the register</span></div><div><span>Minutes</span><b>/ 30</b></div></div></div>
+  <div class="sec grow"><div class="h"><h2>Notes</h2></div><div class="lines"></div></div>
+  <div class="ft"><span><b>An alert is not a trade signal.</b> It is the market tapping you on the shoulder.</span><span>HB Ch 18</span></div>
+</section>
+</template>
+
+<div class="part">Week Close, two pages (after Friday)</div>
+<div class="spread">
+<!-- ===================================================== WEEK CLOSE 1 -->
+<section class="pg recto" id="c1">
+  <div class="hd"><h1>Week Close</h1><div class="meta">Week <span class="fl" style="width:.35in"></span><br>Week ending <span class="fl" style="width:1in"></span></div></div>
+  <div class="kick"><span>Rules first, then the money</span><span>HB Ch 15 · 17 · 19 · 20</span></div>
+
+  <div class="sec"><div class="h"><h2><span class="n">1</span>The rules · this comes before the money, every week</h2><span class="src">HB Ch 19</span></div>
+    <table><tr><th style="width:38%">Rule broken</th><th style="width:10%">Times</th><th style="width:18%">What it cost $</th><th>Trade IDs</th></tr>
+      <tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>
+    <div class="tiles t3" style="margin-top:4pt"><div><span>Trades closed</span></div><div><span>Kept every rule</span></div><div><span>Total cost of breaks</span><b>$</b></div></div>
+    <p class="rule">Every trade where the full process was followed is a win, whatever it made (WB Ch 19). <b>The zero-sum part of trading is NOT about making money; it is about following the rules.</b></p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">2</span>The days I did not trade · these are wins</h2><span class="src">HB Ch 17</span></div>
+    <div class="tiles t4"><div><span>SOH days</span></div><div><span>FOMC and event days</span></div><div><span>Gapped opens</span></div><div><span>Days I traded</span><b>of 4</b></div></div>
+    <p class="rule">Only 175 days a year are tradeable: 48% of the calendar, 69% of trading days. SOH is PROTECTING CAPITAL.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">3</span>Throughput</h2><span class="src">HB Ch 15 · 18 · 19</span></div>
+    <div class="tiles t8"><div><span>Alerts set</span></div><div><span>Cleaned</span></div><div><span>Triggered</span></div><div><span>Work&shy;sheets</span></div><div><span>Cleared the gates</span></div><div><span>Tried</span></div><div><span>Filled</span></div><div><span>Fill rate</span><b>%</b></div></div>
+    <p class="rule">Getting into about 33% of planned trades is the methodology working, not a problem to fix.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">4</span>The money</h2><span class="src">HB Ch 15 · to the Money Ledger</span></div>
+    <div class="tiles t4"><div><span>Allocation at the start</span><b>$</b></div><div><span>Realised this week</span><b>$</b></div><div><span>% of allocation</span><b>%</b></div><div><span>At risk at week end</span><b>$</b></div></div>
+    <p class="rule">Copy this line and part 1 to the Money Ledger, and each closed trade to the Trade Record.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">5</span>Time at the screen · the ceiling is a rule</h2><span class="src">HB Ch 19 · 20</span></div>
+    <div class="tiles t4"><div><span>Mornings</span><b>min</b></div><div><span>Evenings</span><b>min</b></div><div><span>Alert sessions</span><b>min</b></div><div><span>Average a day</span><b>hr</b></div></div>
+    <p class="rule">90 minutes in the morning, up to 60 in the evening: 2.5 hours a day, maximum. <span class="red">Spending more time will not produce better results.</span></p>
+  </div>
+
+  <div class="sec grow"><div class="h"><h2>Notes</h2></div><div class="lines"></div></div>
+  <div class="ft"><span><b>PROTECT CAPITAL</b> · Trade Journal</span><span>HB Ch 15 · 17 · 19 · 20</span></div>
+</section>
+
+<!-- ===================================================== WEEK CLOSE 2 -->
+<section class="pg verso" id="c2">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Week Close, continued<br>Week <span class="fl" style="width:.35in"></span></div></div>
+  <div class="kick"><span>The ones I passed on, one change</span><span>HB Ch 19 · 20</span></div>
+
+  <div class="sec"><div class="h"><h2><span class="n">6</span>The ones I passed on</h2><span class="src">Grade the decision, not the outcome</span></div>
+    <table><tr><th style="width:15%">Symbol</th><th style="width:30%">Why I passed</th><th style="width:28%">What it did</th><th>Was passing still right?</th></tr>
+      <tr><td></td><td></td><td></td><td class="o">Y · N</td></tr><tr><td></td><td></td><td></td><td class="o">Y · N</td></tr><tr><td></td><td></td><td></td><td class="o">Y · N</td></tr><tr><td></td><td></td><td></td><td class="o">Y · N</td></tr><tr><td></td><td></td><td></td><td class="o">Y · N</td></tr><tr><td></td><td></td><td></td><td class="o">Y · N</td></tr><tr><td></td><td></td><td></td><td class="o">Y · N</td></tr></table>
+    <p class="rule">A pass that missed a move can still be right: if the math said no, it was a good decision. There will always be other trades.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">7</span>One thing I change next week</h2><span class="src">Carried to the Week Open</span></div>
+    <div class="lines" style="flex:none;height:calc(var(--wl) * 2)"></div>
+  </div>
+
+  <div class="sec grow"><div class="h"><h2>The week, in a few lines</h2><span class="src">The diary page is next</span></div><div class="lines"></div></div>
+  <div class="ft"><span><b>PROTECT CAPITAL</b> · Trade Journal</span><span>HB Ch 19 · 20</span></div>
+</section>
+</div>
+
+<div class="part">Diary, one page (after the Week Close)</div>
+<div class="spread right">
+<section class="pg recto" id="d1" data-head="the diary">
+  <div class="hd"><h1>Diary</h1><div class="meta">Week <span class="fl" style="width:.35in"></span><br>&nbsp;</div></div>
+  <div class="kick"><span>Honest answers, tied to real trades</span><span>See a trade by its ID</span></div>
+  <div class="box" style="margin-top:8pt"><div class="t">This week <span id="dsrc">HB</span></div>
+    <p id="dquote" style="font:700 1.12em/1.4 var(--sans);margin:2pt 0 5pt">&nbsp;</p>
+    <p id="dprompt" style="font:400 1em/1.45 var(--sans);margin:0 0 2pt;border-top:1px solid var(--rule);padding-top:4pt">&nbsp;</p></div>
+  <div class="sec grow"><div class="lines"></div></div>
+  <div class="ft"><span>PROTECT CAPITAL is a discipline you practice every day, not a mindset you adopt once.</span><span>WB Preface</span></div>
+</section>
+</div>
+
+<div class="notes"><h2>Notes on these pages</h2><textarea id="note" placeholder="Alert Session and Week Close: what did not fit, what you never used, what you reached for and could not find"></textarea><div class="saved" id="saved"></div></div>
+
+<script src="tj.js"></script>
+<script>
+const host = document.getElementById("alerts"), tpl = document.getElementById("alert");
+[1, 2].forEach(k => { const n = tpl.content.cloneNode(true), pg = n.querySelector(".pg");
+  pg.id = "a" + k; pg.classList.add(k === 1 ? "verso" : "recto"); n.querySelector(".k").textContent = k; host.append(n); });
+// the diary prompt: ?week=N for the Nth week (default 1), from tj-prompts.json
+fetch("tj-prompts.json").then(r => r.json()).then(P => {
+  const w = Math.min(P.length, Math.max(1, +new URLSearchParams(location.search).get("week") || 1)), p = P[w - 1];
+  document.getElementById("dquote").textContent = "\u201C" + p.quote + "\u201D";
+  document.getElementById("dprompt").textContent = p.prompt;
+  document.getElementById("dsrc").textContent = p.ch.replace(", Key Takeaway", " · Takeaway");
+  document.querySelector("#d1 .hd .meta").innerHTML = (p.label || "Week " + w) + "<br>" + p.theme;
+  if (window.FITCHECK) FITCHECK();
+});
+TJ.init("tj-close");
+</script>
+</body>
+</html>

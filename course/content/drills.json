@@ -1,0 +1,2336 @@
+{
+ "categories": [
+  {
+   "id": "sizing",
+   "title": "Position sizing"
+  },
+  {
+   "id": "charting",
+   "title": "Charting"
+  },
+  {
+   "id": "risk",
+   "title": "Risk management"
+  },
+  {
+   "id": "battle",
+   "title": "Battlelines / Battlezones"
+  },
+  {
+   "id": "filter",
+   "title": "Trade filter"
+  }
+ ],
+ "drills": [
+  {
+   "id": "recovery",
+   "title": "Loss recovery",
+   "module": 1,
+   "chapter": 1,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "A loss and the gain needed to erase it are not the same number.",
+   "rule": "Formula: Loss % / (100 − Loss %) x 100 = Gain % required to break even",
+   "source": "Workbook, Appendix B, Loss Recovery",
+   "hint": "The gain is measured on what is left after the loss. Formula: Loss % / (100 − Loss %) x 100 = Gain % required to break even",
+   "kind": "gen"
+  },
+  {
+   "id": "gamble",
+   "title": "Trading or gambling?",
+   "module": 1,
+   "chapter": 1,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "A trade has a stop, a target and a timeframe before you enter. Miss one and it's a gamble.",
+   "rule": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+   "source": "Handbook, Chapter 1, Principle #4",
+   "hint": "Look for a stop, a target and a timeframe. If any one of them is missing, it's a gamble.",
+   "kind": "gen"
+  },
+  {
+   "id": "double",
+   "title": "Double it",
+   "module": 1,
+   "chapter": 1,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "However long you think the move will take, plan for twice that.",
+   "rule": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+   "source": "Handbook, Chapter 1, Principle #4",
+   "hint": "It is crucial to overestimate your expected timeframe when using options because, unlike stocks, options go down in value as time progresses.",
+   "kind": "gen"
+  },
+  {
+   "id": "emotion",
+   "title": "Name the emotion",
+   "module": 1,
+   "chapter": 4,
+   "cat": "risk",
+   "count": 6,
+   "blurb": "A line from the Handbook with a word missing, or a moment from it. Name the emotion.",
+   "rule": "Learn your own emotional states by name.",
+   "source": "Handbook, Chapters 1 and 4",
+   "hint": "You cannot interrupt something you cannot identify while it is happening.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "Needing to be perfect, or having a trade plan be perfect, is just an excuse rooted in _____.",
+     "answer": "Fear",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Needing to be perfect, or having a trade plan be perfect, is just an excuse rooted in fear."
+    },
+    {
+     "prompt": "Another way _____ manifests itself in trading is refusing to close a losing trade because you do not want to experience the emotions associated with losing money.",
+     "answer": "Fear",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Another way fear manifests itself in trading is refusing to close a losing trade because you do not want to experience the emotions associated with losing money."
+    },
+    {
+     "prompt": "If you always have a reason you are not ready yet, that is _____ wearing a more respectable coat.",
+     "answer": "Fear",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "If you always have a reason you are not ready yet, that is fear wearing a more respectable coat."
+    },
+    {
+     "prompt": "You feel _____ after a trade goes against you.",
+     "answer": "Fear",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "You feel fear after a trade goes against you."
+    },
+    {
+     "prompt": "One of the most common mistakes I see is closing winning trades too fast because you do not want to lose the profit you have gained.",
+     "answer": "Fear",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "One of the most common mistakes I see is closing winning trades too fast because you do not want to lose the profit you have gained."
+    },
+    {
+     "prompt": "I also hear, “It just doesn’t FEEL right.” Of course it does not. An unknown future can be scary.",
+     "answer": "Fear",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "I also hear, “It just doesn’t FEEL right.” Of course it does not. An unknown future can be scary."
+    },
+    {
+     "prompt": "But few people understand where _____ comes from. It comes from jealousy.",
+     "answer": "FOMO",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "But few people understand where FOMO comes from. It comes from jealousy."
+    },
+    {
+     "prompt": "And _____ is based on zero analysis and 100% emotion.",
+     "answer": "FOMO",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "And FOMO is based on zero analysis and 100% emotion."
+    },
+    {
+     "prompt": "You see a stock spike and you are not in it.",
+     "answer": "FOMO",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "You see a stock spike and you are not in it."
+    },
+    {
+     "prompt": "_____ usually occurs after you have a winning trade, when your ego feels really good, as does your wallet.",
+     "answer": "Exuberance",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Exuberance usually occurs after you have a winning trade, when your ego feels really good, as does your wallet."
+    },
+    {
+     "prompt": "_____ and ego are absolute killers for traders.",
+     "answer": "Exuberance",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Exuberance and ego are absolute killers for traders."
+    },
+    {
+     "prompt": "Typically, this occurs after you have had a string of winners, so you start feeling indestructible.",
+     "answer": "Exuberance",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Typically, this occurs after you have had a string of winners, so you start feeling indestructible."
+    },
+    {
+     "prompt": "_____ is a terrible thing unless you learn from it.",
+     "answer": "Regret",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Regret is a terrible thing unless you learn from it."
+    },
+    {
+     "prompt": "_____ can be so destructive because it can apply to any stage of trading.",
+     "answer": "Regret",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Regret can be so destructive because it can apply to any stage of trading."
+    },
+    {
+     "prompt": "Stop looking in the rearview mirror of life, because there are no do-overs.",
+     "answer": "Regret",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Stop looking in the rearview mirror of life, because there are no do-overs."
+    },
+    {
+     "prompt": "Armchair quarterbacking your losses beyond five to ten minutes is dangerous.",
+     "answer": "Regret",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Armchair quarterbacking your losses beyond five to ten minutes is dangerous."
+    },
+    {
+     "prompt": "Why do you think people sit at slot machines when they know they are going to lose? It is because with each pull they have _____.",
+     "answer": "Hope",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Why do you think people sit at slot machines when they know they are going to lose? It is because with each pull they have hope."
+    },
+    {
+     "prompt": "If they were being honest with themselves, they would admit that all they are doing is hoping they make money even though they know deep down they probably will not.",
+     "answer": "Hope",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "If they were being honest with themselves, they would admit that all they are doing is hoping they make money even though they know deep down they probably will not."
+    },
+    {
+     "prompt": "_____ adds risk to a position that was already sized correctly.",
+     "answer": "Greed",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Greed adds risk to a position that was already sized correctly."
+    },
+    {
+     "prompt": "_____’s most basic result is adding risk.",
+     "answer": "Greed",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Greed’s most basic result is adding risk."
+    },
+    {
+     "prompt": "Some examples of this include not scaling for profits because you “just know” price is going to continue to go in your favor, overtrading because you have had a good run of trades, or adding to winning trades.",
+     "answer": "Greed",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Some examples of this include not scaling for profits because you “just know” price is going to continue to go in your favor, overtrading because you have had a good run of trades, or adding to winning trades."
+    },
+    {
+     "prompt": "_____ gets you into bad trades before you have had the chance to mismanage them.",
+     "answer": "Impatience",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Impatience gets you into bad trades before you have had the chance to mismanage them."
+    },
+    {
+     "prompt": "That is _____ with a brokerage account.",
+     "answer": "Impatience",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "That is impatience with a brokerage account."
+    },
+    {
+     "prompt": "It arrives as restlessness and leaves as rationalisation.",
+     "answer": "Impatience",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "It arrives as restlessness and leaves as rationalisation."
+    },
+    {
+     "prompt": "You had been watching the market for two hours and done nothing, and doing nothing started to feel like falling behind.",
+     "answer": "Impatience",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "You had been watching the market for two hours and done nothing, and doing nothing started to feel like falling behind."
+    },
+    {
+     "prompt": "_____ and revenge trading cost more than anything else on this list.",
+     "answer": "Anger",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Anger and revenge trading cost more than anything else on this list."
+    },
+    {
+     "prompt": "_____ clouds your decision-making matrix and is as strong as the _____ response in us.",
+     "answer": [
+      "Anger",
+      "Fear"
+     ],
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Anger clouds your decision-making matrix and is as strong as the fear response in us."
+    },
+    {
+     "prompt": "_____, _____, and overconfidence often come to the party together.",
+     "answer": [
+      "Greed",
+      "Hope"
+     ],
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Greed, hope, and overconfidence often come to the party together."
+    },
+    {
+     "prompt": "It does not hit you with a rush the way _____ or _____ do.",
+     "answer": [
+      "Fear",
+      "Anger"
+     ],
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "It does not hit you with a rush the way fear or anger do."
+    },
+    {
+     "prompt": "the ones who succeed are not the ones who never feel _____, _____, or anger.",
+     "answer": [
+      "Fear",
+      "Greed"
+     ],
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "the ones who succeed are not the ones who never feel fear, greed, or anger."
+    },
+    {
+     "prompt": "You take trades without caring whether you make money on them, but you take them anyway because you are pissed and want to prove that you can be a successful trader.",
+     "answer": "Anger",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "You take trades without caring whether you make money on them, but you take them anyway because you are pissed and want to prove that you can be a successful trader."
+    },
+    {
+     "prompt": "Getting angry over every loss means you are an emotional toddler.",
+     "answer": "Anger",
+     "options": [
+      "Fear",
+      "FOMO",
+      "Exuberance",
+      "Regret",
+      "Hope",
+      "Greed",
+      "Impatience",
+      "Anger"
+     ],
+     "rule": "Getting angry over every loss means you are an emotional toddler."
+    }
+   ],
+   "ask": "One correct answer: the word used in the Handbook."
+  },
+  {
+   "id": "rvalue",
+   "title": "R-Value",
+   "module": 1,
+   "chapter": 3,
+   "cat": "filter",
+   "count": 5,
+   "blurb": "What you stand to make, divided by what you stand to lose.",
+   "rule": "Formula: Estimated Gain / Estimated Loss = R-Value",
+   "source": "Workbook, Appendix B, R-Value",
+   "hint": "Gain is target minus entry. Loss is entry minus stop. Formula: Estimated Gain / Estimated Loss = R-Value",
+   "kind": "gen"
+  },
+  {
+   "id": "qualify",
+   "title": "Pass or fail",
+   "module": 1,
+   "chapter": 3,
+   "cat": "filter",
+   "count": 8,
+   "blurb": "The minimum R-Value is 2.0. Does this trade clear it?",
+   "rule": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+   "source": "Handbook, Chapter 1",
+   "hint": "Formula: Estimated Gain / Estimated Loss = R-Value A result below 2.0 disqualifies the trade.",
+   "kind": "gen"
+  },
+  {
+   "id": "breakeven",
+   "title": "Break-even win rate",
+   "module": 1,
+   "chapter": 3,
+   "cat": "filter",
+   "count": 5,
+   "blurb": "How many trades out of 100 have to win for you to break even.",
+   "rule": "Breakeven win rate = 1 / (1 + R).",
+   "source": "Workbook, Appendix B, R-Value",
+   "hint": "Breakeven win rate = 1 / (1 + R). Only R goes in. The higher the R, the less often you have to win.",
+   "kind": "gen"
+  },
+  {
+   "id": "tiers",
+   "title": "Tier 1 or Tier 2?",
+   "module": 1,
+   "chapter": 2,
+   "cat": "filter",
+   "count": 8,
+   "blurb": "Tier 1 is the math and it decides the trade. Tier 2 is the weather report.",
+   "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum.",
+   "source": "Handbook, Chapters 2 and 3",
+   "hint": "Think of Tier 1 as the foundation and Tier 2 as the weather report.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "The price discovery levels on the chart: where price last stopped going up or down.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "The R-Value: your estimated gain divided by your estimated loss.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "The Absolute Gain and loss calculations: what the option stands to make and to lose.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Statistical probability: how likely the move is, by the numbers.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Seasonality: how a stock has tended to behave at this time of year.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Institutional buying: big funds adding to the stock.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Broader momentum: which way the wider market is moving.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "The math on the trade, worked before you enter.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Standard deviation: how far the stock is expected to move by expiration.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "The projected gain on the option if price reaches your target.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "The projected loss on the option if price hits your stop.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "A check that decides go or no-go on the trade.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "A number that has to clear its minimum, or there is no trade.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "A check you run before you have any emotional stake in the answer.",
+     "answer": "Tier 1",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "A “soft” data point: good to know, but it does not decide the trade.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Something that tells you whether the wind is in your face or at your back.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "A factor that never disqualifies a trade on its own.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "The weather report: whether the environment is favorable.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Other momentum indicators across the broader market.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    },
+    {
+     "prompt": "Nice to have, but it is not a go or no-go.",
+     "answer": "Tier 2",
+     "options": [
+      "Tier 1",
+      "Tier 2"
+     ],
+     "rule": "Tier 1 is math, statistical probability, price discovery levels, R-Value, Absolute Gain and loss calculations. Tier 2 is everything else that tells me whether the environment is favorable, seasonality, institutional buying, broader momentum."
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "title": "Story or price?",
+   "module": 1,
+   "chapter": 1,
+   "cat": "filter",
+   "count": 8,
+   "blurb": "Is this a story someone is telling you, or a price the market printed?",
+   "rule": "Instead of relying upon stories, which lead to and are reinforced by emotions, I rely on data that cannot be argued or debated: price data.",
+   "source": "Handbook, Chapter 1, Principle #3",
+   "hint": "The ability to read price pays you. Stories do not.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "Someday they are going to revolutionize the world.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Stock XYZ closed at $50.00 yesterday.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "The company has great new technology.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "An analyst on TV says the stock is undervalued.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Price stopped going up at $52.40 three weeks ago.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "Management says the product ships next year.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Yesterday's low was $48.10.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "A friend you trust is buying it too.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Today's high was $51.75.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "The CEO gave a great interview this morning.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Stock XYZ closed below $47.20 for the first time in a month.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "Everyone on social media is talking about this one.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "The stock has to go up, the new product is a game changer.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "The last three daily lows were $46.90, $47.35 and $47.80.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "A newsletter says this is the next big thing.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Price discovery ended at $53.10 on Tuesday.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "The sector is about to take off, I can feel it.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Stock XYZ opened at $49.60 and closed at $50.40.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "It is a great company, so it is a great trade.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "The stock is cheap compared to where it was last year.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "The wick reached $54.05 before the close came back to $52.90.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "A famous investor just bought shares.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Stock XYZ has not traded above $55.00 in three months.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "The chart looks like it wants to go higher.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Today's candle closed beyond yesterday's high of $50.85.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    },
+    {
+     "prompt": "The company is going to beat earnings for sure.",
+     "answer": "Story",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "The story does not matter."
+    },
+    {
+     "prompt": "Price has stopped going down at $45.30 twice this month.",
+     "answer": "Price",
+     "options": [
+      "Story",
+      "Price"
+     ],
+     "rule": "It is THE universal data point."
+    }
+   ]
+  },
+  {
+   "id": "extreme",
+   "title": "Find the level",
+   "module": 1,
+   "chapter": 2,
+   "cat": "battle",
+   "count": 5,
+   "blurb": "Tap the candle where price discovery ended.",
+   "rule": "I trade where price discovery ended, since that is where the bots and algos are going to do business and I would rather be standing there when they arrive.",
+   "source": "Handbook, Chapter 2, Core Trading Rule #4",
+   "hint": "The full range, wicks included, tells me exactly where price discovery ended for that day, at the top and bottom of the candle.",
+   "kind": "gen"
+  },
+  {
+   "id": "confirm",
+   "title": "Confirmed?",
+   "module": 1,
+   "chapter": 2,
+   "cat": "battle",
+   "count": 6,
+   "blurb": "Did the day close beyond the level, or did it only poke through?",
+   "rule": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+   "source": "Handbook, Chapter 2, Key Takeaways",
+   "hint": "I use the full range of the candle to find entries and exits, and only the open and the close to confirm anything.",
+   "kind": "gen"
+  },
+  {
+   "id": "speedbump",
+   "title": "Speedbump check",
+   "module": 2,
+   "chapter": 5,
+   "cat": "filter",
+   "count": 5,
+   "blurb": "Is there 4% of open road before the moving average?",
+   "rule": "I treat the POC, the 200DMA and the 50DMA as Speedbumps. If one sits within 4% of your entry, you do not have a trade to consider.",
+   "source": "Handbook, Chapter 5, Key Takeaways",
+   "hint": "(Moving average - Entry) / Entry x 100 = % of open road. Under 4% is no trade.",
+   "kind": "gen"
+  },
+  {
+   "id": "spread",
+   "title": "Spread check",
+   "module": 2,
+   "chapter": 6,
+   "cat": "filter",
+   "count": 6,
+   "blurb": "A cost you pay twice. Too wide to trade?",
+   "rule": "Over $0.10 to $0.15 on a contract under a dollar, or over 10% above that, and there is no trade.",
+   "source": "Handbook, Chapter 6, Key Takeaways",
+   "hint": "The spread is a cost you pay twice, going in and coming out.",
+   "kind": "gen"
+  },
+  {
+   "id": "onesd",
+   "title": "1SD move",
+   "module": 2,
+   "chapter": 6,
+   "cat": "filter",
+   "count": 4,
+   "blurb": "How far is the stock expected to move by expiration?",
+   "rule": "Formula: Stock Price x IV x sqrt(Days to Expiration / 365)",
+   "source": "Workbook, Appendix B, 1SD Calculation",
+   "hint": "Formula: Stock Price x IV x sqrt(Days to Expiration / 365)",
+   "kind": "gen"
+  },
+  {
+   "id": "options",
+   "title": "Option basics",
+   "module": 2,
+   "chapter": 6,
+   "cat": "risk",
+   "count": 8,
+   "blurb": "His rules on the contract itself.",
+   "rule": "When you buy an option you own nothing.",
+   "source": "Handbook, Chapter 6, Key Takeaways",
+   "hint": "The premium comes from three inputs: the underlying price, the time remaining, and implied volatility.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "_____ is the only input that is fully predictable.",
+     "answer": "Theta",
+     "options": [
+      "Theta",
+      "Delta",
+      "Implied volatility",
+      "Price"
+     ],
+     "rule": "Theta is the only input that is fully predictable."
+    },
+    {
+     "prompt": "At thirty days to expiration an option must gain _____ a day just to stay flat, and 5% at twenty days.",
+     "answer": "3.33%",
+     "options": [
+      "1%",
+      "2.5%",
+      "3.33%",
+      "10%"
+     ],
+     "rule": "At thirty days to expiration an option must gain 3.33% a day just to stay flat, and 5% at twenty days."
+    },
+    {
+     "prompt": "My standard structure is _____ out and at the money.",
+     "answer": "two months",
+     "options": [
+      "two weeks",
+      "thirty days",
+      "two months",
+      "one year"
+     ],
+     "rule": "My standard structure is two months out and at the money."
+    },
+    {
+     "prompt": "IV crush is how you get the direction right after _____ and still lose money.",
+     "answer": "earnings",
+     "options": [
+      "earnings",
+      "FOMC",
+      "a gap",
+      "Friday"
+     ],
+     "rule": "IV crush is how you get the direction right after earnings and still lose money."
+    },
+    {
+     "prompt": "Never use a _____ order on an option.",
+     "answer": "market",
+     "options": [
+      "market",
+      "limit",
+      "stop",
+      "midpoint"
+     ],
+     "rule": "Never use a market order on an option."
+    },
+    {
+     "prompt": "Start your limit at the _____ and work it, because a market order tells the market maker to help themselves.",
+     "answer": "midpoint",
+     "options": [
+      "bid",
+      "ask",
+      "midpoint",
+      "last price"
+     ],
+     "rule": "Start your limit at the midpoint and work it, because a market order tells the market maker to help themselves."
+    },
+    {
+     "prompt": "Use the implied volatility of the specific contract you are trading, never the _____ figure, which averages in every strike and both sides of the chain.",
+     "answer": "monthly",
+     "options": [
+      "monthly",
+      "weekly",
+      "daily",
+      "yearly"
+     ],
+     "rule": "Use the implied volatility of the specific contract you are trading, never the monthly figure, which averages in every strike and both sides of the chain."
+    },
+    {
+     "prompt": "The spread is a cost you pay _____, going in and coming out.",
+     "answer": "twice",
+     "options": [
+      "once",
+      "twice",
+      "three times",
+      "only on the way in"
+     ],
+     "rule": "The spread is a cost you pay twice, going in and coming out."
+    },
+    {
+     "prompt": "Getting the direction right addresses _____ of the three.",
+     "answer": "one",
+     "options": [
+      "one",
+      "two",
+      "all three",
+      "none"
+     ],
+     "rule": "Getting the direction right addresses one of the three."
+    },
+    {
+     "prompt": "The fewest days to expiration he will trade.",
+     "answer": "30 days",
+     "options": [
+      "10 days",
+      "20 days",
+      "30 days",
+      "45 days"
+     ],
+     "rule": "At thirty days to expiration an option must gain 3.33% a day just to stay flat, and 5% at twenty days. This is why I never trade under thirty."
+    },
+    {
+     "prompt": "You bought an option. What do you own?",
+     "answer": "A right, and it expires",
+     "options": [
+      "A right, and it expires",
+      "100 shares of the stock",
+      "A share of the company",
+      "A promise of the move"
+     ],
+     "rule": "When you buy an option you own nothing. You have bought a right, and it expires on schedule whether or not you turned out to be correct."
+    }
+   ],
+   "ask": "One correct answer, from the Handbook."
+  },
+  {
+   "id": "botalgo",
+   "title": "Bots or algos?",
+   "module": 2,
+   "chapter": 7,
+   "cat": "charting",
+   "count": 6,
+   "blurb": "Who does this? Bots, algos, or both.",
+   "rule": "Bots plus algos equals volume, and volume times price change equals momentum.",
+   "source": "Handbook, Chapter 7, Key Takeaways",
+   "hint": "Bots are proactive and work in microseconds, probing with small orders and drawing in other bots when one starts working. Algos are reactive and hunting a much larger move.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "probing with small orders",
+     "answer": "Bots",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Bots are proactive and work in microseconds, probing with small orders and drawing in other bots when one starts working."
+    },
+    {
+     "prompt": "hunting a much larger move",
+     "answer": "Algos",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Algos are reactive and hunting a much larger move."
+    },
+    {
+     "prompt": "react to news, earnings, upgrades, downgrades and trigger words like a CFO leaving",
+     "answer": "Algos",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Algos react to news, earnings, upgrades, downgrades and trigger words like a CFO leaving."
+    },
+    {
+     "prompt": "take small profits over microseconds",
+     "answer": "Bots",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Bots take small profits over microseconds."
+    },
+    {
+     "prompt": "remember where price discovery ended",
+     "answer": "Both",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Both remember where price discovery ended, because that is the boundary between data and no data, and it is the only thing on a chart they care about."
+    },
+    {
+     "prompt": "operate in binary",
+     "answer": "Bots",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Bots operate in binary. One or zero, data or no data, buy or sell, and there is no grey area anywhere in their programming."
+    },
+    {
+     "prompt": "act at the boundary between data and no data",
+     "answer": "Both",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Both of them act at the boundary between data and no data, which is exactly where I have already put my entry."
+    },
+    {
+     "prompt": "drawing in other bots when one starts working",
+     "answer": "Bots",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Bots are proactive and work in microseconds, probing with small orders and drawing in other bots when one starts working."
+    },
+    {
+     "prompt": "want a much larger move over a much longer horizon",
+     "answer": "Algos",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Bots take small profits over microseconds. Algos want a much larger move over a much longer horizon, and they often act at the same level."
+    },
+    {
+     "prompt": "are reading the wording in real time",
+     "answer": "Algos",
+     "options": [
+      "Bots",
+      "Algos",
+      "Both"
+     ],
+     "rule": "Algos react to news, earnings, upgrades, downgrades and trigger words like a CFO leaving. They are reading the wording in real time."
+    }
+   ]
+  },
+  {
+   "id": "maxsize",
+   "title": "Maximum position",
+   "module": 3,
+   "chapter": 8,
+   "cat": "sizing",
+   "count": 5,
+   "blurb": "4% of the allocation, in dollars.",
+   "rule": "Maximum position size is 4% of your allocation and it does not change as the account grows.",
+   "source": "Handbook, Chapter 8, Key Takeaways",
+   "hint": "Start with a model portfolio of $10,000 to $20,000, mentally separated from everything else you own.",
+   "kind": "gen"
+  },
+  {
+   "id": "stopfloor",
+   "title": "3% stop floor",
+   "module": 3,
+   "chapter": 8,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "The furthest a stop may sit from entry.",
+   "rule": "Formula, long: Entry Price x 0.97 = Stop Floor Formula, short: Entry Price x 1.03 = Stop Ceiling",
+   "source": "Workbook, Appendix B, 3% Global Stop",
+   "hint": "Formula, long: Entry Price x 0.97 = Stop Floor Formula, short: Entry Price x 1.03 = Stop Ceiling",
+   "kind": "gen"
+  },
+  {
+   "id": "move4",
+   "title": "4% check",
+   "module": 3,
+   "chapter": 11,
+   "cat": "filter",
+   "count": 6,
+   "blurb": "Entry to target, 1 to 2. Does it clear 4%?",
+   "rule": "A result below 4% disqualifies the trade.",
+   "source": "Workbook, Appendix B, 4% Underlying Move Check",
+   "hint": "Formula: (Target Price - Entry Price) / Entry Price x 100 = % Move A result below 4% disqualifies the trade.",
+   "kind": "gen"
+  },
+  {
+   "id": "swings",
+   "title": "Higher or lower?",
+   "module": 3,
+   "chapter": 11,
+   "cat": "charting",
+   "count": 5,
+   "blurb": "Read the swings. A lower high, or not?",
+   "rule": "I use the full range of the candle including the wicks, because that is where price discovery actually ended.",
+   "source": "Handbook, Chapter 11, Key Takeaways",
+   "hint": "Compare the tips of the wicks, not the bodies.",
+   "kind": "gen"
+  },
+  {
+   "id": "possize",
+   "title": "Position size",
+   "module": 4,
+   "chapter": 12,
+   "cat": "sizing",
+   "count": 5,
+   "blurb": "Start at 4%. Take off what the trade did not earn.",
+   "rule": "Starting size is 4% of allocated trading capital.",
+   "source": "Workbook, Appendix B, Position Size",
+   "hint": "Start at 4%. Take off 1% for a 2nd Stop Choice, 2% for a 3rd, 1% for an Absolute Loss in the 20 to 25% band, 1% for an R-Value below 2.5.",
+   "kind": "gen"
+  },
+  {
+   "id": "contracts",
+   "title": "Contracts",
+   "module": 4,
+   "chapter": 15,
+   "cat": "sizing",
+   "count": 5,
+   "blurb": "From a percentage to a number of contracts.",
+   "rule": "Then apply two rules: round to an even number, and never round through the 4% ceiling.",
+   "source": "Workbook, Appendix B, Contracts",
+   "hint": "Formula: (Allocation x Position Size %) / (Premium x 100) = Contracts Then apply two rules: round to an even number, and never round through the 4% ceiling.",
+   "kind": "gen"
+  },
+  {
+   "id": "types",
+   "title": "Trade types",
+   "module": 4,
+   "chapter": 12,
+   "cat": "sizing",
+   "count": 6,
+   "blurb": "Three trade types, three ceilings.",
+   "rule": "Three trade types and three ceilings.",
+   "source": "Handbook, Chapter 12, Key Takeaways",
+   "hint": "Trade type caps: Core 4%, Macro 2%, Lotto 1%. Core at 4%, Macro at 2% with a 50% hard stop, Lotto at 1% and all-or-none.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "The ceiling on a Core trade.",
+     "answer": "4%",
+     "options": [
+      "1%",
+      "2%",
+      "4%",
+      "5%"
+     ],
+     "rule": "Trade type caps: Core 4%, Macro 2%, Lotto 1%."
+    },
+    {
+     "prompt": "The ceiling on a Macro trade.",
+     "answer": "2%",
+     "options": [
+      "1%",
+      "2%",
+      "4%",
+      "5%"
+     ],
+     "rule": "Trade type caps: Core 4%, Macro 2%, Lotto 1%."
+    },
+    {
+     "prompt": "The ceiling on a Lotto trade.",
+     "answer": "1%",
+     "options": [
+      "1%",
+      "2%",
+      "4%",
+      "5%"
+     ],
+     "rule": "Trade type caps: Core 4%, Macro 2%, Lotto 1%."
+    },
+    {
+     "prompt": "A Dirty setup has most of the characteristics and not all of them. Trade it _____",
+     "answer": "a percent smaller",
+     "options": [
+      "a percent smaller",
+      "the same size",
+      "a percent larger",
+      "at 1%"
+     ],
+     "rule": "A Dirty setup has most of the characteristics and not all of them. Trade it a percent smaller"
+    },
+    {
+     "prompt": "The trades he takes every day, meeting every minimum for Absolute Gain, Absolute Loss and R.",
+     "answer": "Core",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "This means they are based on the core steps of my methodology and they meet all the minimum requirements of Absolute Gain, Absolute Loss, and R."
+    },
+    {
+     "prompt": "All-or-none: it either wins big or loses the entire position.",
+     "answer": "Lotto",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "They are all-or-none (AON) trades, meaning I either win big or lose the entire position."
+    },
+    {
+     "prompt": "Often news or event-driven, such as an earnings play or a trade on FOMC release day.",
+     "answer": "Lotto",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "These trades are often news or event-driven, such as earnings plays or trades on FOMC release day."
+    },
+    {
+     "prompt": "Longer than 90 days, built on his opinion of the macro or fundamental outlook.",
+     "answer": "Macro",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "Macro Trades are longer-term trades, greater than 90 days in duration, and are based on my opinion on the macro or fundamental outlook of a stock or a sector."
+    },
+    {
+     "prompt": "Never add to it, and never use it to rescue a trade where the math does not work.",
+     "answer": "Macro",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "The key is to never add to a Macro Trade and to not allow yourself to fall into the trap of justifying a trade where the “math does not work” by converting it into a Macro Trade."
+    },
+    {
+     "prompt": "Its 50% level is a checkpoint, not a true stop.",
+     "answer": "Lotto",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "So the 50% level is not a true stop; it is a checkpoint."
+    },
+    {
+     "prompt": "At 3%, one condition was off. At 2%, two were.",
+     "answer": "Core",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "A 4% Core Trade means every condition was met. A 3% trade means one condition was off. A 2% trade means two conditions were off."
+    },
+    {
+     "prompt": "Hitting the stop means the thesis is wrong: exit at once, no questions asked.",
+     "answer": "Core",
+     "options": [
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "On a Core Trade, hitting a stop means the thesis is wrong and you exit immediately, no questions asked."
+    },
+    {
+     "prompt": "The hard stop on a Macro trade.",
+     "answer": "50%",
+     "options": [
+      "3%",
+      "25%",
+      "50%",
+      "No stop"
+     ],
+     "rule": "Core at 4%, Macro at 2% with a 50% hard stop, Lotto at 1% and all-or-none."
+    }
+   ],
+   "ask": "One correct answer, from the Handbook."
+  },
+  {
+   "id": "setup",
+   "title": "Name the setup",
+   "module": 4,
+   "chapter": 12,
+   "cat": "filter",
+   "count": 6,
+   "blurb": "LCD, HCD, Breakout or Gap. Which one is it?",
+   "rule": "I use the Breakout about eighty percent of the time because markets trend most of the time.",
+   "source": "Handbook, Chapter 12, Key Takeaways",
+   "hint": "LCD and HCD are the reversals: LCD the bullish one, HCD its mirror. The Breakout goes with the trend. The Gap trades into a gap, where no price data exists.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "_____ is the bullish reversal.",
+     "answer": "LCD",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "LCD is the bullish reversal."
+    },
+    {
+     "prompt": "_____ is the mirror image. Three higher highs and three higher lows, then a daily close below the Trigger Candle’s low.",
+     "answer": "HCD",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "HCD is the mirror image. Three higher highs and three higher lows, then a daily close below the Trigger Candle’s low."
+    },
+    {
+     "prompt": "I use the _____ about eighty percent of the time because markets trend most of the time.",
+     "answer": "Breakout",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "I use the Breakout about eighty percent of the time because markets trend most of the time."
+    },
+    {
+     "prompt": "_____ is the only setup that stays live.",
+     "answer": "Breakout",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "Breakout is the only setup that stays live."
+    },
+    {
+     "prompt": "The _____ trade works because no price data exists",
+     "answer": "Gap",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "The Gap trade works because no price data exists"
+    },
+    {
+     "prompt": "A _____ setup has most of the characteristics and not all of them.",
+     "answer": "Dirty",
+     "options": [
+      "Dirty",
+      "Core",
+      "Macro",
+      "Lotto"
+     ],
+     "rule": "A Dirty setup has most of the characteristics and not all of them."
+    },
+    {
+     "prompt": "A trend-continuation setup: price closes beyond a key level.",
+     "answer": "Breakout",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "A Breakout is a trend-continuation setup."
+    },
+    {
+     "prompt": "Trigger and confirmation are the same candle, and it has no expiry.",
+     "answer": "Breakout",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "I use the Breakout about eighty percent of the time because markets trend most of the time. Trigger and confirmation are the same candle and it has no expiry."
+    },
+    {
+     "prompt": "Three lower highs and three lower lows, then a daily close above the Trigger Candle’s high.",
+     "answer": "LCD",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "LCD is the bullish reversal. Three lower highs and three lower lows, then a daily close above the Trigger Candle’s high, and entry is the next day only."
+    },
+    {
+     "prompt": "The expected target is the opposite end of the gap.",
+     "answer": "Gap",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "Expected Target: The opposite end of the gap (i.e., a full gap close)."
+    },
+    {
+     "prompt": "After a long trend, wait for three sideways candles before you take this one.",
+     "answer": "Breakout",
+     "options": [
+      "LCD",
+      "HCD",
+      "Breakout",
+      "Gap"
+     ],
+     "rule": "A Breakout after a long trend is not much of a Breakout. Wait for three sideways candles first, because the market has already made its decision."
+    }
+   ],
+   "ask": "One correct answer, from the Handbook."
+  },
+  {
+   "id": "rounding",
+   "title": "Round the stop",
+   "module": 4,
+   "chapter": 14,
+   "cat": "risk",
+   "count": 6,
+   "blurb": "Never an even number. Which way do you round?",
+   "rule": "Rounding: long, round down to the next price ending in 9 cents. Short, round up to the next price ending in 1 cent.",
+   "source": "Workbook, Appendix B, Stop Choice Checkoff",
+   "hint": "I never set a stop at an even number.",
+   "kind": "gen"
+  },
+  {
+   "id": "trailing",
+   "title": "Trailing stop",
+   "module": 4,
+   "chapter": 14,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "Yesterday's candle. Where does the stop go tonight?",
+   "rule": "Long trade: new stop = prior day’s low minus $0.01. Short trade: new stop = prior day’s high plus $0.01.",
+   "source": "Workbook, Appendix B, Trailing Stop",
+   "hint": "The trailing stop only moves in the direction of the trade. It does not move backward.",
+   "kind": "gen"
+  },
+  {
+   "id": "absloss",
+   "title": "Loss at the stop",
+   "module": 4,
+   "chapter": 14,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "If the stop is hit, what does the option lose?",
+   "rule": "Formula: (Entry Option Price - Estimated Option Price at Stop) / Entry Option Price x 100 = Projected Absolute Loss %",
+   "source": "Workbook, Appendix B, Absolute Loss at Stop",
+   "hint": "Formula: (Entry Option Price - Estimated Option Price at Stop) / Entry Option Price x 100 = Projected Absolute Loss %",
+   "kind": "gen"
+  },
+  {
+   "id": "scaling",
+   "title": "Scaling schedule",
+   "module": 5,
+   "chapter": 16,
+   "cat": "sizing",
+   "count": 5,
+   "blurb": "Half, then half of what is left. The rest is the Runner.",
+   "rule": "First scale: Absolute Gain reaches 30-40%, sell 50% of contracts. Second scale: Absolute Gain reaches 50-70%, sell 50% of remaining contracts.",
+   "source": "Workbook, Appendix B, Scaling Schedule",
+   "hint": "My first scale is always 50% of the contracts at a 30 to 40% gain.",
+   "kind": "gen"
+  },
+  {
+   "id": "trigger",
+   "title": "Scale yet?",
+   "module": 5,
+   "chapter": 16,
+   "cat": "filter",
+   "count": 6,
+   "blurb": "Has the first scale trigger been reached?",
+   "rule": "Formula: (Current Option Price - Entry Option Price) / Entry Option Price x 100 = Absolute Gain %",
+   "source": "Workbook, Appendix B, Absolute Gain",
+   "hint": "Formula: (Current Option Price - Entry Option Price) / Entry Option Price x 100 = Absolute Gain % First scale trigger: 30-40% Absolute Gain.",
+   "kind": "gen"
+  },
+  {
+   "id": "drawdown",
+   "title": "Runner: 50% drawdown",
+   "module": 5,
+   "chapter": 16,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "Where does the Runner close?",
+   "rule": "Formula: Entry Price + ((Runner Peak Price - Entry Price) x 0.50) = Close Level",
+   "source": "Workbook, Appendix B, Runner: The 50% Drawdown Rule",
+   "hint": "Formula: Entry Price + ((Runner Peak Price - Entry Price) x 0.50) = Close Level",
+   "kind": "gen"
+  },
+  {
+   "id": "netrisk",
+   "title": "Net capital at risk",
+   "module": 5,
+   "chapter": 16,
+   "cat": "risk",
+   "count": 4,
+   "blurb": "After the first scale, what is still at risk?",
+   "rule": "Formula: (Remaining contracts x 100 x Entry Price) - First scale proceeds = Net capital at risk.",
+   "source": "Workbook, Appendix B, Net Capital at Risk After First Scale",
+   "hint": "Formula: (Remaining contracts x 100 x Entry Price) - First scale proceeds = Net capital at risk.",
+   "kind": "gen"
+  },
+  {
+   "id": "room",
+   "title": "Room formula",
+   "module": 5,
+   "chapter": 17,
+   "cat": "filter",
+   "count": 4,
+   "blurb": "What will the option cost at the Entry Level?",
+   "rule": "Formula: ((Entry Level - Break Level) x 80%) + Current Option Price = Projected Option Price at the Entry Level",
+   "source": "Workbook, Appendix B, Room Formula",
+   "hint": "Formula: ((Entry Level - Break Level) x 80%) + Current Option Price = Projected Option Price at the Entry Level",
+   "kind": "gen"
+  },
+  {
+   "id": "slippage",
+   "title": "Slippage",
+   "module": 5,
+   "chapter": 17,
+   "cat": "filter",
+   "count": 5,
+   "blurb": "Three conditions. Add the $0.05, or not?",
+   "rule": "Add $0.05 to the maximum fill price when all three conditions are met:",
+   "source": "Workbook, Appendix B, Slippage Adjustment",
+   "hint": "If any one condition is not met, no slippage adjustment is added.",
+   "kind": "gen"
+  },
+  {
+   "id": "gapday",
+   "title": "Gap morning",
+   "module": 5,
+   "chapter": 17,
+   "cat": "risk",
+   "count": 5,
+   "blurb": "Check the indexes before the bell.",
+   "rule": "A gap of 1% or more either way and there are no new trades, so shut the screen off and go and enjoy your day.",
+   "source": "Handbook, Chapter 17, Key Takeaways",
+   "hint": "Check the indexes before the bell.",
+   "kind": "gen"
+  },
+  {
+   "id": "prescreen",
+   "title": "Pre-screen",
+   "module": 5,
+   "chapter": 18,
+   "cat": "filter",
+   "count": 6,
+   "blurb": "Five pre-screens before you open a chart.",
+   "rule": "Five pre-screens before you open a chart: price above $10, a million shares a day on average, optionable, no earnings within eight days, and no gap-heavy ADRs.",
+   "source": "Handbook, Chapter 18, Key Takeaways",
+   "hint": "Check all five. One miss is enough.",
+   "kind": "gen"
+  },
+  {
+   "id": "session",
+   "title": "Morning or evening?",
+   "module": 6,
+   "chapter": 20,
+   "cat": "filter",
+   "count": 8,
+   "blurb": "A short morning at the open, an hour at most after the close. Which one is this?",
+   "rule": "My methodology requires a trader to be present for the opening of the market for 90 minutes, and in the evening for no more than an hour’s worth of analysis or prep work.",
+   "source": "Handbook, Chapter 20, Morning Schedule and Evening Schedule",
+   "hint": "Since I have set price alerts on any open positions, and since I only use the daily close prices, there is nothing left for me to do until after the market closes.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "Review breaking news and what the markets did overnight.",
+     "answer": "Morning",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "During that time, I am reviewing any breaking news, reviewing what the markets did overnight, and most importantly, I am preparing to execute trade entries or stops using the 5-minute chart."
+    },
+    {
+     "prompt": "Get ready to execute entries or stops on the 5-minute chart.",
+     "answer": "Morning",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "During that time, I am reviewing any breaking news, reviewing what the markets did overnight, and most importantly, I am preparing to execute trade entries or stops using the 5-minute chart."
+    },
+    {
+     "prompt": "Preload new entries with the price fixed at $0.01.",
+     "answer": "Morning",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "If I have multiple trades, then I will preload my new entries with the price fixed at $0.01."
+    },
+    {
+     "prompt": "Fire off the entries once the first 5-minute candle closes.",
+     "answer": "Morning",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "A $0.01 placeholder can never fill at that price; it is just a pre-built ticket that I can edit and fire off quickly once the first 5-minute candle closes."
+    },
+    {
+     "prompt": "Turn the screen off.",
+     "answer": "Morning",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "Once I have entered new trades and/or executed my stop, I turn my screen off."
+    },
+    {
+     "prompt": "Chart all triggered alerts.",
+     "answer": "Evening",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "Chart all triggered alerts. After the market closes, I go through the following list in order."
+    },
+    {
+     "prompt": "Do worksheets for valid trade candidates.",
+     "answer": "Evening",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "Do worksheets for valid trade candidates. After the market closes, I go through the following list in order."
+    },
+    {
+     "prompt": "Update stops for active trades.",
+     "answer": "Evening",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "Update stops for active trades. After the market closes, I go through the following list in order."
+    },
+    {
+     "prompt": "Make list of trade entries for next morning.",
+     "answer": "Evening",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "Make list of trade entries for next morning. After the market closes, I go through the following list in order."
+    },
+    {
+     "prompt": "Make list of stop trades for next morning.",
+     "answer": "Evening",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "Make list of stop trades for next morning. After the market closes, I go through the following list in order."
+    },
+    {
+     "prompt": "Put 2Up and 2Down on at least three new charts.",
+     "answer": "Evening",
+     "options": [
+      "Morning",
+      "Evening"
+     ],
+     "rule": "Put 2Up and 2Down on at least three new charts. After the market closes, I go through the following list in order."
+    },
+    {
+     "prompt": "At most, how long a day does the method ask of you?",
+     "answer": "2.5 hours",
+     "options": [
+      "1 hour",
+      "2.5 hours",
+      "5 hours",
+      "The whole session"
+     ],
+     "rule": "In total, as a professional trader using this methodology, it is structured to only require 2.5 hours per day MAX."
+    }
+   ],
+   "ask": "Morning session or evening list?"
+  },
+  {
+   "id": "ideas",
+   "title": "Finding ideas, and the evening",
+   "module": 6,
+   "chapter": 20,
+   "cat": "filter",
+   "count": 6,
+   "blurb": "Put alerts on the charts, then wait. And the evening list, in order.",
+   "rule": "Because your job is no longer to find “good trade ideas”; your job is to put 2Up and 2Down on as many charts as you can and then WAIT.",
+   "source": "Handbook, Chapter 20, Finding Trade Ideas and Evening Task List",
+   "hint": "The point is, IT DOES NOT MATTER.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "Where should your trade ideas come from?",
+     "answer": "It does not matter",
+     "options": [
+      "It does not matter",
+      "Analyst calls",
+      "The news",
+      "A paid list"
+     ],
+     "rule": "Read that again: IT DOES NOT MATTER WHERE YOU GOT A TRADE IDEA FROM."
+    },
+    {
+     "prompt": "A friend mentions a stock. What do you do?",
+     "answer": "Put 2Up and 2Down alerts on the chart",
+     "options": [
+      "Put 2Up and 2Down alerts on the chart",
+      "Read up on the company",
+      "Buy a small position",
+      "Ask what the CEO is like"
+     ],
+     "rule": "If you are talking about a stock with someone, throw 2Up and 2Down alerts on the chart."
+    },
+    {
+     "prompt": "A big green day. Which list do you pull up?",
+     "answer": "The 10 largest losers",
+     "options": [
+      "The 10 largest losers",
+      "The 10 largest gainers",
+      "Analyst upgrades",
+      "The most talked about stocks"
+     ],
+     "rule": "On a big green day, pull up a list of the top 10 largest losers for the day."
+    },
+    {
+     "prompt": "A big red day. Which list do you pull up?",
+     "answer": "The 10 largest gainers",
+     "options": [
+      "The 10 largest losers",
+      "The 10 largest gainers",
+      "Analyst downgrades",
+      "The most talked about stocks"
+     ],
+     "rule": "On a big green day, pull up a list of the top 10 largest losers for the day. On a big red day, vice versa."
+    },
+    {
+     "prompt": "The alerts are on the charts. Now what?",
+     "answer": "Wait for the right setup",
+     "options": [
+      "Wait for the right setup",
+      "Look for better ideas",
+      "Enter a small position",
+      "Watch the charts all day"
+     ],
+     "rule": "Because your job is no longer to find “good trade ideas”; your job is to put 2Up and 2Down on as many charts as you can and then WAIT."
+    },
+    {
+     "prompt": "The evening list: chart all triggered alerts. What comes next?",
+     "answer": "Do worksheets for valid trade candidates",
+     "options": [
+      "Do worksheets for valid trade candidates",
+      "Update stops for active trades",
+      "Make list of trade entries for next morning",
+      "Make list of stop trades for next morning"
+     ],
+     "rule": "After the market closes, I go through the following list in order. Chart all triggered alerts. Do worksheets for valid trade candidates. Update stops for active trades. Make list of trade entries for next morning. Make list of stop trades for next morning. Put 2Up and 2Down on at least three new charts."
+    },
+    {
+     "prompt": "The evening list: do worksheets for valid trade candidates. What comes next?",
+     "answer": "Update stops for active trades",
+     "options": [
+      "Update stops for active trades",
+      "Chart all triggered alerts",
+      "Make list of trade entries for next morning",
+      "Make list of stop trades for next morning"
+     ],
+     "rule": "After the market closes, I go through the following list in order. Chart all triggered alerts. Do worksheets for valid trade candidates. Update stops for active trades. Make list of trade entries for next morning. Make list of stop trades for next morning. Put 2Up and 2Down on at least three new charts."
+    },
+    {
+     "prompt": "The evening list: update stops for active trades. What comes next?",
+     "answer": "Make list of trade entries for next morning",
+     "options": [
+      "Make list of trade entries for next morning",
+      "Chart all triggered alerts",
+      "Do worksheets for valid trade candidates",
+      "Make list of stop trades for next morning"
+     ],
+     "rule": "After the market closes, I go through the following list in order. Chart all triggered alerts. Do worksheets for valid trade candidates. Update stops for active trades. Make list of trade entries for next morning. Make list of stop trades for next morning. Put 2Up and 2Down on at least three new charts."
+    },
+    {
+     "prompt": "The evening list: make list of trade entries for next morning. What comes next?",
+     "answer": "Make list of stop trades for next morning",
+     "options": [
+      "Make list of stop trades for next morning",
+      "Chart all triggered alerts",
+      "Do worksheets for valid trade candidates",
+      "Update stops for active trades"
+     ],
+     "rule": "After the market closes, I go through the following list in order. Chart all triggered alerts. Do worksheets for valid trade candidates. Update stops for active trades. Make list of trade entries for next morning. Make list of stop trades for next morning. Put 2Up and 2Down on at least three new charts."
+    },
+    {
+     "prompt": "The evening list: make list of stop trades for next morning. What comes next?",
+     "answer": "Put 2Up and 2Down on at least three new charts",
+     "options": [
+      "Put 2Up and 2Down on at least three new charts",
+      "Chart all triggered alerts",
+      "Do worksheets for valid trade candidates",
+      "Update stops for active trades"
+     ],
+     "rule": "After the market closes, I go through the following list in order. Chart all triggered alerts. Do worksheets for valid trade candidates. Update stops for active trades. Make list of trade entries for next morning. Make list of stop trades for next morning. Put 2Up and 2Down on at least three new charts."
+    }
+   ]
+  },
+  {
+   "id": "desk",
+   "title": "Need it or not?",
+   "module": 6,
+   "chapter": 20,
+   "cat": "filter",
+   "count": 6,
+   "blurb": "The desk you trade from. What does it really need?",
+   "rule": "No other fancy equipment or special tech is needed.",
+   "source": "Handbook, Chapter 20, A Quick Note About Technology",
+   "hint": "How about you first learn to trade, then practice and refine.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "A computer that shows two monitors.",
+     "answer": "Need it",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "You need a computer that can display to two monitors at a minimum."
+    },
+    {
+     "prompt": "A quiet place to work, or a pair of headphones.",
+     "answer": "Need it",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "Choose an area where you can work without disruption or distraction. If you do not have that, invest in a pair of headphones."
+    },
+    {
+     "prompt": "A basic internet connection.",
+     "answer": "Need it",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "Make sure that you have a basic internet connection package."
+    },
+    {
+     "prompt": "A fancy, powerful computer.",
+     "answer": "Not needed",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "There is no need to buy a fancy computer because nothing I teach is CPU or GPU intensive."
+    },
+    {
+     "prompt": "Super high speed internet.",
+     "answer": "Not needed",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "Super high speed is not needed since we do much of our work after the close."
+    },
+    {
+     "prompt": "Six monitors.",
+     "answer": "Not needed",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "You need a computer that can display to two monitors at a minimum. I use six because I do not want to squint at charts and I want to be able to monitor market developments."
+    },
+    {
+     "prompt": "The best equipment, bought before you have learned to trade.",
+     "answer": "Not needed",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "Do not go out and spend a lot of money just because you have decided to be a trader."
+    },
+    {
+     "prompt": "Hours a day in front of the charts.",
+     "answer": "Not needed",
+     "options": [
+      "Need it",
+      "Not needed"
+     ],
+     "rule": "Again, it is very bad for your trading, your brain, and your wallet to sit in front of charts all day."
+    }
+   ],
+   "ask": "Need it, or not needed?"
+  },
+  {
+   "id": "calendar",
+   "title": "Calendar progression",
+   "module": 6,
+   "chapter": 21,
+   "cat": "risk",
+   "count": 6,
+   "blurb": "His mentoring students move in steps of 30 days. What does this day allow?",
+   "rule": "Everyone learns at a different pace, and timelines vary depending on market conditions, consistency, and how quickly the methodology gets hardwired into your brain.",
+   "source": "Handbook, Chapter 21, Calendar Progression",
+   "hint": "Count in blocks of 30 days.",
+   "kind": "bank",
+   "items": [
+    {
+     "prompt": "Day 5 as a Student in his mentoring program. What can you trade?",
+     "answer": "No trading",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "First 30 days as a Student: no trading. The focus is on rewiring your brain to the MrNotAdvice methodology and practicing it, over and over again, until it becomes part of muscle memory."
+    },
+    {
+     "prompt": "Day 18 as a Student in his mentoring program. What can you trade?",
+     "answer": "No trading",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "First 30 days as a Student: no trading. The focus is on rewiring your brain to the MrNotAdvice methodology and practicing it, over and over again, until it becomes part of muscle memory."
+    },
+    {
+     "prompt": "Day 27 as a Student in his mentoring program. What can you trade?",
+     "answer": "No trading",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "First 30 days as a Student: no trading. The focus is on rewiring your brain to the MrNotAdvice methodology and practicing it, over and over again, until it becomes part of muscle memory."
+    },
+    {
+     "prompt": "Day 36 as a Student in his mentoring program. What can you trade?",
+     "answer": "2 contracts only",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "Second 30 days: a Student can decide to practice trading with 2 contracts only."
+    },
+    {
+     "prompt": "Day 44 as a Student in his mentoring program. What can you trade?",
+     "answer": "2 contracts only",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "Second 30 days: a Student can decide to practice trading with 2 contracts only."
+    },
+    {
+     "prompt": "Day 57 as a Student in his mentoring program. What can you trade?",
+     "answer": "2 contracts only",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "Second 30 days: a Student can decide to practice trading with 2 contracts only."
+    },
+    {
+     "prompt": "Day 95 as a Student in his mentoring program. What can you trade?",
+     "answer": "You can decide to allocate more",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "After 90 days: a Student can decide to increase the amount of their portfolio they want to allocate to the MrNotAdvice methodology."
+    },
+    {
+     "prompt": "Day 120 as a Student in his mentoring program. What can you trade?",
+     "answer": "You can decide to allocate more",
+     "options": [
+      "No trading",
+      "2 contracts only",
+      "You can decide to allocate more"
+     ],
+     "rule": "After 90 days: a Student can decide to increase the amount of their portfolio they want to allocate to the MrNotAdvice methodology."
+    },
+    {
+     "prompt": "Why only 2 contracts in the second 30 days?",
+     "answer": "Mistakes are a very small hit",
+     "options": [
+      "Mistakes are a very small hit",
+      "2 contracts make the most money",
+      "Brokers require it",
+      "It is the size for the rest of your trading"
+     ],
+     "rule": "It is much better to do that when only trading 2 contracts, so mistakes are a very small hit to the portfolio."
+    }
+   ]
+  }
+ ]
+}

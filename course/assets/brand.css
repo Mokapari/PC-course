@@ -1,0 +1,42 @@
+/* PC brand tokens. Source: ../branding/BRAND.md and the draft page
+   ../branding/red-study.html. Every course page reads its colours and
+   fonts from here; nothing else defines a colour. */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  /* black for brand, #121212 for reading */
+  --black: #000000;
+  --ground: #121212;
+  --raised: #1c1c1c;
+  --line: #262626;
+  /* light */
+  --ink: #f2efe8;
+  --dim: #9c988f;
+  --white: #ffffff;
+  /* one red, accent only */
+  --red: #c72026;
+
+  /* layered tints for diagrams: reds from bright to deep, greys from light to dark */
+  --red-hi: #e2383e;
+  --red-mid: #9e171c;
+  --red-deep: #6b1013;
+  --red-ink: #3d0a0c;
+  --grey-1: #d9d5cd;
+  --grey-2: #aaa69e;
+  --grey-3: #75716b;
+  --grey-4: #45423e;
+  --grey-5: #2c2b29;
+
+  /* charts: green up, red down */
+  --gain-candle: #3fa36b;
+  --loss-candle: #d23a3f;
+  --gain: #f2efe8;
+  --edge: #262626;
+  --faint: #858279;   /* 4.9:1 on the ground, 4.6:1 on raised; was #5a5751 at 2.7:1 (Av, 20 Nov, readability) */
+
+  --display: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --serif: "EB Garamond", Garamond, Georgia, serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  color-scheme: dark;
+}

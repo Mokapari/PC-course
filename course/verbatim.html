@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<title>Word for word, Ch 2 to 4 · Protect Capital</title>
+<link rel="icon" href="media/brand/icon-course-192.png">
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+/* Word for word, Ch 2 to 4, internal (Av, 3 Nov: flag the passages; the
+   fix is the companion rewrite, not a trim now). Data from
+   tools/verbatim_flags.py (course/dev/verbatim.json). Notes save to
+   course/dev/edits/verbatim.json as Av types. */
+body { margin: 0; background: #0e0e0e; }
+.vb { max-width: 1400px; margin: 0 auto; padding: 24px 32px 80px; }
+.back { font-size: 14px; color: var(--dim); text-decoration: none; }
+.kick { font: 700 12px var(--display); letter-spacing: .2em; color: var(--red); margin-top: 14px; }
+h1 { font-size: 32px; margin: 6px 0 8px; }
+h2 { font-size: 20px; margin: 34px 0 8px; }
+.lede { color: var(--dim); font-size: 15px; margin: 0 0 6px; max-width: 70em; }
+.lede b { color: var(--ink); }
+table.sum { border-collapse: collapse; margin: 14px 0 6px; font-size: 14px; }
+table.sum th, table.sum td { padding: 6px 16px 6px 0; border-bottom: 1px solid var(--line); text-align: right; font-family: var(--mono); }
+table.sum th:first-child, table.sum td:first-child { text-align: left; font-family: Inter, sans-serif; }
+table.sum th { color: var(--dim); font-weight: 600; border-bottom: 2px solid var(--ink); }
+.src { font-size: 12px; color: var(--dim); margin: 0 0 10px; }
+.vbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 18px 0 0; position: sticky; top: 0; background: #0e0e0e; padding: 10px 0; z-index: 2; border-bottom: 2px solid var(--ink); }
+.vbar button { all: unset; cursor: pointer; font-size: 14px; padding: 5px 10px; border: 1px solid var(--line); }
+.vbar button.on { border-color: var(--red); background: #000; color: var(--ink); }
+.vbar button i { font-style: normal; color: var(--dim); margin-left: 5px; }
+.vbar .gap { width: 18px; }
+.row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 28px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.row p { margin: 0; font-size: 16px; line-height: 1.55; }
+.row mark { background: none; color: var(--ink); border-bottom: 2px solid var(--red); }
+.row .meta { font: 500 12px var(--mono); color: var(--dim); margin-top: 6px; }
+.row .meta b { color: var(--ink); }
+.row textarea, .general textarea { width: 100%; box-sizing: border-box; background: #000; color: var(--ink); border: 1px solid var(--line); padding: 8px 10px; font: 14px/1.5 Inter, sans-serif; resize: vertical; min-height: 60px; }
+.row textarea:focus, .general textarea:focus { outline: none; border-color: var(--red); }
+.saved { font-size: 12px; color: var(--dim); }
+.general { max-width: 60em; }
+.rec { border-left: 2px solid var(--red); padding: 4px 0 4px 14px; margin: 10px 0; max-width: 70em; font-size: 15px; }
+@media (max-width: 900px) { .row { grid-template-columns: 1fr; gap: 8px; } }
+</style>
+</head>
+<body>
+<div class="vb">
+  <a class="back" href="index.html">‹ Course home</a>
+  <div class="kick">INTERNAL · WORD FOR WORD, CH 2 TO 4</div>
+  <h1>Handbook word for word in Ch 2 to 4</h1>
+  <p class="lede">Every passage in Chapters 2 to 4 that carries Handbook words, the words underlined in red. A word counts when it sits in a run of 8 or more words that matches the Handbook, the same measure as the coverage figures. The guide is 20% (a guide, Av: over is fine where the flow needs it). Agreed fix (Av, 3 Nov): the companion rewrite, not a trim now.</p>
+  <div id="top"></div>
+  <div class="vbar" id="bar"></div>
+  <div id="list"></div>
+</div>
+<script>
+(() => {
+  const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+  const NAMES = { ch02: "Chapter 2", ch03: "Chapter 3", ch04: "Chapter 4" };
+  const PARTS = ["Exercises", "Learn", "Cards", "Videos"];
+  let D, notes = {}, ch = "ch02", part = "all", timer;
+  const pc = (a, b) => Math.round(100 * a / Math.max(b, 1)) + "%";
+  const keyOf = (c, r) => c + "|" + r.where;
+
+  function top() {
+    const T = document.getElementById("top"); T.replaceChildren();
+    const sum = (c, p) => D.chapters[c].passages.filter(r => !p || r.part === p).reduce((a, r) => a + r.carried, 0);
+    T.append(h("table", { class: "sum" },
+      h("tr", {}, h("th", { text: "Word for word words, by part" }), ...Object.keys(NAMES).map(c => h("th", { text: NAMES[c] }))),
+      ...PARTS.map(p => h("tr", {}, h("td", { text: p }), ...Object.keys(NAMES).map(c => h("td", { text: `${sum(c, p)} (${pc(sum(c, p), sum(c))})` })))),
+      h("tr", {}, h("td", { text: "All, of the chapter's words" }), ...Object.keys(NAMES).map(c => h("td", { text: `${sum(c)} of ${D.chapters[c].words} (${pc(sum(c), D.chapters[c].words)})` })))));
+    T.append(h("p", { class: "src", text: "Exercises: checks, practice, chapter test, their answer explanations. Learn: framing and other lesson text. Cards: the Read it cards. Videos: the older scripts, not yet rewritten." }));
+    T.append(h("div", { class: "rec" }, h("b", { text: "Note for Av. " }),
+      "Most of it is in the exercises, not the videos: the answer explanations (the \"why\" lines) quote the Handbook rule. The script rewrite alone will not bring these chapters to the guide. ",
+      h("b", { text: "Recommended: " }), "when each chapter is reworked to the companion standard, the explanations point to the Handbook section and say the rule in his voice; the scripts are rewritten as agreed. Nothing changes until you say."));
+    const g = h("div", { class: "general" }, h("h2", { text: "Your notes on the whole" }));
+    const ta = h("textarea", { placeholder: "Anything on the approach" }); ta.value = notes._general || "";
+    const s = h("span", { class: "saved" });
+    ta.addEventListener("input", () => { notes._general = ta.value; save(s); });
+    g.append(ta, s); T.append(g);
+  }
+
+  function bar() {
+    const B = document.getElementById("bar"); B.replaceChildren();
+    const rows = D.chapters[ch].passages;
+    Object.keys(NAMES).forEach(c => B.append(h("button", { class: c === ch ? "on" : "", onclick: () => { ch = c; part = "all"; render(); } }, NAMES[c], h("i", { text: String(D.chapters[c].passages.length) }))));
+    B.append(h("span", { class: "gap" }));
+    [["all", "All"], ...PARTS.map(p => [p, p])].forEach(([k, t]) => {
+      const n = k === "all" ? rows.length : rows.filter(r => r.part === k).length;
+      if (n) B.append(h("button", { class: k === part ? "on" : "", onclick: () => { part = k; render(); } }, t, h("i", { text: String(n) })));
+    });
+  }
+
+  function marked(r) {
+    const p = h("p"); let at = 0;
+    r.spans.forEach(([a, b]) => { p.append(r.text.slice(at, a), h("mark", { text: r.text.slice(a, b) })); at = b; });
+    p.append(r.text.slice(at)); return p;
+  }
+
+  function render() {
+    bar();
+    const L = document.getElementById("list"); L.replaceChildren();
+    D.chapters[ch].passages.filter(r => part === "all" || r.part === part).forEach(r => {
+      const k = keyOf(ch, r), ta = h("textarea", { placeholder: "Note: keep, point to the HB, rewrite" }), s = h("span", { class: "saved" });
+      ta.value = notes[k] || "";
+      ta.addEventListener("input", () => { notes[k] = ta.value; if (!ta.value.trim()) delete notes[k]; save(s); });
+      L.append(h("div", { class: "row" },
+        h("div", {}, marked(r), h("div", { class: "meta" }, h("b", { text: r.part }), ` · ${r.where} · ${r.carried} of ${r.words} words word for word · HB line${r.hb.length > 1 ? "s" : ""} ${r.hb.join(", ")}`)),
+        h("div", {}, ta, s)));
+    });
+  }
+
+  const save = el => { el.textContent = "Saving"; clearTimeout(timer); timer = setTimeout(() => fetch("/dev-save/verbatim", { method: "POST", body: JSON.stringify(notes) }).then(r => { el.textContent = r.ok ? "Saved" : "Not saved: is the course server running?"; }).catch(() => { el.textContent = "Not saved: is the course server running?"; }), 500); };
+
+  Promise.all([
+    fetch("dev/verbatim.json", { cache: "no-store" }).then(r => r.json()),
+    fetch("dev/edits/verbatim.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  ]).then(([d, n]) => { D = d; notes = n || {}; top(); render(); });
+})();
+</script>
+</body>
+</html>

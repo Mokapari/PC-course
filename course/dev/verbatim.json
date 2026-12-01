@@ -1,0 +1,4438 @@
+{
+ "made": "tools/verbatim_flags.py",
+ "chapters": {
+  "ch02": {
+   "words": 9843,
+   "carried": 1814,
+   "passages": [
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[3].why",
+     "text": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+     "spans": [
+      [
+       0,
+       207
+      ]
+     ],
+     "carried": 40,
+     "words": 40,
+     "hb": [
+      307
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.gamble",
+     "text": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+     "spans": [
+      [
+       0,
+       207
+      ]
+     ],
+     "carried": 40,
+     "words": 40,
+     "hb": [
+      307
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 PROTECT CAPITAL · cue 1",
+     "text": "Early ’90s. I get hired as a broker, and my training is one sentence: get on the phone and print some money. That was it. Nobody taught me how to trade. So for five years, I tried everything. CANSLIM. Dogs of the Dow. Moving average crossovers. Hot tips. Newsletters. Whatever I tried would sometimes work, but only for a while.",
+     "spans": [
+      [
+       70,
+       121
+      ],
+      [
+       172,
+       244
+      ],
+      [
+       268,
+       328
+      ]
+     ],
+     "carried": 33,
+     "words": 60,
+     "hb": [
+      362,
+      363
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · pre[1].line",
+     "text": "I was not being humble and I was not exhibiting a teachable spirit, the only two things I require in order to accept someone as a new student, by the way.",
+     "spans": [
+      [
+       0,
+       154
+      ]
+     ],
+     "carried": 31,
+     "words": 31,
+     "hb": [
+      370
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · pre[1].line",
+     "text": "It does not matter if you are looking at a 5-minute chart, a Daily Chart, or a weekly chart; only open it to 60-90 time periods to start.",
+     "spans": [
+      [
+       0,
+       137
+      ]
+     ],
+     "carried": 30,
+     "words": 30,
+     "hb": [
+      502
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P4 Price Discovery · cue 4",
+     "text": "Look at a Daily Chart. Find where price tried to go higher, or lower, and failed. Draw a line at this level. Congratulations. You now know as much about what’s on the other side of that level as the bots and algos do. You’ve started to level the playing field.",
+     "spans": [
+      [
+       28,
+       108
+      ],
+      [
+       186,
+       260
+      ]
+     ],
+     "carried": 30,
+     "words": 50,
+     "hb": [
+      492
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[4].key",
+     "text": "Take a look at a Daily Chart and find a price level where price tried to go higher or lower and failed. Draw a line at this level.",
+     "spans": [
+      [
+       0,
+       130
+      ]
+     ],
+     "carried": 28,
+     "words": 28,
+     "hb": [
+      492
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Catching Momentum · cue 3",
+     "text": "Momentum is price movement plus volume. What makes price go up? More buyers than sellers. So why the heck don’t traders wait for that to actually happen before they risk money? Because they like pulling the slot machine handle.",
+     "spans": [
+      [
+       40,
+       89
+      ],
+      [
+       93,
+       194
+      ]
+     ],
+     "carried": 27,
+     "words": 39,
+     "hb": [
+      448
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #3: Catching Momentum · boss.line",
+     "text": "I do not understand why people are so passionate about being early when they call a bottom or a top before price has actually printed one.",
+     "spans": [
+      [
+       0,
+       138
+      ]
+     ],
+     "carried": 26,
+     "words": 26,
+     "hb": [
+      447
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #3: Catching Momentum · pre[1].line",
+     "text": "From the minute you enter a trade, there is new data occurring, and the chance of outlier events happening increases the longer you hold that trade.",
+     "spans": [
+      [
+       0,
+       148
+      ]
+     ],
+     "carried": 26,
+     "words": 26,
+     "hb": [
+      450
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #4: Price Discovery · pre[1].line",
+     "text": "After identifying where price discovery has recently ended on the daily, take a broader timeline, say two weeks, and find where price discovery has ended.",
+     "spans": [
+      [
+       0,
+       154
+      ]
+     ],
+     "carried": 25,
+     "words": 25,
+     "hb": [
+      487
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 5",
+     "text": "This isn’t about getting every trade right. Think of a hitter with a .300 average. He fails seven times out of ten, and he’s great. Two losses do not mean the system is broken. Two wins do not make you a genius. That is variance. Trust big sample sizes only.",
+     "spans": [
+      [
+       132,
+       258
+      ]
+     ],
+     "carried": 25,
+     "words": 50,
+     "hb": [
+      439
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[3].key",
+     "text": "Think of price discovery levels as the final score of the game for that day (I use the Daily Chart almost exclusively).",
+     "spans": [
+      [
+       0,
+       119
+      ]
+     ],
+     "carried": 23,
+     "words": 23,
+     "hb": [
+      467
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P4 Price Discovery · cue 1",
+     "text": "Rule number four. Price discovery isn’t complicated. Where price discovery ends is the line between where there is price data and where there is not. On a Daily Chart, it is the high and low of the day. With candlesticks, it ends where the wicks end.",
+     "spans": [
+      [
+       100,
+       202
+      ]
+     ],
+     "carried": 23,
+     "words": 46,
+     "hb": [
+      485
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.earnings",
+     "text": "Identify the binary events inside your trade timeframe before you enter. If they add risk you cannot measure, there is no trade.",
+     "spans": [
+      [
+       0,
+       128
+      ]
+     ],
+     "carried": 22,
+     "words": 22,
+     "hb": [
+      347
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Core Trading Rule #4: Price Discovery · checks[1].why",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #4: Price Discovery · boss.line",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #4: Price Discovery · pre[2].line",
+     "text": "The most recent levels where price discovery has ended are also where the earliest test for new price discovery will occur.",
+     "spans": [
+      [
+       0,
+       123
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      487
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[1].rule",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[2].rule",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.level",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[3]",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P4 Price Discovery · cue 6",
+     "text": "Now the part most people skip. A level isn’t broken because price poked through it at eleven in the morning. I wait for the daily close. A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       137,
+       246
+      ]
+     ],
+     "carried": 21,
+     "words": 47,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 PROTECT CAPITAL · cue 3",
+     "text": "Then the guy in the office next door took pity on me. My mentor. He taught me options, he taught me to read price, and he taught me the one rule. My first job, on every trade, no matter how good it looks: PROTECT CAPITAL. Because, as he told me, if you do not have the coin, you do not get to play.",
+     "spans": [
+      [
+       205,
+       298
+      ]
+     ],
+     "carried": 20,
+     "words": 63,
+     "hb": [
+      368
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 PROTECT CAPITAL · cue 4",
+     "text": "That is where my Core Trading Rules came from. Five of them. What I trade, how I trade, when I trade. These are not tips. They are THE foundation upon which every single trade decision is made.",
+     "spans": [
+      [
+       61,
+       94
+      ],
+      [
+       122,
+       193
+      ]
+     ],
+     "carried": 20,
+     "words": 37,
+     "hb": [
+      373,
+      375
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #2: Statistical Probability · cards[3].key",
+     "text": "Because they have not been taught what professionals on Wall Street already know: trading is about probability, not opinion.",
+     "spans": [
+      [
+       0,
+       124
+      ]
+     ],
+     "carried": 19,
+     "words": 19,
+     "hb": [
+      430
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · cards[1].key",
+     "text": "Because, as he told me, if you do not have the coin, you do not get to play.",
+     "spans": [
+      [
+       0,
+       76
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      368
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[5].key",
+     "text": "Does finding price discovery levels mean you will never lose money? Do not be stupid, of course not.",
+     "spans": [
+      [
+       0,
+       100
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      473
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.r",
+     "text": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+     "spans": [
+      [
+       0,
+       74
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      278
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P4 Price Discovery · cue 7",
+     "text": "Price discovery levels are where the bots and algos do business, so that is where I do mine.",
+     "spans": [
+      [
+       0,
+       92
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      516
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #3: Catching Momentum · cards[3].key",
+     "text": "Price is the purest data point when reading any chart, no matter the timeframe or the asset.",
+     "spans": [
+      [
+       0,
+       92
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      455
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · cards[4].key",
+     "text": "Also, when you open your chart, force your focus to go to the most current candle immediately.",
+     "spans": [
+      [
+       0,
+       94
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      503
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · checks[1].why",
+     "text": "Also, when you open your chart, force your focus to go to the most current candle immediately.",
+     "spans": [
+      [
+       0,
+       94
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      503
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.index",
+     "text": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+     "spans": [
+      [
+       0,
+       91
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      330
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[4]",
+     "text": "Also, when you open your chart, force your focus to go to the most current candle immediately.",
+     "spans": [
+      [
+       0,
+       94
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      503
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · boss.line",
+     "text": "If you are not actively working to preserve it, you are not trading. You are gambling.",
+     "spans": [
+      [
+       0,
+       86
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      411
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #2: Statistical Probability · cards[1].key",
+     "text": "Or, in simpler terms: put the odds in your favor or do not take the trade.",
+     "spans": [
+      [
+       0,
+       74
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #2: Statistical Probability · pre[2].line",
+     "text": "When you arrive at a specific probability measurement, the input variables are all the same: numbers.",
+     "spans": [
+      [
+       0,
+       101
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      440
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · pre[2].line",
+     "text": "This is OK as long as you start with the initial 60-90 day lookback period.",
+     "spans": [
+      [
+       0,
+       75
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      504
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[1].why",
+     "text": "Or, in simpler terms: put the odds in your favor or do not take the trade.",
+     "spans": [
+      [
+       0,
+       74
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 PROTECT CAPITAL · cue 9",
+     "text": "If you are not actively working to preserve it, you are not trading. You are gambling.",
+     "spans": [
+      [
+       0,
+       86
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      411
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Catching Momentum · cue 1",
+     "text": "Rule number three. Catching momentum means I enter after price has confirmed it’s moving my way. Not before. Wait for the train to actually leave the station in your direction, instead of jumping on and hoping it goes your way.",
+     "spans": [
+      [
+       109,
+       198
+      ]
+     ],
+     "carried": 16,
+     "words": 40,
+     "hb": [
+      147,
+      447
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Catching Momentum · cue 2",
+     "text": "I don’t understand why people are so passionate about being early. Calling the bottom before price has printed one. Is there a contest with really cool prizes I don’t know about?",
+     "spans": [
+      [
+       8,
+       59
+      ],
+      [
+       116,
+       158
+      ]
+     ],
+     "carried": 16,
+     "words": 31,
+     "hb": [
+      447
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[9].why",
+     "text": "What market participants make up the bulk of every day’s price action? Bots and algos.",
+     "spans": [
+      [
+       0,
+       86
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      303
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #2: Statistical Probability · pre[1].line",
+     "text": "What is worse is that probability analysis is something we are actually wired to do.",
+     "spans": [
+      [
+       0,
+       84
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      418
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #3: Catching Momentum · cards[4].key",
+     "text": "Where does the majority of the daily volume come from? Retail? Nope. Bots and algos.",
+     "spans": [
+      [
+       0,
+       84
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      461
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · cards[1].key",
+     "text": "One of the most important techniques in my methodology is that I read charts backwards.",
+     "spans": [
+      [
+       0,
+       87
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      498
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · cards[3].key",
+     "text": "The most recent data is the most useful for predicting price in the immediate future.",
+     "spans": [
+      [
+       0,
+       85
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      502
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[2].why",
+     "text": "One of the most important techniques in my methodology is that I read charts backwards.",
+     "spans": [
+      [
+       0,
+       87
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      498
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #2: Statistical Probability · cards[5].key",
+     "text": "You do not cancel the trip because of a headwind but you pack accordingly.",
+     "spans": [
+      [
+       0,
+       74
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      442
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · cards[2].key",
+     "text": "When you use long timeframes, your brain looks for a “pattern” of price movement.",
+     "spans": [
+      [
+       0,
+       81
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      500
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].pool[14].why",
+     "text": "I refuse to settle for just hoping for a good outcome to the trade.",
+     "spans": [
+      [
+       0,
+       67
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      393
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[2].prompt",
+     "text": "One of the most important techniques in my methodology is that I read charts _____.",
+     "spans": [
+      [
+       0,
+       76
+      ]
+     ],
+     "carried": 14,
+     "words": 15,
+     "hb": [
+      498
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 4",
+     "text": "The pros on Wall Street already know this. Trading is about probability, not opinion. They don’t measure absolute return first. They measure the probability of success over a given period of time, and THEN total return.",
+     "spans": [
+      [
+       141,
+       219
+      ]
+     ],
+     "carried": 14,
+     "words": 36,
+     "hb": [
+      432
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 7",
+     "text": "Tier 2 is the weather report. Seasonality. Institutional buying. Broader momentum. You do not cancel the trip because of a headwind, but you pack accordingly.",
+     "spans": [
+      [
+       83,
+       158
+      ]
+     ],
+     "carried": 14,
+     "words": 25,
+     "hb": [
+      442
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[1].why",
+     "text": "you are not trading, you are gambling, and you deserve to lose money.",
+     "spans": [
+      [
+       0,
+       69
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      307
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · visual.rules[4].line",
+     "text": "On a Daily Chart, it is the high and low of the day.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      485
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · visual.rules[5].line",
+     "text": "I read charts backwards, newest candle first, sixty to ninety days of lookback.",
+     "spans": [
+      [
+       0,
+       79
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      509,
+      517
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Core Trading Rule #2: Statistical Probability · checks[1].why",
+     "text": "If the Tier 1 numbers don’t work, I don’t take the trade, period.",
+     "spans": [
+      [
+       0,
+       65
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      442
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Core Trading Rule #3: Catching Momentum · checks[1].why",
+     "text": "In simple terms, momentum is the combination of price movement and volume expansion.",
+     "spans": [
+      [
+       0,
+       84
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      448
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[1].key",
+     "text": "On a Daily Chart, it is the high and low of the day.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      485
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].pool[1].why",
+     "text": "When risk is too high, I do not trade: I am PROTECTING CAPITAL.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      399
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 1",
+     "text": "Rule number two, in simple terms: put the odds in your favor or do not take the trade.",
+     "spans": [
+      [
+       27,
+       86
+      ]
+     ],
+     "carried": 13,
+     "words": 18,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 6",
+     "text": "I think about probability in two layers. Tier 1 is the math. Price discovery levels, the R-Value, the absolute gain and loss. If the Tier 1 numbers don’t work, I don’t take the trade, period.",
+     "spans": [
+      [
+       126,
+       191
+      ]
+     ],
+     "carried": 13,
+     "words": 36,
+     "hb": [
+      442
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · why.line",
+     "text": "They are THE foundation upon which every single trade decision is made.",
+     "spans": [
+      [
+       0,
+       71
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      373
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[4].why",
+     "text": "Trading is not about doing something every day. That’s your day job.",
+     "spans": [
+      [
+       0,
+       68
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      238
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · visual.rules[1].line",
+     "text": "Trade with respect for your capital, or do not trade at all.",
+     "spans": [
+      [
+       0,
+       60
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      413
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · visual.rules[2].line",
+     "text": "put the odds in your favor or do not take the trade.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · checks[1].why",
+     "text": "Trade with respect for your capital, or do not trade at all.",
+     "spans": [
+      [
+       0,
+       60
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      413
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #3: Catching Momentum · cards[1].key",
+     "text": "wait for the train to actually leave the station in your direction",
+     "spans": [
+      [
+       0,
+       66
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      147,
+      447
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[2]",
+     "text": "put the odds in your favor or do not take the trade.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[6]",
+     "text": "Trade with respect for your capital, or do not trade at all.",
+     "spans": [
+      [
+       0,
+       60
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      413
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 PROTECT CAPITAL · cue 10",
+     "text": "Trade with respect for your capital, or do not trade at all.",
+     "spans": [
+      [
+       0,
+       60
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      413
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Catching Momentum · cue 6",
+     "text": "Here’s how my mind works. Momentum is price and volume. Price moves when there are more buyers than sellers. Where does most of the volume come from? Retail? Nope. Bots and algos. Is there a way to know where they want to do business? Yup.",
+     "spans": [
+      [
+       132,
+       194
+      ]
+     ],
+     "carried": 12,
+     "words": 45,
+     "hb": [
+      461
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[2].why",
+     "text": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      321
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[7].why",
+     "text": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      321
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · pre[2].line",
+     "text": "No, sometimes you can do everything right and still lose money.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      314,
+      409
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #2: Statistical Probability · cards[2].key",
+     "text": "There is no statistical framework, no measurable probability, behind the trade.",
+     "spans": [
+      [
+       0,
+       79
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      429
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #3: Catching Momentum · cards[2].key",
+     "text": "Ask yourself: what makes price go up? More buyers than sellers.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      448
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].pool[2].why",
+     "text": "When I position size according to risk: I am PROTECTING CAPITAL.",
+     "spans": [
+      [
+       0,
+       64
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      400
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.time",
+     "text": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      321
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 PROTECT CAPITAL · cue 5",
+     "text": "I think of them like guardrails. They don’t just keep me from going off a cliff. They keep me in my lane, focused, calm, and under control. And they let me go faster.",
+     "spans": [
+      [
+       81,
+       139
+      ]
+     ],
+     "carried": 11,
+     "words": 33,
+     "hb": [
+      378
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 2",
+     "text": "I hear it all the time. “This one has a high probability of success.” No. In reality it is just their own gut feeling. So dumb.",
+     "spans": [
+      [
+       74,
+       127
+      ]
+     ],
+     "carried": 11,
+     "words": 26,
+     "hb": [
+      417
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Catching Momentum · cue 5",
+     "text": "What is an indicator made of? Price. Every indicator, every moving average, is a derivative of price. Old data, and not pure. So why use the copy when you can use the original? Price is the best representation of all available data that exists.",
+     "spans": [
+      [
+       177,
+       244
+      ]
+     ],
+     "carried": 11,
+     "words": 44,
+     "hb": [
+      456
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P5 Reading Charts Backwards · cue 6",
+     "text": "It seems like a small thing. It isn’t. It stops you finding what you want to find in data old enough to have stopped mattering.",
+     "spans": [
+      [
+       69,
+       127
+      ]
+     ],
+     "carried": 11,
+     "words": 25,
+     "hb": [
+      509
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[5].why",
+     "text": "The ability to read price pays you. Stories do not.",
+     "spans": [
+      [
+       0,
+       51
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      295
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[6].why",
+     "text": "Your first goal should be to not take the trade",
+     "spans": [
+      [
+       0,
+       47
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      312
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #2: Statistical Probability · boss.line",
+     "text": "Without it, you are guessing. With it, you are measuring.",
+     "spans": [
+      [
+       0,
+       57
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      443
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · boss.line",
+     "text": "Older data introduces bias and dresses it up as insight.",
+     "spans": [
+      [
+       0,
+       56
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      517
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].pool[5].why",
+     "text": "When I stick to my plan: I am PROTECTING CAPITAL.",
+     "spans": [
+      [
+       0,
+       49
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      403
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[8].prompt",
+     "text": "Where does the majority of the daily volume come from?",
+     "spans": [
+      [
+       0,
+       53
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      461
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 8",
+     "text": "Without it, you are guessing. With it, you are measuring.",
+     "spans": [
+      [
+       0,
+       57
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      443
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P5 Reading Charts Backwards · cue 7",
+     "text": "Older data introduces bias and dresses it up as insight.",
+     "spans": [
+      [
+       0,
+       56
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      517
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[2].prompt",
+     "text": "Whatever timeframe you come up with for your thesis, _____ IT.",
+     "spans": [
+      [
+       0,
+       51
+      ]
+     ],
+     "carried": 9,
+     "words": 10,
+     "hb": [
+      321
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · visual.rules[3].line",
+     "text": "I wait for the train to leave the station.",
+     "spans": [
+      [
+       0,
+       42
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · pre[2].options[3]",
+     "text": "Sometimes you can do everything right and still lose",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      314,
+      409
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[1].note",
+     "text": "Price discovery ends at the line between where there is price data and where there is none: the high and the low of the day, the tips of the wicks.",
+     "spans": [
+      [
+       41,
+       85
+      ]
+     ],
+     "carried": 9,
+     "words": 30,
+     "hb": [
+      485
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #5: Reading Charts Backwards · cards[3].note",
+     "text": "The most recent data is the most useful for what price does next. Older levels count only if they line up with a recent daily level.",
+     "spans": [
+      [
+       0,
+       43
+      ]
+     ],
+     "carried": 9,
+     "words": 26,
+     "hb": [
+      502
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Key Takeaways · takeaways[2]",
+     "text": "Put the odds in your favor or do not trade. Tier 1 numbers first, with no exceptions.",
+     "spans": [
+      [
+       0,
+       36
+      ]
+     ],
+     "carried": 9,
+     "words": 17,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].pool[3].why",
+     "text": "When I respect my stop: I am PROTECTING CAPITAL.",
+     "spans": [
+      [
+       0,
+       48
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      401
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].pool[4].why",
+     "text": "When I scale for profits: I am PROTECTING CAPITAL.",
+     "spans": [
+      [
+       0,
+       50
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      402
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[1].prompt",
+     "text": "Or, in simpler terms: put the _____ in your favor or do not take the trade.",
+     "spans": [
+      [
+       36,
+       75
+      ]
+     ],
+     "carried": 9,
+     "words": 15,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Catching Momentum · cue 8",
+     "text": "I wait for the train to leave the station.",
+     "spans": [
+      [
+       0,
+       42
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P4 Price Discovery · cue 2",
+     "text": "Why does that matter? Because the bots and algos don’t do gray areas. Their language is 1s and 0s. Where there’s been price discovery, there’s data. 1s. Past it, there’s none. 0s. Where do you think the computers are going to pay attention?",
+     "spans": [
+      [
+       186,
+       229
+      ]
+     ],
+     "carried": 9,
+     "words": 43,
+     "hb": [
+      486
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P4 Price Discovery · cue 3",
+     "text": "Think of a price discovery level as the final score of the game for that day. Where did everyone stop discovering price most recently? That’s where the attention goes. Not the middle. The edges.",
+     "spans": [
+      [
+       33,
+       72
+      ]
+     ],
+     "carried": 9,
+     "words": 34,
+     "hb": [
+      467
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P5 Reading Charts Backwards · cue 2",
+     "text": "Open a Daily Chart and the natural thing is to look at the whole thing. Mistake. Your brain goes hunting for a pattern. It’s been going up, so it’ll keep going up. And it’ll go up for as long as it did before. That bias makes the probability feel higher than it actually is.",
+     "spans": [
+      [
+       220,
+       274
+      ]
+     ],
+     "carried": 9,
+     "words": 54,
+     "hb": [
+      500
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · skills[1]",
+     "text": "Filtering every decision through one question: does this action PROTECT CAPITAL?",
+     "spans": [
+      [
+       25,
+       79
+      ]
+     ],
+     "carried": 8,
+     "words": 11,
+     "hb": [
+      393
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #1: PROTECT CAPITAL · cards[5].key",
+     "text": "You can’t participate in the market without capital.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      406
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #2: Statistical Probability · cards[3].try.options[2]",
+     "text": "The probability of success over a given period, then return",
+     "spans": [
+      [
+       0,
+       46
+      ]
+     ],
+     "carried": 8,
+     "words": 10,
+     "hb": [
+      432
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Core Trading Rule #3: Catching Momentum · pre[2].line",
+     "text": "but you CAN predict where price might struggle",
+     "spans": [
+      [
+       0,
+       46
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      470
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[2].key",
+     "text": "Remember that their language is 1s and 0s.",
+     "spans": [
+      [
+       0,
+       42
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      471
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[3].try.options[2]",
+     "text": "At the edges, where price discovery recently ended",
+     "spans": [
+      [
+       0,
+       50
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      467
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Core Trading Rule #4: Price Discovery · cards[5].try.prompt",
+     "text": "Does finding price discovery levels mean you will not lose money?",
+     "spans": [
+      [
+       0,
+       49
+      ]
+     ],
+     "carried": 8,
+     "words": 11,
+     "hb": [
+      473
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[2].intro",
+     "text": "A chart, one day at a time. When price reaches the level: trade or no trade? Wait for the train to leave the station.",
+     "spans": [
+      [
+       77,
+       117
+      ]
+     ],
+     "carried": 8,
+     "words": 24,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.events",
+     "text": "If they do, do not take the trade.",
+     "spans": [
+      [
+       0,
+       34
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      328
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[2].pool[1].options[1]",
+     "text": "Close it and reopen with the correct lookback",
+     "spans": [
+      [
+       0,
+       45
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      503
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[2].pool[1].answer",
+     "text": "Close it and reopen with the correct lookback",
+     "spans": [
+      [
+       0,
+       45
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      503
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[2].pool[14].prompt",
+     "text": "After you find the 1Up, 2Up, 1Down and 2Down and set alerts, what may you do?",
+     "spans": [
+      [
+       15,
+       52
+      ]
+     ],
+     "carried": 8,
+     "words": 16,
+     "hb": [
+      504
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[2].pool[15].options[1]",
+     "text": "The probability of success over a given period",
+     "spans": [
+      [
+       0,
+       46
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      432
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[2].pool[15].answer",
+     "text": "The probability of success over a given period",
+     "spans": [
+      [
+       0,
+       46
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      432
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[3].pool[5].why",
+     "text": "sit out a week, or five of them",
+     "spans": [
+      [
+       0,
+       31
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      519
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 PROTECT CAPITAL · cue 2",
+     "text": "And every time a style stopped working, I put my fist into a phone. I was up to number five. My firm told me one more and I was out.",
+     "spans": [
+      [
+       42,
+       73
+      ]
+     ],
+     "carried": 8,
+     "words": 30,
+     "hb": [
+      365
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Statistical Probability · cue 3",
+     "text": "When someone tells me they’re a trader, I ask three questions. What’s your target? What’s your stop? What’s your timeframe? Almost every time, the answers are vague. I’ll own it forever. I know it’s going up. I’ll never sell. That’s not a trader. That’s someone guessing with real money.",
+     "spans": [
+      [
+       108,
+       158
+      ]
+     ],
+     "carried": 8,
+     "words": 49,
+     "hb": [
+      424
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P5 Reading Charts Backwards · cue 3",
+     "text": "If that worked, you’d just pick anything that went up last year and make money on every trade. Does what price did a year ago predict the next move better than the last 60 to 90 days? Absolutely not.",
+     "spans": [
+      [
+       95,
+       133
+      ]
+     ],
+     "carried": 8,
+     "words": 39,
+     "hb": [
+      501
+     ]
+    }
+   ]
+  },
+  "ch03": {
+   "words": 8089,
+   "carried": 1074,
+   "passages": [
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.gamble",
+     "text": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+     "spans": [
+      [
+       0,
+       207
+      ]
+     ],
+     "carried": 40,
+     "words": 40,
+     "hb": [
+      307
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Variance, Expectancy and the 2.0 Minimum · cue 6",
+     "text": "That’s why R-Value exists. Estimated gain over estimated loss, and I require a minimum of 2.0 on every trade. Risk a dollar to make at least two. And if I let one loss run to three times my defined risk, I’ve broken the model. Catch-up trading is how accounts die.",
+     "spans": [
+      [
+       67,
+       145
+      ],
+      [
+       150,
+       202
+      ],
+      [
+       209,
+       259
+      ]
+     ],
+     "carried": 38,
+     "words": 52,
+     "hb": [
+      548,
+      549
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Variance, Expectancy and the 2.0 Minimum · pre[2].line",
+     "text": "When you combine that R-Value with a win rate above 50% and stops that keep losses within defined risk, the math works before you ever enter a position.",
+     "spans": [
+      [
+       0,
+       152
+      ]
+     ],
+     "carried": 29,
+     "words": 29,
+     "hb": [
+      548
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Patterns Are Not an Edge · cards[3].key",
+     "text": "You also need to know if the timing is right and if the trade will pay you enough if it works. That is where probability comes in.",
+     "spans": [
+      [
+       0,
+       130
+      ]
+     ],
+     "carried": 27,
+     "words": 27,
+     "hb": [
+      541
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Variance, Expectancy and the 2.0 Minimum · cue 5",
+     "text": "A system that wins 80% of the time but lets losers run will eventually destroy your capital. A system that wins 45% of the time, with winners much bigger than losers, compounds. Which would you rather have? If you said the first one, start this chapter over.",
+     "spans": [
+      [
+       0,
+       127
+      ]
+     ],
+     "carried": 25,
+     "words": 47,
+     "hb": [
+      547
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Patterns Are Not an Edge · pre[2].line",
+     "text": "Second, no matter what data point you like, what matters the most is that other participants in the market, in significant numbers, also agree",
+     "spans": [
+      [
+       0,
+       142
+      ]
+     ],
+     "carried": 24,
+     "words": 24,
+     "hb": [
+      542
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Probability, the Measuring Unit · pre[2].line",
+     "text": "By putting smaller variables in my favor, I am ultimately raising the probability of success in my trades beyond the mathematically computed probability.",
+     "spans": [
+      [
+       0,
+       153
+      ]
+     ],
+     "carried": 23,
+     "words": 23,
+     "hb": [
+      538
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.earnings",
+     "text": "Identify the binary events inside your trade timeframe before you enter. If they add risk you cannot measure, there is no trade.",
+     "spans": [
+      [
+       0,
+       128
+      ]
+     ],
+     "carried": 22,
+     "words": 22,
+     "hb": [
+      347
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Variance, Expectancy and the 2.0 Minimum · cards[4].key",
+     "text": "A system that wins 80% of the time but lets losers run while cutting winners short will eventually destroy your capital.",
+     "spans": [
+      [
+       0,
+       120
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      547
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.level",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Patterns Are Not an Edge · cards[4].key",
+     "text": "Too many traders focus on the wrong data points, such as flashy indicators, so-called stock gurus, or research reports.",
+     "spans": [
+      [
+       0,
+       119
+      ]
+     ],
+     "carried": 20,
+     "words": 20,
+     "hb": [
+      542
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Variance, Expectancy and the 2.0 Minimum · cards[3].key",
+     "text": "If I take this trade one hundred times, what happens to my capital? That is the only question worth answering.",
+     "spans": [
+      [
+       0,
+       110
+      ]
+     ],
+     "carried": 20,
+     "words": 20,
+     "hb": [
+      546
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Variance, Expectancy and the 2.0 Minimum · checks[1].why",
+     "text": "If I take this trade one hundred times, what happens to my capital? That is the only question worth answering.",
+     "spans": [
+      [
+       0,
+       110
+      ]
+     ],
+     "carried": 20,
+     "words": 20,
+     "hb": [
+      546
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[4]",
+     "text": "If I take this trade one hundred times, what happens to my capital? That is the only question worth answering.",
+     "spans": [
+      [
+       0,
+       110
+      ]
+     ],
+     "carried": 20,
+     "words": 20,
+     "hb": [
+      546
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Patterns Are Not an Edge · cards[1].key",
+     "text": "Pareidolia is the hardwiring of our brain to recognize patterns everywhere, even when there are no patterns to see.",
+     "spans": [
+      [
+       0,
+       115
+      ]
+     ],
+     "carried": 19,
+     "words": 19,
+     "hb": [
+      539
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Probability, the Measuring Unit · cards[3].key",
+     "text": "Therefore, I have to put rules into place so that the probability of doing something stupid is low.",
+     "spans": [
+      [
+       0,
+       99
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      537
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Patterns Are Not an Edge · checks[1].why",
+     "text": "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is.",
+     "spans": [
+      [
+       0,
+       89
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      561
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Patterns Are Not an Edge · boss.line",
+     "text": "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is.",
+     "spans": [
+      [
+       0,
+       89
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      561
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.r",
+     "text": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+     "spans": [
+      [
+       0,
+       74
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      278
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[5]",
+     "text": "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is.",
+     "spans": [
+      [
+       0,
+       89
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      561
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Patterns Are Not an Edge · cue 6",
+     "text": "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is.",
+     "spans": [
+      [
+       0,
+       89
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      561
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Variance, Expectancy and the 2.0 Minimum · cue 2",
+     "text": "That’s variance, and variance is just math doing what math does. Think about the casino. The house doesn’t win every hand. It wins enough, over enough volume. You’re building a house edge, not a crystal ball.",
+     "spans": [
+      [
+       7,
+       64
+      ],
+      [
+       166,
+       208
+      ]
+     ],
+     "carried": 18,
+     "words": 36,
+     "hb": [
+      545
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Variance, Expectancy and the 2.0 Minimum · cards[5].key",
+     "text": "I require a minimum of 2.0 on every trade. Risk a dollar to make at least two.",
+     "spans": [
+      [
+       0,
+       78
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      548
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.index",
+     "text": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+     "spans": [
+      [
+       0,
+       91
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      330
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[2]",
+     "text": "I require a minimum of 2.0 on every trade. Risk a dollar to make at least two.",
+     "spans": [
+      [
+       0,
+       78
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      548
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[1].why",
+     "text": "Or, in simpler terms: put the odds in your favor or do not take the trade.",
+     "spans": [
+      [
+       0,
+       74
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Probability, the Measuring Unit · cue 2",
+     "text": "Here’s the honest reason. Put real money on the line, and humans are terrible at thinking it through. FOMO. YOLO. Ignore the rules. Ignore the losses. And I’m no different. So I put rules in front of myself, so the probability of doing something stupid is low.",
+     "spans": [
+      [
+       173,
+       206
+      ],
+      [
+       211,
+       260
+      ]
+     ],
+     "carried": 16,
+     "words": 47,
+     "hb": [
+      537,
+      553
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · why.line",
+     "text": "Every tool, every rule, and every decision in my methodology runs through this filter first.",
+     "spans": [
+      [
+       0,
+       92
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      535
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[2].why",
+     "text": "One of the most important techniques in my methodology is that I read charts backwards.",
+     "spans": [
+      [
+       0,
+       87
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      498
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Probability, the Measuring Unit · cards[1].key",
+     "text": "Every tool, every rule, and every decision in my methodology runs through this filter first.",
+     "spans": [
+      [
+       0,
+       92
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      535
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Variance, Expectancy and the 2.0 Minimum · pre[1].line",
+     "text": "What it does is tilt the math in your favor over a large enough sample.",
+     "spans": [
+      [
+       0,
+       71
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      545
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[2].prompt",
+     "text": "One of the most important techniques in my methodology is that I read charts _____.",
+     "spans": [
+      [
+       0,
+       76
+      ]
+     ],
+     "carried": 14,
+     "words": 15,
+     "hb": [
+      498
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Probability, the Measuring Unit · boss.line",
+     "text": "It was never luck, and it was never intuition. It has always been math.",
+     "spans": [
+      [
+       0,
+       71
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      550
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Probability, the Measuring Unit · pre[1].line",
+     "text": "For example, knowing the best conditions for a price reversal to occur is useful",
+     "spans": [
+      [
+       0,
+       80
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      536
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Patterns Are Not an Edge · pre[1].line",
+     "text": "First, these types of data points are often open to opinion and therefore bias.",
+     "spans": [
+      [
+       0,
+       79
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      542
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Variance, Expectancy and the 2.0 Minimum · boss.line",
+     "text": "Probability tells me the odds. Expectancy tells me whether those odds are worth playing.",
+     "spans": [
+      [
+       0,
+       88
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      550
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Probability, the Measuring Unit · cue 6",
+     "text": "It was never luck, and it was never intuition. It has always been math.",
+     "spans": [
+      [
+       0,
+       71
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      550
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Variance, Expectancy and the 2.0 Minimum · cue 7",
+     "text": "Probability tells me the odds. Expectancy tells me whether those odds are worth playing.",
+     "spans": [
+      [
+       0,
+       88
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      550
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Variance, Expectancy and the 2.0 Minimum · cards[2].key",
+     "text": "That is what you are building: a house edge, not a crystal ball.",
+     "spans": [
+      [
+       0,
+       64
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      545
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Variance, Expectancy and the 2.0 Minimum · checks[1].options[2]",
+     "text": "If I take this trade one hundred times, what happens to my capital?",
+     "spans": [
+      [
+       0,
+       66
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      546
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Variance, Expectancy and the 2.0 Minimum · pre[2].options[2]",
+     "text": "A win rate above 50% and stops that keep losses within defined risk",
+     "spans": [
+      [
+       0,
+       67
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      548
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].intro",
+     "text": "If I take this trade one hundred times, what happens to my capital? Run it, twenty times over, at two sizes.",
+     "spans": [
+      [
+       0,
+       66
+      ]
+     ],
+     "carried": 13,
+     "words": 21,
+     "hb": [
+      546
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Variance, Expectancy and the 2.0 Minimum · cue 3",
+     "text": "The traders who blow up are not the ones who lose a trade. They’re the ones who abandon the whole process because of one loss.",
+     "spans": [
+      [
+       0,
+       58
+      ]
+     ],
+     "carried": 13,
+     "words": 25,
+     "hb": [
+      545
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Variance, Expectancy and the 2.0 Minimum · cue 4",
+     "text": "And probability alone is not enough. What matters is expectancy. How often you win and how much, against how often you lose and how much. If I take this trade one hundred times, what happens to my capital? That’s the only question worth answering.",
+     "spans": [
+      [
+       138,
+       204
+      ]
+     ],
+     "carried": 13,
+     "words": 44,
+     "hb": [
+      546
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Patterns Are Not an Edge · cards[2].key",
+     "text": "Certainly, even my dogs could point out a gap on a chart.",
+     "spans": [
+      [
+       0,
+       57
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      541
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Variance, Expectancy and the 2.0 Minimum · cards[1].key",
+     "text": "That is variance, and variance is just math doing what math does.",
+     "spans": [
+      [
+       0,
+       65
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      545
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[3]",
+     "text": "That is variance, and variance is just math doing what math does.",
+     "spans": [
+      [
+       0,
+       65
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      545
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Patterns Are Not an Edge · cue 3",
+     "text": "Most anyone can pick the short-term direction of a stock. Even my dogs could point out a gap on a chart. Big deal. If that were all it took, everyone would be rich.",
+     "spans": [
+      [
+       58,
+       108
+      ]
+     ],
+     "carried": 12,
+     "words": 34,
+     "hb": [
+      541
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.time",
+     "text": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      321
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[6]",
+     "text": "Catch-up trading is how accounts die and how traders quit.",
+     "spans": [
+      [
+       0,
+       58
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      549
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[8].prompt",
+     "text": "Where does the majority of the daily volume come from?",
+     "spans": [
+      [
+       0,
+       53
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      461
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[7].explain",
+     "text": "Price discovery levels, the R, the projected gain and loss: measured, and they decide.",
+     "spans": [
+      [
+       0,
+       58
+      ]
+     ],
+     "carried": 10,
+     "words": 14,
+     "hb": [
+      559
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Variance, Expectancy and the 2.0 Minimum · cue 1",
+     "text": "I’m going to tell you what’s going to happen, because I know it will. You’ll take a high-probability setup, follow every rule, do everything right, and lose money. And your first thought will be that the system doesn’t work. Wrong.",
+     "spans": [
+      [
+       108,
+       167
+      ]
+     ],
+     "carried": 10,
+     "words": 41,
+     "hb": [
+      544
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[1].prompt",
+     "text": "Or, in simpler terms: put the _____ in your favor or do not take the trade.",
+     "spans": [
+      [
+       36,
+       75
+      ]
+     ],
+     "carried": 9,
+     "words": 15,
+     "hb": [
+      416
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Probability, the Measuring Unit · cards[2].key",
+     "text": "I call these “micro-data points” or “micro-decisions.”",
+     "spans": [
+      [
+       0,
+       53
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      536
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Probability, the Measuring Unit · cards[4].note",
+     "text": "Tier 1 is the measurement: price discovery levels, the R, the projected gain and loss. If it does not clear, there is no trade. Tier 2, seasonality, institutional buying and broader momentum, only tells you whether conditions are with you.",
+     "spans": [
+      [
+       27,
+       80
+      ]
+     ],
+     "carried": 9,
+     "words": 40,
+     "hb": [
+      559
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Probability, the Measuring Unit · checks[1].options[2]",
+     "text": "No: it only tells you which way the wind is blowing",
+     "spans": [
+      [
+       4,
+       43
+      ]
+     ],
+     "carried": 9,
+     "words": 11,
+     "hb": [
+      560
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Variance, Expectancy and the 2.0 Minimum · pre[1].options[1]",
+     "text": "It tilts the math in your favor over a large enough sample",
+     "spans": [
+      [
+       9,
+       51
+      ]
+     ],
+     "carried": 9,
+     "words": 12,
+     "hb": [
+      545
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[2].explain",
+     "text": "Tier 1 decides. Tier 2 only tells you which way the wind is blowing.",
+     "spans": [
+      [
+       23,
+       68
+      ]
+     ],
+     "carried": 9,
+     "words": 14,
+     "hb": [
+      560
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[3].pool[11].why",
+     "text": "I call these “micro-data points” or “micro-decisions.”",
+     "spans": [
+      [
+       0,
+       53
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      536
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Probability, the Measuring Unit · cue 4",
+     "text": "Two tiers. Tier 1 is the maths and it decides. Standard deviation. Projected gain. Projected loss. The R. I run every one of them before I care how the answer comes out. They don’t clear? No trade. And liking the setup won’t change that.",
+     "spans": [
+      [
+       11,
+       55
+      ]
+     ],
+     "carried": 9,
+     "words": 44,
+     "hb": [
+      554
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Probability, the Measuring Unit · cards[4].key",
+     "text": "Tier 1 is the maths and it decides.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      554
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Probability, the Measuring Unit · pre[1].options[1]",
+     "text": "Knowing the best conditions for a price reversal",
+     "spans": [
+      [
+       0,
+       48
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      536
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Patterns Are Not an Edge · pre[2].prompt",
+     "text": "Whatever data point you like, what matters the most about it?",
+     "spans": [
+      [
+       9,
+       51
+      ]
+     ],
+     "carried": 8,
+     "words": 11,
+     "hb": [
+      542
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Variance, Expectancy and the 2.0 Minimum · cards[4].try.prompt",
+     "text": "System A wins 80% of the time but lets losers run. System B wins 45% of the time, with winners much bigger than its losers. Over time?",
+     "spans": [
+      [
+       9,
+       45
+      ]
+     ],
+     "carried": 8,
+     "words": 27,
+     "hb": [
+      547
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Variance, Expectancy and the 2.0 Minimum · cards[5].note",
+     "text": "R-Value is estimated gain divided by estimated loss. At 2.0 you risk a dollar to make at least two.",
+     "spans": [
+      [
+       64,
+       99
+      ]
+     ],
+     "carried": 8,
+     "words": 20,
+     "hb": [
+      548
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.events",
+     "text": "If they do, do not take the trade.",
+     "spans": [
+      [
+       0,
+       34
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      328
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[5].rules.tier1",
+     "text": "Tier 1 is the maths and it decides.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      554
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[3].explain",
+     "text": "Risk a dollar to make at least two. No exceptions.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 10,
+     "hb": [
+      548
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[4].why",
+     "text": "Tier 1 is the maths and it decides.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      554
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[2].pool[16].prompt",
+     "text": "A system wins 80% of the time but lets losers run. Over time?",
+     "spans": [
+      [
+       9,
+       45
+      ]
+     ],
+     "carried": 8,
+     "words": 13,
+     "hb": [
+      547
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[1]",
+     "text": "Tier 1 is the maths and it decides.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      554
+     ]
+    }
+   ]
+  },
+  "ch04": {
+   "words": 7781,
+   "carried": 1048,
+   "passages": [
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.gamble",
+     "text": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+     "spans": [
+      [
+       0,
+       207
+      ]
+     ],
+     "carried": 40,
+     "words": 40,
+     "hb": [
+      307
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.state",
+     "text": "Learn your own emotional states by name. Fear, FOMO, exuberance, regret, hope, greed, impatience, anger. You cannot interrupt something you cannot identify while it is happening.",
+     "spans": [
+      [
+       0,
+       178
+      ]
+     ],
+     "carried": 26,
+     "words": 26,
+     "hb": [
+      674
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Know Them by Name · cards[5].key",
+     "text": "The bottom line is this: if you are in a winning trade, do not add risk by adding time or, even worse, more money.",
+     "spans": [
+      [
+       0,
+       114
+      ]
+     ],
+     "carried": 24,
+     "words": 24,
+     "hb": [
+      635
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · pre[2].line",
+     "text": "Often, greed is the result of losing so often that you need the trades that go in your favor to produce ridiculously high returns.",
+     "spans": [
+      [
+       0,
+       130
+      ]
+     ],
+     "carried": 24,
+     "words": 24,
+     "hb": [
+      636
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · pre[1].line",
+     "text": "Finally, there is one regret you should experience: the regret of not making the most of an opportunity to learn, change, and grow.",
+     "spans": [
+      [
+       0,
+       131
+      ]
+     ],
+     "carried": 23,
+     "words": 23,
+     "hb": [
+      624
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.earnings",
+     "text": "Identify the binary events inside your trade timeframe before you enter. If they add risk you cannot measure, there is no trade.",
+     "spans": [
+      [
+       0,
+       128
+      ]
+     ],
+     "carried": 22,
+     "words": 22,
+     "hb": [
+      347
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Despite, Not Without · cue 6",
+     "text": "And the last stage of fear is the “F it” stage. If you ever hear yourself say it, stop. Turn off your platform and walk away. I am being dead serious here.",
+     "spans": [
+      [
+       13,
+       47
+      ],
+      [
+       82,
+       155
+      ]
+     ],
+     "carried": 22,
+     "words": 32,
+     "hb": [
+      600
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Know Them by Name · cards[4].key",
+     "text": "It is good to be hopeful, but it is very bad to be so hopeful that you ignore your trading rules.",
+     "spans": [
+      [
+       0,
+       97
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      631
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.level",
+     "text": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "spans": [
+      [
+       0,
+       109
+      ]
+     ],
+     "carried": 21,
+     "words": 21,
+     "hb": [
+      515
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Despite, Not Without · cards[3].key",
+     "text": "This is why I never enter a trade without a stop. A stop sets the maximum loss I find acceptable.",
+     "spans": [
+      [
+       0,
+       97
+      ]
+     ],
+     "carried": 20,
+     "words": 20,
+     "hb": [
+      590
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Know Them by Name · cards[2].key",
+     "text": "The only metric that matters in trading is not winning or losing. It is: DID YOU FOLLOW THE TRADE RULES.",
+     "spans": [
+      [
+       0,
+       104
+      ]
+     ],
+     "carried": 20,
+     "words": 20,
+     "hb": [
+      610,
+      613
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[2]",
+     "text": "The only metric that matters in trading is not winning or losing. It is: DID YOU FOLLOW THE TRADE RULES.",
+     "spans": [
+      [
+       0,
+       104
+      ]
+     ],
+     "carried": 20,
+     "words": 20,
+     "hb": [
+      610,
+      613
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Despite, Not Without · cards[5].key",
+     "text": "If you ever experience this, stop. Turn off your platform and walk away. I am being dead serious here.",
+     "spans": [
+      [
+       0,
+       102
+      ]
+     ],
+     "carried": 19,
+     "words": 19,
+     "hb": [
+      600
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Impatience, Anger, and Starting Small · cards[5].key",
+     "text": "But no matter the total size of their accounts, I tell them to start trading with two contracts. Period.",
+     "spans": [
+      [
+       0,
+       104
+      ]
+     ],
+     "carried": 19,
+     "words": 19,
+     "hb": [
+      661
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Impatience, Anger, and Starting Small · pre[2].line",
+     "text": "But no matter what they have in total, I instruct them to allocate only $20,000 to start with.",
+     "spans": [
+      [
+       0,
+       94
+      ]
+     ],
+     "carried": 19,
+     "words": 19,
+     "hb": [
+      661
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Impatience, Anger, and Starting Small · cards[3].key",
+     "text": "If you start feeling it, stop. Turn off your screen and walk away for at least four hours.",
+     "spans": [
+      [
+       0,
+       90
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      655
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Impatience, Anger, and Starting Small · checks[1].why",
+     "text": "If you start feeling it, stop. Turn off your screen and walk away for at least four hours.",
+     "spans": [
+      [
+       0,
+       90
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      655
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Impatience, Anger, and Starting Small · pre[1].line",
+     "text": "Their problem was lacking the discipline to do nothing, and you cannot fix that one by studying harder.",
+     "spans": [
+      [
+       0,
+       103
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      641
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.r",
+     "text": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+     "spans": [
+      [
+       0,
+       74
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      278
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[3]",
+     "text": "If you start feeling it, stop. Turn off your screen and walk away for at least four hours.",
+     "spans": [
+      [
+       0,
+       90
+      ]
+     ],
+     "carried": 18,
+     "words": 18,
+     "hb": [
+      655
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Impatience, Anger, and Starting Small · cue 4",
+     "text": "You’ll know revenge trading when you see it. If you start feeling it, stop. Turn off your screen and walk away for at least four hours.",
+     "spans": [
+      [
+       45,
+       135
+      ]
+     ],
+     "carried": 18,
+     "words": 26,
+     "hb": [
+      655
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.index",
+     "text": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+     "spans": [
+      [
+       0,
+       91
+      ]
+     ],
+     "carried": 17,
+     "words": 17,
+     "hb": [
+      330
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Impatience, Anger, and Starting Small · cue 1",
+     "text": "Impatience is different. The others hit you inside a trade. Impatience gets you into trades you should never have taken. It creeps in, first as restlessness, then as rationalization. Close enough. Good story. Two hours of nothing feels like falling behind.",
+     "spans": [
+      [
+       71,
+       113
+      ],
+      [
+       121,
+       182
+      ]
+     ],
+     "carried": 17,
+     "words": 41,
+     "hb": [
+      640
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Impatience, Anger, and Starting Small · cue 2",
+     "text": "The market does not reward activity; it rewards patience. Sit on your hands. It’s not lazy. It’s one of the most disciplined things you can do. If you’re trading just to be trading, that is impatience with a brokerage account.",
+     "spans": [
+      [
+       0,
+       57
+      ],
+      [
+       97,
+       139
+      ]
+     ],
+     "carried": 17,
+     "words": 40,
+     "hb": [
+      642
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Despite, Not Without · boss.line",
+     "text": "PROTECTING CAPITAL makes it entirely possible to learn to trade despite your emotions and achieve success.",
+     "spans": [
+      [
+       0,
+       106
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      580
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Despite, Not Without · cue 7",
+     "text": "PROTECTING CAPITAL makes it entirely possible to learn to trade despite your emotions and achieve success.",
+     "spans": [
+      [
+       0,
+       106
+      ]
+     ],
+     "carried": 16,
+     "words": 16,
+     "hb": [
+      580
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Despite, Not Without · checks[1].why",
+     "text": "The goal is not trading without emotion, which cannot be done, but trading despite it.",
+     "spans": [
+      [
+       0,
+       86
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      672
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Despite, Not Without · pre[2].line",
+     "text": "It is to make sure that your losses are small enough to be easily recovered.",
+     "spans": [
+      [
+       0,
+       76
+      ]
+     ],
+     "carried": 15,
+     "words": 15,
+     "hb": [
+      598
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Impatience, Anger, and Starting Small · cards[4].key",
+     "text": "Paper trading is pretend trading, and no one has ever gotten rich pretend trading.",
+     "spans": [
+      [
+       0,
+       82
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      660
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Impatience, Anger, and Starting Small · boss.line",
+     "text": "They are the ones who feel all of it and follow their methodology anyway.",
+     "spans": [
+      [
+       0,
+       73
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      664
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Impatience, Anger, and Starting Small · cue 5",
+     "text": "And don’t paper trade. Zero skin in the game, so you trade with more risk and less control. Paper trading is pretend trading, and no one has ever gotten rich pretend trading.",
+     "spans": [
+      [
+       92,
+       174
+      ]
+     ],
+     "carried": 14,
+     "words": 32,
+     "hb": [
+      660
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P3 Impatience, Anger, and Starting Small · cue 7",
+     "text": "They are the ones who feel all of it and follow their methodology anyway.",
+     "spans": [
+      [
+       0,
+       73
+      ]
+     ],
+     "carried": 14,
+     "words": 14,
+     "hb": [
+      664
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Despite, Not Without · cards[1].key",
+     "text": "What is an achievable goal is to learn to trade despite your emotions.",
+     "spans": [
+      [
+       0,
+       70
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      579
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[4].why",
+     "text": "What is an achievable goal is to learn to trade despite your emotions.",
+     "spans": [
+      [
+       0,
+       70
+      ]
+     ],
+     "carried": 13,
+     "words": 13,
+     "hb": [
+      579
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Know Them by Name · cue 3",
+     "text": "Exuberance. A string of winners and you’re the king of the world. The Superman Effect. You cannot fly. The only metric that matters is not winning or losing. It is: did you follow the trade rules?",
+     "spans": [
+      [
+       132,
+       195
+      ]
+     ],
+     "carried": 13,
+     "words": 36,
+     "hb": [
+      610
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · visual.states[8].move",
+     "text": "Turn off your screen and walk away for at least four hours.",
+     "spans": [
+      [
+       0,
+       59
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      655
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · boss.line",
+     "text": "Learn to spot yours. Name them out loud if you have to.",
+     "spans": [
+      [
+       0,
+       55
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      669
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[6]",
+     "text": "Learn to spot yours. Name them out loud if you have to.",
+     "spans": [
+      [
+       0,
+       55
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      669
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Know Them by Name · cue 7",
+     "text": "Learn to spot yours. Name them out loud if you have to.",
+     "spans": [
+      [
+       0,
+       55
+      ]
+     ],
+     "carried": 12,
+     "words": 12,
+     "hb": [
+      669
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · why.line",
+     "text": "You cannot interrupt something you cannot identify while it is happening.",
+     "spans": [
+      [
+       0,
+       73
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      674
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Despite, Not Without · cards[2].key",
+     "text": "And yes, I have actually counted the time it takes me.",
+     "spans": [
+      [
+       0,
+       54
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      580
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · visual.states[6].move",
+     "text": "do not add risk by adding time or, even worse, more money",
+     "spans": [
+      [
+       0,
+       51
+      ]
+     ],
+     "carried": 11,
+     "words": 12,
+     "hb": [
+      635
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · pre[1].options[3]",
+     "text": "Not making the most of an opportunity to learn, change and grow",
+     "spans": [
+      [
+       0,
+       58
+      ]
+     ],
+     "carried": 11,
+     "words": 12,
+     "hb": [
+      624
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.time",
+     "text": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 11,
+     "words": 11,
+     "hb": [
+      321
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[3].pool[13].options[1]",
+     "text": "Do not let fear take you out of a trade that is winning",
+     "spans": [
+      [
+       3,
+       47
+      ]
+     ],
+     "carried": 11,
+     "words": 13,
+     "hb": [
+      599
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[3].pool[13].answer",
+     "text": "Do not let fear take you out of a trade that is winning",
+     "spans": [
+      [
+       3,
+       47
+      ]
+     ],
+     "carried": 11,
+     "words": 13,
+     "hb": [
+      599
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Despite, Not Without · cue 1",
+     "text": "I used to teach a section called How to Trade Without Emotions. After a few years I threw it out. It’s impossible. What you can do is trade despite them.",
+     "spans": [
+      [
+       0,
+       53
+      ]
+     ],
+     "carried": 11,
+     "words": 30,
+     "hb": [
+      667
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[7].explain",
+     "text": "Price discovery levels, the R, the projected gain and loss: measured, and they decide.",
+     "spans": [
+      [
+       0,
+       58
+      ]
+     ],
+     "carried": 10,
+     "words": 14,
+     "hb": [
+      559
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Know Them by Name · cards[1].key",
+     "text": "And FOMO is based on zero analysis and 100% emotion.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      605
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Know Them by Name · checks[1].why",
+     "text": "And FOMO is based on zero analysis and 100% emotion.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      605
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].entries[1].line",
+     "text": "And FOMO is based on zero analysis and 100% emotion.",
+     "spans": [
+      [
+       0,
+       52
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      605
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[4].prompt",
+     "text": "What is an achievable goal is to learn to trade _____ your emotions.",
+     "spans": [
+      [
+       0,
+       47
+      ]
+     ],
+     "carried": 10,
+     "words": 12,
+     "hb": [
+      579
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[3].pool[15].explain",
+     "text": "Not the ones who never feel fear, greed or anger.",
+     "spans": [
+      [
+       0,
+       49
+      ]
+     ],
+     "carried": 10,
+     "words": 10,
+     "hb": [
+      664
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Despite, Not Without · cue 2",
+     "text": "Thirty years in, I still feel all of it. A big winner, I’m excited. A loser stings. The difference is my brain switches to the analytical side in about five seconds. And yes, I have actually counted.",
+     "spans": [
+      [
+       102,
+       156
+      ]
+     ],
+     "carried": 10,
+     "words": 37,
+     "hb": [
+      673
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[2].explain",
+     "text": "Tier 1 decides. Tier 2 only tells you which way the wind is blowing.",
+     "spans": [
+      [
+       23,
+       68
+      ]
+     ],
+     "carried": 9,
+     "words": 14,
+     "hb": [
+      560
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Despite, Not Without · visual.rows[1].instead",
+     "text": "A stop sets the maximum loss I find acceptable.",
+     "spans": [
+      [
+       0,
+       47
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      590
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · visual.states[1].move",
+     "text": "A stop sets the maximum loss I find acceptable.",
+     "spans": [
+      [
+       0,
+       47
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      590
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · visual.states[7].move",
+     "text": "The market does not reward activity; it rewards patience.",
+     "spans": [
+      [
+       0,
+       57
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      642
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Impatience, Anger, and Starting Small · cards[2].key",
+     "text": "The market does not reward activity; it rewards patience.",
+     "spans": [
+      [
+       0,
+       57
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      642
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[3].entries[5].line",
+     "text": "You will know revenge trading when you see it.",
+     "spans": [
+      [
+       0,
+       46
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      655
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[1]",
+     "text": "A stop sets the maximum loss I find acceptable.",
+     "spans": [
+      [
+       0,
+       47
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      590
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Commitment · rules[4]",
+     "text": "The market does not reward activity; it rewards patience.",
+     "spans": [
+      [
+       0,
+       57
+      ]
+     ],
+     "carried": 9,
+     "words": 9,
+     "hb": [
+      642
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Despite, Not Without · cue 4",
+     "text": "Start with fear of losing. I don’t fear losing. Losing is part of the game. Accept that you might lose before you enter, and that’s exactly what the stop is for. A stop sets the maximum loss I find acceptable.",
+     "spans": [
+      [
+       162,
+       209
+      ]
+     ],
+     "carried": 9,
+     "words": 40,
+     "hb": [
+      590
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Know Them by Name · cue 2",
+     "text": "FOMO. Fear of missing out. It comes from jealousy. It pushes your risk up to where you’d have to be right so often it’s statistically impossible. FOMO is based on zero analysis and 100% emotion.",
+     "spans": [
+      [
+       146,
+       194
+      ]
+     ],
+     "carried": 9,
+     "words": 35,
+     "hb": [
+      605
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[3].explain",
+     "text": "Risk a dollar to make at least two. No exceptions.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 10,
+     "hb": [
+      548
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Before You Begin · warm.pool[4].why",
+     "text": "Tier 1 is the maths and it decides.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      554
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Despite, Not Without · pre[2].options[1]",
+     "text": "To make sure your losses are small enough to be easily recovered",
+     "spans": [
+      [
+       13,
+       54
+      ]
+     ],
+     "carried": 8,
+     "words": 12,
+     "hb": [
+      598
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · visual.states[4].move",
+     "text": "Stop looking in the rearview mirror of life",
+     "spans": [
+      [
+       0,
+       43
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      621
+     ]
+    },
+    {
+     "part": "Learn",
+     "where": "Know Them by Name · visual.states[5].move",
+     "text": "Hope that overrides your rules stopped being hope",
+     "spans": [
+      [
+       0,
+       49
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      677
+     ]
+    },
+    {
+     "part": "Cards",
+     "where": "Impatience, Anger, and Starting Small · cards[1].try.options[2]",
+     "text": "Getting you into trades you should never have taken",
+     "spans": [
+      [
+       8,
+       51
+      ]
+     ],
+     "carried": 8,
+     "words": 9,
+     "hb": [
+      640
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.events",
+     "text": "If they do, do not take the trade.",
+     "spans": [
+      [
+       0,
+       34
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      328
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.tier1",
+     "text": "Tier 1 is the maths and it decides.",
+     "spans": [
+      [
+       0,
+       35
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      554
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Practice · exercises[4].rules.anger",
+     "text": "Close the platform and go for a walk.",
+     "spans": [
+      [
+       0,
+       37
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      680
+     ]
+    },
+    {
+     "part": "Exercises",
+     "where": "Chapter test · levels[1].pool[6].explain",
+     "text": "Fear, FOMO, exuberance, regret, hope, greed, impatience, anger.",
+     "spans": [
+      [
+       0,
+       63
+      ]
+     ],
+     "carried": 8,
+     "words": 8,
+     "hb": [
+      674
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P1 Despite, Not Without · cue 5",
+     "text": "Fear also wears a more respectable coat: the Pursuit of Perfection. Always one more thing to study before you’re ready. And then, at the button, “It just doesn’t FEEL right.” Of course it doesn’t. An unknown future can be scary.",
+     "spans": [
+      [
+       146,
+       187
+      ]
+     ],
+     "carried": 8,
+     "words": 40,
+     "hb": [
+      596
+     ]
+    },
+    {
+     "part": "Videos",
+     "where": "P2 Know Them by Name · cue 5",
+     "text": "Hope. Good, until it overrides your rules. Then it’s the Slot Machine Effect, pulling the handle for the rush. Take the money and set it on fire. At least you’ll be warm.",
+     "spans": [
+      [
+       120,
+       154
+      ]
+     ],
+     "carried": 8,
+     "words": 32,
+     "hb": [
+      630
+     ]
+    }
+   ]
+  }
+ }
+}

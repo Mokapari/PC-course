@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagram cards: master (draft) · Protect Capital</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+/* Diagram card master (Av, 1 Nov): an editing draft of every key-term card,
+   by module. Left: the term and its HB glossary description. Right: four
+   samples, A the current card, B to D to come. Redo asks Claude for another
+   version of that slot; Pick marks the ones to keep, more than one allowed
+   (Av, 20 Nov: pick is a list, an old single pick reads as a list of one).
+   Saves to edits/cards.json. */
+.wrap { max-width: 1320px; }
+.mod-h { border-top: 2px solid var(--ink); margin: 44px 0 0; padding-top: 12px; display: flex; gap: 14px; align-items: baseline; }
+.mod-h b { font: 700 40px/1 var(--big, "D-DIN Condensed"); color: var(--red); }
+.mod-h h2 { margin: 0; font-size: 24px; }
+.ch-h { color: var(--dim); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin: 22px 0 0; }
+.card { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 28px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.card h3 { margin: 0 0 6px; font-size: 20px; }
+.card .def { font-size: 15px; line-height: 1.5; margin: 0 0 8px; }
+.card .src { color: var(--dim); font-size: 13px; }
+.card textarea { width: 100%; min-height: 64px; margin-top: 12px; background: transparent; color: var(--ink); border: 1px solid var(--line); font: 14px Inter, sans-serif; padding: 8px; resize: vertical; }
+.samples { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.sample { border: 2px solid var(--line); display: flex; flex-direction: column; }
+.sample.picked { border-color: var(--red); }
+.sample .lab { display: flex; justify-content: space-between; align-items: center; padding: 6px 10px; font: 700 12px Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.sample .plate { background: #f1eee8; min-height: 190px; display: grid; place-items: center; padding: 10px; }
+.sample .plate svg { max-width: 100%; height: auto; }
+.sample .plate svg.tcard { width: 100%; max-width: 440px; }
+.sample .ph { color: #6e6a62; font-size: 13px; text-align: center; padding: 16px; line-height: 1.45; }
+.sample .ctl { display: flex; gap: 8px; padding: 8px 10px; }
+.sample .ctl button { background: none; color: var(--ink); border: 2px solid var(--line); padding: 5px 10px; font: 600 12px Inter, sans-serif; cursor: pointer; }
+.sample .ctl button:hover { border-color: var(--ink); }
+.sample.picked .ctl .pick { background: var(--red); border-color: var(--red); color: #fff; }
+.sum { display: flex; gap: 28px; margin: 18px 0 0; color: var(--dim); font-size: 14px; }
+/* Reload (Av, 19 Nov): fixed at the top right, as the deck's title bar reload. */
+.reload { position: fixed; top: 10px; right: 16px; z-index: 10; background: #000; color: var(--ink); border: 2px solid var(--line); padding: 5px 10px; font: 600 13px Inter, sans-serif; cursor: pointer; display: flex; gap: 6px; align-items: center; }
+.reload:hover { border-color: var(--ink); }
+.reload svg { width: 14px; height: 14px; }
+.sum .clr { margin-left: auto; align-self: center; background: none; color: var(--ink); border: 2px solid var(--line); padding: 6px 12px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+.sum .clr:hover { border-color: var(--red); }
+.sum b { color: var(--ink); font: 700 26px/1 var(--big, "D-DIN Condensed"); display: block; }
+.st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .9; }
+@media (max-width: 900px) { .card { grid-template-columns: 1fr; } }
+
+/* ------------------------------------------------------------ fits redo
+   Where this course fits, redone (Av, 20 Nov): four options on Av's groups,
+   Learn, Practice, Trading Tools, Community. HTML on the cream plate so the
+   words stay at reading size and reflow on a phone. Notes, Pick and Redo
+   save to edits/fits-redo.json. */
+.fx { border-top: 2px solid var(--ink); margin: 64px 0 0; padding-top: 12px; }
+.fx > h2 { font-size: 28px; margin: 6px 0 8px; }
+.fx > .lede { max-width: 80ch; }
+.fx-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; }
+@media (max-width: 1000px) { .fx-grid { grid-template-columns: 1fr; } }
+.fx-opt { border: 2px solid var(--line); display: flex; flex-direction: column; }
+.fx-opt.picked { border-color: var(--red); }
+.fx-opt .lab { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 8px 12px; }
+.fx-opt .lab b { font: 700 13px Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.fx-opt .lab span { color: var(--dim); font-size: 14px; text-align: right; }
+.fx-opt .ctl { display: flex; gap: 8px; padding: 8px 12px; align-items: center; }
+.fx-opt .ctl button { height: auto; min-height: 0; flex: none; background: none; color: var(--ink); border: 2px solid var(--line); padding: 5px 10px; font: 600 12px Inter, sans-serif; cursor: pointer; }
+.fx-opt.picked .ctl .fx-pick { background: var(--red); border-color: var(--red); color: #fff; }
+.fx-opt .ctl .fx-redo.on { border-color: var(--ink); }
+.fx-opt textarea { margin: 0 12px 12px; width: auto; min-height: 60px; background: transparent; color: var(--ink); border: 1px solid var(--line); font: 14px Inter, sans-serif; padding: 8px; resize: vertical; }
+.fx-st { color: var(--dim); font-size: 13px; margin-left: auto; align-self: center; }
+
+.fp { container-type: inline-size; background: #f1eee8; color: #151413; padding: 26px 24px 20px; font-family: Inter, sans-serif; flex: 1; }
+.fp ul { list-style: none; margin: 0; padding: 0; }
+.fp .k { font: 700 12px Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+.fp .it { font-size: 16px; line-height: 1.3; }
+.fp .here { color: #C72026; font-weight: 700; }
+.fp .here::after { content: "you are here"; display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; margin-top: 1px; }
+.fp .rule { background: #C72026; color: #fff; font: 800 15px Inter, sans-serif; letter-spacing: .14em; text-transform: uppercase; text-align: center; padding: 11px 12px; }
+.fp .cap { margin-top: 12px; font-size: 12px; color: #57534d; border-top: 2px solid #151413; padding-top: 8px; }
+/* A: four columns on the rule */
+.fa .cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 14px; }
+.fa .col { border-left: 2px solid #151413; padding: 0 0 22px 12px; }
+.fa .col .k { margin-bottom: 10px; }
+.fa .col li { margin-top: 9px; }
+@container (max-width: 520px) { .fa .cols { grid-template-columns: 1fr 1fr; gap: 18px 12px; } }
+/* B: the rule at the centre, four quarters */
+.fb .q { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; position: relative; }
+.fb .box { border: 2px solid #151413; padding: 14px 14px 16px; min-height: 150px; }
+.fb .box:nth-child(2), .fb .box:nth-child(4) { text-align: right; }
+.fb .box:nth-child(3), .fb .box:nth-child(4) { display: flex; flex-direction: column; justify-content: flex-end; }
+.fb .box .k { margin-bottom: 8px; }
+.fb .box li { margin-top: 6px; }
+.fb .hub { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 132px; height: 132px; border-radius: 50%; background: #C72026; color: #fff; display: grid; place-items: center; text-align: center; font: 800 13px/1.25 Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; box-shadow: 0 0 0 8px #f1eee8; }
+@container (max-width: 460px) { .fb .hub { position: static; transform: none; margin: 4px auto; grid-column: 1 / -1; order: 2; width: 110px; height: 110px; } .fb .q { grid-template-columns: 1fr; } .fb .box { min-height: 0; text-align: left !important; } .fb .box:nth-child(1), .fb .box:nth-child(2) { order: 1; } .fb .box:nth-child(3), .fb .box:nth-child(4) { order: 3; } }
+/* C: the loop a trader goes round */
+.fc .loop { display: grid; grid-template-columns: 1fr 34px 1fr; grid-template-rows: auto 34px auto; align-items: stretch; }
+.fc .stp { border-top: 4px solid #151413; padding: 8px 0 0; }
+.fc .stp .n { font: 700 26px/1 "D-DIN Condensed", Inter, sans-serif; color: #C72026; }
+.fc .stp .k { display: block; margin: 4px 0 8px; }
+.fc .stp li { margin-top: 6px; }
+.fc .ar { display: grid; place-items: center; font: 700 22px/1 Inter, sans-serif; color: #151413; }
+.fc .mid { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; }
+.fc .mid .ln { flex: 1; height: 2px; background: #151413; }
+.fc .mid .rule { padding: 6px 12px; font-size: 12px; }
+.fc .ret { font-size: 12px; color: #57534d; margin-top: 10px; text-align: center; }
+@container (max-width: 460px) { .fc .loop { grid-template-columns: 1fr; grid-template-rows: none; gap: 10px; } .fc .ar { display: none; } .fc .o1 { order: 1; } .fc .o2 { order: 2; } .fc .o3 { order: 3; } .fc .o4 { order: 4; } .fc .mid { order: 5; } }
+/* D: built up from the rule, community around it */
+.fd .frame { display: grid; grid-template-columns: 1fr 120px; gap: 0; border: 2px solid #151413; }
+.fd .stack { display: flex; flex-direction: column; }
+.fd .lvl { display: grid; grid-template-columns: 120px 1fr; gap: 12px; align-items: baseline; padding: 12px 14px; border-bottom: 2px solid #151413; }
+.fd .lvl ul { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.fd .side { border-left: 2px solid #151413; padding: 12px 14px; background: #e4dfd5; }
+.fd .side .k { margin-bottom: 10px; }
+.fd .side li { margin-top: 8px; }
+.fd .stack .rule { border-bottom: 0; }
+@container (max-width: 520px) { .fd .frame { grid-template-columns: 1fr; } .fd .side { border-left: 0; border-top: 2px solid #151413; } .fd .side ul { display: flex; flex-wrap: wrap; gap: 4px 16px; } .fd .lvl { grid-template-columns: 1fr; gap: 6px; } }
+
+/* Where this course fits, four connected versions (Av, 20 Nov: "the web is a
+   bit clunky; try a web, a mind map and two more"). One data set, one way of
+   lighting: hover, keyboard focus or a tap on a name, a group or a line. */
+.fw { margin-top: 28px; border: 2px solid var(--line); display: flex; flex-direction: column; }
+.fw.picked { border-color: var(--red); }
+.fw .lab { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; padding: 8px 12px; }
+.fw .lab b { font: 700 13px Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.fw .lab span { color: var(--dim); font-size: 14px; text-align: right; }
+.fw .ctl { display: flex; gap: 8px; padding: 8px 12px; align-items: center; }
+.fw .ctl button { background: none; color: var(--ink); border: 2px solid var(--line); padding: 5px 10px; font: 600 12px Inter, sans-serif; cursor: pointer; flex: none; }
+.fw.picked .ctl .fw-pick { background: var(--red); border-color: var(--red); color: #fff; }
+.fw .ctl .fw-redo.on { border-color: var(--ink); }
+.fw textarea { margin: 0 12px 12px; min-height: 56px; background: transparent; color: var(--ink); border: 1px solid var(--line); font: 14px Inter, sans-serif; padding: 8px; resize: vertical; }
+.fw-plate.fm { padding: 14px 16px 12px; }
+</style>
+</head>
+<body>
+<button class="reload" title="Reload the page" onclick="document.activeElement.blur(); setTimeout(() => location.reload(), 400)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg>Reload</button>
+<main class="wrap" style="padding-bottom:96px">
+  <p><a class="sub" href="../index.html">&larr; The course</a></p>
+  <div class="kicker">PROTECT CAPITAL · DRAFT</div>
+  <h1>Diagram cards: master</h1>
+  <p class="lede">Every key-term card, by module and Handbook chapter. Left: the term and its description from the Handbook glossary. Right: four samples. <b>A</b> is the current card (style A, before the Night grid look). <b>B</b> to <b>D</b> are new drafts in the course look, square so they work in the course and in the app: <b>B</b> the term where it lives (on the chart, the calendar or a worked sequence), <b>C</b> the shape of the idea, <b>D</b> another picture of the same idea, often an everyday image (redrawn 12 Nov, was a text flash card). Terms with no current card get a new <b>A</b> too. Every word and number is from the Handbook glossary; charts are Stock XYZ, illustrative. <b>Redo</b> asks for another version of that slot (Claude draws it next session); <b>Pick</b> marks the ones to keep; pick two or more when each has something that works. Picks, redo requests and notes save to <code>course/dev/edits/cards.json</code>.</p>
+  <div class="sum" id="sum"></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Saves as you click</div>
+<script src="../assets/diagrams.js"></script>
+<script src="../assets/termcards.js"></script>
+<script src="../assets/fitsmap.js"></script>
+<script>
+const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null && v !== false) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+// HB chapter to course module (OUTLINE module structure). Preface and terms with no chapter sit in Module 1.
+const MODULE = ch => ch == null || ch <= 4 ? 1 : ch <= 7 ? 2 : ch <= 11 ? 3 : ch <= 15 ? 4 : ch <= 19 ? 5 : 6;
+Promise.all([fetch("../content/glossary.json").then(r => r.json()), fetch("../content/course.json").then(r => r.json()),
+             fetch("edits/cards.json").then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([G, C, DB]) => {
+  const st = document.getElementById("st");
+  const save = () => fetch("/dev-save/cards", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved " + new Date().toLocaleTimeString() : "Not saved: run python3 tools/serve.py"; });
+  // Picks are a list (Av, 20 Nov); an old single pick becomes a list of one.
+  const picks = d => d.pick == null ? [] : Array.isArray(d.pick) ? d.pick : [d.pick];
+  Object.values(DB).forEach(d => { d.pick = picks(d); });
+  const rec = term => DB[term] = DB[term] || { pick: [], redo: {}, note: "" };
+  const titles = Object.fromEntries(C.modules.filter(m => typeof m.n === "number").map(m => [m.n, m.title]));
+  const E = G.entries.slice().sort((a, b) => MODULE(a.hbCh) - MODULE(b.hbCh) || (a.hbCh ?? -1) - (b.hbCh ?? -1) || a.term.localeCompare(b.term));
+  const drawn = E.filter(e => e.diagram && Diagrams.has(e.diagram)).length;
+  document.getElementById("sum").append(h("div", {}, h("b", { text: E.length }), "cards"), h("div", {}, h("b", { text: drawn }), "with a current diagram"),
+    h("div", {}, h("b", { text: E.length - drawn }), "no diagram yet"), h("div", {}, h("b", { text: Object.values(DB).filter(d => d.pick.length).length }), "picked"));
+  // Clear notes (Av, 19 Nov): empties every card's note. Picks and Redo requests stay.
+  // The notes are saved first to edits/cards-notes-backup.json.
+  const notes = [];
+  const clr = h("button", { class: "clr", text: "Clear notes" });
+  clr.onclick = () => {
+    const n = Object.values(DB).filter(d => d.note && d.note.trim()).length;
+    if (!n) { st.textContent = "No notes to clear"; return; }
+    if (!confirm(`Clear the notes on ${n} cards? Picks and Redo requests stay. The notes are saved to edits/cards-notes-backup.json first.`)) return;
+    const backup = Object.fromEntries(Object.entries(DB).filter(([, d]) => d.note).map(([k, d]) => [k, d.note]));
+    fetch("/dev-save/cards-notes-backup", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(backup) })
+      .then(r => { if (!r.ok) throw 0; Object.values(DB).forEach(d => { d.note = ""; }); notes.forEach(ta => { ta.value = ""; }); save(); })
+      .catch(() => { st.textContent = "Not cleared: run python3 tools/serve.py"; });
+  };
+  document.getElementById("sum").append(clr);
+  const host = document.getElementById("host");
+  let lastM = null, lastCh;
+  E.forEach(e => {
+    const m = MODULE(e.hbCh);
+    if (m !== lastM) { host.append(h("div", { class: "mod-h" }, h("b", { text: String(m).padStart(2, "0") }), h("h2", { text: `Module ${m}: ${titles[m] || ""}` }))); lastM = m; lastCh = undefined; }
+    if (e.hbCh !== lastCh) { host.append(h("div", { class: "ch-h", text: e.hbCh == null ? "From the Module 1 lessons" : e.hbCh === 0 ? `Handbook Preface: ${e.hbTitle}` : `Handbook Chapter ${e.hbCh}: ${e.hbTitle}` })); lastCh = e.hbCh; }
+    const d = DB[e.term] || {};
+    const note = h("textarea", { placeholder: "Note for this card" }); note.value = d.note || "";
+    note.onchange = () => { rec(e.term).note = note.value; save(); };
+    notes.push(note);
+    const left = h("div", {}, h("h3", { text: e.term }), h("p", { class: "def", text: e.def }), h("div", { class: "src", text: e.source }), note);
+    const samples = h("div", { class: "samples" });
+    const boxes = [];
+    TermCards.slots(e.term).forEach(slot => {
+      const plate = h("div", { class: "plate" });
+      // A redrawn A replaces the current diagram on this page.
+      let form = slot === "A" && e.diagram && Diagrams.has(e.diagram) && !TermCards.redrawn(e.term, "A") ? "current" : "";
+      const tc = !form && TermCards.make(e, slot);
+      if (tc) { plate.append(tc.svg); form = tc.form; }
+      else if (slot === "A" && e.diagram && Diagrams.has(e.diagram)) { try { plate.append(Diagrams.term(e.diagram)); } catch (err) { plate.append(h("div", { class: "ph", text: "Current diagram failed to draw" })); } }
+      else {
+        const n = (d.redo || {})[slot] || 0;
+        plate.append(h("div", { class: "ph", text: slot === "A" ? "No diagram yet (left without one on purpose, 18 Oct)" : n ? `Version ${slot} requested (${n}). Claude draws it next session.` : `Version ${slot}: to come` }));
+      }
+      const box = h("div", { class: "sample" + (picks(d).includes(slot) ? " picked" : "") });
+      const pick = h("button", { class: "pick", text: "Pick" });
+      pick.onclick = () => { const r = rec(e.term); r.pick = r.pick.includes(slot) ? r.pick.filter(s => s !== slot) : [...r.pick, slot].sort(); box.classList.toggle("picked", r.pick.includes(slot)); save(); };
+      const ctl = h("div", { class: "ctl" }, pick);
+      // Redo on every slot, A too (Av, 19 Nov).
+      const redo = h("button", { text: "Redo" });
+      redo.onclick = () => { const r = rec(e.term); r.redo[slot] = (r.redo[slot] || 0) + 1; redo.textContent = `Redo requested (${r.redo[slot]})`; save(); };
+      // A redrawn slot answers the requests made before it was drawn; a later click asks again.
+      const asked = (d.redo || {})[slot] || 0, answered = TermCards.answered(e.term, slot);
+      if (asked > answered) redo.textContent = `Redo requested (${asked})`;
+      ctl.append(redo);
+      const on = TermCards.redrawn(e.term, slot);
+      box.append(h("div", { class: "lab" }, h("span", { text: (form ? `${slot} · ${form}` : slot) + (on ? ` · new ${on}` : "") })), plate, ctl);
+      boxes.push([slot, box]); samples.append(box);
+    });
+    host.append(h("div", { class: "card", id: "c-" + e.term.toLowerCase().replace(/[^a-z0-9]+/g, "-") }, left, samples));
+  });
+});
+</script>
+
+<section class="fx" id="fits">
+  <div class="kicker">ORIENTATION · DIAGRAM · REDO 20 NOV</div>
+  <h2>Where this course fits: four options</h2>
+  <p class="lede">Your groups (Av, 20 Nov): <b>Learn</b> the Handbook, this course, mentoring, the morning trading sessions, daily trade ideas; <b>Practice</b> the Workbook, the Drills app; <b>Trading Tools</b> the Fight Club Platform, the Trading Bot; <b>Community</b> Discord, Substack, YouTube, X. Names as the Handbook gives them, Chapter 22; the Drills app is new. The course is the one red name. No prices, no offers. Pick, Redo and notes save to <code>course/dev/edits/fits-redo.json</code>. The current Orientation diagram stays until you pick.</p>
+  <div class="fx-grid" id="fx"></div>
+
+<div class="fx-sub"><h2 style="margin:40px 0 4px;font-size:24px">Mind map and orbit: two versions each</h2>
+  <p class="lede" style="max-width:86ch">Mind map 1 is the one now in Orientation (Av, 20 Nov). In all four the links between pieces stay hidden until you hover over, tab to or tap a name or a group; a tap holds it, empty space clears. On a phone each becomes the stacked list. Lines marked (Av) are your words of 20 Nov; the lesson drops the mark. Pick, Redo and notes save to <code>edits/fits-web.json</code>.</p></div>
+<div id="fw-host"></div>
+<script>
+(() => {
+  const V = { mind1: ["Mind map 1 · in Orientation", "The rule in the middle, a branch to each group, the names at the ends."],
+              mind2: ["Mind map 2 · left to right", "The rule as the root on the left, then the groups, then every name in one column."],
+              orbit1: ["Orbit 1 · one ring", "Every name on one ring round the rule, each group an arc of it."],
+              orbit2: ["Orbit 2 · two rings", "The groups on an inner ring, every name on the outer, each joined to its group by a spoke."] };
+  fetch("edits/fits-web.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(DB => {
+    let t; const save = () => { clearTimeout(t); t = setTimeout(() => fetch("/dev-save/fits-web", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) }), 400); };
+    const host = document.getElementById("fw-host");
+    Object.entries(V).forEach(([k, [title, idea]]) => {
+      const box = document.createElement("div"); box.className = "fw" + ((DB.webPick || []).includes(k) ? " picked" : "");
+      box.innerHTML = `<div class="lab"><b>${title}</b><span>${idea}</span></div><div class="fw-plate"></div><div class="ctl"><button class="fw-pick">Pick</button><button class="fw-redo${(DB.webRedo || {})[k] ? " on" : ""}">${(DB.webRedo || {})[k] ? "Redo requested" : "Redo"}</button></div><textarea placeholder="Note on ${title}"></textarea>`;
+      host.append(box);
+      FitsMap.mount(box.querySelector(".fw-plate"), k, { review: true });
+      const ta = box.querySelector("textarea"); ta.value = (DB.webNotes || {})[k] || ""; ta.oninput = () => { (DB.webNotes = DB.webNotes || {})[k] = ta.value; save(); };
+      box.querySelector(".fw-pick").onclick = () => { const L = DB.webPick = DB.webPick || []; const i = L.indexOf(k); i < 0 ? L.push(k) : L.splice(i, 1); box.classList.toggle("picked", i < 0); save(); };
+      const rb = box.querySelector(".fw-redo"); rb.onclick = () => { const R = DB.webRedo = DB.webRedo || {}; R[k] = !R[k]; rb.classList.toggle("on", R[k]); rb.textContent = R[k] ? "Redo requested" : "Redo"; save(); };
+    });
+  });
+})();
+</script>
+</section>
+<script>
+(() => {
+  const G = {
+    learn: ["The Handbook", ["This course", true], "FightClub Mentoring", "Morning Live Trading Sessions", "Daily Trade Ideas"],
+    practice: ["The Workbook", "The Drills app"],
+    tools: ["The Fight Club Platform", "The Trading Bot"],
+    community: ["Discord", "Substack", "YouTube", "X"],
+  };
+  const NAME = { learn: "Learn", practice: "Practice", tools: "Trading Tools", community: "Community" };
+  const li = x => Array.isArray(x) ? `<li class="it here">${x[0]}</li>` : `<li class="it">${x}</li>`;
+  const ul = k => `<ul>${G[k].map(li).join("")}</ul>`;
+  const CAP = `<div class="cap">Every part is in the Handbook, Chapter 22, except this course and the Drills app. None of it is needed to finish this course.</div>`;
+  const OPT = [
+    ["A", "Four columns on the rule", "Each group stands on PROTECT CAPITAL. Reads left to right as learn, practise, trade, talk.",
+     `<div class="fp fa"><div class="cols">${Object.keys(G).map(k => `<div class="col"><div class="k">${NAME[k]}</div>${ul(k)}</div>`).join("")}</div><div class="rule">Protect Capital</div>${CAP}</div>`],
+    ["B", "The rule at the centre", "Four quarters around one rule, joined to it and not to each other: an ecosystem, not a path (as decided 18 Oct).",
+     `<div class="fp fb"><div class="q">${Object.keys(G).map(k => `<div class="box"><div class="k">${NAME[k]}</div>${ul(k)}</div>`).join("")}<div class="hub">Protect<br>Capital</div></div>${CAP}</div>`],
+    ["C", "The loop", "The order a trader goes round: learn it, practise it, trade it with the tools, talk it over, and back to learning.",
+     `<div class="fp fc"><div class="loop">
+        <div class="stp o1"><span class="n">1</span><span class="k">${NAME.learn}</span>${ul("learn")}</div><div class="ar">&rarr;</div>
+        <div class="stp o2"><span class="n">2</span><span class="k">${NAME.practice}</span>${ul("practice")}</div>
+        <div class="mid"><span class="ln"></span><span class="rule">Protect Capital</span><span class="ln"></span></div>
+        <div class="stp o4"><span class="n">4</span><span class="k">${NAME.community}</span>${ul("community")}</div><div class="ar">&larr;</div>
+        <div class="stp o3"><span class="n">3</span><span class="k">${NAME.tools}</span>${ul("tools")}</div>
+      </div><div class="ret">and back to 1</div>${CAP}</div>`],
+    ["D", "Built up from the rule", "Levels on one foundation, from learning up to the tools; the community runs alongside every level.",
+     `<div class="fp fd"><div class="frame"><div class="stack">
+        <div class="lvl"><div class="k">${NAME.tools}</div>${ul("tools")}</div>
+        <div class="lvl"><div class="k">${NAME.practice}</div>${ul("practice")}</div>
+        <div class="lvl"><div class="k">${NAME.learn}</div>${ul("learn")}</div>
+        <div class="rule">Protect Capital</div></div>
+        <div class="side"><div class="k">${NAME.community}</div>${ul("community")}</div></div>${CAP}</div>`],
+  ];
+  const host = document.getElementById("fx");
+  fetch("edits/fits-redo.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(DB => {
+    DB.pick = DB.pick || []; DB.redo = DB.redo || {}; DB.notes = DB.notes || {};
+    let t;
+    const status = document.createElement("span"); status.className = "fx-st";
+    const save = () => { status.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => fetch("/dev-save/fits-redo", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+      .then(r => { status.textContent = r.ok ? "Saved" : "Not saved: run python3 tools/serve.py"; }).catch(() => { status.textContent = "Not saved: server down"; }), 400); };
+    OPT.forEach(([id, title, idea, plate], i) => {
+      const box = document.createElement("div"); box.className = "fx-opt" + (DB.pick.includes(id) ? " picked" : "");
+      box.innerHTML = `<div class="lab"><b>${id} · ${title}</b><span>${idea}</span></div>${plate}<div class="ctl"><button class="fx-pick">Pick</button><button class="fx-redo${DB.redo[id] ? " on" : ""}">${DB.redo[id] ? "Redo requested" : "Redo"}</button></div><textarea placeholder="Note on option ${id}"></textarea>`;
+      const ta = box.querySelector("textarea"); ta.value = DB.notes[id] || "";
+      ta.oninput = () => { DB.notes[id] = ta.value; save(); };
+      box.querySelector(".fx-pick").onclick = () => { DB.pick = DB.pick.includes(id) ? DB.pick.filter(x => x !== id) : DB.pick.concat(id); box.classList.toggle("picked", DB.pick.includes(id)); save(); };
+      const rb = box.querySelector(".fx-redo");
+      rb.onclick = () => { DB.redo[id] = !DB.redo[id]; rb.classList.toggle("on", DB.redo[id]); rb.textContent = DB.redo[id] ? "Redo requested" : "Redo"; save(); };
+      if (i === 3) box.querySelector(".ctl").append(status);
+      host.append(box);
+    });
+  });
+})();
+</script>
+</body>
+</html>

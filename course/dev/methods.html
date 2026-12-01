@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching Methods</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<style>
+  /* Research page: the interactive web teaching methods report, with small
+     working examples. Plates use the style A colours from diagrams.js. */
+  :root { --pa-bg: #ebe6dd; --pa-ink: #151413; --pa-mid: #8f8a82; --pa-band: #e0d9cc; --pa-green: #2b7d50; }
+  .m-sec { border-top: 1px solid var(--line); padding: 44px 0; }
+  .m-sec h2 { font-size: 24px; font-weight: 700; margin-bottom: 12px; }
+  .m-sec .serif, .m-sec p.serif { font-family: var(--serif); font-size: 19px; max-width: 64ch; }
+  .rule { font-family: var(--serif); font-size: 28px; line-height: 1.25; max-width: 30ch; margin: 8px 0 18px; }
+  .powers { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 18px; }
+  .powers > div { background: var(--ground); padding: 16px; font-size: 14px; }
+  .powers b { display: block; font: 500 22px/1 var(--mono); color: var(--dim); margin-bottom: 8px; }
+  @media (max-width: 760px) { .powers { grid-template-columns: 1fr 1fr; } }
+
+  .demo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 28px; align-items: start; margin-top: 20px; }
+  @media (max-width: 860px) { .demo { grid-template-columns: 1fr; } }
+  .plate { background: var(--pa-bg); color: var(--pa-ink); border-radius: 4px; padding: 0; overflow: hidden; }
+  .plate svg { display: block; width: 100%; height: auto; }
+  .plate .ctl { padding: 14px 18px 18px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; }
+  .plate .btn { color: var(--pa-ink); border-color: #c9c2b5; background: none; }
+  .plate .btn:hover { border-color: var(--pa-ink); }
+  .plate .btn.sel { border-color: var(--pa-ink); background: var(--pa-band); }
+  .plate .btn.primary { background: var(--red); border-color: var(--red); color: #fff; }
+  .plate .say { font-family: var(--serif); font-size: 19px; padding: 0 18px 4px; min-height: 1.4em; }
+  .plate .book { margin: 6px 18px 18px; border-left: 2px solid var(--red); padding: 4px 0 4px 12px; font-family: var(--serif); font-size: 18px; }
+  .plate .book .src { display: block; font-family: var(--display); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--pa-mid); margin-top: 6px; }
+  .plate .note { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--pa-mid); padding: 0 18px 14px; }
+  .plate input[type=range] { accent-color: var(--red); width: 160px; }
+  .plate select { font: 500 14px var(--mono); background: var(--pa-bg); color: var(--pa-ink); border: 1px solid #c9c2b5; border-radius: 2px; padding: 4px; }
+  .plate .mono, .plate b.num { font-family: var(--mono); }
+  .sent { font-family: var(--serif); font-size: 20px; line-height: 1.7; padding: 18px; }
+  .sent .live { font-family: var(--mono); font-size: 16px; background: var(--pa-band); padding: 1px 6px; border-radius: 2px; }
+
+  .meta .label { margin: 0 0 6px; }
+  .meta p { font-size: 14px; color: var(--dim); }
+  .meta p b { color: var(--ink); font-weight: 600; }
+  .tags span { display: inline-block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--line); padding: 3px 8px; margin: 0 6px 6px 0; color: var(--dim); }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 18px 18px; }
+  .card { border: 1px solid #c9c2b5; padding: 12px; font-size: 14px; background: var(--pa-bg); }
+  .card.done { opacity: .55; }
+  .card .out { font-family: var(--serif); font-size: 16px; margin-top: 8px; }
+  .box4 { display: grid; grid-template-columns: 90px 1fr 1fr; gap: 1px; background: #c9c2b5; margin: 0 18px 18px; font-size: 12px; }
+  .box4 > div { background: var(--pa-bg); padding: 10px; min-height: 64px; }
+  .box4 .h { font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--pa-mid); min-height: 0; }
+  .box4 .cell span { display: block; font-family: var(--serif); font-size: 15px; }
+  .box4 .cell.key { background: var(--pa-band); }
+  .chk { padding: 0 18px 10px; }
+  .chk label { display: flex; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--pa-band); font-size: 15px; }
+  .chk .setup { font-family: var(--serif); font-size: 18px; padding: 12px 0; }
+
+  table.cat { width: 100%; border-collapse: collapse; font-size: 14px; margin: 14px 0 28px; }
+  table.cat th { text-align: left; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
+  table.cat td { padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.cat td:first-child { font-family: var(--mono); color: var(--dim); width: 32px; }
+  table.cat td.b { color: var(--dim); white-space: nowrap; }
+  .tablewrap { overflow-x: auto; }
+  ol.rules { padding-left: 22px; max-width: 70ch; }
+  ol.rules li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head">
+    <div class="label">Dev · research · 19 Oct</div>
+    <h1>Teaching with the medium</h1>
+    <p class="lede">What the interactive web can do for this course that the book and the video cannot, from the research report <span class="mono" style="font-size:15px">research/reports/Interactive web teaching methods.md</span>, with six small working examples. Nothing here is in the course yet.</p>
+  </div>
+
+  <section class="m-sec">
+    <div class="label">The one rule</div>
+    <p class="rule">Hold back the answer until the student commits.</p>
+    <p class="serif">The student places the stop, marks the level, makes the call or predicts the number. Only then does the page show the book's line, the next candle or the result, and explain the gap. The strongest evidence in the research sits here: guided discovery, prediction before feedback, step by step feedback and explained feedback all beat their passive versions in large meta-analyses. The admired web forms (explorable essays, interactive journalism, character games) have almost no outcome evidence of their own; they borrow it from these ingredients.</p>
+    <p class="serif">This content has a second job for the medium. A single trade gives noisy feedback, and people judge a decision by its outcome even when they say they should not. Only the screen can lock the decision before the result appears. Your decisions A, B and C are already this rule.</p>
+    <div class="powers">
+      <div><b>1</b>Respond to what the student puts in</div>
+      <div><b>2</b>Hold the answer until they commit</div>
+      <div><b>3</b>Remember them across visits</div>
+      <div><b>4</b>Branch on a decision</div>
+      <div><b>5</b>Give feedback for the answer they chose</div>
+    </div>
+  </section>
+
+  <!-- 1 ------------------------------------------------------------ -->
+  <section class="m-sec">
+    <div class="label">Example 1 · Try it, then see the book</div>
+    <h2>Place the stop first</h2>
+    <div class="demo">
+      <div class="plate" id="d1"></div>
+      <div class="meta">
+        <div class="tags"><span>Tier 1</span><span>Builds on A</span></div>
+        <p>Where a Read it card is trimmed, the student acts first and the book line lands after. <b>Evidence:</b> moderate (Schwartz and Bransford, "a time for telling"; Loibl 2017 on when attempts first help).</p>
+        <p><b>Watch for:</b> attempt first suits concepts and chart reading. Procedures to be made fluent, such as computing size, go worked example first, then faded.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 ------------------------------------------------------------ -->
+  <section class="m-sec">
+    <div class="label">Example 2 · Predict, then reveal</div>
+    <h2>Loss recovery, with a commitment</h2>
+    <div class="demo">
+      <div class="plate" id="d2"></div>
+      <div class="meta">
+        <div class="tags"><span>Tier 1 and 2</span><span>Builds on B</span></div>
+        <p>The same move at every "Step through it" pause: choose before the next scene. A wrong prediction creates the surprise that makes the right answer stick. Then the drag lets the student feel the curve, with every value computed from the Appendix B formula, never typed in. <b>Evidence:</b> moderate for prediction (Brod 2021; Kim, Reinecke and Hullman 2017); strong for transparent visual aids in risk communication (Garcia-Retamero and Cokely 2017), carried across by judgement.</p>
+        <p><b>Watch for:</b> the prediction is recorded, so the page can bring a missed one back later.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 ------------------------------------------------------------ -->
+  <section class="m-sec">
+    <div class="label">Example 3 · Process first grading</div>
+    <h2>Grade the decision before the result</h2>
+    <div class="demo">
+      <div class="plate" id="d3"></div>
+      <div class="meta">
+        <div class="tags"><span>Tier 1</span><span>Builds on chart replay, Trade or No trade</span></div>
+        <p>The student judges each setup against the rules, then sees what price did, and the card lands in one of four boxes. The two off-diagonal boxes are the lesson: a good decision can lose and a bad one can win. <b>Evidence:</b> strong that outcome bias is real and survives good intentions (Baron and Hershey 1988; a preregistered replication with 692 people); moderate that practice with personal feedback reduces biases (Morewedge et al. 2015).</p>
+        <p><b>Watch for:</b> never score profit. The four-box idea is associated with Annie Duke's "resulting" (paraphrase; quote her book directly if used).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 ------------------------------------------------------------ -->
+  <section class="m-sec">
+    <div class="label">Example 4 · The filter as a checklist</div>
+    <h2>"No trade" is a correct answer</h2>
+    <div class="demo">
+      <div class="plate" id="d4"></div>
+      <div class="meta">
+        <div class="tags"><span>Tier 1</span><span>Builds on the trade filter</span></div>
+        <p>A practice trade cannot be placed until the checklist is done, and a correct no trade counts as a completed, correct action. Sitting on hands becomes a choice the course rewards, not an absence. <b>Evidence:</b> moderate for checklists (the surgical safety checklist, before and after, not randomised; Gawande's argument paraphrased). Gamified platforms raised trading volume in a randomised experiment (Chapkovski, Khapko and Zoican), which is why nothing here rewards placing a trade.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 ------------------------------------------------------------ -->
+  <section class="m-sec">
+    <div class="label">Example 5 · A sentence that calculates</div>
+    <h2>The sizing rule with live numbers</h2>
+    <div class="demo">
+      <div class="plate" id="d5"></div>
+      <div class="meta">
+        <div class="tags"><span>Tier 2</span><span>Builds on F and the drills</span></div>
+        <p>The Appendix B rule as prose, with the numbers live. It reads correctly with nothing touched, and it carries a task, because free play is the version that loses (Alfieri et al. 2011: unassisted discovery d = -0.38, guided d = +0.30). <b>Evidence:</b> strong for guided discovery; weak for the explorable format itself (one controlled comparison, no advantage).</p>
+        <p><b>Watch for:</b> sizing is a procedure, so in a lesson this comes after a worked example. Later it can become a worksheet the student keeps. The discretionary add-back and the Macro and Lotto caps are left out here.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 ------------------------------------------------------------ -->
+  <section class="m-sec">
+    <div class="label">Example 6 · Many trades, worst run in view</div>
+    <h2>The same trades at two sizes</h2>
+    <div class="demo">
+      <div class="plate" id="d6"></div>
+      <div class="meta">
+        <div class="tags"><span>Tier 2</span><span>Builds on "Which system ends higher"</span></div>
+        <p>Probability over many trades, felt rather than stated. The research found a catch: people who learn by sampling give rare bad runs too little weight and then take more risk (Hertwig and Erev 2009; Bradbury, Hens and Zeisberger 2015). So the design describes the odds first, draws the account's path, puts the worst of 20 runs beside the typical one, and runs the identical trades at two risk settings so only sizing changes. <b>Evidence:</b> moderate; the worst-path remedy is inference, untested.</p>
+        <p><b>Watch for:</b> the win rate and risk settings are placeholders the student sets. They are not a claim about any method, and nothing here implies an edge or a return.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="m-sec">
+    <div class="label">Rules for every form</div>
+    <h2>Twelve design rules</h2>
+    <ol class="rules">
+      <li>Every interactive asks the student to commit before anything is revealed. Reveal-only effects and decorative motion stay static.</li>
+      <li>Score the decision against the book's rules before showing any price result. Outcomes appear only as tallies over blocks of trades.</li>
+      <li>A specific "why" for every wrong option, naming the misconception, with one HB line and page. Right or wrong alone does almost nothing (Van der Kleij 2015: 0.05, against 0.49 with an explanation).</li>
+      <li>Attempt before telling for concepts and chart reading; worked then faded for procedures such as sizing.</li>
+      <li>One decision per screen. Help drops away as the student's own skill tally shows it is secure. Gates recommend, never lock.</li>
+      <li>The resting state of every widget already shows the key case. Most readers never touch an interactive (a 10 to 15% interaction figure, secondhand).</li>
+      <li>Any many-trades sampler describes the odds first, draws the account's path and forces the worst run into view.</li>
+      <li>No streaks, no profit scoring, no rewards for trade activity. Reward correct no-trade calls, correct sizing and rule following, as totals that never go down.</li>
+      <li>Every number comes from code using Appendix B, cited on the page. No AI-generated items or numbers.</li>
+      <li>Video and exercise as separate steps: each short narrated video ends on the exercise it explained.</li>
+      <li>Build one example of each new form in a single lesson and review it in the site before rolling it out.</li>
+      <li>No effect size, AI capability or learning claim on any page a student or buyer sees.</li>
+    </ol>
+  </section>
+
+  <section class="m-sec">
+    <div class="label">The full catalogue</div>
+    <h2>25 forms, ranked by evidence and fit</h2>
+    <p class="intro">A: try it, then see the book. B: a prompt at each stepper pause. C: the before and after check. F: "read it, watch it explained, then do it". E: an existing course piece.</p>
+    <h3 style="font-size:16px;margin-top:22px">Tier 1 · strongest evidence and fit, build into the trim</h3>
+    <div class="tablewrap"><table class="cat" id="t1"></table></div>
+    <h3 style="font-size:16px">Tier 2 · good fit, prototype in one lesson first</h3>
+    <div class="tablewrap"><table class="cat" id="t2"></table></div>
+    <h3 style="font-size:16px">Tier 3 · weaker evidence or higher cost, later or ask first</h3>
+    <div class="tablewrap"><table class="cat" id="t3"></table></div>
+    <p><b style="font-weight:600">Not recommended:</b> <span class="intro">open chat tutors; practice items generated live; a mentor persona speaking as MrNotAdvice; profit leaderboards, confetti or badges for trades; daily streaks; real historical replays with a ticker and a real result; AR or VR; unmoderated social annotation.</span></p>
+  </section>
+
+  <section class="m-sec">
+    <div class="label">AI</div>
+    <h2>Only inside the book's walls</h2>
+    <p class="serif">The design of an AI tutor decides its effect, not the model. In a field experiment with about 1,000 students, an unguarded chat tool raised practice scores and lowered later exam scores by 17%; a guarded version removed the harm and added nothing (Bastani et al., PNAS 2025). AI-written quiz items carried factual errors in about one in five. The good fits need no model at all: generated, labelled practice charts with the maths in code, and rule-based routing. Comments on a student's written trade plan against a rubric, or a helper that answers only from the HB and WB, are possible later. Both need a server, an API and counsel first, so they wait for your say.</p>
+  </section>
+</main>
+
+<script>
+(() => {
+  const NS = "http://www.w3.org/2000/svg";
+  const INK = "#151413", RED = "#c72026", MID = "#8f8a82", BAND = "#e0d9cc", BG = "#ebe6dd", GREEN = "#2b7d50";
+  const FAM = { serif: '"EB Garamond", Garamond, Georgia, serif', sans: 'Montserrat, "Helvetica Neue", Arial, sans-serif', mono: '"JetBrains Mono", Menlo, monospace' };
+  const s = (tag, a = {}, p) => { const e = document.createElementNS(NS, tag); for (const k in a) if (a[k] != null) e.setAttribute(k, a[k]); if (p) p.append(e); return e; };
+  const tx = (p, x, y, str, o = {}) => { const e = s("text", { x, y, "text-anchor": o.a || "start", "font-family": FAM[o.f || "sans"], "font-size": o.s || 14, "font-weight": o.w || 500, fill: o.c || INK, "letter-spacing": o.ls || 0, "font-style": o.i ? "italic" : "normal" }, p); e.textContent = str; return e; };
+  const cap = (p, x, y, str, c = INK, o = {}) => tx(p, x, y, str.toUpperCase(), { s: 11, w: 600, ls: "0.12em", c, ...o });
+  const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const btn = (label, cls = "") => h("button", "btn pick " + cls, label);
+  const money = v => "$" + v.toFixed(2);
+  const dollars = v => "$" + Math.round(v).toLocaleString("en-US");
+  const book = (text, src) => h("div", "book", text + `<span class="src">${src}</span>`);
+  const rng = seed => () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+
+  // ---- 1. Place the stop on a generated chart, then the book's ceiling.
+  (() => {
+    const host = document.getElementById("d1");
+    const W = 640, H = 360, X0 = 30, X1 = 540, Y0 = 50, Y1 = 320, N = 34, r = rng(7);
+    const bars = []; let c = 50;
+    for (let i = 0; i < N; i++) { const o = c, mv = (r() - .42) * 1.1; c = +(o + mv).toFixed(2); bars.push([o, Math.max(o, c) + r() * .45, Math.min(o, c) - r() * .45, c]); }
+    const entry = bars[N - 1][3], floor = +(entry * .97).toFixed(2), near = +(entry * .99).toFixed(2);
+    const lo = Math.min(...bars.map(b => b[2]), floor) - 1, hi = Math.max(...bars.map(b => b[1])) + .5;
+    const y = p => Y1 - (p - lo) / (hi - lo) * (Y1 - Y0), py = v => lo + (Y1 - v) / (Y1 - Y0) * (hi - lo), sx = (X1 - X0) / N;
+    const g = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Generated Stock XYZ chart: place a long stop below entry" });
+    s("rect", { x: 0, y: 0, width: W, height: H, fill: BG }, g);
+    tx(g, 30, 32, "Stock XYZ · long · entry " + money(entry), { s: 15, w: 600 });
+    cap(g, X1, 32, "tap the chart to place your stop", MID, { a: "end" });
+    bars.forEach(([o, hh, l, cl], i) => { const x = X0 + sx * (i + .5), col = cl >= o ? GREEN : RED;
+      s("line", { x1: x, x2: x, y1: y(hh), y2: y(l), stroke: col, "stroke-width": 1.4 }, g);
+      s("rect", { x: x - sx * .33, y: y(Math.max(o, cl)), width: sx * .66, height: Math.max(1.5, Math.abs(y(o) - y(cl))), fill: col }, g); });
+    s("line", { x1: X0, x2: X1 + 10, y1: y(entry), y2: y(entry), stroke: INK, "stroke-width": 1, "stroke-dasharray": "3 3" }, g);
+    tx(g, X1 + 14, y(entry) + 4, "entry " + money(entry), { f: "mono", s: 12 });
+    const reveal = s("g", { opacity: 0 }, g);
+    s("rect", { x: X0, y: y(near), width: X1 - X0, height: y(floor) - y(near), fill: BAND }, reveal);
+    s("line", { x1: X0, x2: X1 + 10, y1: y(floor), y2: y(floor), stroke: RED, "stroke-width": 1.6 }, reveal);
+    tx(g, X1 + 14, y(floor) + 4, "", { f: "mono", s: 12, c: RED }).id = "d1f";
+    const mine = s("g", {}, g);
+    const hit = s("rect", { x: X0, y: Y0, width: X1 - X0, height: Y1 - Y0, fill: "transparent", style: "cursor:crosshair" }, g);
+    tx(g, 30, H - 12, "Illustrative chart, not market data", { s: 11, c: MID });
+    const say = h("div", "say", "Where does your stop go? Tap below the entry line."), ctl = h("div", "ctl"), slot = h("div");
+    const again = btn("Try another spot"); again.hidden = true;
+    let done = false;
+    hit.addEventListener("click", ev => {
+      if (done) return;
+      const pt = g.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY; const v = +py(pt.matrixTransform(g.getScreenCTM().inverse()).y).toFixed(2);
+      mine.replaceChildren(); s("line", { x1: X0, x2: X1, y1: y(v), y2: y(v), stroke: INK, "stroke-width": 2.2 }, mine);
+      tx(mine, X0 + 6, y(v) - 6, "your stop " + money(v), { f: "mono", s: 12 });
+      const pct = (entry - v) / entry * 100; done = true;
+      reveal.setAttribute("opacity", 1); document.getElementById("d1f").textContent = "3% " + money(floor);
+      say.textContent = v >= entry ? "That is above the entry, so it is not a stop on a long trade."
+        : pct > 3 ? `Your stop is ${pct.toFixed(1)}% from entry. That is past the ceiling: this trade does not qualify with that stop.`
+        : pct < 1 ? `Your stop is ${pct.toFixed(1)}% from entry, inside 1%. Too tight: it has to sit between 1% and 3%.`
+        : `Your stop is ${pct.toFixed(1)}% from entry, inside the band. Next the book asks which candle choice it is, and rounds it.`;
+      slot.replaceChildren(book("No stop may sit more than a 3% inverse move from entry. This is the ceiling every stop choice is measured against, not a target.", "WB Appendix B · 3% Global Stop"));
+      again.hidden = false;
+    });
+    again.onclick = () => { done = false; mine.replaceChildren(); reveal.setAttribute("opacity", 0); document.getElementById("d1f").textContent = ""; slot.replaceChildren(); say.textContent = "Where does your stop go? Tap below the entry line."; again.hidden = true; };
+    ctl.append(again);
+    host.append(g, say, slot, ctl);
+  })();
+
+  // ---- 2. Predict the recovery, then drag the loss.
+  (() => {
+    const host = document.getElementById("d2");
+    const need = L => L / (100 - L) * 100;
+    const W = 640, H = 300, base = 250, top = 60, max = 300;
+    const g = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Loss taken and the gain needed to get back" });
+    s("rect", { x: 0, y: 0, width: W, height: H, fill: BG }, g);
+    const yv = v => base - Math.min(v, max) / max * (base - top);
+    s("line", { x1: 300, x2: 610, y1: base, y2: base, stroke: INK }, g);
+    const lossR = s("rect", { x: 340, width: 90, fill: RED }, g), gainR = s("rect", { x: 480, width: 90, fill: INK }, g);
+    cap(g, 385, base + 24, "loss", INK, { a: "middle" }); cap(g, 525, base + 24, "gain to get back", INK, { a: "middle" });
+    const big = tx(g, 36, 170, "", { f: "serif", s: 92 }), sub = tx(g, 40, 210, "", { f: "serif", s: 20, i: 1 });
+    tx(g, 36, 44, "Loss recovery", { f: "serif", s: 28 });
+    const draw = (L, show) => {
+      lossR.setAttribute("y", yv(L)); lossR.setAttribute("height", base - yv(L));
+      const n = need(L); gainR.setAttribute("y", yv(n)); gainR.setAttribute("height", show ? base - yv(n) : 0);
+      big.textContent = show ? Math.round(n) + "%" : "?"; sub.textContent = show ? `to recover a ${L}% loss` : `to recover a ${L}% loss?`;
+    };
+    draw(50, false);
+    const say = h("div", "say", "A 50% loss. What gain gets you back to even?"), ctl = h("div", "ctl"), slot = h("div");
+    const picks = [50, 75, 100].map(v => { const b = btn(v + "%"); b.onclick = () => commit(v, b); ctl.append(b); return b; });
+    const range = h("input"); Object.assign(range, { type: "range", min: 5, max: 75, step: 5, value: 50 }); range.hidden = true;
+    const commit = (v, b) => {
+      picks.forEach(p => { p.disabled = true; p.classList.toggle("sel", p === b); });
+      draw(50, true);
+      say.textContent = v === 100 ? "Right: a double. Now drag the loss and watch the gap open." : `You said ${v}%. It takes a double: the loss is measured on what you started with, the recovery on what is left. Drag the loss and watch the gap open.`;
+      slot.replaceChildren(book("A 20% loss needs a 25% winner. A 50% loss needs a double. Keeping losses small is not caution, it is arithmetic.", "WB Appendix B · Loss Recovery · Loss % / (100 − Loss %) x 100"));
+      range.hidden = false; lbl.hidden = false;
+    };
+    const lbl = h("span", "mono", "loss 50%"); lbl.hidden = true;
+    range.oninput = () => { const L = +range.value; lbl.textContent = "loss " + L + "%"; draw(L, true); };
+    ctl.append(range, lbl);
+    host.append(g, say, ctl, slot);
+  })();
+
+  // ---- 3. Grade the decision, then see the outcome, then the four boxes.
+  (() => {
+    const host = document.getElementById("d3");
+    const CASES = [
+      { t: "R-Value 2.4. Stop inside 3%. No binary events in the window.", good: true, win: false, out: "Price hit the stop." },
+      { t: "R-Value 1.4. Entered anyway because the chart looked strong.", good: false, win: true, out: "Price ran to the target." },
+      { t: "R-Value 2.6. Every filter check clear.", good: true, win: true, out: "Price ran to the target." },
+      { t: "Earnings in four days. Entered anyway.", good: false, win: false, out: "Price gapped through the stop." }];
+    const why = c => c.good ? "By the rules: the filter and the R-Value both clear." : c.t.startsWith("Earnings") ? "Against the rules: earnings are a binary event inside the window." : "Against the rules: below the 2.0 minimum, so no trade.";
+    const say = h("div", "say", "Judge each setup by the rules first. The result comes after."), cards = h("div", "cards");
+    const box = h("div", "box4", `<div class="h"></div><div class="h">Good outcome</div><div class="h">Bad outcome</div>
+      <div class="h">Good decision</div><div class="cell" data-k="11"></div><div class="cell key" data-k="10"></div>
+      <div class="h">Bad decision</div><div class="cell key" data-k="01"></div><div class="cell" data-k="00"></div>`);
+    let n = 0;
+    CASES.forEach((c, i) => {
+      const card = h("div", "card", `<div class="mono" style="font-size:11px;color:${MID}">STOCK XYZ · SETUP ${i + 1}</div><div style="margin:6px 0 10px">${c.t}</div>`);
+      const row = h("div", "", ""); row.style.display = "flex"; row.style.gap = "6px";
+      const ok = btn("By the rules"), no = btn("Against the rules"); row.append(ok, no);
+      const out = h("div", "out");
+      const pick = judged => { ok.disabled = no.disabled = true; (judged ? ok : no).classList.add("sel");
+        out.innerHTML = (judged === c.good ? "Right. " : "Look again. ") + why(c) + `<br><b>Then:</b> ${c.out}`;
+        box.querySelector(`[data-k="${+c.good}${+c.win}"]`).append(h("span", "", "Setup " + (i + 1)));
+        card.classList.add("done"); n++;
+        if (n === CASES.length) say.textContent = "The shaded boxes are the lesson. A trade by the rules can lose, and one against the rules can win. Only the decision is yours.";
+      };
+      ok.onclick = () => pick(true); no.onclick = () => pick(false);
+      card.append(row, out); cards.append(card);
+    });
+    host.append(say, cards, box, h("div", "note", "Placeholder setups. Scored on the decision, never on profit."));
+  })();
+
+  // ---- 4. The filter as a checklist; no trade is a correct answer.
+  (() => {
+    const host = document.getElementById("d4");
+    const ITEMS = [["R-Value at or above 2.0", true], ["Stop between 1% and 3% from entry", true], ["No earnings in the next 8 days", false], ["Index trend with the trade", true]];
+    const wrap = h("div", "chk"); wrap.append(h("div", "setup", "Stock XYZ, long. R-Value 2.3. Stop 2.1% from entry. Earnings in five days. Index trending up."));
+    const boxes = ITEMS.map(([t, pass]) => { const l = h("label"), c = h("input"); c.type = "checkbox"; l.append(c, document.createTextNode(t + " · passes")); wrap.append(l); return [c, pass]; });
+    const say = h("div", "say", "Tick each check this setup passes, then choose."), ctl = h("div", "ctl"), slot = h("div");
+    const place = btn("Place the trade", "primary"), pass = btn("No trade");
+    const decide = trade => {
+      const right = boxes.every(([c, p]) => c.checked === p), allPass = ITEMS.every(([, p]) => p);
+      place.disabled = pass.disabled = true;
+      say.textContent = !right ? "One of the checks is off. Earnings in five days is inside the window." :
+        trade === allPass ? (trade ? "Correct." : "Correct: no trade. That is a completed, correct action, and it counts.") :
+        trade ? "Every check has to pass. Earnings fails, so this is a no trade." : "Correct.";
+      slot.replaceChildren(book("Must not have earnings in the next 8 days; earnings are a binary event and therefore, probability is unknown.", "HB p. 202"));
+    };
+    place.onclick = () => decide(true); pass.onclick = () => decide(false);
+    ctl.append(place, pass);
+    host.append(wrap, say, ctl, slot, h("div", "note", "Placeholder setup. The checks shown are a sample of the filter, not all of it."));
+  })();
+
+  // ---- 5. The position size and contracts rule as a sentence with live numbers.
+  (() => {
+    const host = document.getElementById("d5");
+    const sel = (opts, v) => { const e = h("select"); opts.forEach(([val, lab]) => { const o = h("option", "", lab); o.value = val; if (val == v) o.selected = true; e.append(o); }); return e; };
+    const alloc = sel([[10000, "$10,000"], [20000, "$20,000"], [35000, "$35,000"], [50000, "$50,000"]], 20000);
+    const stop = sel([[1, "1st"], [2, "2nd"], [3, "3rd"]], 2);
+    const rv = sel([[1.8, "1.8"], [2.2, "2.2"], [2.6, "2.6"], [3.0, "3.0"]], 2.2);
+    const al = sel([[15, "15%"], [22, "22%"], [28, "28%"]], 15);
+    const prem = sel([[1.25, "$1.25"], [1.85, "$1.85"], [2.00, "$2.00"], [3.20, "$3.20"]], 2.00);
+    const p = h("div", "sent");
+    const parts = [document.createTextNode("A Core trade on an allocation of "), alloc, document.createTextNode(", using the "), stop,
+      document.createTextNode(" stop choice, with an R-Value of "), rv, document.createTextNode(" and a projected Absolute Loss at the stop of "), al,
+      document.createTextNode(". "), h("span", "", ""), document.createTextNode(" At a premium of "), prem, document.createTextNode(", "), h("span", "", "")];
+    p.append(...parts);
+    const [mid, end] = p.querySelectorAll(":scope > span");
+    const say = h("div", "say", "Task: before you change anything, how many contracts is the example? Then find a setup that is no trade."), ctl = h("div", "ctl");
+    const guess = [2, 4, 6].map(v => { const b = btn(v + " contracts"); b.onclick = () => { guess.forEach(x => { x.disabled = true; x.classList.toggle("sel", x === b); }); say.textContent = v === 2 ? "Right: 2. Now change the inputs and find a no trade." : "It is 2. Read the sentence through, then change the inputs and find a no trade."; open(); }; ctl.append(b); return b; });
+    const live = [alloc, stop, rv, al, prem]; live.forEach(e => { e.disabled = true; e.onchange = calc; });
+    const open = () => { live.forEach(e => e.disabled = false); calc(true); };
+    function calc(show = true) {
+      const A = +alloc.value, S = +stop.value, R = +rv.value, L = +al.value, P = +prem.value;
+      if (R < 2) { mid.innerHTML = `An R-Value below 2.0 disqualifies the trade. <span class="live">No trade.</span>`; end.textContent = "there is nothing to size."; return; }
+      if (L > 25) { mid.innerHTML = `A projected loss above 25% means the stop has to move before entry. <span class="live">No trade as set.</span>`; end.textContent = "there is nothing to size."; return; }
+      const cuts = [S === 2 ? 1 : S === 3 ? 2 : 0, L >= 20 ? 1 : 0, R < 2.5 ? 1 : 0], size = Math.max(0, 4 - cuts.reduce((a, b) => a + b, 0));
+      const steps = ["Start at 4%", cuts[0] ? `${S === 2 ? "2nd" : "3rd"} stop choice -${cuts[0]}%` : null, cuts[1] ? "Absolute Loss 20 to 25% -1%" : null, cuts[2] ? "R below 2.5 -1%" : null].filter(Boolean);
+      mid.innerHTML = `${steps.join(", ")}: size is <span class="live">${size}%</span>.`;
+      const raw = A * size / 100 / (P * 100), cap = A * .04, near = Math.round(raw / 2) * 2, n = near * P * 100 > cap ? near - 2 : near;
+      end.innerHTML = size === 0 ? `size is zero: no trade.` : `that is (${dollars(A)} x ${size}%) / (${money(P)} x 100) = ${raw.toFixed(2)}, so <span class="live">${Math.max(0, n)} contracts</span>, an even number inside the 4% ceiling.`;
+    }
+    calc();
+    host.append(p, say, ctl, book("Formula: (Allocation x Position Size %) / (Premium x 100) = Contracts. Then apply two rules: round to an even number, and never round through the 4% ceiling.", "WB Appendix B · Position Size · Contracts from Position Size"));
+  })();
+
+  // ---- 6. Many trades: the same sequence at two risk settings, worst and typical runs.
+  (() => {
+    const host = document.getElementById("d6");
+    const W = 640, H = 330, T = 100, RUNS = 20, R = 2.0;
+    const g = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Account paths over 100 trades at two risk settings" });
+    const say = h("div", "say", ""), ctl = h("div", "ctl");
+    const win = h("input"), rk = h("input");
+    Object.assign(win, { type: "range", min: 25, max: 50, step: 1, value: 38 }); Object.assign(rk, { type: "range", min: 2, max: 10, step: 1, value: 6 });
+    const wl = h("span", "mono"), rl = h("span", "mono");
+    let seed = 11, predicted = null;
+    const run = () => {
+      const p = +win.value / 100, risk2 = +rk.value / 100, risk1 = .01; wl.textContent = "win rate " + win.value + "%"; rl.textContent = "risk " + rk.value + "% vs 1%";
+      const r = rng(seed), seqs = Array.from({ length: RUNS }, () => Array.from({ length: T }, () => r() < p));
+      const paths = risk => seqs.map(q => { let e = 100; const out = [e]; q.forEach(w => { e *= w ? 1 + R * risk : 1 - risk; out.push(e); }); return out; });
+      const pick = ps => { const fin = ps.map(x => x[T]), sorted = [...fin].sort((a, b) => a - b); return { worst: ps[fin.indexOf(sorted[0])], typ: ps[fin.indexOf(sorted[RUNS >> 1])], all: ps }; };
+      const A = pick(paths(risk1)), B = pick(paths(risk2));
+      g.replaceChildren(); s("rect", { x: 0, y: 0, width: W, height: H, fill: BG }, g);
+      const panel = (x0, set, title) => {
+        const pw = 280, y0 = 64, y1 = 286, all = set.all.flat(), lo = Math.min(...all, 50), hi = Math.max(...all, 150);
+        const ly = v => y1 - (Math.log(v) - Math.log(lo)) / (Math.log(hi) - Math.log(lo)) * (y1 - y0), lx = i => x0 + i / T * pw;
+        cap(g, x0, 46, title, INK);
+        s("line", { x1: x0, x2: x0 + pw, y1: ly(100), y2: ly(100), stroke: MID, "stroke-dasharray": "2 4" }, g);
+        tx(g, x0 + pw, ly(100) - 4, "start", { s: 10, c: MID, a: "end" });
+        set.all.forEach(q => s("path", { d: q.map((v, i) => (i ? "L" : "M") + lx(i).toFixed(1) + " " + ly(v).toFixed(1)).join(" "), fill: "none", stroke: "#cfc8bb", "stroke-width": 1 }, g));
+        const line = (q, col, w) => s("path", { d: q.map((v, i) => (i ? "L" : "M") + lx(i).toFixed(1) + " " + ly(v).toFixed(1)).join(" "), fill: "none", stroke: col, "stroke-width": w }, g);
+        line(set.typ, INK, 2); line(set.worst, RED, 2.4);
+        const dd = q => { let pk = q[0], m = 0; q.forEach(v => { pk = Math.max(pk, v); m = Math.max(m, 1 - v / pk); }); return m; };
+        tx(g, x0, 310, `worst run: deepest fall ${Math.round(dd(set.worst) * 100)}%`, { f: "mono", s: 12, c: RED });
+        return dd(set.worst);
+      };
+      panel(30, A, "same trades · risk 1%");
+      const ddB = panel(340, B, `same trades · risk ${rk.value}%`);
+      tx(g, 30, 24, "20 runs of 100 trades · R " + R.toFixed(1) + " · red: the worst run · black: the typical run", { s: 11, c: MID });
+      return ddB;
+    };
+    const desc = "At R 2.0 you break even winning 33% of the time (WB Appendix B). Before you run it: at 6% risk a trade, how far does the worst of 20 runs fall from its high?";
+    say.textContent = desc;
+    const picks = [["under 20%", .2], ["20 to 50%", .5], ["over 50%", 1]].map(([lab, v]) => { const b = btn(lab); b.onclick = () => go(v, b); ctl.append(b); return b; });
+    const again = btn("New trades"); again.hidden = true;
+    const go = (v, b) => {
+      predicted = v; picks.forEach(x => { x.disabled = true; x.classList.toggle("sel", x === b); });
+      const dd = run(), band = dd < .2 ? .2 : dd < .5 ? .5 : 1;
+      say.textContent = (band === v ? "As you said. " : "Not what you said. ") + `The worst run fell ${Math.round(dd * 100)}% from its high. The trades are identical in both panels: only the size changed. Move the sliders and run new trades.`;
+      [win, rk, wl, rl, again].forEach(e => e.hidden = false);
+    };
+    [win, rk].forEach(e => { e.hidden = true; e.oninput = () => run(); });
+    wl.hidden = rl.hidden = true;
+    again.onclick = () => { seed = (seed * 7 + 3) % 99991; run(); };
+    g.append(s("rect", { x: 0, y: 0, width: W, height: H, fill: BG }));
+    tx(g, 320, 170, "Commit first. The runs draw after.", { f: "serif", s: 24, i: 1, a: "middle" });
+    ctl.append(win, wl, rk, rl, again);
+    host.append(g, say, ctl, h("div", "note", "Illustrative simulation, not market data. Win rate and risk are placeholders you set, not a claim about any method."));
+  })();
+
+  // ---- the catalogue tables
+  const CAT = {
+    t1: [[1, "Explained feedback per wrong option, one HB line and page", "Every drill, sort and replay", "A, E"],
+         [2, "Predict or choose at each stepper pause, recorded, then reveal", "Video scenes, sizing steps, loss recovery", "B, F"],
+         [3, "Try it, then see the book", "Concepts and chart reading in the trimmed gaps", "A"],
+         [4, "Process first grading, then the same setup with the opposite outcome", "Trade filter, R-Value, decision vs outcome", "E"],
+         [5, "Step-checked, faded trade plan builder", "Sizing, R-Value, filter layers", "E"],
+         [6, "Contrasting cases: two or three charts differing in one feature", "Levels held vs broken, event inside vs outside the window", "A"],
+         [7, "Trade filter as a checklist; no trade counts as correct", "Trade filter, sitting on hands", "E"],
+         [8, "If-then plan builder closing each psychology lesson", "Discipline after a loss or a win", "E"],
+         [9, "One before and after check per chapter, the student's own record", "Visible gain in every chapter", "C"]],
+    t2: [[10, "A sentence that calculates: the sizing rule with live numbers", "Position sizing, R-Value", "F, E"],
+         [11, "Many-trades sampler, worst run beside the typical, same trades at two sizes", "Probability over many trades", "E"],
+         [12, "Loss recovery you drag", "Loss recovery", "A, B"],
+         [13, "Retrieval prompts in the trimmed Read it cards, returning on later visits", "Definitions, filter steps, sizing rule", "A, F, E"],
+         [14, "Kind and wicked split: instant feedback where answers are clear, outcomes only as tallies", "Judgement in a noisy domain", "E"],
+         [15, "Soft mastery from a local skill tally", "Every skill", "E"],
+         [16, "Short narrated video that ends on its exercise", "Every chapter", "F, E"],
+         [17, "Evidence-seeking drill: choose what to check before deciding", "Confirmation bias", "E"],
+         [18, "How sure are you? with a running calibration chart", "Overconfidence", "E"]],
+    t3: [[19, "Shallow branching scenario or trader diary", "Psychology after a loss or a win", "E"],
+         [20, "Opt-in losing-streak replay at rising length", "Fear, discipline", "E"],
+         [21, "Premortem line in the trade plan", "Planning", "E"],
+         [22, "Open sandbox at the end of a module (never Module 1)", "Free exploration of sizing", "E"],
+         [23, "Numeracy check routing (third-party, ask first)", "Probability", ""],
+         [24, "AI comments on written plan reasoning, numbers by code (server, counsel first)", "Trade plan reasoning", ""],
+         [25, "AI helper grounded only in HB and WB, or scripted role play (same)", "Explaining passages", ""]] };
+  Object.entries(CAT).forEach(([id, rows]) => {
+    const t = document.getElementById(id);
+    t.innerHTML = "<tr><th>#</th><th>Form</th><th>What it carries</th><th>Builds on</th></tr>" + rows.map(([n, f, c, b]) => `<tr><td>${n}</td><td>${f}</td><td>${c}</td><td class="b">${b}</td></tr>`).join("");
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal back matter</title>
+<!-- The trade journal reviews and back matter (Av, 9 Nov): the Month Review (4 pages,
+     after weeks 4, 8, 12), the Quarter Close (6 pages), the notes page and a ruled page.
+     The Trade Record and Money Ledger are in tj-ledger.html; the six reference pages are the
+     reference card faces (refcard.html). Rules before money on every page. Notes save to
+     edits/tj-back.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="pagesize">@page { size: 8.5in 11in; margin: 0; }</style>
+<link rel="stylesheet" href="tj.css">
+<style>
+.part { max-width: 1500px; margin: 8px auto 0; padding: 0 24px; font: 800 18px var(--ui); }
+.spread.single { justify-content: flex-start; padding-left: calc(50% - var(--w)); }
+.spread.right { justify-content: flex-start; padding-left: 50%; }
+@media print { .spread.single, .spread.right { padding: 0 !important; } }
+.folio { font: 700 1em var(--num); color: var(--ink); }
+.recto .ft { flex-direction: row; }
+.tiles { display: grid; gap: 0 10pt; }
+.tiles.t2 { grid-template-columns: repeat(2, 1fr); } .tiles.t3 { grid-template-columns: repeat(3, 1fr); } .tiles.t4 { grid-template-columns: repeat(4, 1fr); } .tiles.t5 { grid-template-columns: repeat(5, 1fr); }
+.tiles div { border-bottom: 1px solid var(--ink); height: calc(var(--wl) * 1.35); display: flex; align-items: flex-start; justify-content: space-between; }
+.tiles div span { font: 600 .68em/1.2 var(--sans); letter-spacing: .07em; text-transform: uppercase; color: var(--faint); }
+.tiles div b { font: 700 .8em var(--num); color: var(--faint); }
+.reg td.o { font: 600 .7em var(--sans); white-space: nowrap; }
+.gc td { color: var(--ink); font-size: .9em; vertical-align: middle; }
+.gc td.k { font: 700 1.25em/1 var(--big); width: .85in; }
+.gc td.k.red { color: var(--red); }
+.q { font: 700 1.05em/1.35 var(--sans); margin: 6pt 0 2pt; }
+.ifthen { display: grid; grid-template-columns: auto 1fr; gap: 4pt 8pt; align-items: end; margin-top: 4pt; }
+.ifthen b { font: 800 1em var(--sans); padding-bottom: 2pt; }
+.ifthen .fl { width: 100%; height: var(--wl); }
+.sign { display: grid; grid-template-columns: 2fr 1fr; gap: 6pt 14pt; margin-top: 6pt; }
+.sign div { border-bottom: .75pt solid var(--ink); height: calc(var(--wl) * 1.5); display: flex; align-items: flex-start; }
+.sign div span { font: 600 .7em var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+.carry td { color: var(--ink); font-size: .9em; }
+.carry td.to { color: var(--dim); font-size: .8em; white-space: nowrap; width: 1.6in; }
+</style>
+</head>
+<body data-head="the month">
+<div class="top">
+  <h1>Trade journal: reviews and back matter</h1>
+  <p>Draft for Av, 9 Nov. The Month Review follows weeks 4, 8 and 12 (four pages each; page numbers shown are the first month's). The Quarter Close follows the final week (pages 240 to 245). The Trade Record and Money Ledger are on their own page; the six reference pages at the back (252 to 257) are the reference card faces, unchanged. Print: Cmd+P, margins none, background graphics on, at the size shown.</p>
+  <div class="btns"><a href="?size=8.5x11" id="b85">8.5 × 11</a><a href="?size=7x10" id="b7">7 × 10</a> <a href="tj-front.html">Front matter</a> <a href="tj-ledger.html">Trade Record and Money Ledger</a> <a href="refcard.html">Reference card faces</a></div>
+</div>
+<div class="fit" id="fit"></div>
+
+<!-- ===================================================== MONTH REVIEW -->
+<div class="part">Month Review, four pages (82 to 85 after week 4; 150 to 153; 218 to 221)</div>
+<div class="spread">
+<section class="pg verso" id="m1">
+  <div class="hd"><h1>Month Review</h1><div class="meta">Month <span class="fl" style="width:.35in"></span> of 3<br>After week <span class="fl" style="width:.35in"></span></div></div>
+  <div class="kick"><span>Rules first, then the money · the month's row on the Money Ledger</span><span>HB Ch 4 · 12 · 15 · 19</span></div>
+  <div class="sec"><div class="h"><h2><span class="n">1</span>The rules this month</h2><span class="src">From the Money Ledger</span></div>
+    <div class="tiles t4"><div><span>Trades closed</span></div><div><span>Kept every rule</span></div><div><span>Breaks</span></div><div><span>Cost of breaks</span><b>$</b></div></div>
+    <table class="reg" style="margin-top:5pt"><tr><th style="width:50%">The rule I broke most</th><th style="width:14%">Times</th><th>In which weeks</th></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+  </div>
+  <div class="sec grow"><div class="h"><h2><span class="n">2</span>Size drift · did size creep as confidence grew?</h2><span class="src">HB Ch 4 · 15</span></div>
+    <table class="reg" id="drift"><tr><th style="width:16%">Trade ID</th><th style="width:20%">Size on the worksheet %</th><th style="width:18%">Size taken %</th><th>If they differ, why</th></tr></table>
+    <div style="flex:1"></div>
+    <p class="rule">Size starts at 4% of the allocation and steps down from there. 1% may come back only after a step down, never above 4% (HB Ch 15). Wanting to size up because the last three trades won: WB, Chapter 4, then Chapter 12.</p>
+  </div>
+  <div class="ft"><span class="folio">84</span><span>HB Ch 4 · 12 · 15</span></div>
+</section>
+<section class="pg recto" id="m2">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Month Review<br>The Guardrails check</div></div>
+  <div class="kick"><span>Any number broken more than twice this month?</span><span>My Guardrails, page 6</span></div>
+  <div class="sec grow"><div class="h"><h2><span class="n">3</span>The Guardrails, one by one</h2><span class="src">HB Ch 6 · 8 · 15 · 16 · 19</span></div>
+    <table class="reg gc"><tr><th></th><th style="width:46%">Guardrail</th><th style="width:16%">Times broken</th><th style="width:14%">More than twice</th><th>Trade IDs</th></tr>
+      <tr><td class="k">40%</td><td>Minimum Absolute Gain</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k red">25%</td><td>Maximum Absolute Loss</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">2.0</td><td>Minimum R</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k red">3%</td><td>Maximum stop, inverse move</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">4%</td><td>Open road, clear of Speedbumps</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">4%</td><td>Maximum position</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">3 days</td><td>Time Stop</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">30–40%</td><td>First scale</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k red">50%</td><td>Profit Drawdown</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">30 days</td><td>Minimum to expiration</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">4</td><td>Contracts</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k">5</td><td>Trades in a day</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k red">1%</td><td>Index gap: no new trades</td><td></td><td><span class="cb"></span></td><td></td></tr>
+      <tr><td class="k red">F</td><td>FOMC day and the 2 before: no new trades</td><td></td><td><span class="cb"></span></td><td></td></tr>
+    </table>
+    <div class="sec"><div class="h"><h2><span class="n">4</span>Throughput and time</h2><span class="src">HB Ch 15 · 19 · 20</span></div>
+      <div class="tiles t4"><div><span>Tried</span></div><div><span>Filled</span></div><div><span>Fill rate</span><b>%</b></div><div><span>Average a day</span><b>hr</b></div></div>
+      <p class="rule">About 33% of planned trades filling is the methodology working. 2.5 hours a day, maximum.</p>
+    </div>
+    <div style="flex:1"></div>
+  </div>
+  <div class="ft"><span>These are not a menu.</span><span class="folio">85</span></div>
+</section>
+</div>
+<div class="spread">
+<section class="pg verso" id="m3">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Month Review<br>In my own words</div></div>
+  <div class="kick"><span>Write it plainly · no one else reads this</span><span>WB · When You Don't Follow the Rules</span></div>
+  <div class="sec grow"><div class="h"><h2><span class="n">5</span>What did I do that I told myself I would not do?</h2></div><div class="lines"></div></div>
+  <div class="sec"><div class="h"><h2><span class="n">6</span>My kryptonite this month</h2><span class="src">My Guardrails, page 7</span></div>
+    <div class="tiles t3"><div><span>Did it show up?</span><b>Y · N</b></div><div><span>How many times</span></div><div><span>Trade IDs</span></div></div>
+  </div>
+  <div class="sec"><div class="h"><h2><span class="n">7</span>The 90 days</h2><span class="src">Page 9 · HB Ch 21</span></div>
+    <div class="checks"><span><span class="cb"></span>Day 30 checkpoint written</span><span><span class="cb"></span>Day 60</span><span><span class="cb"></span>Day 90</span><span><span class="cb"></span>Not in my first 90 days</span></div>
+  </div>
+  <div class="ft"><span class="folio">86</span><span>WB Ch 4 · HB Ch 21</span></div>
+</section>
+<section class="pg recto" id="m4">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Month Review<br>Next month</div></div>
+  <div class="kick"><span>One change, carried to the next Week Open</span><span>Then week <span class="fl" style="width:.3in"></span></span></div>
+  <div class="sec"><div class="h"><h2><span class="n">8</span>One change next month</h2></div><div class="lines" style="flex:none;height:calc(var(--wl) * 2)"></div>
+    <div class="ifthen"><b>If</b><span class="fl"></span><b>then</b><span class="fl"></span></div>
+  </div>
+  <div class="sec grow"><div class="h"><h2>The month, in a few lines</h2></div><div class="lines"></div></div>
+  <div class="ft"><span>The zero-sum part of trading is NOT about making money; it is about following the rules.</span><span class="folio">87</span></div>
+</section>
+</div>
+
+<!-- ===================================================== QUARTER CLOSE -->
+<div class="part">Quarter Close, six pages (238 to 243)</div>
+<div class="spread">
+<section class="pg verso" id="q1" data-head="the quarter">
+  <div class="hd"><h1>Quarter Close</h1><div class="meta">Volume <span class="fl" style="width:.35in"></span> · Quarter <span class="fl" style="width:.35in"></span><br>Closed <span class="fl" style="width:1in"></span></div></div>
+  <div class="kick"><span>Rules first, then the money · the quarter's row on the Money Ledger</span><span>HB Ch 17 · 19</span></div>
+  <div class="sec"><div class="h"><h2><span class="n">1</span>The rules this quarter</h2><span class="src">From the Money Ledger</span></div>
+    <div class="tiles t4"><div><span>Trades closed</span></div><div><span>Kept every rule</span></div><div><span>Breaks</span></div><div><span>Cost of breaks</span><b>$</b></div></div>
+  </div>
+  <div class="sec grow"><div class="h"><h2>Breaks, by rule</h2><span class="src">From the Week Closes</span></div>
+    <table class="reg" id="breaks"><tr><th style="width:50%">Rule</th><th style="width:14%">Times</th><th>What it cost $</th></tr></table>
+    <div class="lines" style="margin-top:6pt"></div>
+  </div>
+  <div class="sec"><div class="h"><h2><span class="n">2</span>The days I did not trade · these are wins</h2><span class="src">HB Ch 17</span></div>
+    <div class="tiles t4"><div><span>SOH days</span></div><div><span>FOMC and event days</span></div><div><span>Gapped opens</span></div><div><span>Days I traded</span></div></div>
+    <p class="rule">175 tradeable days a year is about 44 a quarter. SOH is PROTECTING CAPITAL.</p>
+  </div>
+  <div class="ft"><span class="folio">240</span><span>HB Ch 17 · 19</span></div>
+</section>
+<section class="pg recto" id="q2" data-head="the quarter">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Quarter Close<br>The money and the management</div></div>
+  <div class="kick"><span>Capital kept, then capital grown</span><span>HB Ch 14 · 15 · 16</span></div>
+  <div class="sec"><div class="h"><h2><span class="n">3</span>The money</h2><span class="src">From the Money Ledger</span></div>
+    <div class="tiles t3"><div><span>Allocation at the start</span><b>$</b></div><div><span>Allocation at the close</span><b>$</b></div><div><span>Realised this quarter</span><b>$</b></div></div>
+    <div class="tiles t3" style="margin-top:4pt"><div><span>% of the starting allocation</span><b>%</b></div><div><span>At risk at the close</span><b>$</b></div><div><span>Positions carried to next quarter</span></div></div>
+  </div>
+  <div class="sec"><div class="h"><h2><span class="n">4</span>How the trades closed</h2><span class="src">From the Trade Record</span></div>
+    <div class="tiles t5"><div><span>Scales complete</span></div><div><span>Stopped</span></div><div><span>Stick Saves caught</span></div><div><span>Time Stops</span></div><div><span>Profit Drawdown</span></div></div>
+    <p class="rule">A Time Stop or a stop taken on time is a rule kept. Your first loss is your best loss.</p>
+  </div>
+  <div class="sec"><div class="h"><h2><span class="n">5</span>Throughput and time</h2><span class="src">HB Ch 15 · 18 · 19 · 20</span></div>
+    <div class="tiles t5"><div><span>Alerts set</span></div><div><span>Worksheets</span></div><div><span>Tried</span></div><div><span>Fill rate</span><b>%</b></div><div><span>Average a day</span><b>hr</b></div></div>
+  </div>
+  <div class="sec grow"><div class="h"><h2>Notes</h2></div><div class="lines"></div></div>
+  <div class="ft"><span>Locking in profits is PROTECTING CAPITAL.</span><span class="folio">241</span></div>
+</section>
+</div>
+<div class="spread">
+<section class="pg verso" id="q3" data-head="the quarter">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Quarter Close<br>Decisions, not outcomes</div></div>
+  <div class="kick"><span>A good decision can lose money · a bad one can make it</span><span>Grade the decision</span></div>
+  <div class="sec grow"><div class="h"><h2><span class="n">6</span>My best decision this quarter, not my best outcome</h2></div>
+    <div class="tiles t2"><div><span>Trade ID or date</span></div><div><span>Rules kept</span><b>Y · N</b></div></div><div class="lines"></div></div>
+  <div class="sec grow"><div class="h"><h2><span class="n">7</span>My worst decision, not my worst outcome</h2></div>
+    <div class="tiles t2"><div><span>Trade ID or date</span></div><div><span>The rule it broke</span></div></div><div class="lines"></div></div>
+  <div class="ft"><span class="folio">242</span><span>HB Ch 19</span></div>
+</section>
+<section class="pg recto" id="q4" data-head="the quarter">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Quarter Close<br>Patterns</div></div>
+  <div class="kick"><span>Read back through the Week Closes first</span><span>Week Close, parts 6 and 7</span></div>
+  <div class="sec grow"><div class="h"><h2><span class="n">8</span>The ones I passed on · was passing right?</h2></div>
+    <div class="tiles t3"><div><span>Passed on</span></div><div><span>Passing still right</span></div><div><span>Passing wrong</span></div></div><div class="lines"></div></div>
+  <div class="sec grow"><div class="h"><h2><span class="n">9</span>My kryptonite this quarter</h2><span class="src">My Guardrails, page 7</span></div>
+    <div class="tiles t3"><div><span>Times it showed up</span></div><div><span>Cost</span><b>$</b></div><div><span>Trade IDs</span></div></div><div class="lines"></div></div>
+  <div class="ft"><span>Everyone has a trading kryptonite.</span><span class="folio">243</span></div>
+</section>
+</div>
+<div class="spread">
+<section class="pg verso" id="q5" data-head="the quarter">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Quarter Close<br>The Guardrails, next quarter</div></div>
+  <div class="kick"><span>The HB numbers do not change · what you revise is your own</span><span>My Guardrails, page 6</span></div>
+  <div class="sec"><div class="h"><h2><span class="n">10</span>My allocation next quarter</h2><span class="src">HB Ch 15 · 21</span></div>
+    <div class="tiles t3"><div><span>Allocation</span><b>$</b></div><div><span>4% of it</span><b>$</b></div><div><span>Where I am in the 90 days</span></div></div>
+    <p class="rule">After 90 days a student can decide to increase the allocation (HB Ch 21). It is a decision, not a reward for a good quarter.</p>
+  </div>
+  <div class="sec"><div class="h"><h2><span class="n">11</span>The rule I broke most, and my plan for it</h2></div>
+    <div class="tiles t2"><div><span>The rule</span></div><div><span>Times this quarter</span></div></div>
+    <div class="ifthen"><b>If</b><span class="fl"></span><b>then</b><span class="fl"></span><b>If</b><span class="fl"></span><b>then</b><span class="fl"></span></div>
+  </div>
+  <div class="sec grow"><div class="h"><h2><span class="n">12</span>Never, my own additions</h2><span class="src">On top of the HB list, page 7</span></div><div class="lines"></div></div>
+  <div class="ft"><span class="folio">244</span><span>HB Ch 15 · 21</span></div>
+</section>
+<section class="pg recto" id="q6" data-head="the quarter">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">Quarter Close<br>Re-sign and carry forward</div></div>
+  <div class="kick"><span>The next volume starts from this page</span><span>Baseline, next volume</span></div>
+  <div class="sec"><div class="h"><h2>Re-sign my Guardrails</h2><span class="src">Page 7</span></div>
+    <p class="q">I have read my Guardrails again. I keep every number on them.</p>
+    <div class="sign"><div><span>Signed</span></div><div><span>Date</span></div></div>
+    <p class="rule">Then the Workbook: return to the Trader Commitment page and sign it a second time.</p>
+  </div>
+  <div class="sec"><div class="h"><h2>Carry forward</h2><span class="src">To the next volume</span></div>
+    <table class="reg carry">
+      <tr><td>Open positions, with their stops and day count</td><td></td><td class="to">→ Baseline</td></tr>
+      <tr><td>Live alerts in the register</td><td></td><td class="to">→ Baseline</td></tr>
+      <tr><td>Allocation for next quarter</td><td></td><td class="to">→ My Guardrails</td></tr>
+      <tr><td>The rule I broke most</td><td></td><td class="to">→ Baseline</td></tr>
+      <tr><td>The one change for next quarter</td><td></td><td class="to">→ Baseline</td></tr>
+      <tr><td>My own additions to Never</td><td></td><td class="to">→ My Guardrails</td></tr>
+    </table>
+  </div>
+  <div class="sec grow"><div class="h"><h2>The quarter, in a few lines</h2></div><div class="lines"></div></div>
+  <div class="ft"><span>There will always be other trades.</span><span class="folio">245</span></div>
+</section>
+</div>
+
+<!-- ===================================================== NOTES AND RULED -->
+<div class="part">Notes on the quarter (251) and a ruled page (258 to 268)</div>
+<div class="spread">
+<section class="pg verso" id="n2">
+  <div class="hd"><h1>Notes</h1><div class="meta">&nbsp;<br>&nbsp;</div></div>
+  <div class="sec grow"><div class="lines"></div></div>
+  <div class="ft"><span class="folio">258</span><span>PROTECT CAPITAL · Trade Journal</span></div>
+</section>
+<section class="pg recto" id="n1" data-head="notes">
+  <div class="hd"><h1>Notes on the quarter</h1><div class="meta">Facing the Money Ledger<br>&nbsp;</div></div>
+  <div class="sec grow"><div class="lines"></div></div>
+  <div class="ft"><span>PROTECT CAPITAL · Trade Journal</span><span class="folio">251</span></div>
+</section>
+</div>
+
+<div class="notes"><h2>Notes on the reviews and back matter</h2><textarea id="note" placeholder="Month Review, Quarter Close, back pages: what to change"></textarea><div class="saved" id="saved"></div></div>
+
+<script src="tj.js"></script>
+<script>
+TJ.before.push(() => {
+  TJ.fill(document.getElementById("drift"), () => "<tr><td></td><td></td><td></td><td></td></tr>");
+  TJ.fill(document.getElementById("breaks"), () => "<tr><td></td><td></td><td></td></tr>", 1, 14);
+});
+TJ.init("tj-back");
+</script>
+</body>
+</html>

@@ -1,0 +1,4831 @@
+{
+ "id": "ch03",
+ "number": 3,
+ "title": "A Word on Probability",
+ "module": "Module 1 · Foundations & Mindset",
+ "unlock": "Days 1 to 30 · no trading",
+ "epigraph": [
+  "Bias is free.",
+  "Probability is earned."
+ ],
+ "parts": [
+  {
+   "id": "begin",
+   "kind": "begin",
+   "group": "Learn",
+   "title": "Before You Begin",
+   "source": "New for the course",
+   "skills": [
+    "Separating Tier 1, which decides, from Tier 2, the weather report.",
+    "Explaining why a high win rate can still lose money.",
+    "Holding the minimum R at 2.0, through variance."
+   ],
+   "gut": {
+    "type": "mc",
+    "prompt": "Two systems. One wins 8 trades in 10. The other wins 4 in 10. Which is better?",
+    "options": [
+     "The one that wins 8 in 10",
+     "The one that wins 4 in 10",
+     "You cannot tell without how much each wins and loses"
+    ],
+    "answer": "You cannot tell without how much each wins and loses",
+    "why": "what happens to my capital?",
+    "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+    "explain": "Win rate alone cannot tell you. What decides is expectancy: how often each wins and how much, against how often it loses and how much."
+   },
+   "gutSource": "Handbook, Chapter 3, A Word on Probability",
+   "answers": [
+    "What decides a trade, and what only tells you the weather?",
+    "Why is a pattern not an edge?",
+    "Why can a system that wins most of the time still destroy your capital?"
+   ],
+   "terms": [
+    "tier1",
+    "tier2",
+    "micro",
+    "rvalue"
+   ],
+   "why": {
+    "line": "Every tool, every rule, and every decision in my methodology runs through this filter first.",
+    "source": "Handbook, Chapter 3 · p. 66"
+   },
+   "open": [
+    "Handbook, Chapter 3: A Word on Probability, pages 65 to 70.",
+    "About 30 minutes, start to finish. Stop at any part: your place is saved."
+   ],
+   "frame": "One trade tells you nothing. This chapter is about thinking in hundreds of trades, where the odds do the work.",
+   "checkIn": "ch02",
+   "beforeAfter": {
+    "skill": "win rate against expectancy",
+    "items": [
+     {
+      "type": "mc",
+      "prompt": "Ten trades each. System A wins 9 at $60 and loses 1 at $350. System B wins 5 at $250 and loses 5 at $80. Which ends higher?",
+      "options": [
+       "System A",
+       "System B"
+      ],
+      "answer": "System B",
+      "why": "Expectancy tells me",
+      "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+      "explain": "A: 9 x $60 - 1 x $350 = $190. B: 5 x $250 - 5 x $80 = $850."
+     },
+     {
+      "type": "mc",
+      "prompt": "Ten trades each. System A wins 9 at $120 and loses 1 at $250. System B wins 3 at $250 and loses 7 at $80. Which ends higher?",
+      "options": [
+       "System A",
+       "System B"
+      ],
+      "answer": "System A",
+      "why": "Expectancy tells me",
+      "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+      "explain": "A: 9 x $120 - 1 x $250 = $830. B: 3 x $250 - 7 x $80 = $190."
+     },
+     {
+      "type": "mc",
+      "prompt": "At an R of 2.0, what win rate do you need just to break even?",
+      "options": [
+       "23%",
+       "33%",
+       "43%"
+      ],
+      "answer": "33%",
+      "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+      "src": "Workbook, Appendix B",
+      "explain": "1 / (1 + 2.0) = 33%."
+     }
+    ]
+   },
+   "warm": {
+    "from": "Chapter 2",
+    "count": 3,
+    "pool": [
+     {
+      "type": "cloze",
+      "prompt": "Or, in simpler terms: put the _____ in your favor or do not take the trade.",
+      "options": [
+       "odds",
+       "story",
+       "news",
+       "crowd"
+      ],
+      "answer": "odds",
+      "why": "Or, in simpler terms: put the odds in your favor or do not take the trade.",
+      "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 50"
+     },
+     {
+      "type": "cloze",
+      "prompt": "One of the most important techniques in my methodology is that I read charts _____.",
+      "options": [
+       "backwards",
+       "forwards",
+       "weekly",
+       "slowly"
+      ],
+      "answer": "backwards",
+      "why": "One of the most important techniques in my methodology is that I read charts backwards.",
+      "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 61"
+     },
+     {
+      "type": "mc",
+      "prompt": "When is a level broken?",
+      "options": [
+       "When a day closes beyond it",
+       "When price trades through it during the day",
+       "When it is touched twice in a week"
+      ],
+      "answer": "When a day closes beyond it",
+      "why": "the only confirmation I accept",
+      "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+      "explain": "Price trading through it during the day proves nothing. The day has to close beyond it."
+     },
+     {
+      "type": "mc",
+      "prompt": "On a Daily Chart, where does price discovery end?",
+      "options": [
+       "At the high and low of the day",
+       "At the open and the close",
+       "At the moving average"
+      ],
+      "answer": "At the high and low of the day",
+      "why": "price discovery ends where the wicks end",
+      "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+      "explain": "The tips of the wicks. That is the line between data and no data."
+     },
+     {
+      "type": "mc",
+      "prompt": "How long a lookback does he open a chart with?",
+      "options": [
+       "No more than 60 to 90 days",
+       "One year",
+       "Five years",
+       "Since the IPO"
+      ],
+      "answer": "No more than 60 to 90 days",
+      "why": "no more than 60-90 days",
+      "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+      "explain": "Start short, newest candle first. Older data only feeds the bias."
+     },
+     {
+      "type": "mc",
+      "prompt": "What three questions does he ask anyone who says they are a trader?",
+      "options": [
+       "Target, stop, timeframe",
+       "Broker, platform, account size",
+       "Ticker, story, sector",
+       "Win rate, streak, best trade"
+      ],
+      "answer": "Target, stop, timeframe",
+      "why": "What is your target?",
+      "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 51",
+      "explain": "Then the stop, then the timeframe. Vague answers mean nothing is being measured."
+     },
+     {
+      "type": "mc",
+      "prompt": "What are indicators made up of?",
+      "options": [
+       "Data points of price",
+       "Company earnings",
+       "Analyst ratings",
+       "News sentiment"
+      ],
+      "answer": "Data points of price",
+      "why": "Data points of price.",
+      "src": "Handbook, Chapter 2, Derivatives · p. 55",
+      "explain": "Built from price, so they are older than price and not pure."
+     },
+     {
+      "type": "mc",
+      "prompt": "Where does the majority of the daily volume come from?",
+      "options": [
+       "Bots and algos",
+       "Retail traders",
+       "Financial advisors",
+       "Day traders"
+      ],
+      "answer": "Bots and algos",
+      "why": "Retail? Nope. Bots and algos.",
+      "src": "Handbook, Chapter 2, Price Discovery · p. 56",
+      "explain": "The machines bring the volume, so you want to know where they do business."
+     },
+     {
+      "type": "mc",
+      "prompt": "Which rule comes first?",
+      "options": [
+       "PROTECT CAPITAL",
+       "Catching Momentum",
+       "Reading Charts Backwards",
+       "Price Discovery"
+      ],
+      "answer": "PROTECT CAPITAL",
+      "why": "The first and most important rule",
+      "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 47",
+      "explain": "Every other rule works for this one."
+     }
+    ]
+   },
+   "stand": {
+    "rates": [
+     "I judge my trading by my last few trades.",
+     "I work out the gain against the loss before I enter.",
+     "After a run of losses, I change how I trade."
+    ],
+    "finish": "A losing trade means",
+    "scale": [
+     "Never",
+     "Rarely",
+     "Sometimes",
+     "Often",
+     "Always"
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Probability, the Measuring Unit",
+   "source": "Handbook, Chapter 3",
+   "voice": true,
+   "cards": [
+    {
+     "title": "The filter",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "Before he risks capital on a trade, what does every tool, rule and decision run through first?",
+      "options": [
+       "Probability",
+       "His read of the chart",
+       "The news of the day"
+      ],
+      "correct": 0
+     },
+     "note": "Probability is the unit he measures with. Every trade is one question, risk capital or not, and the answer comes from measurement, not from opinion or instinct.",
+     "key": "Every tool, every rule, and every decision in my methodology runs through this filter first.",
+     "lines": [],
+     "page": 66,
+     "point": {
+      "head": "A Word on Probability",
+      "page": 66
+     }
+    },
+    {
+     "title": "Micro-decisions",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "Beyond the numbers that decide, what does he do with the smaller factors?",
+      "options": [
+       "Ignores them",
+       "Puts as many as he can in his favor",
+       "Lets them decide the trade"
+      ],
+      "correct": 1
+     },
+     "note": "Small factors stack. He puts every one he can in his favor, and none of them replaces the numbers that decide.",
+     "key": "I call these “micro-data points” or “micro-decisions.”",
+     "lines": [],
+     "page": 66
+    },
+    {
+     "title": "Rules in front of me",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "Why does an experienced trader still put hard rules in front of himself?",
+      "options": [
+       "Rules make trading faster",
+       "He has the same weaknesses as anyone when his own money is on the line",
+       "They are for students; he uses them to teach"
+      ],
+      "correct": 1
+     },
+     "note": "People are poor at analytical thinking with their own money at risk, and experience does not exempt anyone. A rule decides in advance, before the feeling arrives.",
+     "key": "Therefore, I have to put rules into place so that the probability of doing something stupid is low.",
+     "lines": [],
+     "page": 66
+    },
+    {
+     "title": "Two tiers",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "Which tier decides whether a trade happens?",
+      "options": [
+       "Tier 1, the numbers",
+       "Tier 2, the conditions",
+       "Both, equally"
+      ],
+      "correct": 0
+     },
+     "note": "Tier 1 is the measurement: price discovery levels, the R, the projected gain and loss. If it does not clear, there is no trade. Tier 2, seasonality, institutional buying and broader momentum, only tells you whether conditions are with you.",
+     "key": "Tier 1 is the maths and it decides.",
+     "lines": [],
+     "page": 69,
+     "point": {
+      "head": "Summary",
+      "page": 69
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "tiers",
+    "at": 3,
+    "caption": "Tier 1 decides; Tier 2 is the weather report. Handbook, Chapter 3."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Seasonality is against the sector this month, and every Tier 1 number clears. Does Tier 2 disqualify the trade?",
+     "options": [
+      "Yes",
+      "No: it only tells you which way the wind is blowing"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 3, Key Takeaways · p. 70",
+     "hint": 3,
+     "explain": "Tier 2 never rules a trade out. Tier 1 cleared, so the trade stands; the weather only says how the conditions look.",
+     "why": "Tier 2 is the weather report."
+    }
+   ],
+   "terms": [
+    "tier1",
+    "tier2",
+    "micro"
+   ],
+   "boss": {
+    "line": "It was never luck, and it was never intuition. It has always been math.",
+    "page": 69
+   },
+   "point": {
+    "head": "Chapter 3, A Word on Probability",
+    "pages": "p. 66"
+   },
+   "pre": [
+    {
+     "prompt": "He calls smaller factors micro-data points. Which of these is his example?",
+     "options": [
+      "Knowing the best conditions for a price reversal",
+      "Reading the headlines before the open",
+      "Asking other traders what they see"
+     ],
+     "correct": 0,
+     "line": "For example, knowing the best conditions for a price reversal to occur is useful",
+     "page": 66
+    },
+    {
+     "prompt": "What do smaller variables in your favor do to the probability of success?",
+     "options": [
+      "Nothing: only the maths counts",
+      "Raise it beyond the mathematically computed number",
+      "Replace the computed number"
+     ],
+     "correct": 1,
+     "line": "By putting smaller variables in my favor, I am ultimately raising the probability of success in my trades beyond the mathematically computed probability.",
+     "page": 66
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Patterns Are Not an Edge",
+   "source": "Handbook, Chapter 3",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Patterns everywhere",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "A clean pattern jumps out at you on a chart. What does the feeling that it looks reliable tell you?",
+      "options": [
+       "That it is reliable",
+       "Nothing yet: the brain finds patterns even where there are none",
+       "That others see it too"
+      ],
+      "correct": 1
+     },
+     "note": "The brain sees patterns automatically, including where none exist. Because it is automatic, the pattern feels natural, and natural feels safe. That feeling is not a measurement.",
+     "key": "Pareidolia is the hardwiring of our brain to recognize patterns everywhere, even when there are no patterns to see.",
+     "lines": [],
+     "page": 66,
+     "point": {
+      "head": "A Word on Probability",
+      "page": 66
+     }
+    },
+    {
+     "title": "Direction is the easy part",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "Picking the short-term direction of a stock: how rare a skill is it?",
+      "options": [
+       "Rare: it is the edge",
+       "Common: almost anyone can do it",
+       "Possible only with the right indicator"
+      ],
+      "correct": 1
+     },
+     "note": "Calling direction is the easy part, and it is not where an edge comes from. What matters is what comes with it.",
+     "key": "Certainly, even my dogs could point out a gap on a chart.",
+     "lines": [],
+     "page": 67,
+     "point": {
+      "head": "A Word on Probability",
+      "page": 67
+     }
+    },
+    {
+     "title": "Timing, and the pay",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "You are right about the direction. What else decides whether it is a trade?",
+      "options": [
+       "The timing, and whether it pays enough if it works",
+       "How sure you feel, and what others think",
+       "The news, and the volume"
+      ],
+      "correct": 0
+     },
+     "note": "Direction without timing and pay is a guess. The measurement asks whether now is the time, and whether the reward justifies the risk.",
+     "key": "You also need to know if the timing is right and if the trade will pay you enough if it works. That is where probability comes in.",
+     "lines": [],
+     "page": 67
+    },
+    {
+     "title": "The steps stack",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "Which of these belongs in the decision to enter?",
+      "options": [
+       "A flashy indicator",
+       "A guru's call",
+       "A research report",
+       "Each logic step worked before entry"
+      ],
+      "correct": 3
+     },
+     "note": "By the entry, every logic step has been worked and every small data point he can get is in his favor. The other three are data points to ignore, not to decide on.",
+     "key": "Too many traders focus on the wrong data points, such as flashy indicators, so-called stock gurus, or research reports.",
+     "lines": [],
+     "page": 67
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "extrapolation",
+    "at": 0,
+    "caption": "A pattern projected forward is not a measurement. Handbook, Chapters 3 and 5."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "You spot a clean pattern on Stock XYZ. What turns it into an edge?",
+     "options": [
+      "Seeing it first",
+      "Measuring what it is likely to pay you",
+      "Sharing it with others"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 3, Key Takeaways · p. 70",
+     "hint": 0,
+     "explain": "Seeing it is common. Measuring it, timing and pay against risk, is the part that makes it worth a trade.",
+     "why": "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is."
+    }
+   ],
+   "terms": [
+    "micro"
+   ],
+   "boss": {
+    "line": "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is.",
+    "page": 70
+   },
+   "point": {
+    "head": "Chapter 3, A Word on Probability",
+    "pages": "pages 66 to 67"
+   },
+   "pre": [
+    {
+     "prompt": "He gives two problems with data points like gurus and research reports. What is the first?",
+     "options": [
+      "They are often open to opinion and therefore bias",
+      "They cost too much",
+      "They arrive too late"
+     ],
+     "correct": 0,
+     "line": "First, these types of data points are often open to opinion and therefore bias.",
+     "page": 67
+    },
+    {
+     "prompt": "Whatever data point you like, what matters the most about it?",
+     "options": [
+      "That it worked for you last time",
+      "That it is hard to find",
+      "That other participants, in significant numbers, also agree on it"
+     ],
+     "correct": 2,
+     "line": "Second, no matter what data point you like, what matters the most is that other participants in the market, in significant numbers, also agree",
+     "page": 67
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Variance, Expectancy and the 2.0 Minimum",
+   "source": "Handbook, Chapter 3",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Right, and still a loss",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "You follow every rule on a high-probability setup, and lose money. What is it?",
+      "options": [
+       "Proof the system is broken",
+       "Variance",
+       "Bad luck to fix with a bigger next trade"
+      ],
+      "correct": 1
+     },
+     "note": "A high-probability setup still loses some of the time. That loss is the arithmetic of probability, not a broken process.",
+     "key": "That is variance, and variance is just math doing what math does.",
+     "lines": [],
+     "page": 68,
+     "point": {
+      "head": "A Word on Probability",
+      "page": 68
+     }
+    },
+    {
+     "title": "A house edge",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "A casino loses hands every night. How does it still come out ahead?",
+      "options": [
+       "It wins every hand that matters",
+       "It wins enough, over enough volume",
+       "It changes the rules after a loss"
+      ],
+      "correct": 1
+     },
+     "note": "The house does not need every hand. It needs an edge applied the same way over many hands, which is why one loss changes nothing.",
+     "key": "That is what you are building: a house edge, not a crystal ball.",
+     "lines": [],
+     "page": 68
+    },
+    {
+     "title": "Expectancy",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "Which question decides whether a setup is worth trading?",
+      "options": [
+       "Will this one win?",
+       "What happens to my capital if I take it one hundred times?",
+       "Do I like the chart?"
+      ],
+      "correct": 1
+     },
+     "note": "Win rate alone says nothing. Expectancy weighs how often you win and how much, against how often you lose and how much.",
+     "key": "If I take this trade one hundred times, what happens to my capital? That is the only question worth answering.",
+     "lines": [],
+     "page": 68
+    },
+    {
+     "title": "80%, or 45%?",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "System A wins 80% of the time but lets losers run. System B wins 45% of the time, with winners much bigger than its losers. Over time?",
+      "options": [
+       "A compounds, B destroys capital",
+       "B compounds, A destroys capital",
+       "Both break even"
+      ],
+      "correct": 1
+     },
+     "note": "How much you win and lose matters as much as how often. Losers allowed to run outweigh a long run of small winners.",
+     "key": "A system that wins 80% of the time but lets losers run while cutting winners short will eventually destroy your capital.",
+     "lines": [],
+     "page": 68
+    },
+    {
+     "title": "Minimum 2.0",
+     "hb": "Chapter 3, A Word on Probability",
+     "try": {
+      "prompt": "What is the minimum R-Value on every trade?",
+      "options": [
+       "1.0",
+       "1.5",
+       "2.0",
+       "3.0"
+      ],
+      "correct": 2
+     },
+     "note": "R-Value is estimated gain divided by estimated loss. At 2.0 you risk a dollar to make at least two.",
+     "key": "I require a minimum of 2.0 on every trade. Risk a dollar to make at least two.",
+     "lines": [],
+     "page": 68
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "winRate",
+    "at": 3,
+    "caption": "Illustrative units. Expectancy, not win rate, is the score. Handbook, Chapter 3."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Ten trades by the rules, six of them losses. Which question does he ask?",
+     "options": [
+      "Is the system broken?",
+      "If I take this trade one hundred times, what happens to my capital?",
+      "How do I win it back this week?"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 3, A Word on Probability · p. 68",
+     "hint": 2,
+     "explain": "Ten trades is a small sample. Expectancy over many trades is the only measure.",
+     "why": "If I take this trade one hundred times, what happens to my capital? That is the only question worth answering."
+    }
+   ],
+   "terms": [
+    "rvalue"
+   ],
+   "boss": {
+    "line": "Probability tells me the odds. Expectancy tells me whether those odds are worth playing.",
+    "page": 69
+   },
+   "point": {
+    "head": "Chapter 3, A Word on Probability",
+    "pages": "pages 68 to 69"
+   },
+   "pre": [
+    {
+     "prompt": "If probability does not guarantee a single trade, what does it do?",
+     "options": [
+      "It tilts the math in your favor over a large enough sample",
+      "It tells you which trades will lose",
+      "It removes the need for a stop"
+     ],
+     "correct": 0,
+     "line": "What it does is tilt the math in your favor over a large enough sample.",
+     "page": 68
+    },
+    {
+     "prompt": "The math works before you enter when the R-Value combines with what?",
+     "options": [
+      "A strong story and good weather",
+      "A win rate above 50% and stops that keep losses within defined risk",
+      "Bigger size on your best ideas"
+     ],
+     "correct": 1,
+     "line": "When you combine that R-Value with a win rate above 50% and stops that keep losses within defined risk, the math works before you ever enter a position.",
+     "page": 68
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "kind": "recap",
+   "group": "Learn",
+   "title": "Key Takeaways",
+   "source": "Handbook, Chapter 3",
+   "takeaways": [
+    "Probability is the measuring unit for every decision; opinion, instinct and how the chart looks late at night are not.",
+    "Tier 1 is the measurement and it decides. If it does not clear, there is no trade.",
+    "Tier 2 is the weather. It tells you whether the wind is with you, and never disqualifies a trade.",
+    "Seeing a pattern is not an edge. Measuring what it is likely to pay is.",
+    "Every logic step before entry adds a small data point in your favor; they stack.",
+    "Variance is normal. A rule-following loss is arithmetic, not a broken system.",
+    "Traders blow up by abandoning the process after a loss, not by taking one.",
+    "Probability gives the odds; expectancy says whether they are worth playing.",
+    "Winning often is worth nothing when the losing trades are bigger than the winning ones.",
+    "Minimum R is 2.0, with no exceptions."
+   ],
+   "takeawaysSource": "In our words. His full Key Takeaways: Handbook, Chapter 3, p. 69",
+   "deeper": {
+    "intro": "This chapter teaches the core of Handbook Chapter 3. The book has more:",
+    "items": [
+     "Why he uses probability as his measuring unit, in his own words.",
+     "Pareidolia, and why participants must agree on a data point.",
+     "The casino, and the house edge.",
+     "His full Key Takeaways for the chapter.",
+     "Workbook, Chapter 3: the chapter’s exercises.",
+     "Workbook, Appendix B: R-Value and the break-even win rate table."
+    ]
+   },
+   "next": [
+    "Handbook, Chapter 4: Trading Despite Emotion, pages 71 to 84.",
+    "Workbook, Chapter 4, when you have read it."
+   ]
+  },
+  {
+   "id": "drill",
+   "kind": "drill",
+   "group": "Drill",
+   "title": "Chapter drill",
+   "module": 1,
+   "source": "Handbook, Chapter 3, and Workbook, Appendix B",
+   "drills": [
+    "rvalue",
+    "qualify",
+    "breakeven",
+    "confirm"
+   ]
+  },
+  {
+   "id": "practice",
+   "kind": "practice",
+   "group": "Practice",
+   "title": "Practice",
+   "source": "New for the course · answers from Handbook, Chapter 3",
+   "exercises": [
+    {
+     "id": "tiers",
+     "kind": "sort",
+     "title": "Sort it: Tier 1 or Tier 2?",
+     "level": 1,
+     "cat": "filter",
+     "count": 8,
+     "intro": "Eight data points, against the clock. Does it decide the trade, or is it the weather?",
+     "bins": [
+      "Tier 1: decides",
+      "Tier 2: the weather"
+     ],
+     "pool": [
+      {
+       "text": "The R-Value on Option XYZ is 2.4.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "A price discovery level sits 3% above the entry.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "The estimated option loss at the stop is $220.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "The absolute gain if the target is hit.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "The projected gain at the target.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "The one standard deviation estimate of the move.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "Where price discovery ended on the downside.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "The R clears the 2.0 minimum.",
+       "bin": 0,
+       "why": "Tier 1 is the maths"
+      },
+      {
+       "text": "Seasonality: the sector is usually strong this month.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      },
+      {
+       "text": "Institutional buying picked up this week.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      },
+      {
+       "text": "Broader momentum: the sector lags the index.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      },
+      {
+       "text": "This month has been weak for the stock in past years.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      },
+      {
+       "text": "Funds have been adding to the stock.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      },
+      {
+       "text": "The sector has the wind at its back this month.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      },
+      {
+       "text": "Institutional buying has slowed.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      },
+      {
+       "text": "Broader momentum: the index is strong.",
+       "bin": 1,
+       "why": "Tier 2 is the weather report."
+      }
+     ],
+     "source": "Handbook, Chapter 3"
+    },
+    {
+     "id": "systems",
+     "title": "Which system ends higher?",
+     "level": 2,
+     "count": 4,
+     "cat": "risk",
+     "intro": "Ten trades each, illustrative dollars. Win rate is not the score.",
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $60 and loses 1 at $300. System B wins 4 at $350 and loses 6 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $60 - 1 x $300 = $240. B: 4 x $350 - 6 x $100 = $800."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 6 at $100 and loses 4 at $300. System B wins 3 at $350 and loses 7 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 6 x $100 - 4 x $300 = $-600. B: 3 x $350 - 7 x $120 = $210."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $80 and loses 1 at $450. System B wins 4 at $350 and loses 6 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $80 - 1 x $450 = $270. B: 4 x $350 - 6 x $100 = $800."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 7 at $80 and loses 3 at $450. System B wins 5 at $200 and loses 5 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 7 x $80 - 3 x $450 = $-790. B: 5 x $200 - 5 x $100 = $500."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 8 at $80 and loses 2 at $400. System B wins 4 at $200 and loses 6 at $80. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 8 x $80 - 2 x $400 = $-160. B: 4 x $200 - 6 x $80 = $320."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $80 and loses 1 at $400. System B wins 5 at $250 and loses 5 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $80 - 1 x $400 = $320. B: 5 x $250 - 5 x $120 = $650."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 8 at $60 and loses 2 at $450. System B wins 3 at $350 and loses 7 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 8 x $60 - 2 x $450 = $-420. B: 3 x $350 - 7 x $100 = $350."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 7 at $80 and loses 3 at $300. System B wins 4 at $350 and loses 6 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 7 x $80 - 3 x $300 = $-340. B: 4 x $350 - 6 x $120 = $680."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 6 at $100 and loses 4 at $350. System B wins 3 at $250 and loses 7 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 6 x $100 - 4 x $350 = $-800. B: 3 x $250 - 7 x $100 = $50."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 7 at $100 and loses 3 at $350. System B wins 4 at $300 and loses 6 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 7 x $100 - 3 x $350 = $-350. B: 4 x $300 - 6 x $120 = $480."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $100 and loses 1 at $450. System B wins 4 at $200 and loses 6 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System A",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 9 x $100 - 1 x $450 = $450. B: 4 x $200 - 6 x $100 = $200."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 6 at $60 and loses 4 at $350. System B wins 5 at $200 and loses 5 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 6 x $60 - 4 x $350 = $-1040. B: 5 x $200 - 5 x $120 = $400."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 7 at $100 and loses 3 at $300. System B wins 3 at $350 and loses 7 at $80. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 7 x $100 - 3 x $300 = $-200. B: 3 x $350 - 7 x $80 = $490."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 6 at $100 and loses 4 at $400. System B wins 5 at $300 and loses 5 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3 · p. 69",
+       "explain": "A: 6 x $100 - 4 x $400 = $-1000. B: 5 x $300 - 5 x $120 = $900."
+      }
+     ]
+    },
+    {
+     "id": "outcome",
+     "kind": "fourbox",
+     "title": "Decision, then outcome",
+     "level": 2,
+     "cat": "risk",
+     "intro": "Four setups. Judge each by the rules before you see what price did. Variance means the two do not always match.",
+     "pool": [
+      {
+       "text": "R-Value 2.4. Stop set before entry. No binary events in the window.",
+       "good": true,
+       "win": false,
+       "why": "By the rules: Tier 1 clears and every logic step passes.",
+       "out": "Price hit the stop."
+      },
+      {
+       "text": "R-Value 2.2. Every logic step passes. Two contracts.",
+       "good": true,
+       "win": false,
+       "why": "By the rules: the numbers clear and the size is the plan's.",
+       "out": "Price drifted for three days and the trade was closed at a small loss."
+      },
+      {
+       "text": "R-Value 1.4. Entered anyway because the chart looked strong.",
+       "good": false,
+       "win": true,
+       "why": "Against the rules: below the 2.0 minimum, so no trade.",
+       "out": "Price ran to the target."
+      },
+      {
+       "text": "Earnings in four days. Entered anyway, on a great story.",
+       "good": false,
+       "win": true,
+       "why": "Against the rules: a binary event inside the window, and a story is not data.",
+       "out": "Earnings beat and price gapped up."
+      },
+      {
+       "text": "R-Value 2.6. Every logic step passes.",
+       "good": true,
+       "win": true,
+       "why": "By the rules: Tier 1 clears and every logic step passes.",
+       "out": "Price ran to the target."
+      },
+      {
+       "text": "R-Value 2.0. The level closed beyond on the daily chart.",
+       "good": true,
+       "win": true,
+       "why": "By the rules: the minimum R and a confirmed break.",
+       "out": "Price reached the first scale."
+      },
+      {
+       "text": "No stop set. Bought more as it fell, sure it would come back.",
+       "good": false,
+       "win": false,
+       "why": "Against the rules: no stop, and a loss allowed to grow.",
+       "out": "Price kept falling."
+      },
+      {
+       "text": "R-Value 1.6. Seasonality strong, so taken at full size.",
+       "good": false,
+       "win": false,
+       "why": "Against the rules: Tier 2 cannot lift a trade over the minimum.",
+       "out": "Price hit the stop."
+      }
+     ]
+    },
+    {
+     "id": "many",
+     "kind": "sampler",
+     "title": "One hundred trades",
+     "level": 2,
+     "cat": "sizing",
+     "intro": "If I take this trade one hundred times, what happens to my capital? Run it, twenty times over, at two sizes.",
+     "r": 2.0,
+     "win": 33,
+     "risk": 6,
+     "describe": "At an R of 2.0 you break even winning 33% of the time (Workbook, Appendix B). In each run, a win adds twice the risk and a loss takes the risk away. The win rate starts at break-even.",
+     "ask": "Before you run it: at 6% risk a trade, how far will the worst of the twenty runs fall from its high?"
+    },
+    {
+     "id": "planner",
+     "title": "Trade plan builder",
+     "level": 3,
+     "count": 3,
+     "cat": "filter",
+     "intro": "Chapter 3 adds Tier 2. The Tier 1 numbers decide; the weather never kicks a trade out. Work the steps, then decide: trade or no trade.",
+     "layers": [
+      "r",
+      "time",
+      "events",
+      "index",
+      "level",
+      "tier2"
+     ],
+     "slots": [
+      [
+       {
+        "long": true,
+        "price": 70.0,
+        "stop": 68.39,
+        "target": 74.01,
+        "loss": 220,
+        "gain": 480,
+        "days": 10,
+        "window": 20,
+        "calendar": [
+         {
+          "day": 5,
+          "what": "CPI",
+          "name": "a macro data drop (CPI)",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Institutional buying in Stock XYZ has slowed this week.",
+        "ohlc": [
+         [
+          68.71,
+          68.95,
+          68.53,
+          68.9
+         ],
+         [
+          68.9,
+          69.22,
+          68.76,
+          69.12
+         ],
+         [
+          69.12,
+          69.33,
+          68.9,
+          68.98
+         ],
+         [
+          68.98,
+          69.42,
+          68.82,
+          69.3
+         ],
+         [
+          69.3,
+          69.36,
+          68.91,
+          69.12
+         ],
+         [
+          69.12,
+          69.41,
+          68.91,
+          69.21
+         ],
+         [
+          69.21,
+          69.52,
+          69.1,
+          69.38
+         ],
+         [
+          69.38,
+          69.43,
+          68.93,
+          69.09
+         ],
+         [
+          69.09,
+          69.54,
+          68.98,
+          69.46
+         ],
+         [
+          69.46,
+          69.51,
+          68.88,
+          69.07
+         ],
+         [
+          69.07,
+          69.19,
+          68.62,
+          68.76
+         ],
+         [
+          68.76,
+          69.11,
+          68.61,
+          69.07
+         ],
+         [
+          69.07,
+          69.42,
+          68.96,
+          69.35
+         ],
+         [
+          69.35,
+          69.69,
+          69.18,
+          69.53
+         ],
+         [
+          69.53,
+          69.66,
+          69.16,
+          69.36
+         ],
+         [
+          69.36,
+          69.67,
+          69.29,
+          69.6
+         ],
+         [
+          69.6,
+          69.75,
+          69.09,
+          69.26
+         ],
+         [
+          69.26,
+          69.42,
+          68.9,
+          68.96
+         ],
+         [
+          68.96,
+          69.19,
+          68.76,
+          69.0
+         ],
+         [
+          69.0,
+          69.06,
+          68.77,
+          68.82
+         ],
+         [
+          68.82,
+          69.33,
+          68.63,
+          69.17
+         ],
+         [
+          69.17,
+          69.57,
+          69.05,
+          69.47
+         ],
+         [
+          69.47,
+          69.88,
+          69.32,
+          69.71
+         ],
+         [
+          69.71,
+          69.89,
+          69.58,
+          69.79
+         ],
+         [
+          69.79,
+          69.93,
+          69.63,
+          69.79
+         ],
+         [
+          69.79,
+          69.9,
+          69.43,
+          69.57
+         ],
+         [
+          69.57,
+          69.69,
+          69.5,
+          69.56
+         ],
+         [
+          69.56,
+          69.84,
+          69.45,
+          69.79
+         ],
+         [
+          69.79,
+          69.92,
+          69.29,
+          69.5
+         ],
+         [
+          69.5,
+          70.75,
+          69.36,
+          70.53
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 67.75,
+        "stop": 65.99,
+        "target": 70.41,
+        "loss": 110,
+        "gain": 200,
+        "days": 12,
+        "window": 24,
+        "calendar": [
+         {
+          "day": 20,
+          "what": "FOMC",
+          "name": "FOMC day",
+          "measured": "acceptable"
+         },
+         {
+          "day": 40,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Institutional buying in Stock XYZ has slowed this week.",
+        "ohlc": [
+         [
+          66.34,
+          66.52,
+          66.26,
+          66.31
+         ],
+         [
+          66.31,
+          66.48,
+          66.05,
+          66.21
+         ],
+         [
+          66.21,
+          66.54,
+          66.04,
+          66.49
+         ],
+         [
+          66.49,
+          66.99,
+          66.41,
+          66.88
+         ],
+         [
+          66.88,
+          66.99,
+          66.7,
+          66.81
+         ],
+         [
+          66.81,
+          66.89,
+          66.45,
+          66.54
+         ],
+         [
+          66.54,
+          66.74,
+          66.32,
+          66.38
+         ],
+         [
+          66.38,
+          66.79,
+          66.27,
+          66.64
+         ],
+         [
+          66.64,
+          67.0,
+          66.56,
+          66.83
+         ],
+         [
+          66.83,
+          67.37,
+          66.69,
+          67.25
+         ],
+         [
+          67.25,
+          67.51,
+          67.17,
+          67.33
+         ],
+         [
+          67.33,
+          67.45,
+          66.88,
+          66.97
+         ],
+         [
+          66.97,
+          67.14,
+          66.78,
+          66.83
+         ],
+         [
+          66.83,
+          66.9,
+          66.7,
+          66.79
+         ],
+         [
+          66.79,
+          66.96,
+          66.54,
+          66.66
+         ],
+         [
+          66.66,
+          66.73,
+          66.58,
+          66.63
+         ],
+         [
+          66.63,
+          67.0,
+          66.54,
+          66.95
+         ],
+         [
+          66.95,
+          67.14,
+          66.56,
+          66.64
+         ],
+         [
+          66.64,
+          67.17,
+          66.49,
+          67.06
+         ],
+         [
+          67.06,
+          67.15,
+          66.91,
+          67.08
+         ],
+         [
+          67.08,
+          67.22,
+          67.01,
+          67.1
+         ],
+         [
+          67.1,
+          67.16,
+          66.93,
+          67.06
+         ],
+         [
+          67.06,
+          67.29,
+          66.9,
+          67.22
+         ],
+         [
+          67.22,
+          67.4,
+          67.07,
+          67.14
+         ],
+         [
+          67.14,
+          67.6,
+          67.01,
+          67.51
+         ],
+         [
+          67.51,
+          67.62,
+          67.11,
+          67.29
+         ],
+         [
+          67.29,
+          67.68,
+          67.11,
+          67.55
+         ],
+         [
+          67.55,
+          67.68,
+          67.4,
+          67.55
+         ],
+         [
+          67.55,
+          67.68,
+          67.5,
+          67.55
+         ],
+         [
+          67.55,
+          68.1,
+          67.41,
+          68.03
+         ]
+        ],
+        "kick": [
+         "r"
+        ]
+       },
+       {
+        "long": false,
+        "price": 88.0,
+        "stop": 89.91,
+        "target": 81.96,
+        "loss": 180,
+        "gain": 500,
+        "days": 8,
+        "window": 16,
+        "calendar": [],
+        "spy": "down",
+        "level": "close",
+        "tier2": "Institutional buying in Stock XYZ has picked up this week.",
+        "ohlc": [
+         [
+          89.53,
+          89.79,
+          89.27,
+          89.73
+         ],
+         [
+          89.73,
+          89.96,
+          89.41,
+          89.54
+         ],
+         [
+          89.54,
+          89.71,
+          89.33,
+          89.42
+         ],
+         [
+          89.42,
+          89.55,
+          88.83,
+          89.09
+         ],
+         [
+          89.09,
+          89.36,
+          89.0,
+          89.29
+         ],
+         [
+          89.29,
+          89.54,
+          88.73,
+          88.94
+         ],
+         [
+          88.94,
+          89.1,
+          88.5,
+          88.59
+         ],
+         [
+          88.59,
+          88.64,
+          88.11,
+          88.33
+         ],
+         [
+          88.33,
+          88.55,
+          88.09,
+          88.4
+         ],
+         [
+          88.4,
+          88.51,
+          88.18,
+          88.27
+         ],
+         [
+          88.27,
+          88.47,
+          88.18,
+          88.26
+         ],
+         [
+          88.26,
+          88.39,
+          88.18,
+          88.26
+         ],
+         [
+          88.26,
+          88.39,
+          88.09,
+          88.33
+         ],
+         [
+          88.33,
+          88.49,
+          88.17,
+          88.39
+         ],
+         [
+          88.39,
+          88.79,
+          88.28,
+          88.64
+         ],
+         [
+          88.64,
+          88.97,
+          88.57,
+          88.73
+         ],
+         [
+          88.73,
+          88.96,
+          88.55,
+          88.89
+         ],
+         [
+          88.89,
+          89.19,
+          88.75,
+          89.0
+         ],
+         [
+          89.0,
+          89.14,
+          88.4,
+          88.5
+         ],
+         [
+          88.5,
+          88.62,
+          88.09,
+          88.26
+         ],
+         [
+          88.26,
+          88.33,
+          88.17,
+          88.26
+         ],
+         [
+          88.26,
+          88.38,
+          88.1,
+          88.29
+         ],
+         [
+          88.29,
+          88.47,
+          88.1,
+          88.26
+         ],
+         [
+          88.26,
+          88.69,
+          88.16,
+          88.57
+         ],
+         [
+          88.57,
+          88.86,
+          88.35,
+          88.69
+         ],
+         [
+          88.69,
+          88.76,
+          88.35,
+          88.49
+         ],
+         [
+          88.49,
+          88.68,
+          88.31,
+          88.55
+         ],
+         [
+          88.55,
+          88.92,
+          88.48,
+          88.66
+         ],
+         [
+          88.66,
+          88.84,
+          88.09,
+          88.26
+         ],
+         [
+          88.26,
+          88.44,
+          87.18,
+          87.44
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": false,
+        "price": 77.5,
+        "stop": 79.21,
+        "target": 75.17,
+        "loss": 250,
+        "gain": 400,
+        "days": 6,
+        "window": 12,
+        "calendar": [],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Seasonality: this month has been weak for the sector in past years.",
+        "ohlc": [
+         [
+          78.87,
+          79.09,
+          78.66,
+          78.79
+         ],
+         [
+          78.79,
+          78.98,
+          78.34,
+          78.57
+         ],
+         [
+          78.57,
+          78.65,
+          78.15,
+          78.22
+         ],
+         [
+          78.22,
+          78.69,
+          78.07,
+          78.56
+         ],
+         [
+          78.56,
+          78.69,
+          78.37,
+          78.58
+         ],
+         [
+          78.58,
+          78.64,
+          77.92,
+          78.1
+         ],
+         [
+          78.1,
+          78.29,
+          77.96,
+          78.23
+         ],
+         [
+          78.23,
+          78.83,
+          78.04,
+          78.62
+         ],
+         [
+          78.62,
+          78.94,
+          78.41,
+          78.73
+         ],
+         [
+          78.73,
+          78.81,
+          78.32,
+          78.39
+         ],
+         [
+          78.39,
+          78.48,
+          78.11,
+          78.23
+         ],
+         [
+          78.23,
+          78.3,
+          77.72,
+          77.84
+         ],
+         [
+          77.84,
+          78.16,
+          77.77,
+          77.99
+         ],
+         [
+          77.99,
+          78.16,
+          77.58,
+          77.73
+         ],
+         [
+          77.73,
+          77.82,
+          77.62,
+          77.73
+         ],
+         [
+          77.73,
+          78.08,
+          77.58,
+          77.91
+         ],
+         [
+          77.91,
+          78.12,
+          77.68,
+          77.73
+         ],
+         [
+          77.73,
+          77.96,
+          77.62,
+          77.73
+         ],
+         [
+          77.73,
+          77.94,
+          77.63,
+          77.73
+         ],
+         [
+          77.73,
+          77.89,
+          77.58,
+          77.73
+         ],
+         [
+          77.73,
+          77.92,
+          77.62,
+          77.73
+         ],
+         [
+          77.73,
+          78.24,
+          77.59,
+          78.15
+         ],
+         [
+          78.15,
+          78.22,
+          77.72,
+          77.85
+         ],
+         [
+          77.85,
+          78.0,
+          77.6,
+          77.73
+         ],
+         [
+          77.73,
+          78.08,
+          77.65,
+          77.99
+         ],
+         [
+          77.99,
+          78.42,
+          77.79,
+          78.28
+         ],
+         [
+          78.28,
+          78.4,
+          78.01,
+          78.18
+         ],
+         [
+          78.18,
+          78.3,
+          77.63,
+          77.73
+         ],
+         [
+          77.73,
+          77.99,
+          77.66,
+          77.78
+         ],
+         [
+          77.78,
+          77.93,
+          76.63,
+          76.86
+         ]
+        ],
+        "kick": [
+         "counter",
+         "r"
+        ]
+       },
+       {
+        "long": true,
+        "price": 64.0,
+        "stop": 62.59,
+        "target": 66.28,
+        "loss": 100,
+        "gain": 180,
+        "days": 15,
+        "window": 30,
+        "calendar": [],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Broader momentum: the sector has lagged the index this month.",
+        "ohlc": [
+         [
+          62.87,
+          63.27,
+          62.75,
+          63.16
+         ],
+         [
+          63.16,
+          63.42,
+          63.07,
+          63.29
+         ],
+         [
+          63.29,
+          63.7,
+          63.17,
+          63.54
+         ],
+         [
+          63.54,
+          63.71,
+          63.35,
+          63.42
+         ],
+         [
+          63.42,
+          63.53,
+          63.1,
+          63.17
+         ],
+         [
+          63.17,
+          63.67,
+          63.07,
+          63.52
+         ],
+         [
+          63.52,
+          63.62,
+          63.3,
+          63.4
+         ],
+         [
+          63.4,
+          63.94,
+          63.32,
+          63.78
+         ],
+         [
+          63.78,
+          63.89,
+          63.62,
+          63.81
+         ],
+         [
+          63.81,
+          63.88,
+          63.66,
+          63.81
+         ],
+         [
+          63.81,
+          63.92,
+          63.33,
+          63.5
+         ],
+         [
+          63.5,
+          63.88,
+          63.44,
+          63.72
+         ],
+         [
+          63.72,
+          63.94,
+          63.57,
+          63.81
+         ],
+         [
+          63.81,
+          63.85,
+          63.67,
+          63.81
+         ],
+         [
+          63.81,
+          63.94,
+          63.65,
+          63.81
+         ],
+         [
+          63.81,
+          63.94,
+          63.39,
+          63.57
+         ],
+         [
+          63.57,
+          63.72,
+          63.22,
+          63.38
+         ],
+         [
+          63.38,
+          63.64,
+          63.29,
+          63.56
+         ],
+         [
+          63.56,
+          63.94,
+          63.49,
+          63.81
+         ],
+         [
+          63.81,
+          63.94,
+          63.59,
+          63.67
+         ],
+         [
+          63.67,
+          63.94,
+          63.62,
+          63.81
+         ],
+         [
+          63.81,
+          63.91,
+          63.62,
+          63.81
+         ],
+         [
+          63.81,
+          63.92,
+          63.66,
+          63.81
+         ],
+         [
+          63.81,
+          63.89,
+          63.66,
+          63.81
+         ],
+         [
+          63.81,
+          63.94,
+          63.69,
+          63.81
+         ],
+         [
+          63.81,
+          63.92,
+          63.64,
+          63.81
+         ],
+         [
+          63.81,
+          63.85,
+          63.64,
+          63.81
+         ],
+         [
+          63.81,
+          63.87,
+          63.58,
+          63.71
+         ],
+         [
+          63.71,
+          63.87,
+          63.59,
+          63.81
+         ],
+         [
+          63.81,
+          64.62,
+          63.68,
+          64.37
+         ]
+        ],
+        "kick": [
+         "r"
+        ]
+       }
+      ],
+      [
+       {
+        "long": true,
+        "price": 57.25,
+        "stop": 55.89,
+        "target": 60.28,
+        "loss": 100,
+        "gain": 250,
+        "days": 12,
+        "window": 24,
+        "calendar": [],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Seasonality: this month has been weak for the sector in past years.",
+        "ohlc": [
+         [
+          56.16,
+          56.37,
+          56.05,
+          56.27
+         ],
+         [
+          56.27,
+          56.41,
+          56.09,
+          56.2
+         ],
+         [
+          56.2,
+          56.29,
+          55.88,
+          56.01
+         ],
+         [
+          56.01,
+          56.09,
+          55.96,
+          56.0
+         ],
+         [
+          56.0,
+          56.07,
+          55.95,
+          56.0
+         ],
+         [
+          56.0,
+          56.17,
+          55.86,
+          56.0
+         ],
+         [
+          56.0,
+          56.16,
+          55.87,
+          56.11
+         ],
+         [
+          56.11,
+          56.65,
+          55.97,
+          56.5
+         ],
+         [
+          56.5,
+          56.81,
+          56.43,
+          56.65
+         ],
+         [
+          56.65,
+          56.81,
+          56.58,
+          56.74
+         ],
+         [
+          56.74,
+          56.79,
+          56.56,
+          56.62
+         ],
+         [
+          56.62,
+          56.7,
+          56.38,
+          56.54
+         ],
+         [
+          56.54,
+          56.67,
+          56.15,
+          56.29
+         ],
+         [
+          56.29,
+          56.41,
+          56.14,
+          56.33
+         ],
+         [
+          56.33,
+          56.39,
+          56.12,
+          56.27
+         ],
+         [
+          56.27,
+          56.42,
+          56.2,
+          56.34
+         ],
+         [
+          56.34,
+          56.75,
+          56.26,
+          56.66
+         ],
+         [
+          56.66,
+          56.71,
+          56.29,
+          56.44
+         ],
+         [
+          56.44,
+          56.49,
+          56.11,
+          56.21
+         ],
+         [
+          56.21,
+          56.36,
+          56.07,
+          56.2
+         ],
+         [
+          56.2,
+          56.28,
+          55.96,
+          56.09
+         ],
+         [
+          56.09,
+          56.54,
+          55.94,
+          56.46
+         ],
+         [
+          56.46,
+          56.55,
+          56.22,
+          56.33
+         ],
+         [
+          56.33,
+          56.38,
+          56.0,
+          56.14
+         ],
+         [
+          56.14,
+          56.68,
+          56.0,
+          56.55
+         ],
+         [
+          56.55,
+          56.72,
+          56.46,
+          56.54
+         ],
+         [
+          56.54,
+          56.67,
+          56.45,
+          56.58
+         ],
+         [
+          56.58,
+          57.17,
+          56.44,
+          57.03
+         ],
+         [
+          57.03,
+          57.12,
+          56.95,
+          57.08
+         ],
+         [
+          57.08,
+          57.7,
+          56.96,
+          57.56
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 85.75,
+        "stop": 84.29,
+        "target": 90.46,
+        "loss": 120,
+        "gain": 300,
+        "days": 12,
+        "window": 24,
+        "calendar": [
+         {
+          "day": 22,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Seasonality: this month has been strong for the sector in past years.",
+        "ohlc": [
+         [
+          84.58,
+          84.88,
+          84.37,
+          84.79
+         ],
+         [
+          84.79,
+          85.36,
+          84.65,
+          85.15
+         ],
+         [
+          85.15,
+          85.2,
+          84.91,
+          85.14
+         ],
+         [
+          85.14,
+          85.66,
+          84.93,
+          85.49
+         ],
+         [
+          85.49,
+          85.63,
+          85.38,
+          85.49
+         ],
+         [
+          85.49,
+          85.64,
+          85.31,
+          85.49
+         ],
+         [
+          85.49,
+          85.63,
+          84.93,
+          85.07
+         ],
+         [
+          85.07,
+          85.26,
+          84.81,
+          84.88
+         ],
+         [
+          84.88,
+          85.03,
+          84.34,
+          84.59
+         ],
+         [
+          84.59,
+          85.19,
+          84.36,
+          85.08
+         ],
+         [
+          85.08,
+          85.66,
+          84.95,
+          85.49
+         ],
+         [
+          85.49,
+          85.66,
+          85.16,
+          85.26
+         ],
+         [
+          85.26,
+          85.51,
+          84.96,
+          85.21
+         ],
+         [
+          85.21,
+          85.44,
+          84.61,
+          84.85
+         ],
+         [
+          84.85,
+          85.03,
+          84.46,
+          84.69
+         ],
+         [
+          84.69,
+          85.54,
+          84.63,
+          85.28
+         ],
+         [
+          85.28,
+          85.48,
+          84.8,
+          84.97
+         ],
+         [
+          84.97,
+          85.05,
+          84.36,
+          84.49
+         ],
+         [
+          84.49,
+          84.72,
+          84.32,
+          84.46
+         ],
+         [
+          84.46,
+          84.81,
+          84.33,
+          84.59
+         ],
+         [
+          84.59,
+          84.81,
+          84.49,
+          84.6
+         ],
+         [
+          84.6,
+          85.42,
+          84.45,
+          85.24
+         ],
+         [
+          85.24,
+          85.48,
+          84.9,
+          84.96
+         ],
+         [
+          84.96,
+          85.62,
+          84.72,
+          85.49
+         ],
+         [
+          85.49,
+          85.56,
+          85.29,
+          85.49
+         ],
+         [
+          85.49,
+          85.56,
+          85.28,
+          85.49
+         ],
+         [
+          85.49,
+          85.66,
+          85.24,
+          85.48
+         ],
+         [
+          85.48,
+          85.66,
+          85.25,
+          85.39
+         ],
+         [
+          85.39,
+          85.63,
+          85.29,
+          85.49
+         ],
+         [
+          85.49,
+          86.75,
+          85.32,
+          86.46
+         ]
+        ],
+        "kick": [
+         "earnings"
+        ]
+       },
+       {
+        "long": true,
+        "price": 77.75,
+        "stop": 75.69,
+        "target": 81.25,
+        "loss": 160,
+        "gain": 350,
+        "days": 15,
+        "window": 30,
+        "calendar": [
+         {
+          "day": 4,
+          "what": "OPEX",
+          "name": "Options Expiration (OPEX)",
+          "measured": "too much"
+         },
+         {
+          "day": 41,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Broader momentum: the sector has lagged the index this month.",
+        "ohlc": [
+         [
+          76.1,
+          76.19,
+          75.78,
+          75.84
+         ],
+         [
+          75.84,
+          76.18,
+          75.72,
+          75.96
+         ],
+         [
+          75.96,
+          76.07,
+          75.79,
+          75.84
+         ],
+         [
+          75.84,
+          76.27,
+          75.78,
+          76.06
+         ],
+         [
+          76.06,
+          76.52,
+          75.85,
+          76.38
+         ],
+         [
+          76.38,
+          76.53,
+          76.32,
+          76.42
+         ],
+         [
+          76.42,
+          76.55,
+          76.14,
+          76.34
+         ],
+         [
+          76.34,
+          76.97,
+          76.2,
+          76.76
+         ],
+         [
+          76.76,
+          76.8,
+          76.33,
+          76.47
+         ],
+         [
+          76.47,
+          76.65,
+          76.3,
+          76.41
+         ],
+         [
+          76.41,
+          76.73,
+          76.31,
+          76.66
+         ],
+         [
+          76.66,
+          76.83,
+          76.48,
+          76.63
+         ],
+         [
+          76.63,
+          76.76,
+          76.14,
+          76.29
+         ],
+         [
+          76.29,
+          76.49,
+          76.21,
+          76.44
+         ],
+         [
+          76.44,
+          77.19,
+          76.36,
+          76.96
+         ],
+         [
+          76.96,
+          77.36,
+          76.89,
+          77.16
+         ],
+         [
+          77.16,
+          77.38,
+          76.97,
+          77.11
+         ],
+         [
+          77.11,
+          77.56,
+          76.94,
+          77.33
+         ],
+         [
+          77.33,
+          77.62,
+          77.27,
+          77.52
+         ],
+         [
+          77.52,
+          77.65,
+          77.25,
+          77.48
+         ],
+         [
+          77.48,
+          77.66,
+          77.32,
+          77.43
+         ],
+         [
+          77.43,
+          77.55,
+          76.93,
+          77.02
+         ],
+         [
+          77.02,
+          77.42,
+          76.82,
+          77.33
+         ],
+         [
+          77.33,
+          77.58,
+          77.22,
+          77.52
+         ],
+         [
+          77.52,
+          77.64,
+          77.27,
+          77.46
+         ],
+         [
+          77.46,
+          77.55,
+          77.14,
+          77.33
+         ],
+         [
+          77.33,
+          77.67,
+          77.2,
+          77.52
+         ],
+         [
+          77.52,
+          77.59,
+          77.39,
+          77.46
+         ],
+         [
+          77.46,
+          77.65,
+          77.27,
+          77.52
+         ],
+         [
+          77.52,
+          78.5,
+          77.36,
+          78.25
+         ]
+        ],
+        "kick": [
+         "event"
+        ]
+       },
+       {
+        "long": true,
+        "price": 63.75,
+        "stop": 62.09,
+        "target": 66.81,
+        "loss": 150,
+        "gain": 380,
+        "days": 5,
+        "window": 10,
+        "calendar": [
+         {
+          "day": 8,
+          "what": "Holiday",
+          "name": "a market holiday",
+          "measured": "acceptable"
+         },
+         {
+          "day": 35,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Seasonality: this month has been weak for the sector in past years.",
+        "ohlc": [
+         [
+          62.42,
+          62.83,
+          62.31,
+          62.74
+         ],
+         [
+          62.74,
+          63.03,
+          62.68,
+          62.85
+         ],
+         [
+          62.85,
+          62.96,
+          62.48,
+          62.54
+         ],
+         [
+          62.54,
+          62.69,
+          62.4,
+          62.44
+         ],
+         [
+          62.44,
+          62.51,
+          62.25,
+          62.43
+         ],
+         [
+          62.43,
+          62.59,
+          62.03,
+          62.21
+         ],
+         [
+          62.21,
+          62.77,
+          62.08,
+          62.64
+         ],
+         [
+          62.64,
+          62.82,
+          62.57,
+          62.63
+         ],
+         [
+          62.63,
+          63.19,
+          62.53,
+          63.06
+         ],
+         [
+          63.06,
+          63.14,
+          62.88,
+          63.05
+         ],
+         [
+          63.05,
+          63.33,
+          62.92,
+          63.21
+         ],
+         [
+          63.21,
+          63.25,
+          62.96,
+          63.1
+         ],
+         [
+          63.1,
+          63.62,
+          62.96,
+          63.47
+         ],
+         [
+          63.47,
+          63.6,
+          63.27,
+          63.36
+         ],
+         [
+          63.36,
+          63.41,
+          63.2,
+          63.31
+         ],
+         [
+          63.31,
+          63.47,
+          62.87,
+          63.0
+         ],
+         [
+          63.0,
+          63.42,
+          62.89,
+          63.35
+         ],
+         [
+          63.35,
+          63.49,
+          63.0,
+          63.05
+         ],
+         [
+          63.05,
+          63.32,
+          63.0,
+          63.18
+         ],
+         [
+          63.18,
+          63.69,
+          63.1,
+          63.52
+         ],
+         [
+          63.52,
+          63.67,
+          63.25,
+          63.4
+         ],
+         [
+          63.4,
+          63.56,
+          63.34,
+          63.43
+         ],
+         [
+          63.43,
+          63.48,
+          63.03,
+          63.16
+         ],
+         [
+          63.16,
+          63.54,
+          63.03,
+          63.46
+         ],
+         [
+          63.46,
+          63.65,
+          62.96,
+          63.14
+         ],
+         [
+          63.14,
+          63.45,
+          63.09,
+          63.41
+         ],
+         [
+          63.41,
+          63.62,
+          63.22,
+          63.56
+         ],
+         [
+          63.56,
+          63.66,
+          63.4,
+          63.56
+         ],
+         [
+          63.56,
+          63.69,
+          63.45,
+          63.56
+         ],
+         [
+          63.56,
+          64.42,
+          63.43,
+          64.18
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": false,
+        "price": 49.25,
+        "stop": 50.31,
+        "target": 47.08,
+        "loss": 190,
+        "gain": 300,
+        "days": 4,
+        "window": 8,
+        "calendar": [
+         {
+          "day": 3,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "level": "close",
+        "tier2": "Institutional buying in Stock XYZ has picked up this week.",
+        "ohlc": [
+         [
+          50.1,
+          50.18,
+          49.85,
+          49.99
+         ],
+         [
+          49.99,
+          50.08,
+          49.73,
+          49.81
+         ],
+         [
+          49.81,
+          50.07,
+          49.75,
+          49.93
+         ],
+         [
+          49.93,
+          50.04,
+          49.85,
+          49.88
+         ],
+         [
+          49.88,
+          50.0,
+          49.78,
+          49.85
+         ],
+         [
+          49.85,
+          50.01,
+          49.78,
+          49.91
+         ],
+         [
+          49.91,
+          50.21,
+          49.8,
+          50.16
+         ],
+         [
+          50.16,
+          50.34,
+          50.11,
+          50.21
+         ],
+         [
+          50.21,
+          50.27,
+          50.07,
+          50.21
+         ],
+         [
+          50.21,
+          50.32,
+          49.86,
+          49.93
+         ],
+         [
+          49.93,
+          50.05,
+          49.88,
+          50.01
+         ],
+         [
+          50.01,
+          50.12,
+          49.98,
+          50.05
+         ],
+         [
+          50.05,
+          50.18,
+          49.69,
+          49.82
+         ],
+         [
+          49.82,
+          49.92,
+          49.47,
+          49.6
+         ],
+         [
+          49.6,
+          49.71,
+          49.54,
+          49.65
+         ],
+         [
+          49.65,
+          49.76,
+          49.33,
+          49.43
+         ],
+         [
+          49.43,
+          49.56,
+          49.3,
+          49.4
+         ],
+         [
+          49.4,
+          49.54,
+          49.35,
+          49.4
+         ],
+         [
+          49.4,
+          49.46,
+          49.3,
+          49.4
+         ],
+         [
+          49.4,
+          49.47,
+          49.3,
+          49.4
+         ],
+         [
+          49.4,
+          49.45,
+          49.3,
+          49.4
+         ],
+         [
+          49.4,
+          49.53,
+          49.34,
+          49.4
+         ],
+         [
+          49.4,
+          49.48,
+          49.34,
+          49.4
+         ],
+         [
+          49.4,
+          49.61,
+          49.35,
+          49.58
+         ],
+         [
+          49.58,
+          49.88,
+          49.49,
+          49.83
+         ],
+         [
+          49.83,
+          49.91,
+          49.41,
+          49.48
+         ],
+         [
+          49.48,
+          49.79,
+          49.37,
+          49.68
+         ],
+         [
+          49.68,
+          49.89,
+          49.62,
+          49.8
+         ],
+         [
+          49.8,
+          49.91,
+          49.47,
+          49.59
+         ],
+         [
+          49.59,
+          49.69,
+          48.79,
+          48.84
+         ]
+        ],
+        "kick": [
+         "earnings",
+         "r"
+        ]
+       }
+      ],
+      [
+       {
+        "long": false,
+        "price": 71.5,
+        "stop": 72.81,
+        "target": 68.34,
+        "loss": 110,
+        "gain": 280,
+        "days": 11,
+        "window": 22,
+        "calendar": [],
+        "spy": "down",
+        "level": "close",
+        "tier2": "Seasonality: this month has been strong for the sector in past years.",
+        "ohlc": [
+         [
+          72.55,
+          72.74,
+          72.2,
+          72.33
+         ],
+         [
+          72.33,
+          72.66,
+          72.29,
+          72.48
+         ],
+         [
+          72.48,
+          72.56,
+          72.2,
+          72.32
+         ],
+         [
+          72.32,
+          72.45,
+          71.7,
+          71.86
+         ],
+         [
+          71.86,
+          72.06,
+          71.59,
+          71.71
+         ],
+         [
+          71.71,
+          71.78,
+          71.57,
+          71.71
+         ],
+         [
+          71.71,
+          72.24,
+          71.57,
+          72.1
+         ],
+         [
+          72.1,
+          72.32,
+          72.05,
+          72.21
+         ],
+         [
+          72.21,
+          72.54,
+          72.09,
+          72.42
+         ],
+         [
+          72.42,
+          72.61,
+          72.08,
+          72.28
+         ],
+         [
+          72.28,
+          72.43,
+          71.96,
+          72.01
+         ],
+         [
+          72.01,
+          72.26,
+          71.88,
+          72.07
+         ],
+         [
+          72.07,
+          72.28,
+          71.74,
+          71.82
+         ],
+         [
+          71.82,
+          72.35,
+          71.73,
+          72.17
+         ],
+         [
+          72.17,
+          72.26,
+          71.76,
+          71.92
+         ],
+         [
+          71.92,
+          71.97,
+          71.74,
+          71.89
+         ],
+         [
+          71.89,
+          71.98,
+          71.73,
+          71.82
+         ],
+         [
+          71.82,
+          71.92,
+          71.57,
+          71.71
+         ],
+         [
+          71.71,
+          71.76,
+          71.62,
+          71.71
+         ],
+         [
+          71.71,
+          71.78,
+          71.61,
+          71.71
+         ],
+         [
+          71.71,
+          71.87,
+          71.57,
+          71.71
+         ],
+         [
+          71.71,
+          71.84,
+          71.57,
+          71.79
+         ],
+         [
+          71.79,
+          71.85,
+          71.57,
+          71.71
+         ],
+         [
+          71.71,
+          71.86,
+          71.65,
+          71.71
+         ],
+         [
+          71.71,
+          71.9,
+          71.57,
+          71.71
+         ],
+         [
+          71.71,
+          71.82,
+          71.57,
+          71.77
+         ],
+         [
+          71.77,
+          71.91,
+          71.59,
+          71.71
+         ],
+         [
+          71.71,
+          71.82,
+          71.57,
+          71.73
+         ],
+         [
+          71.73,
+          71.93,
+          71.59,
+          71.71
+         ],
+         [
+          71.71,
+          71.86,
+          70.73,
+          70.98
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": false,
+        "price": 39.25,
+        "stop": 40.31,
+        "target": 37.26,
+        "loss": 200,
+        "gain": 560,
+        "days": 7,
+        "window": 14,
+        "calendar": [],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Seasonality: this month has been weak for the sector in past years.",
+        "ohlc": [
+         [
+          40.1,
+          40.16,
+          39.96,
+          40.05
+         ],
+         [
+          40.05,
+          40.1,
+          39.86,
+          39.91
+         ],
+         [
+          39.91,
+          39.94,
+          39.87,
+          39.92
+         ],
+         [
+          39.92,
+          40.0,
+          39.62,
+          39.73
+         ],
+         [
+          39.73,
+          39.78,
+          39.53,
+          39.56
+         ],
+         [
+          39.56,
+          39.8,
+          39.49,
+          39.76
+         ],
+         [
+          39.76,
+          39.85,
+          39.52,
+          39.57
+         ],
+         [
+          39.57,
+          39.6,
+          39.4,
+          39.43
+         ],
+         [
+          39.43,
+          39.49,
+          39.34,
+          39.4
+         ],
+         [
+          39.4,
+          39.51,
+          39.31,
+          39.38
+         ],
+         [
+          39.38,
+          39.43,
+          39.34,
+          39.37
+         ],
+         [
+          39.37,
+          39.41,
+          39.32,
+          39.37
+         ],
+         [
+          39.37,
+          39.45,
+          39.29,
+          39.38
+         ],
+         [
+          39.38,
+          39.49,
+          39.32,
+          39.43
+         ],
+         [
+          39.43,
+          39.59,
+          39.38,
+          39.49
+         ],
+         [
+          39.49,
+          39.64,
+          39.4,
+          39.55
+         ],
+         [
+          39.55,
+          39.65,
+          39.29,
+          39.37
+         ],
+         [
+          39.37,
+          39.42,
+          39.33,
+          39.37
+         ],
+         [
+          39.37,
+          39.51,
+          39.33,
+          39.4
+         ],
+         [
+          39.4,
+          39.51,
+          39.34,
+          39.47
+         ],
+         [
+          39.47,
+          39.75,
+          39.4,
+          39.63
+         ],
+         [
+          39.63,
+          39.81,
+          39.55,
+          39.76
+         ],
+         [
+          39.76,
+          39.87,
+          39.59,
+          39.7
+         ],
+         [
+          39.7,
+          39.74,
+          39.54,
+          39.59
+         ],
+         [
+          39.59,
+          39.67,
+          39.36,
+          39.43
+         ],
+         [
+          39.43,
+          39.66,
+          39.41,
+          39.63
+         ],
+         [
+          39.63,
+          39.67,
+          39.29,
+          39.39
+         ],
+         [
+          39.39,
+          39.5,
+          39.33,
+          39.37
+         ],
+         [
+          39.37,
+          39.48,
+          39.29,
+          39.38
+         ],
+         [
+          39.38,
+          39.46,
+          38.89,
+          39.02
+         ]
+        ],
+        "kick": [
+         "counter"
+        ]
+       },
+       {
+        "long": true,
+        "price": 74.25,
+        "stop": 72.29,
+        "target": 77.4,
+        "loss": 170,
+        "gain": 340,
+        "days": 10,
+        "window": 20,
+        "calendar": [],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Seasonality: this month has been weak for the sector in past years.",
+        "ohlc": [
+         [
+          72.68,
+          72.89,
+          72.5,
+          72.64
+         ],
+         [
+          72.64,
+          73.07,
+          72.55,
+          72.91
+         ],
+         [
+          72.91,
+          73.31,
+          72.77,
+          73.16
+         ],
+         [
+          73.16,
+          73.26,
+          72.64,
+          72.81
+         ],
+         [
+          72.81,
+          73.21,
+          72.66,
+          73.07
+         ],
+         [
+          73.07,
+          73.7,
+          72.85,
+          73.55
+         ],
+         [
+          73.55,
+          73.99,
+          73.42,
+          73.88
+         ],
+         [
+          73.88,
+          74.06,
+          73.38,
+          73.56
+         ],
+         [
+          73.56,
+          73.62,
+          73.23,
+          73.44
+         ],
+         [
+          73.44,
+          73.58,
+          73.19,
+          73.35
+         ],
+         [
+          73.35,
+          73.8,
+          73.18,
+          73.58
+         ],
+         [
+          73.58,
+          74.0,
+          73.41,
+          73.9
+         ],
+         [
+          73.9,
+          73.96,
+          73.72,
+          73.83
+         ],
+         [
+          73.83,
+          74.18,
+          73.76,
+          74.03
+         ],
+         [
+          74.03,
+          74.18,
+          73.76,
+          73.83
+         ],
+         [
+          73.83,
+          74.1,
+          73.61,
+          74.03
+         ],
+         [
+          74.03,
+          74.15,
+          73.6,
+          73.72
+         ],
+         [
+          73.72,
+          73.81,
+          73.58,
+          73.75
+         ],
+         [
+          73.75,
+          74.15,
+          73.64,
+          74.03
+         ],
+         [
+          74.03,
+          74.18,
+          73.66,
+          73.82
+         ],
+         [
+          73.82,
+          74.09,
+          73.63,
+          74.03
+         ],
+         [
+          74.03,
+          74.18,
+          73.59,
+          73.68
+         ],
+         [
+          73.68,
+          74.1,
+          73.47,
+          74.03
+         ],
+         [
+          74.03,
+          74.17,
+          73.54,
+          73.73
+         ],
+         [
+          73.73,
+          73.9,
+          73.56,
+          73.67
+         ],
+         [
+          73.67,
+          74.15,
+          73.47,
+          74.03
+         ],
+         [
+          74.03,
+          74.18,
+          73.88,
+          74.03
+         ],
+         [
+          74.03,
+          74.18,
+          73.85,
+          74.03
+         ],
+         [
+          74.03,
+          74.18,
+          73.88,
+          74.03
+         ],
+         [
+          74.03,
+          74.99,
+          73.88,
+          74.85
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": false,
+        "price": 24.75,
+        "stop": 25.31,
+        "target": 23.44,
+        "loss": 120,
+        "gain": 260,
+        "days": 6,
+        "window": 12,
+        "calendar": [
+         {
+          "day": 9,
+          "what": "CPI",
+          "name": "a macro data drop (CPI)",
+          "measured": "too much"
+         }
+        ],
+        "spy": "down",
+        "level": "close",
+        "tier2": "Seasonality: this month has been weak for the sector in past years.",
+        "ohlc": [
+         [
+          25.2,
+          25.27,
+          25.0,
+          25.05
+         ],
+         [
+          25.05,
+          25.06,
+          24.84,
+          24.91
+         ],
+         [
+          24.91,
+          24.98,
+          24.79,
+          24.84
+         ],
+         [
+          24.84,
+          24.89,
+          24.79,
+          24.82
+         ],
+         [
+          24.82,
+          24.87,
+          24.77,
+          24.82
+         ],
+         [
+          24.82,
+          25.03,
+          24.78,
+          24.96
+         ],
+         [
+          24.96,
+          25.06,
+          24.92,
+          25.03
+         ],
+         [
+          25.03,
+          25.04,
+          24.91,
+          24.99
+         ],
+         [
+          24.99,
+          25.01,
+          24.8,
+          24.87
+         ],
+         [
+          24.87,
+          24.93,
+          24.8,
+          24.82
+         ],
+         [
+          24.82,
+          24.91,
+          24.78,
+          24.84
+         ],
+         [
+          24.84,
+          24.9,
+          24.77,
+          24.82
+         ],
+         [
+          24.82,
+          24.88,
+          24.77,
+          24.84
+         ],
+         [
+          24.84,
+          24.96,
+          24.83,
+          24.89
+         ],
+         [
+          24.89,
+          24.92,
+          24.8,
+          24.82
+         ],
+         [
+          24.82,
+          24.89,
+          24.79,
+          24.82
+         ],
+         [
+          24.82,
+          24.9,
+          24.78,
+          24.83
+         ],
+         [
+          24.83,
+          24.86,
+          24.8,
+          24.82
+         ],
+         [
+          24.82,
+          24.84,
+          24.81,
+          24.82
+         ],
+         [
+          24.82,
+          24.93,
+          24.81,
+          24.86
+         ],
+         [
+          24.86,
+          24.89,
+          24.79,
+          24.82
+         ],
+         [
+          24.82,
+          24.9,
+          24.8,
+          24.84
+         ],
+         [
+          24.84,
+          24.96,
+          24.77,
+          24.91
+         ],
+         [
+          24.91,
+          25.03,
+          24.89,
+          24.97
+         ],
+         [
+          24.97,
+          24.99,
+          24.77,
+          24.82
+         ],
+         [
+          24.82,
+          24.87,
+          24.8,
+          24.82
+         ],
+         [
+          24.82,
+          24.87,
+          24.79,
+          24.82
+         ],
+         [
+          24.82,
+          24.94,
+          24.8,
+          24.88
+         ],
+         [
+          24.88,
+          24.92,
+          24.82,
+          24.9
+         ],
+         [
+          24.9,
+          24.95,
+          24.54,
+          24.62
+         ]
+        ],
+        "kick": [
+         "event"
+        ]
+       },
+       {
+        "long": false,
+        "price": 47.0,
+        "stop": 48.01,
+        "target": 44.83,
+        "loss": 190,
+        "gain": 570,
+        "days": 5,
+        "window": 10,
+        "calendar": [
+         {
+          "day": 8,
+          "what": "CPI",
+          "name": "a macro data drop (CPI)",
+          "measured": "acceptable"
+         },
+         {
+          "day": 41,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "tier2": "Institutional buying in Stock XYZ has picked up this week.",
+        "ohlc": [
+         [
+          47.81,
+          47.87,
+          47.41,
+          47.53
+         ],
+         [
+          47.53,
+          47.6,
+          47.42,
+          47.5
+         ],
+         [
+          47.5,
+          47.88,
+          47.41,
+          47.76
+         ],
+         [
+          47.76,
+          47.97,
+          47.67,
+          47.84
+         ],
+         [
+          47.84,
+          48.04,
+          47.77,
+          47.91
+         ],
+         [
+          47.91,
+          48.05,
+          47.82,
+          47.91
+         ],
+         [
+          47.91,
+          47.97,
+          47.86,
+          47.91
+         ],
+         [
+          47.91,
+          48.03,
+          47.81,
+          47.91
+         ],
+         [
+          47.91,
+          47.97,
+          47.54,
+          47.64
+         ],
+         [
+          47.64,
+          47.68,
+          47.29,
+          47.33
+         ],
+         [
+          47.33,
+          47.66,
+          47.24,
+          47.59
+         ],
+         [
+          47.59,
+          47.62,
+          47.4,
+          47.45
+         ],
+         [
+          47.45,
+          47.56,
+          47.29,
+          47.39
+         ],
+         [
+          47.39,
+          47.61,
+          47.25,
+          47.56
+         ],
+         [
+          47.56,
+          47.61,
+          47.25,
+          47.34
+         ],
+         [
+          47.34,
+          47.46,
+          47.26,
+          47.3
+         ],
+         [
+          47.3,
+          47.38,
+          47.05,
+          47.14
+         ],
+         [
+          47.14,
+          47.33,
+          47.05,
+          47.25
+         ],
+         [
+          47.25,
+          47.38,
+          47.12,
+          47.23
+         ],
+         [
+          47.23,
+          47.37,
+          47.05,
+          47.14
+         ],
+         [
+          47.14,
+          47.27,
+          47.08,
+          47.14
+         ],
+         [
+          47.14,
+          47.39,
+          47.05,
+          47.36
+         ],
+         [
+          47.36,
+          47.42,
+          47.07,
+          47.14
+         ],
+         [
+          47.14,
+          47.46,
+          47.1,
+          47.38
+         ],
+         [
+          47.38,
+          47.48,
+          47.28,
+          47.43
+         ],
+         [
+          47.43,
+          47.48,
+          47.08,
+          47.2
+         ],
+         [
+          47.2,
+          47.34,
+          47.05,
+          47.14
+         ],
+         [
+          47.14,
+          47.24,
+          47.08,
+          47.21
+         ],
+         [
+          47.21,
+          47.35,
+          47.11,
+          47.29
+         ],
+         [
+          47.29,
+          47.38,
+          46.58,
+          46.67
+         ]
+        ],
+        "kick": [
+         "counter"
+        ]
+       }
+      ]
+     ],
+     "rules": {
+      "r": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+      "time": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+      "events": "If they do, do not take the trade.",
+      "earnings": "Identify the binary events inside your trade timeframe before you enter. If they add risk you cannot measure, there is no trade.",
+      "index": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+      "gamble": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+      "level": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+      "tier2": "Tier 2 is the weather report.",
+      "tier1": "Tier 1 is the maths and it decides."
+     },
+     "pages": {
+      "r": 34,
+      "time": 40,
+      "events": 40,
+      "earnings": 42,
+      "index": 40,
+      "gamble": 37,
+      "level": 64,
+      "tier2": 70,
+      "tier1": 69
+     }
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "kind": "test",
+   "group": "Proof",
+   "title": "Chapter test",
+   "source": "New for the course · answers from Handbook, Chapter 3",
+   "levels": [
+    {
+     "level": 1,
+     "name": "Recall",
+     "count": 3,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "Two trades in a row lose, both taken by the rules. What does that say about the system?",
+       "options": [
+        "Nothing yet: that is variance",
+        "It is broken",
+        "It needs a new indicator"
+       ],
+       "answer": "Nothing yet: that is variance",
+       "why": "variance is just math",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Two trades is a tiny sample. A loss taken by the rules is the math doing what math does."
+      },
+      {
+       "type": "mc",
+       "prompt": "Tier 1 passes; Tier 2 says the weather is poor. What happens to the trade?",
+       "options": [
+        "Tier 1 decides: the trade can stand",
+        "No trade",
+        "It waits for Tier 2 to clear"
+       ],
+       "answer": "Tier 1 decides: the trade can stand",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "Tier 1 decides. Tier 2 only tells you which way the wind is blowing."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is the minimum R-Value a trade must clear?",
+       "options": [
+        "2.0",
+        "1.0",
+        "1.5"
+       ],
+       "answer": "2.0",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Risk a dollar to make at least two. No exceptions."
+      },
+      {
+       "type": "cloze",
+       "prompt": "_____ is the maths and it decides.",
+       "options": [
+        "Tier 1",
+        "Tier 2",
+        "The story",
+        "Seasonality"
+       ],
+       "answer": "Tier 1",
+       "why": "Tier 1 is the maths and it decides.",
+       "src": "Handbook, Chapter 3, Summary · p. 69"
+      },
+      {
+       "type": "cloze",
+       "prompt": "Tier 2 is the _____.",
+       "options": [
+        "weather report",
+        "foundation",
+        "decision",
+        "stop"
+       ],
+       "answer": "weather report",
+       "why": "Tier 2 is the weather report.",
+       "src": "Handbook, Chapter 3, Key Takeaways · p. 70"
+      },
+      {
+       "type": "mc",
+       "prompt": "Which of these is a Tier 2 variable?",
+       "options": [
+        "Seasonality",
+        "The R-Value",
+        "Price discovery levels",
+        "Absolute loss"
+       ],
+       "answer": "Seasonality",
+       "why": "Tier 2 is the weather report.",
+       "src": "Handbook, Chapter 3, Key Takeaways · p. 70",
+       "explain": "Seasonality is a soft data point, the weather. It never decides."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which of these is Tier 1?",
+       "options": [
+        "The R",
+        "Institutional buying",
+        "Seasonality",
+        "Broader momentum"
+       ],
+       "answer": "The R",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "Price discovery levels, the R, the projected gain and loss: measured, and they decide."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is the brain's habit of seeing patterns where none exist called?",
+       "options": [
+        "Pareidolia",
+        "Variance",
+        "Expectancy",
+        "Momentum"
+       ],
+       "answer": "Pareidolia",
+       "why": "no patterns to see",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 66",
+       "explain": "Your brain finds patterns whether or not they exist. It feels natural, and that feeling is the trap."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is R-Value?",
+       "options": [
+        "Estimated gain divided by estimated loss",
+        "Win rate times trades",
+        "Loss divided by gain",
+        "Volume over price"
+       ],
+       "answer": "Estimated gain divided by estimated loss",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Estimated gain over estimated loss. The minimum is 2.0."
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "name": "Apply",
+     "count": 7,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $60 and loses 1 at $300. System B wins 4 at $350 and loses 6 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $60 - 1 x $300 = $240. B: 4 x $350 - 6 x $100 = $800."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 6 at $100 and loses 4 at $300. System B wins 3 at $350 and loses 7 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 6 x $100 - 4 x $300 = $-600. B: 3 x $350 - 7 x $120 = $210."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $80 and loses 1 at $450. System B wins 4 at $350 and loses 6 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $80 - 1 x $450 = $270. B: 4 x $350 - 6 x $100 = $800."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 7 at $80 and loses 3 at $450. System B wins 5 at $200 and loses 5 at $100. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 7 x $80 - 3 x $450 = $-790. B: 5 x $200 - 5 x $100 = $500."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 8 at $80 and loses 2 at $400. System B wins 4 at $200 and loses 6 at $80. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 8 x $80 - 2 x $400 = $-160. B: 4 x $200 - 6 x $80 = $320."
+      },
+      {
+       "type": "mc",
+       "prompt": "Ten trades each. System A wins 9 at $80 and loses 1 at $400. System B wins 5 at $250 and loses 5 at $120. Which ends higher?",
+       "options": [
+        "System A",
+        "System B"
+       ],
+       "answer": "System B",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A: 9 x $80 - 1 x $400 = $320. B: 5 x $250 - 5 x $120 = $650."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 1.0, what win rate do you need just to break even?",
+       "options": [
+        "40%",
+        "50%",
+        "60%"
+       ],
+       "answer": "50%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 1.0) = 50%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 1.5, what win rate do you need just to break even?",
+       "options": [
+        "30%",
+        "40%",
+        "50%"
+       ],
+       "answer": "40%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 1.5) = 40%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 2.5, what win rate do you need just to break even?",
+       "options": [
+        "19%",
+        "29%",
+        "39%"
+       ],
+       "answer": "29%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 2.5) = 29%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 3.0, what win rate do you need just to break even?",
+       "options": [
+        "15%",
+        "25%",
+        "35%"
+       ],
+       "answer": "25%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 3.0) = 25%."
+      },
+      {
+       "type": "mc",
+       "prompt": "At an R of 4.0, what win rate do you need just to break even?",
+       "options": [
+        "10%",
+        "20%",
+        "30%"
+       ],
+       "answer": "20%",
+       "why": "Breakeven win rate = 1 / (1 + R). At R 2.0 you break even winning 33% of the time.",
+       "src": "Workbook, Appendix B",
+       "explain": "1 / (1 + 4.0) = 20%."
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $480, estimated loss $240. Tier 2 says the wind is in your face. Trade or no trade?",
+       "options": [
+        "Take it: Tier 1 clears",
+        "No trade: the wind is wrong",
+        "Wait for better weather"
+       ],
+       "answer": "Take it: Tier 1 clears",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "$480 / $240 = 2.0, so Tier 1 clears. The weather never kicks a trade out."
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $300, estimated loss $200. Seasonality is strong and funds are buying. Trade or no trade?",
+       "options": [
+        "No trade: R is 1.5",
+        "Take it: Tier 2 is great",
+        "Take it at full size"
+       ],
+       "answer": "No trade: R is 1.5",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "$300 / $200 = 1.5, below the 2.0 minimum. Good weather does not change the measurement."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your defined risk is $200. The trade is down $600 and you have not closed it. What has happened?",
+       "options": [
+        "You have broken the model",
+        "Variance",
+        "A buying chance"
+       ],
+       "answer": "You have broken the model",
+       "why": "I have broken the model.",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "$600 is three times the $200 you defined. A loss past the defined risk is no longer variance."
+      },
+      {
+       "type": "mc",
+       "prompt": "You lost three trades in a row, each by the plan. Your move?",
+       "options": [
+        "Keep the process",
+        "Abandon the process",
+        "Trade bigger to catch up"
+       ],
+       "answer": "Keep the process",
+       "why": "variance is just math",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Losses by the plan are variance. The traders who blow up are the ones who abandon the process."
+      },
+      {
+       "type": "mc",
+       "prompt": "A system wins 80% of the time but lets losers run. Over time?",
+       "options": [
+        "It destroys capital",
+        "It compounds",
+        "It breaks even"
+       ],
+       "answer": "It destroys capital",
+       "why": "will eventually destroy your capital",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Winning often means nothing when the losers run. Over time they eat the capital."
+      },
+      {
+       "type": "mc",
+       "prompt": "A system wins 45% of the time and its average winner is much bigger than its average loser. Over time?",
+       "options": [
+        "It compounds",
+        "It destroys capital",
+        "It cannot work below 50%"
+       ],
+       "answer": "It compounds",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "Fewer wins, bigger wins, small losses: the expectancy is what compounds."
+      },
+      {
+       "type": "mc",
+       "prompt": "It is late and the chart has started to look like a yes. What decides?",
+       "options": [
+        "The measurement",
+        "How it looks now",
+        "How long you have stared"
+       ],
+       "answer": "The measurement",
+       "why": "It has always been math.",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "What the chart looks like at the end of a long night is a feeling. The numbers decide."
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "name": "Judge",
+     "count": 5,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "You love the setup on Stock XYZ. Tier 1 does not clear. A friend says the chart is too good to pass. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it small",
+        "Take it on conviction"
+       ],
+       "answer": "No trade",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "If Tier 1 does not clear, there is no trade, however good the setup looks."
+      },
+      {
+       "type": "mc",
+       "prompt": "A guru's trade wins 9 of 10 times. The one loss is fifteen times the size of a win, and nobody mentions it. Worth copying?",
+       "options": [
+        "Not before measuring expectancy",
+        "Yes: 90% wins",
+        "Yes, at half size"
+       ],
+       "answer": "Not before measuring expectancy",
+       "why": "what happens to my capital?",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Nine wins of 1 and one loss of 15 is a net loss of 6. Measure before you copy."
+      },
+      {
+       "type": "mc",
+       "prompt": "You see a gap on the chart and are sure where price is going. What is missing?",
+       "options": [
+        "Whether the timing is right and the trade pays enough",
+        "Nothing",
+        "A second gap"
+       ],
+       "answer": "Whether the timing is right and the trade pays enough",
+       "why": "if the timing is right",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 67",
+       "explain": "Direction is the easy part. Is it the right time, and does it pay you enough if it works?"
+      },
+      {
+       "type": "mc",
+       "prompt": "After a perfect, rule-following loss, you want to rebuild the method. What does he say?",
+       "options": [
+        "That is variance; keep the process",
+        "Rebuild it",
+        "Add an indicator"
+       ],
+       "answer": "That is variance; keep the process",
+       "why": "variance is just math",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "You did everything right and lost. That's a trader's day, not a broken method. Abandoning the process is what blows people up."
+      },
+      {
+       "type": "mc",
+       "prompt": "You are down for the month and want a big win to catch up. What does he say?",
+       "options": [
+        "Catch-up trading is how accounts die",
+        "Swing bigger",
+        "Skip the stop this once"
+       ],
+       "answer": "Catch-up trading is how accounts die",
+       "why": "Catch-up trading is how accounts die",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Swinging bigger to get it back breaks the model. Stay at the plan's size."
+      },
+      {
+       "type": "mc",
+       "prompt": "A research report rates Stock XYZ a strong buy. Where does it sit?",
+       "options": [
+        "The wrong data point to decide on",
+        "Tier 1",
+        "The final word"
+       ],
+       "answer": "The wrong data point to decide on",
+       "why": "the wrong data points",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 67",
+       "explain": "A report is open to opinion, and so to bias. It doesn't decide anything."
+      },
+      {
+       "type": "mc",
+       "prompt": "Institutional buying is strong, seasonality is strong, and the R is 1.6. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it",
+        "Take it with a wider stop"
+       ],
+       "answer": "No trade",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "1.6 is below the 2.0 minimum. Tier 2 cannot lift a trade over it."
+      },
+      {
+       "type": "mc",
+       "prompt": "You feel clever this morning and want to take an R of 1.8. Trade or no trade?",
+       "options": [
+        "No: minimum R is 2.0",
+        "Yes, once",
+        "Yes if Tier 2 agrees"
+       ],
+       "answer": "No: minimum R is 2.0",
+       "why": "I require a minimum of 2.0",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "The minimum has no exceptions for a good mood."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which question decides whether a setup is worth trading?",
+       "options": [
+        "What happens to my capital if I take it one hundred times?",
+        "Will this one win?",
+        "Do I like the chart?"
+       ],
+       "answer": "What happens to my capital if I take it one hundred times?",
+       "why": "what happens to my capital?",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "One trade tells you nothing. Expectancy over many trades is the question."
+      },
+      {
+       "type": "mc",
+       "prompt": "A trade has a 90% chance of a small win and a 10% chance of a huge loss. Is it automatically good?",
+       "options": [
+        "No",
+        "Yes",
+        "Only on options"
+       ],
+       "answer": "No",
+       "why": "Expectancy tells me",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 69",
+       "explain": "A high chance of success says nothing on its own. The size of the loss decides whether the odds are worth playing."
+      },
+      {
+       "type": "mc",
+       "prompt": "Why complete every logic step before entry?",
+       "options": [
+        "They stack, putting data points in your favor",
+        "To feel ready",
+        "Brokers ask for it"
+       ],
+       "answer": "They stack, putting data points in your favor",
+       "why": "I call these “micro-data points” or “micro-decisions.”",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 66",
+       "explain": "Each step adds a small data point in your favor. By the entry, they have stacked."
+      },
+      {
+       "type": "mc",
+       "prompt": "The wind is at your back on every Tier 2 variable. Tier 1 is borderline and does not clear. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it: the wind will carry it",
+        "Take it small"
+       ],
+       "answer": "No trade",
+       "why": "Tier 1 is the maths",
+       "src": "Handbook, Chapter 3, Summary · p. 69",
+       "explain": "Borderline is not clear. Tier 2 can't carry a trade over Tier 1."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two wins in a row on a new idea. Is it proven?",
+       "options": [
+        "No: trust large samples",
+        "Yes",
+        "Yes, size up"
+       ],
+       "answer": "No: trust large samples",
+       "why": "what happens to my capital?",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 68",
+       "explain": "Two wins are a sample of two. Only many trades show what an idea does to capital."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your pattern has never been measured but it feels reliable. Why distrust the feeling?",
+       "options": [
+        "The brain sees patterns that are not there",
+        "Feelings are always wrong",
+        "Patterns are illegal"
+       ],
+       "answer": "The brain sees patterns that are not there",
+       "why": "no patterns to see",
+       "src": "Handbook, Chapter 3, A Word on Probability · p. 66",
+       "explain": "A pattern feels natural, so it feels safe. That is pareidolia, and it gives a false sense of safety."
+      },
+      {
+       "type": "mc",
+       "prompt": "Seasonality is weak. How does Tier 2 count in the decision to take a trade that clears Tier 1?",
+       "options": [
+        "It does not disqualify it",
+        "It kills it",
+        "It doubles the R"
+       ],
+       "answer": "It does not disqualify it",
+       "why": "Tier 2 is the weather report.",
+       "src": "Handbook, Chapter 3, Key Takeaways · p. 70",
+       "explain": "Tier 2 never rules a trade out. It is the weather, and Tier 1 has already decided."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "kind": "rule",
+   "group": "Proof",
+   "title": "Commitment",
+   "source": "New for the course",
+   "intro": "One rule from this chapter to trade by, in his words or yours, and one if-then for the moment it will be tested. It goes on your Personal rules card at the end of the module. Not graded.",
+   "rules": [
+    "Tier 1 is the maths and it decides.",
+    "I require a minimum of 2.0 on every trade. Risk a dollar to make at least two.",
+    "That is variance, and variance is just math doing what math does.",
+    "If I take this trade one hundred times, what happens to my capital? That is the only question worth answering.",
+    "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is.",
+    "Catch-up trading is how accounts die and how traders quit."
+   ],
+   "ruleSource": "Handbook, Chapter 3"
+  }
+ ],
+ "glossary": {
+  "tier1": {
+   "term": "Tier 1 Variables",
+   "pattern": "Tier 1",
+   "diagram": "tiers",
+   "source": "Handbook, Appendix A",
+   "def": "Mathematical and statistical go or no-go trade criteria: price discovery levels, R-value, Absolute Gain and loss calculations. If Tier 1 does not work, there is no trade.",
+   "refs": [
+    "Handbook, Chapter 3, A Word on Probability · p. 65",
+    "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 50"
+   ]
+  },
+  "tier2": {
+   "term": "Tier 2 Variables",
+   "pattern": "Tier 2",
+   "diagram": "tiers",
+   "source": "Handbook, Appendix A",
+   "def": "Soft data points that do not disqualify a trade but indicate whether conditions are favorable: seasonality, institutional buying, broader momentum. Think of them as the weather report. They tell you whether the wind is in your face or at your back.",
+   "refs": [
+    "Handbook, Chapter 3, A Word on Probability · p. 65"
+   ]
+  },
+  "micro": {
+   "term": "Micro-decisions",
+   "pattern": "[Mm]icro-decisions?|[Mm]icro-data points?",
+   "diagram": null,
+   "source": "Handbook, Appendix A",
+   "def": "The accumulation of smaller analytical steps that collectively raise the probability of a successful trade beyond what any single indicator provides. Every step of the trade process is a micro-decision.",
+   "refs": [
+    "Handbook, Chapter 3, A Word on Probability · p. 65"
+   ]
+  },
+  "rvalue": {
+   "term": "R-Value",
+   "pattern": "R-Value",
+   "diagram": "rvalue",
+   "source": "Handbook, Appendix A",
+   "def": "The result of dividing the estimated Absolute Gain by the estimated Absolute Loss. Minimum acceptable R is 2.0, average is closer to 2.5.",
+   "refs": [
+    "Handbook, Chapter 3, A Word on Probability · p. 65",
+    "Handbook, Chapter 1, Principle #2, step 5 · p. 34"
+   ]
+  }
+ }
+}

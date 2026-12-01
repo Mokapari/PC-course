@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<title>Trade journal Affinity pack</title>
+<!-- The Affinity pack (Av, 9 Nov): each distinct trade journal page once, at 8.5 x 11, printed
+     by Chrome in one go so the text stays live (Apple's PDF tools drop the text layer when they
+     join files). Each source page loads in a hidden frame; once it has filled its rows, its
+     finished pages are copied here with its own styles scoped to it. A small grey label in the
+     bottom margin names the master or page; delete it after import. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>@page { size: 8.5in 11in; margin: 0; }</style>
+<link rel="stylesheet" href="tj.css">
+<style>
+body { background: #e9e7e3; }
+#pack { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 16px; }
+.pk { position: relative; }
+.pk .lab { position: absolute; left: 0; right: 0; bottom: .14in; text-align: center; font: 500 6pt Inter, sans-serif; color: #8c8881; }
+#status { font: 600 14px Inter, sans-serif; padding: 12px 16px; }
+@media print { body { background: #fff; } #status { display: none; } #pack { display: block; padding: 0; } .pk { break-after: page; } .pk:last-child, .pk:last-child .pg { break-after: auto; } .pg { box-shadow: none; } }
+</style>
+</head>
+<body>
+<div id="status">Loading the pages…</div>
+<div id="pack"></div>
+<script>
+// [source file, section id, label], in pack order
+const PACK = [
+  ["tj-week.html", "p1", "Master: Week Open"],
+  ["tj-spread.html", "p2", "Master: Evening (also Sunday evening)"],
+  ["tj-close.html", "a1", "Master: Alert Session"],
+  ["tj-spread.html", "p1", "Master: Morning"],
+  ["tj-week.html", "p3", "Master: Friday"],
+  ["tj-close.html", "c1", "Master: Week Close 1"],
+  ["tj-close.html", "c2", "Master: Week Close 2"],
+  ["tj-close.html", "d1", "Master: Diary (week 1 prompt shown; every prompt is in the page map)"],
+  ["tj-back.html", "m1", "Master: Month Review 1"], ["tj-back.html", "m2", "Master: Month Review 2"],
+  ["tj-back.html", "m3", "Master: Month Review 3"], ["tj-back.html", "m4", "Master: Month Review 4"],
+  ["tj-ledger.html", "p1", "Master: Trade Record, the plan"], ["tj-ledger.html", "p2", "Master: Trade Record, the result"],
+  ["tj-back.html", "n2", "Master: Ruled page"],
+  ...["Title", "Copyright", "Contents", "How to use 1", "How to use 2", "My Guardrails 1", "My Guardrails 2", "Baseline", "The 90 days"]
+    .map((t, i) => ["tj-front.html", "f" + (i + 1), `Page ${i + 3}: ${t}`]),
+  ["tj-front.html", "f10", "Page 12: Events, weeks 1 to 7"], ["tj-front.html", "f11", "Page 13: Events, week 8 to the final week"],
+  ...[1, 2, 3, 4].map(k => ["tj-front.html", "r" + k, `Page ${13 + k}: Alert Register ${k}`]),
+  ["tj-front.html", "o1", "Page 18: Open Positions 1"], ["tj-front.html", "o2", "Page 19: Open Positions 2"],
+  ...[1, 2, 3, 4, 5, 6].map(k => ["tj-back.html", "q" + k, `Page ${239 + k}: Quarter Close ${k}`]),
+  ["tj-ledger.html", "p3", "Page 250: Money Ledger"],
+  ["tj-back.html", "n1", "Page 251: Notes on the quarter"],
+];
+
+// scope a file's own <style> rules under .src-NAME so files cannot restyle each other
+function scoped(sheet, scope) {
+  const out = [];
+  const walk = rules => [...rules].forEach(r => {
+    if (r.type === CSSRule.STYLE_RULE) out.push(r.selectorText.split(",").map(s => {
+      s = s.trim(); if (/^(:root|html|body)\b/.test(s)) return s.replace(/^(:root|html|body)/, scope);
+      return scope + " " + s; }).join(", ") + " { " + r.style.cssText + " }");
+    else if (r.type === CSSRule.MEDIA_RULE) { out.push("@media " + r.conditionText + " {"); walk(r.cssRules); out.push("}"); }
+    else if (r.type === CSSRule.FONT_FACE_RULE) out.push(r.cssText);
+  });
+  walk(sheet.cssRules); return out.join("\n");
+}
+
+const load = file => new Promise(res => {
+  const f = document.createElement("iframe");
+  f.style.cssText = "position:absolute;left:-10000px;top:0;width:1700px;height:1400px";
+  f.src = file + "?size=8.5x11"; document.body.append(f);
+  f.onload = async () => { await f.contentDocument.fonts.ready; await new Promise(r => setTimeout(r, 900)); res(f); };
+});
+
+(async () => {
+  const files = [...new Set(PACK.map(p => p[0]))], frames = {};
+  for (const file of files) frames[file] = await load(file);
+  const css = [];
+  files.forEach(file => {
+    const name = "src-" + file.replace(/\W/g, "-"), d = frames[file].contentDocument;
+    [...d.querySelectorAll("style")].filter(s => s.id !== "pagesize").forEach(s => css.push(scoped(s.sheet, "." + name)));
+  });
+  const st = document.createElement("style"); st.textContent = css.join("\n"); document.head.append(st);
+  const host = document.getElementById("pack"), missing = [];
+  PACK.forEach(([file, id, label]) => {
+    const pg = frames[file].contentDocument.getElementById(id);
+    if (!pg) { missing.push(file + "#" + id); return; }
+    const wrap = document.createElement("div"); wrap.className = "pk src-" + file.replace(/\W/g, "-");
+    wrap.append(pg.cloneNode(true)); wrap.insertAdjacentHTML("beforeend", `<div class="lab">${label}</div>`);
+    host.append(wrap);
+  });
+  Object.values(frames).forEach(f => f.remove());
+  document.getElementById("status").textContent = missing.length ? "Missing: " + missing.join(", ") : `${host.children.length} pages ready to print.`;
+  window.PACKREADY = { count: host.children.length, missing };
+})();
+</script>
+</body>
+</html>

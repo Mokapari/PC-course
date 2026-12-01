@@ -1,0 +1,169 @@
+{
+ "title": "Story vs. Price",
+ "label": "Chapter 1 · Principle #3",
+ "draft": "scripts_ch01_draft.py NEW p3, 2 Nov",
+ "cues": [
+  {
+   "id": "c0",
+   "say": "Here’s a secret only industry insiders know. They use it on retail traders every single day. The story does not matter.",
+   "src": "HB 286, 287 (they for we, Av 19 Oct)",
+   "keep": [
+    "The story does not matter."
+   ],
+   "beats": [
+    "Here’s a secret only industry insiders know.",
+    "They use it on retail traders every single day.",
+    "The story does not matter."
+   ]
+  },
+  {
+   "id": "c1",
+   "say": "You want the most money, in the least time, with the least risk. So you’re never in a trade long enough to see if the story comes true. The industry sells you stories anyway, because stories go straight to your feelings and emotions.",
+   "src": "HB 288",
+   "keep": [
+    "your feelings and emotions"
+   ],
+   "beats": [
+    "You want the most money, in the least time, with the least risk.",
+    "So you’re never in a trade long enough to see if the story comes true.",
+    "The industry sells you stories anyway, because stories go straight to your feelings and emotions."
+   ]
+  },
+  {
+   "id": "c2",
+   "say": "However much data is behind it, a story is a hypothesized path to a result somebody wants. No math. No probability. And it changes the minute new information comes in.",
+   "src": "HB 289",
+   "keep": [
+    "a hypothesized path"
+   ],
+   "beats": [
+    "However much data is behind it, a story is a hypothesized path to a result somebody wants.",
+    "No math.",
+    "No probability.",
+    "And it changes the minute new information comes in."
+   ]
+  },
+  {
+   "id": "c3",
+   "say": "Open your Handbook to Principle #3 and read the battery company. You’ll know it. Maybe you’ve owned it. Three years on, nothing shipped, and the stock is where you bought it, if you’re lucky. How did that story work out?",
+   "src": "HB 290 to 292",
+   "keep": [
+    "How did that story work out?"
+   ],
+   "beats": [
+    "Open your Handbook to Principle #3 and read the battery company.",
+    "You’ll know it.",
+    "Maybe you’ve owned it.",
+    "Three years on, nothing shipped, and the stock is where you bought it, if you’re lucky.",
+    "How did that story work out?"
+   ]
+  },
+  {
+   "id": "c4",
+   "say": "Fundamentals have their place. But you need a methodology that can filter the story. If the stock is going down, there is probably a good reason for it.",
+   "src": "HB 293",
+   "keep": [
+    "If the stock is going down, there is probably a good reason for it."
+   ],
+   "beats": [
+    "Fundamentals have their place.",
+    "But you need a methodology that can filter the story.",
+    "If the stock is going down, there is probably a good reason for it."
+   ]
+  },
+  {
+   "id": "c5",
+   "say": "I’ve sat in hundreds of due diligence meetings. Every single one of them had a great story. They are biased.",
+   "src": "HB 294",
+   "keep": [
+    "Every single one of them had a great story.",
+    "They are biased."
+   ],
+   "beats": [
+    "I’ve sat in hundreds of due diligence meetings.",
+    "Every single one of them had a great story.",
+    "They are biased."
+   ]
+  },
+  {
+   "id": "c6",
+   "say": "So I rely on data that cannot be argued or debated: price data. Take $EOSE.",
+   "src": "HB 300",
+   "keep": [
+    "data that cannot be argued or debated: price data"
+   ],
+   "beats": [
+    "So I rely on data that cannot be argued or debated: price data.",
+    "Take $EOSE."
+   ]
+  },
+  {
+   "id": "c7",
+   "say": "Someone can argue with me about where it’s headed. Nobody can argue that the $EOSE stock price closed at $11.17 on September 29, 2025.",
+   "src": "HB 300",
+   "keep": [
+    "$EOSE stock price closed at $11.17"
+   ],
+   "beats": [
+    "Someone can argue with me about where it’s headed.",
+    "Nobody can argue that the $EOSE stock price closed at $11.17 on September 29, 2025."
+   ]
+  },
+  {
+   "id": "c8",
+   "say": "Professional or retail. Korea or Canada. One share or a million. It is what it is. It is THE universal data point. Remember $EOSE. We’ll come back to it.",
+   "src": "HB 300 (the return is the case study, Av 2 Nov)",
+   "keep": [
+    "It is what it is. It is THE universal data point."
+   ],
+   "beats": [
+    "Professional or retail.",
+    "Korea or Canada.",
+    "One share or a million.",
+    "It is what it is.",
+    "It is THE universal data point.",
+    "Remember $EOSE.",
+    "We’ll come back to it."
+   ]
+  },
+  {
+   "id": "c9",
+   "say": "And who makes up the bulk of every day’s price action? Bots and algos. Do you think they are triggering off of stories or price?",
+   "src": "HB 303",
+   "keep": [
+    "the bulk of every day’s price action",
+    "Do you think they are triggering off of stories or price?"
+   ],
+   "beats": [
+    "And who makes up the bulk of every day’s price action?",
+    "Bots and algos.",
+    "Do you think they are triggering off of stories or price?"
+   ]
+  },
+  {
+   "id": "c10",
+   "say": "If nobody else sees your story, what moves price? You just said PRICE, didn’t you? Your turn: a great story on one side, the closes on the other.",
+   "src": "HB 304 (sets up the Try it cards)",
+   "keep": [
+    "You just said PRICE, didn’t you?"
+   ],
+   "beats": [
+    "If nobody else sees your story, what moves price?",
+    "You just said PRICE, didn’t you?",
+    "Your turn: a great story on one side, the closes on the other."
+   ]
+  },
+  {
+   "id": "c11",
+   "say": "The ability to read price pays you. Stories do not.",
+   "src": "HB 295",
+   "keep": [
+    "The ability to read price pays you. Stories do not."
+   ],
+   "beats": [
+    "The ability to read price pays you.",
+    "Stories do not."
+   ]
+  }
+ ]
+}

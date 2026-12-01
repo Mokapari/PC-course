@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Protect Capital Course</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>/* Spaced out (Av, 12 Nov): student pages as a row, internal pages grouped. */ .mods { margin-bottom: 56px; } .home-links { display: flex; flex-wrap: wrap; gap: 14px 36px; padding: 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 16px; } .home-internal { margin-top: 64px; padding-top: 18px; border-top: 2px solid var(--ink); } .int-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 32px 40px; margin-top: 22px; } .int-grid h4 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin: 0 0 10px; } .int-grid ul { list-style: none; margin: 0; padding: 0; } .int-grid li { margin: 0 0 10px; font-size: 15px; line-height: 1.35; } .home-internal .label { color: var(--dim); } .home-internal .sub { margin-top: 6px; } .home-reset { margin-top: 28px; } .home-reset > .btn { font-size: 13px; padding: 6px 10px; } .reset-box { margin-top: 12px; max-width: 640px; border-left: 3px solid var(--red); padding: 4px 0 4px 14px; } .reset-box p { margin: 0 0 10px; } .reset-box label { display: block; color: var(--dim); font-size: 14px; margin-bottom: 12px; } .reset-box .opts { display: flex; gap: 10px; } .review-line { margin: 14px 0 0; font-size: 17px; } .review-line b { font-family: var(--num, inherit); } #plan-line { margin-bottom: 14px; } .plan-edit { margin-top: 14px; max-width: 560px; border-left: 3px solid var(--red); padding: 4px 0 4px 14px; } .plan-edit .label { margin-bottom: 10px; }</style>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">PROTECT CAPITAL</div>
+      <h1>The course</h1>
+      <p class="lede" id="meta"></p>
+    </div>
+    <img src="media/brand/suit-mark.png" alt="The MrNotAdvice suit mark">
+  </div>
+</header>
+<div class="hero-fade"></div>
+<main class="wrap">
+  <div class="totals" id="totals"></div>
+  <p class="comeback" id="comeback" hidden></p>
+  <p class="review-line" id="review-line" hidden></p>
+  <div id="plan-line"></div>
+  <p class="notice" id="preview" hidden>Preview: locks are off so every built lesson can be reviewed. <a href="index.html?locks">Turn locks back on</a></p>
+  <div class="mods" id="mods"></div>
+  <!-- Student pages above the rule, internal review pages below (Av, 3 Nov). -->
+  <nav class="home-links" aria-label="Your pages"><a href="deck.html">Your deck</a><a href="pretrade.html">Your pre-trade page</a><a href="trade-builder.html">Your trade builder</a><a href="glossary.html">Glossary</a><a href="crossword.html">Crossword (trial)</a><a href="eose.html">$EOSE Case Study</a><a href="legal.html">Disclaimer (draft)</a></nav>
+  <div class="home-reset">
+    <button class="btn" id="reset-open">Reset the course</button>
+    <div class="reset-box" id="reset-box" hidden>
+      <p><b>Start the course again from the beginning?</b> This clears your answers, grades, stamps, totals, Commitments, your pre-trade page and your deck, on this device. It cannot be undone.</p>
+      <label><input type="checkbox" id="reset-drills"> Also clear my drill scores, personal bests, drill stamps and review queue</label>
+      <div class="opts"><button class="btn primary" id="reset-yes">Reset the course</button><button class="btn" id="reset-no">Keep everything</button></div>
+    </div>
+  </div>
+  <div class="home-internal">
+    <div class="label">Internal</div>
+    <div class="int-grid">
+      <div><h4>Status</h4><ul><li><a href="status.html">Outstanding and assessment</a></li><li><a href="dev/type-scale.html">Type sizes (before and after)</a></li></ul></div>
+      <div><h4>Video</h4><ul><li><a href="videos.html">Videos</a></li><li><a href="scripts.html">Video scripts</a></li><li><a href="dev/scripts-report.html">Script review</a></li><li><a href="dev/voice-placements.html">Voice: where else</a></li><li><a href="video-research.html">Video research</a></li></ul></div>
+      <div><h4>Course content</h4><ul><li><a href="dev/wrong-why.html">Wrong option lines</a></li><li><a href="verbatim.html">Word for word, Ch 2 to 4</a></li><li><a href="dev/cards.html">Diagram cards (draft)</a></li><li><a href="dev/step-map.html">Trade plan step map</a></li><li><a href="dev/ch01-plan.html">Ch 1 full depth plan</a></li></ul></div>
+      <div><h4>Drill app</h4><ul><li><a href="drills-review.html">PC The Drills (iPhone app, review)</a></li><li><a href="dev/drill-options.html">Drill options</a></li><li><a href="dev/drill-audit.html">Drill audit: every drill sampled</a></li></ul></div>
+      <div><h4>Reference card</h4><ul><li><a href="dev/refcard.html">Reference card (draft)</a></li></ul></div>
+      <div><h4>Trade journal</h4><ul><li><a href="dev/tj-fixes.html">Corrections</a></li><li><a href="dev/tj-pack.html">For Affinity</a></li><li><a href="dev/tj-spec.html">Spec</a></li><li><a href="dev/tj-spread.html">Spread (draft)</a></li><li><a href="dev/tj-week.html">Week Open and Friday</a></li><li><a href="dev/tj-close.html">Alert Session and Week Close</a></li><li><a href="dev/tj-ledger.html">Trade Record and Money Ledger</a></li><li><a href="dev/tj-front.html">Front matter</a></li><li><a href="dev/tj-back.html">Reviews and back matter</a></li><li><a href="dev/tj-prompts.html">Diary prompts</a></li></ul></div>
+    </div>
+  </div>
+</main>
+<script src="assets/store.js"></script>
+<script src="assets/review.js"></script>
+<script src="assets/plan.js"></script>
+<script src="assets/stamps.js"></script>
+<script src="assets/course.js"></script>
+<script>
+const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (v != null && v !== false) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+
+Course.load().then(M => {
+  // Spaced review: what is due today, first (Av, 4 Nov). Hidden when nothing is waiting.
+  { const due = Review.due().length, a = Review.ahead(), el = document.getElementById("review-line");
+    if (a.waiting) { el.hidden = false; el.append(due ? h("b", { text: due + " due today" }) : `Review: nothing due today. Next ${Review.nice(a.next)}.`);
+      if (due) el.append(" in your review. ", h("a", { href: "review.html" + location.search, text: "Start the review" })); } }
+  // Your practice days (Av, 4 Nov): the line, Change, or a quiet way to set them.
+  { const box = document.getElementById("plan-line");
+    const link = (text, fn) => { const a = h("a", { href: "#", text }); a.addEventListener("click", e => { e.preventDefault(); fn(); }); return a; };
+    const paint = open => {
+      box.innerHTML = ""; const line = Plan.line();
+      if (open) box.append(h("div", { class: "plan-edit" }, h("div", { class: "label", text: "Your practice days" }), Plan.form(() => paint(false), { later: "Cancel", onLater: () => paint(false) })));
+      else if (line) { line.append(link("Change", () => paint(true))); box.append(line); }
+      else box.append(h("p", { class: "pl-line" }, link("Set your practice days", () => paint(true))));
+    };
+    paint(false); }
+  const chapters = M.modules.reduce((a, m) => a + m.lessons.filter(l => /^ch/.test(l.id)).length, 0);
+  // Advanced modules (7 on) come after the Capstone and are counted apart (Av, 20 Nov).
+  const capAt = M.modules.findIndex(m => m.n === "C"), base = M.modules.filter((m, i) => typeof m.n === "number" && m.n > 0 && i < capAt).length, adv = M.modules.length - capAt - 1;
+  document.getElementById("meta").textContent = `${base} modules, ${chapters} chapters, Orientation and a Capstone${adv > 0 ? `, then ${adv} advanced modules` : ""}. Released one module at a time.`;
+
+  const T = Course.totals();
+  const bestsBox = h("div", {}, h("b", { text: String(T.bests) }), h("span", { text: "personal bests" }));
+  document.getElementById("totals").append(
+    h("div", {}, h("b", { text: `${T.partsDone} of ${T.partsAll}` }), h("span", { text: "lesson parts done" })),
+    h("div", {}, h("b", { text: T.answered ? `${T.correct.toLocaleString()} of ${T.answered.toLocaleString()}` : "0" }), h("span", { text: "drill answers right" })),
+    bestsBox,
+    h("div", {}, h("b", { text: `${T.stamps} of ${T.stampsAll}` }), h("span", { text: "stamps" })));
+  // Personal bests: one per drill in the released modules.
+  fetch("content/drills.json").then(r => r.json()).then(D => {
+    const rel = new Set(M.modules.filter(m => m.released).map(m => m.n));
+    bestsBox.querySelector("b").textContent = `${T.bests} of ${D.drills.filter(d => rel.has(d.module)).length}`;
+  });
+  if (Course.backToday()) { const c = document.getElementById("comeback"); c.hidden = false; c.textContent = `Back after a break. That is comeback number ${T.comebacks}.`; }
+  if (Course.preview) document.getElementById("preview").hidden = false;
+
+  // Reset (Av, 3 Nov): the student can start the course again. Clears every
+  // course key on this device; keeps settings (pay, the app welcome, draft
+  // locks). The drill app's scores and stamps and the shared review queue go only
+  // if ticked. The course's own trainer record is the course's, so it goes.
+  const box = document.getElementById("reset-box");
+  document.getElementById("reset-open").onclick = () => { box.hidden = !box.hidden; };
+  document.getElementById("reset-no").onclick = () => { box.hidden = true; };
+  document.getElementById("reset-yes").onclick = () => {
+    const drills = document.getElementById("reset-drills").checked;
+    const keep = k => /^pc:(you\/|app\/seen|draft\/)/.test(k) || (!drills && /^pc:(trainer-seen|drills-app\/|review\/)/.test(k));
+    try { Object.keys(localStorage).filter(k => k.startsWith("pc:") && !keep(k)).forEach(k => localStorage.removeItem(k)); } catch (e) {}
+    location.reload();
+  };
+
+  const mods = document.getElementById("mods");
+  // A module of one lesson (Orientation) opens the lesson itself, with no
+  // module page between (Av, 19 Oct).
+  M.modules.forEach(m => {
+    const open = Course.unlocked(m), f = Course.moduleFrac(m), done = Course.complete(m);
+    const prev = M.modules[M.modules.indexOf(m) - 1];
+    const state = done ? "Complete" : !m.released ? "Not released yet" : !open ? `Opens when ${prev.n === 0 ? "Orientation" : "Module " + prev.n} is complete` : f > 0 ? pctOf(f) + "%" : "Start";
+    const row = h(open ? "a" : "div", { class: "mod " + (open ? "open" : "locked"), href: open ? Course.link(m.lessons.length === 1 ? "lesson.html?l=" + m.lessons[0].id : "module.html?m=" + m.n) : null },
+      h("div", { class: "n", text: m.n === 0 ? "00" : typeof m.n === "number" ? String(m.n).padStart(2, "0") : m.n }),
+      h("div", {}, h("h2", { text: m.title }), h("div", { class: "sub", text: m.lessons.length > 1 ? m.lessons.map(l => l.title.replace(/^\d+\.\s*/, "")).join(" · ") : m.when })),
+      h("div", { class: "state" }, done ? null : state, open && m.released && !done ? h("span", { class: "bar" }, h("i", { style: `width:${f * 100}%` })) : null));
+    if (done) { const sb = h("div", { class: "stamp-box" }); sb.append(Stamps.make({ top: "PROTECT CAPITAL", bottom: (m.n === 0 ? "ORIENTATION" : m.title.toUpperCase()) + " · DONE", small: m.n === 0 ? "" : "MODULE", pair: ["P", "C"], num: m.n === 0 ? "" : String(m.n).padStart(2, "0"), animate: false })); row.querySelector(".state").append(sb); }
+    mods.append(row);
+  });
+});
+</script>
+</body>
+</html>

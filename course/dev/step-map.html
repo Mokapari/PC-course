@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade plan builder: the step map</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Decision page for Av (5 Nov), same form as standard.html.
+     Notes save to edits/step-map.json. */
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 70ch; }
+  .sec ul { padding-left: 1.1em; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--mono); white-space: nowrap; }
+  td.dim { color: var(--dim); }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .rec { font-weight: 700; }
+  .notes textarea { min-height: 120px; width: 100%; box-sizing: border-box; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 5 Nov</div><h1>Trade plan builder: the step map</h1>
+    <p class="lede">Which chapter adds which step to the one plan that runs through the course, from the Handbook, plus four decisions.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const SECS = [["The map, chapter by chapter", "<p>One builder, one plan, a step added only where the chapter changes the trade decision. Chapter numbers are the Handbook's (there is no Ch 13). Every plan still ends in Trade or No trade, graded on process, with no result shown.</p>\n <table><tr><th>Ch</th><th>Step the builder adds</th><th>His line</th><th>Now</th></tr><tr><td class=\"num\">1</td><td>R against 2.0, double the timeframe, binary events, the index</td><td><q class=\"hb\" data-p=\"34\">I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).</q> <span class=\"ev\">p. 34</span></td><td class=\"dim\">Built</td></tr><tr><td class=\"num\">2</td><td>Is the level broken: a daily close, or an intraday poke?</td><td><q class=\"hb\" data-p=\"64\">A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.</q> <span class=\"ev\">p. 64</span></td><td class=\"dim\">Built</td></tr><tr><td class=\"num\">3</td><td>Tier 1 decides; Tier 2 is the weather and never kicks a trade out</td><td class=\"dim\">Rule already in the Ch 3 builder</td><td class=\"dim\">Built</td></tr><tr><td class=\"num\">4</td><td>Name your state before you enter</td><td class=\"dim\">Rule already in the Ch 4 builder</td><td class=\"dim\">Built</td></tr><tr><td class=\"num\">5</td><td>Speedbumps on the chart: the POC and the SD lines between entry and target</td><td class=\"dim\">Ch 5, POC and SD channel sections; line and page to be set when Ch 5 is built</td><td class=\"dim\">New</td></tr><tr><td class=\"num\">6</td><td>Pick the expiration: at least thirty days, earnings checked against it</td><td><q class=\"hb\" data-p=\"103\">I NEVER trade an option with an expiration of less than thirty days.</q> <span class=\"ev\">p. 103</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">7</td><td class=\"dim\">No new step: the daily close is already in from Ch 2</td><td></td><td class=\"dim\">None</td></tr><tr><td class=\"num\">8</td><td>The guardrails: trade size, stop distance, minimum move, Absolute Gain, Absolute Loss</td><td><q class=\"hb\" data-p=\"127\">I will not take a trade with less than a 2R</q> <span class=\"ev\">p. 127</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">9</td><td class=\"dim\">No new step: candles and time frames are reading skills, drilled on their own</td><td></td><td class=\"dim\">None</td></tr><tr><td class=\"num\">10</td><td>Edge or middle: is the trade at the edge of a Battlezone?</td><td><q class=\"hb\" data-p=\"146\">Another important rule is that I do not take trades in the middle of a Battlezone, only at the edges.</q> <span class=\"ev\">p. 146</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">11</td><td>Find 1Up and 2Up (or 1Down and 2Down), with room between them</td><td><q class=\"hb\" data-p=\"156\">I need at least 4% between the 1 level and the 2 level</q> <span class=\"ev\">p. 156</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">12</td><td>Name the setup, then adjust the size for what is not perfect</td><td><q class=\"hb\" data-p=\"160\">If I cannot use the 1st Stop Choice, I subtract 1% from the trade size.</q> <span class=\"ev\">p. 160</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">14</td><td>Set the stop by Stop Choice; a stop triggers on the daily close only</td><td><q class=\"hb\" data-p=\"173\">Another stop rule is that I only use the daily closing price to decide if the stop level has been triggered.</q> <span class=\"ev\">p. 173</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">15</td><td>Rank the candidates: smallest projected loss first, then better Stop Choice</td><td class=\"dim\">Ch 15 summary, p. 193</td><td class=\"dim\">New</td></tr><tr><td class=\"num\">16</td><td>Plan the first scale, and the 3-day Time Stop behind it</td><td><q class=\"hb\" data-p=\"198\">I will take my first scale once I have profits of between 30% and 40%.</q> <span class=\"ev\">p. 198</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">17</td><td>The morning gates: the 1% market gap, no nested orders, the first 5 minutes, the first hour</td><td><q class=\"hb\" data-p=\"217\">Never enter, exit, or scale before the first 5 minutes of the new trading day have passed.</q> <span class=\"ev\">p. 217</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">18</td><td>The pre-screen: five checks before you open a chart</td><td><q class=\"hb\" data-p=\"210\">Must not have earnings in the next 8 days; earnings are a binary event and therefore, probability is unknown.</q> <span class=\"ev\">p. 210</span></td><td class=\"dim\">New</td></tr><tr><td class=\"num\">19</td><td>The whole process, start to finish, on a fresh chart: the student's own plan</td><td class=\"dim\">Ch 19, the numbered steps, pp. 216 to 218</td><td class=\"dim\">New</td></tr><tr><td class=\"num\">20, 21, 23</td><td class=\"dim\">No new step: routine and calendar</td><td></td><td class=\"dim\">None</td></tr></table>\n <p class=\"rec\">Recommended: take this map as the plan. 12 new steps across Modules 2 to 5.</p>\n <p><span class=\"ev\">Sources: HB chapters as cited; OUTLINE.md, Trade plan builder and Modules; tools/content_plans.py for what is built.</span></p>"], ["How hard Ch 1 is", "<p>Your note (31 Oct): good in concept, too hard for Ch 1. It still asks all four things on the first plan.</p>\n <table><tr><th>Option</th><th>What changes</th><th>Against it</th></tr>\n <tr><td><b>A. Three stages inside Ch 1</b></td><td>Plan 1 asks only the R-Value. Plan 2 adds the doubled timeframe. Plan 3 adds binary events and the index. Each plan has the earlier steps worked for the student.</td><td>A rebuild of the Ch 1 builder.</td></tr>\n <tr><td><b>B. Keep it as built</b></td><td>Nothing.</td><td>Your note stands unanswered.</td></tr>\n <tr><td><b>C. Move steps to later chapters</b></td><td>Ch 1 asks only R and the timeframe.</td><td>Binary events and the index are taught in Ch 1, so the builder would lag the book.</td></tr></table>\n <p class=\"rec\">Recommended: A. It keeps Ch 1's steps in Ch 1 and is the \"worked then faded\" order already on the list.</p>"], ["Chapters with no new step", "<p>Ch 7, 9, 20, 21 and 23 add nothing to the plan.</p>\n <table><tr><th>Option</th><th>Effect</th></tr>\n <tr><td><b>A. No builder in those chapters</b></td><td>Those chapters use the exercise type that suits them, which gives the variety you asked for.</td></tr>\n <tr><td><b>B. A builder in every chapter</b></td><td>One familiar exercise throughout, but repeated with nothing new to decide. The standard says every exercise earns its place.</td></tr></table>\n <p class=\"rec\">Recommended: A.</p>"], ["Ch 8 is a big step", "<p>Ch 8 brings five limits at once: the 4% trade size, the 3% stop, the 4% minimum move, the 40% Absolute Gain and the 25% maximum loss.</p>\n <table><tr><th>Option</th><th>Effect</th></tr>\n <tr><td><b>A. Stage them, as in Ch 1</b></td><td>Plan 1: Gain, Loss and R, his Guardrails. Plan 2: the stop and the move. Plan 3: the trade size.</td></tr>\n <tr><td><b>B. All five at once</b></td><td>Simpler to build; the same problem you found in Ch 1.</td></tr></table>\n <p class=\"rec\">Recommended: A.</p>"], ["Earnings: the Handbook gives three versions", "<p>Found in the Ch 1 Handbook check, 5 Nov. <b>Conflict:</b> the course passes a trade that Ch 6 would not.</p>\n <table><tr><th>Where</th><th>The rule</th></tr>\n <tr><td>Ch 1</td><td><q class=\"hb\" data-p=\"42\">Identify the binary events inside your trade timeframe before you enter.</q> <span class=\"ev\">p. 42</span></td></tr>\n <tr><td>Ch 6</td><td><q class=\"hb\" data-p=\"108\">If an earnings announcement falls within your expiration period, know that IV will likely spike before and collapse after, and under those conditions my methodology does not have the edge I require.</q> <span class=\"ev\">p. 108</span></td></tr>\n <tr><td>Ch 18</td><td><q class=\"hb\" data-p=\"210\">Must not have earnings in the next 8 days; earnings are a binary event and therefore, probability is unknown.</q> <span class=\"ev\">p. 210</span></td></tr></table>\n <p>In Ch 1 The road, trade 1 has a 12-day window and earnings on day 20, and it passes. With a 30-day minimum option, day 20 is inside the expiration period, so by Ch 6 it is no trade. The Ch 1 plan builder also passes earnings a few days after the window.</p>\n <table><tr><th>Option</th><th>What changes</th></tr>\n <tr><td><b>A. Passing examples clear all three</b></td><td>Earnings moved past expiration (for example, day 40) on every plan that passes. Ch 1 keeps its own rule; nothing a student learns is reversed in Ch 6.</td></tr>\n <tr><td><b>B. Leave Ch 1, tighten at Ch 6</b></td><td>Ch 1 stays as built. Ch 6 tells the student the stricter rule, and the earlier pass reads as wrong.</td></tr>\n <tr><td><b>C. Ask the boss which rule governs</b></td><td>Settles it at the source. Needed if he reads the three differently.</td></tr></table>\n <p class=\"rec\">Recommended: A now, and put the question to the boss when you next speak. The books win; this is how the books differ, so it is his call.</p>"]];
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.append(x); return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/step-map", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/step-map.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

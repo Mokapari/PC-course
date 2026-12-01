@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos · Protect Capital</title>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+  /* Internal (Av, 12 Nov): every video in course order, the built ones
+     playable here, the rest as placeholders, a feedback box beside each.
+     Saves to dev/edits/videos.json. */
+  .wrap { max-width: 1400px; }
+  .mod-h { margin: 44px 0 0; font-size: 12px; }
+  .v { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; border-top: 2px solid var(--ink); padding: 14px 0 32px; }
+  .v h2 { font-size: 20px; margin: 4px 0 4px; }
+  .v .meta { color: var(--dim); font-size: 14px; margin: 0 0 14px; }
+  .v .meta a { color: var(--dim); }
+  .tag { display: inline-block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; padding: 3px 8px; border: 1px solid var(--line); margin-right: 8px; }
+  .tag.built { border-color: var(--ink); color: var(--ink); }
+  .tag.none { color: var(--dim); }
+  .slot { min-height: 120px; }
+  .ph { aspect-ratio: 16 / 9; background: #ece6da; color: #2a2a2a; display: flex; flex-direction: column; justify-content: center; padding: 6% 8%; box-sizing: border-box; }
+  .ph .k { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #6b655c; }
+  .ph .t { font: 700 clamp(22px, 3vw, 36px)/1.15 var(--display); margin: 10px 0 14px; }
+  .ph .s { font-size: 16px; color: #4a453e; }
+  .fb label { display: block; }
+  .fb textarea { width: 100%; box-sizing: border-box; resize: vertical; min-height: 180px; font-size: 16px; line-height: 1.45; }
+  .fb .hint { color: var(--dim); font-size: 14px; margin: 6px 0 0; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 14px; z-index: 9; }
+  @media (max-width: 960px) { .v { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <a class="back" href="index.html">‹ Course home</a>
+  <div class="page-head"><div class="label">Internal · videos</div><h1>Videos</h1>
+    <p class="lede" id="lede">Every video in course order. The built ones play here; the rest are placeholders until they are made. Feedback saves as you type: a timestamp helps (0:42 the picture changes early).</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Feedback saves as you type</div>
+<script src="assets/store.js"></script>
+<script src="assets/chart.js"></script>
+<script src="assets/diagrams.js"></script>
+<script src="assets/glossary.js"></script>
+<script src="assets/chartgen.js"></script>
+<script src="assets/chartbook.js"></script>
+<script src="assets/video.js"></script>
+<script src="assets/pv.js"></script>
+<script src="assets/pv-ch01-p1.js"></script>
+<script src="assets/pv-ch01-p3.js"></script>
+<script>
+const MODULES = [["Module 1 · Foundations", ["ch01", "ch02", "ch03", "ch04"]], ["Module 2 · The Tools", ["ch05", "ch06", "ch07"]],
+  ["Module 3 · Reading the Chart", ["ch08", "ch09", "ch10", "ch11"]], ["Module 4 · Building the Trade", ["ch12", "ch14", "ch15"]],
+  ["Module 5 · Executing and Managing", ["ch16", "ch17", "ch18", "ch19"]], ["Module 6 · The Trader’s Routine", ["ch20", "ch21", "ch23"]],
+  ["Short clips", ["clips"]]];
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.append(x); return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, timer = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(timer); timer = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/videos", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+
+const chapterJson = {};
+const chapter = ch => chapterJson[ch] || (chapterJson[ch] = fetch("content/" + ch + ".json").then(r => r.ok ? r.json() : null).catch(() => null));
+
+Promise.all([
+  fetch("dev/scripts-all.json", { cache: "no-store" }).then(r => r.json()),
+  Video.load(""),
+  fetch("dev/edits/videos.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null),
+]).then(([A, V, d]) => {
+  if (d) DB = Object.assign(DB, d);
+  const host = document.getElementById("host");
+  let built = 0, total = 0;
+  // A player is built only when its row comes near the screen.
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); e.target._mount(); } }), { rootMargin: "600px 0px" });
+  MODULES.forEach(([name, chs]) => {
+    const rows = A.filter(x => chs.includes(x.ch)); if (!rows.length) return;
+    host.append(el("h3", "label mod-h", name));
+    rows.forEach(x => {
+      total++;
+      const key = x.ch + "-" + x.part;
+      const clips = x.ch === "clips";
+      const label = clips ? "Short clips" : "Chapter " + +x.ch.slice(2) + " · " + x.part.toUpperCase();
+      const pv = x.ch === "ch01" && ({ p1: window.buildP1, p3: window.buildP3 })[x.part];
+      const spec = !pv && (V[x.ch] || {})[x.part];
+      const kind = pv ? "New player, stand-in voice" : spec ? "Scene player, earlier script, stand-in voice" : "Not made yet";
+      if (pv || spec) built++;
+      const sec = el("section", "v"), left = el("div"), right = el("div", "fb");
+      const meta = el("p", "meta");
+      meta.append(el("span", "tag " + (pv || spec ? "built" : "none"), kind), `${x.words} words, about ${x.minutes} min · `);
+      const a = el("a", null, "the script"); a.href = "scripts.html#" + key; meta.append(a);
+      const slot = el("div", "slot");
+      left.append(el("div", "label", label), el("h2", null, x.title), meta, slot);
+      if (pv || spec) {
+        slot._mount = () => {
+          if (pv) pv(slot, "", {}).catch(err => { slot.append(el("p", null, "The video could not load.")); console.error(err); });
+          else chapter(x.ch).then(L => {
+            const part = L && (L.parts || []).find(p => p.id === x.part);
+            Video.mount(slot, spec, part && part.visual, "", {});
+          });
+        };
+        io.observe(slot);
+      } else {
+        const ph = el("div", "ph");
+        ph.append(el("div", "k", label + " · placeholder"), el("div", "t", x.title), el("div", "s", "Not made yet. The script is drafted: " + x.words + " words, about " + x.minutes + " min."));
+        slot.append(ph);
+      }
+      const ta = el("textarea"); ta.id = "fb-" + key; ta.placeholder = pv || spec ? "What works, what does not, with timestamps" : "Notes for when this one is made";
+      ta.value = DB.notes[key] || "";
+      ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = ta.value; else delete DB.notes[key]; save(); };
+      const lab = el("label", "label", "Feedback"); lab.htmlFor = ta.id;
+      right.append(lab, ta, el("p", "hint", pv || spec ? "Times as the player's clock shows them." : "Placeholder until the video is made."));
+      sec.append(left, right); host.append(sec);
+    });
+  });
+  document.getElementById("lede").append(` ${built} of ${total} are made so far.`);
+});
+</script>
+</body>
+</html>

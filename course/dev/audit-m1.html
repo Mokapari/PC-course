@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Path audit: Orientation and Module 1</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (2 Nov): findings from the path audit on the paged
+     layout. Notes save to edits/audit-m1.json. */
+  .wrap { max-width: 1280px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+  .filters .btn.on { background: var(--ink); color: #000; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec[hidden] { display: none; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 70ch; }
+  .sec ul, .sec ol { padding-left: 1.1em; margin: 0 0 12px; }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; border: 1px solid var(--line); padding: 2px 8px; margin-right: 8px; }
+  .tag.Decide { border-color: #C72026; color: #fff; }
+  .rec { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .notes textarea { min-height: 120px; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  img.shot { max-width: 260px; border: 1px solid var(--line); display: block; margin: 8px 0 12px; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · path audit for Av, 2 Nov</div><h1>Path audit: Orientation and Module 1</h1>
+    <p class="lede">Tested on the paged layout in two clean browser profiles, locks on, with no earlier progress. I went through Orientation, the Module 1 brief, Chapters 1 to 4 and the module test page by page, and through each test and its gut call, Where you stand and grade. I also tested the rail, the page strip, Previous and Next, the chapter drills, the trainer, the home totals, Redo this module, and desktop and phone width (390 px). There were no console errors on any route, and no route got stuck. Fourteen findings below, tagged by who acts: <b>Decide</b> (5) is yours, <b>Fix</b> (4) and <b>Copy</b> (5) are mine. Notes save to <code>course/dev/edits/audit-m1.json</code>.</p></div>
+  <div class="filters" id="filters"></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+// [tag, title, html]
+const SECS = [
+["Pass", "What works",
+ `<table><tr><th>Route</th><th>Result</th></tr>
+ <tr><td>Orientation, straight through</td><td>Sign is off until a name is typed; Finish returns to the course; Module 1 opens; 2 stamps</td></tr>
+ <tr><td>Orientation, jump to Trader Commitment from the rail, sign, Finish</td><td>Sends you to the first unfinished part with "Still to finish: this part." Once the four parts are pressed through, Finish works. The 1 Nov fix holds.</td></tr>
+ <tr><td>Module page, fresh</td><td>Brief and Chapter 1 open; Chapters 2 to 4 and the module test locked; each opens as the one before is done</td></tr>
+ <tr><td>Before You Begin, every chapter</td><td>4 pages in Ch 1 (no warm-up), 5 in Ch 2 to 4; Continue only on Gut call, off until the gut call is made</td></tr>
+ <tr><td>Learn segments, all 15</td><td>Watch, Try it, Check yourself, Key terms; Continue only on the last page; off until every check is answered, also when you jump ahead with the page strip</td></tr>
+ <tr><td>Back and Previous across parts</td><td>Back from page 1 of a part lands on the last page you saw in the part before it</td></tr>
+ <tr><td>Chapter tests (4 x 15), module test (24)</td><td>Gut call again, Where you stand again, result; grade page sums match the answers</td></tr>
+ <tr><td>Chapter drill, trainer</td><td>Plays through four drills in a row; results reach the trainer and the home totals</td></tr>
+ <tr><td>Home totals</td><td>49 of 49 parts, stamps 8 of 9 (the 9th is the trainer stamp); kept through a module redo</td></tr>
+ <tr><td>Redo this module</td><td>Asks once; chapters lock again in order; totals stay</td></tr>
+ <tr><td>Phone, 390 px</td><td>Nothing runs off the screen; the page strip fits; foot buttons wrap</td></tr></table>
+ <p class="ev">Not tested: a video playing and stopping when its page is left (needs sound and a real tap), and printing the pre-trade page.</p>`],
+
+["Fix", "Phone: the coverage note pushes every lesson off the first screen",
+ `<p>On a phone the rail sits above the lesson, and the rail now holds the coverage note. Each part and each Next starts with the lesson's heading 1,120 px down on an 844 px screen, so the student sees the coverage note first every time, not the lesson.</p>
+ <img class="shot" src="../../screenshots/audit-2026-11-02-phone-watch-page.png" alt="Phone: coverage note fills the first screen of Ch 2 Rule #1">
+ <p class="rec">Recommended: on phone, fold the coverage note into the Parts button (closed by default), and have Next scroll to the part heading.</p>
+ <p class="ev">Route: phone width, Ch 2, Continue from Before You Begin. Screenshot in screenshots/.</p>`],
+
+["Fix", "Stamps count twice after a module redo",
+ `<p>A redo stores the number of grades earned, then clears them. After the redo each chapter you grade again counts as a new stamp. One regraded chapter took the home total from 8 to 9 of 9 without the trainer stamp. The cap at 9 hides the rest.</p>
+ <p class="rec">Recommended: keep the redo's stamps by lesson, not as a count, so the same chapter only stamps once.</p>
+ <p class="ev">Route: finish Module 1, Redo this module, grade Ch 1 again. Code: course.js resetModule and totals.</p>`],
+
+["Copy", "The module test's grade page uses chapter wording",
+ `<p>After the module test, the grade page says "Revisit this chapter", "From the Learn checks and your latest chapter test", and "Not graded: Before You Begin, the drill, Practice and the Commitment". The module test has none of those parts.</p>
+ <p class="rec">Recommended: module wording there: "Revisit the module", "From your latest module test".</p>
+ <p class="ev">Route: m01-end, finish the test, Finish lesson. Code: lesson.js showResults.</p>`],
+
+["Fix", "After the last test question the foot still says “Finish the test”",
+ `<p>Once the 15th answer is in, the student moves to the gut call again and then Where you stand. All that time the foot still reads "Finish the test to continue." and Continue stays off. Both come right only when the result shows.</p>
+ <p class="rec">Recommended: while those two steps are showing, the foot says "Finish the steps above to continue."</p>
+ <p class="ev">Route: any chapter test, answer all 15.</p>`],
+
+["Copy", "Key terms page: “Answer every check” does not say where the checks are",
+ `<p>On a segment's last page (Key terms), Continue is off with "Answer every check to continue." The checks are one page back, on Check yourself, and nothing points there.</p>
+ <p class="rec">Recommended: "Answer the checks on Check yourself to continue", with Check yourself as a link to that page.</p>
+ <p class="ev">Route: Ch 2 Rule #1, page strip to 4 without answering.</p>`],
+
+["Copy", "Home: “0 of 0 drill answers right”",
+ `<p>Before any drill is played, the home total reads "0 of 0". After four rounds it reads "8 of 23", which makes sense. "0 of 0" looks as if there is nothing to earn.</p>
+ <p class="rec">Recommended: show "0" with the label "drill answers right" until the first answer.</p>
+ <p class="ev">Route: fresh start, course home.</p>`],
+
+["Copy", "“A round passes at 80%”, but 8-question drills need 7 of 8",
+ `<p>The pass mark rounds up: 80% of 8 is 6.4, so the pass is 7 (88%). Each drill card already shows "pass at 7", but the lesson drill's intro and the trainer page say 80%.</p>
+ <p class="rec">Recommended: "A round passes at about 80%: 4 of 5, 7 of 8."</p>
+ <p class="ev">Route: Ch 1 chapter drill, Story or price? Code: trainer.js GATE.</p>`],
+
+["Fix", "“Today” changes at midnight UTC, not the student's midnight",
+ `<p>Visits and comebacks use the UTC date, so in the US the day changes in the evening (7 or 8 pm Eastern). A student who studies in the evening can pick up an extra day or an extra comeback.</p>
+ <p class="rec">Recommended: use the device's local date.</p>
+ <p class="ev">Code: course.js visit and backToday.</p>`],
+
+["Decide", "Locks only on the module page: typed links open locked lessons",
+ `<p>The module page locks Chapters 2 to 4 and the module test, but the lesson page does not check. <code>lesson.html?l=m01-end</code> opened before any chapter was done. <code>trainer.html?m=2</code> opens Module 2's drills, which are not released. Nothing breaks, but a shared link gets round the order.</p>
+ <ol><li class="rec">A. The lesson and trainer pages check the same lock and show "This is not open yet" with a link back (recommended; small, and it works the same once FC supplies access).</li>
+ <li>B. Leave it to FC's access control at integration.</li></ol>
+ <p class="ev">Route: fresh profile after Orientation, type the URL.</p>`],
+
+["Decide", "A Redo grade still opens the next chapter",
+ `<p>A chapter counts as done when every part has been pressed through, whatever the grade. Ch 1 at 21% (Redo, "Paper Trader") opened Ch 2. The standard (you, 31 Oct) sets this only for modules: the next opens on passing the test or after seven days.</p>
+ <ol><li class="rec">A. Keep it: the chapter opens the next, and the grade asks for a retake (recommended; the seven-day rule already sets the module pace).</li>
+ <li>B. A chapter opens only at D (60%) or better.</li></ol>
+ <p class="ev">Route: Ch 1 test answered badly. Standard: course/dev/standard.html section 5.</p>`],
+
+["Decide", "Personal bests count rounds that did not pass",
+ `<p>Four failed rounds (best 1 of 5, 2 of 5) showed as 4 of 11 personal bests on the home page. A better round on the same drill later does not raise the count.</p>
+ <ol><li class="rec">A. Count a personal best only once a round passes, so the total means drills passed (recommended).</li>
+ <li>B. Keep it: any best counts.</li></ol>
+ <p class="ev">Route: Ch 1 chapter drill, answered badly; course home.</p>`],
+
+["Decide", "Redo this module keeps the four rules on the pre-trade page",
+ `<p>The prompt says "Clear your answers and grades", but the four Commitment rules stay on the pre-trade page after a redo. They are replaced as each chapter is done again.</p>
+ <ol><li class="rec">A. Keep the rules and say so in the prompt: "Your pre-trade page keeps your rules until you write new ones." (recommended)</li>
+ <li>B. Clear them with the rest.</li></ol>
+ <p class="ev">Route: Module 1 done, Redo this module, open the pre-trade page.</p>`],
+
+["Decide", "“No trading” in Module 1 next to book lines about real money",
+ `<p>The module page and brief say days 1 to 30 are no trading. The first warm-up question is from the HB Preface: "Then you must practice in real time with real money, small amounts to begin with." The Trader Commitment (WB, word for word) says "Ninety days from now, after you have traded this methodology with real capital". The books win, so this is about the course's framing, not the book lines.</p>
+ <ol><li class="rec">A. Keep the book lines; add one line to the brief: the small real-money practice the Handbook describes comes after Module 1 (recommended).</li>
+ <li>B. Swap that warm-up question for another from the Preface.</li></ol>
+ <p class="ev">Source: hb.txt line 126; wb.txt line 118; course.json Module 1 "when".</p>`],
+
+["Copy", "Small copy",
+ `<ul><li>Brief, Ch 4 epigraph: "If you fear losing, You do not understand trading." The HB breaks the line there; the capital Y came with it. Show it on two lines, as in the HB.</li>
+ <li>Two "Note for Av" boxes still say "for the owner to test" (Orientation, Where this course fits; Module 1 brief). They are edit only, but I'll change them to "for you to test".</li></ul>
+ <p class="ev">Source: hb.txt line 575; orientation.json, m01-start.json.</p>`],
+];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/audit-m1", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/audit-m1.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host"), secs = [];
+  SECS.forEach(([tag, title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    sec.dataset.tag = tag;
+    h2.append(el("span", "n", String(k + 1)), el("span", "tag " + tag, tag), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = tag === "Decide" ? "A, B, or a note" : "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec); secs.push(sec);
+  });
+  const tags = ["All", "Decide", "Fix", "Copy", "Pass"], bar = document.getElementById("filters");
+  const pick = tg => { bar.querySelectorAll(".btn").forEach(b => b.classList.toggle("on", b.dataset.tag === tg)); secs.forEach(s => s.hidden = tg !== "All" && s.dataset.tag !== tg); };
+  tags.forEach(tg => { const n = tg === "All" ? secs.length : secs.filter(s => s.dataset.tag === tg).length; const b = el("button", "btn", `${tg} · ${n}`); b.dataset.tag = tg; b.onclick = () => pick(tg); bar.append(b); });
+  pick("All");
+});
+</script>
+</body>
+</html>

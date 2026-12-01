@@ -1,0 +1,20 @@
+{
+ "picks": {
+  "basis": 4,
+  "loose": 2,
+  "blame": 2,
+  "filter": 4,
+  "echo": 2,
+  "repeat": 4,
+  "odds": 2,
+  "roadmap": 4,
+  "litmus": 3,
+  "questions": 3,
+  "ratio": 2,
+  "minimum": 2,
+  "notin": 2
+ },
+ "notes": {},
+ "picked_by": "Claude, recommended; Av 20 Oct: 'your recommendations please'",
+ "saved": "2026-10-21T02:59:09.606Z"
+}

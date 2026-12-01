@@ -1,0 +1,2961 @@
+{
+ "ch01": {
+  "p1": {
+   "title": "Replace Emotion With Methodology",
+   "label": "Chapter 1 · Principle #1",
+   "end": [
+    "Emotion",
+    "Methodology"
+   ],
+   "visuals": {
+    "gap": {
+     "type": "diagram",
+     "name": "p1Gap"
+    },
+    "killer": {
+     "type": "diagram",
+     "name": "p1Killer"
+    },
+    "redirect": {
+     "type": "diagram",
+     "name": "p1Redirect"
+    },
+    "anchor": {
+     "type": "diagram",
+     "name": "p1Anchor"
+    },
+    "question": {
+     "type": "diagram",
+     "name": "p1Question"
+    },
+    "sample": {
+     "type": "diagram",
+     "name": "p1Sample"
+    },
+    "switch": {
+     "type": "diagram",
+     "name": "p1Switch"
+    },
+    "rewire": {
+     "type": "diagram",
+     "name": "p1Rewire"
+    },
+    "plan": {
+     "type": "diagram",
+     "name": "p1Plan"
+    },
+    "soh": {
+     "type": "diagram",
+     "name": "p1Soh"
+    },
+    "wait": {
+     "type": "diagram",
+     "name": "p1Wait"
+    },
+    "endB": {
+     "type": "diagram",
+     "name": "p1EndB"
+    }
+   },
+   "cues": [
+    {
+     "say": "One of the hardest transitions you’ll make as a trader is learning to replace emotion with methodology. Most traders get it in their heads. The gap is between knowing what to do and knowing how to do it. That’s what this lesson is for.",
+     "act": "title show:gap",
+     "big": null,
+     "src": "HB 229",
+     "keep": [
+      "learning to replace emotion with methodology"
+     ],
+     "pages": [
+      28
+     ]
+    },
+    {
+     "say": "When it comes to trading, emotions are THE #1 killer of successful, repeatable trading. Sizing up at exactly the wrong time. Riding a loss past your stop until it’s one you have to explain at home.",
+     "act": "show:killer",
+     "big": null,
+     "src": "HB 230",
+     "keep": [
+      "emotions are THE #1 killer of successful, repeatable trading"
+     ],
+     "readAs": "When it comes to trading, emotions are the number one killer of successful, repeatable trading. Sizing up at exactly the wrong time. Riding a loss past your stop until it’s one you have to explain at home.",
+     "pages": [
+      28
+     ]
+    },
+    {
+     "say": "They don’t go away. Not after thirty years, not ever. What changes is what you do with that first jolt. You learn to redirect that emotion into a structured analytical process.",
+     "act": "show:redirect",
+     "big": null,
+     "src": "HB 231",
+     "keep": [
+      "redirect that emotion into a structured analytical process"
+     ],
+     "pages": [
+      28
+     ]
+    },
+    {
+     "say": "The tool for that is a predefined methodology that serves as your mental checklist. When the market gets loud, it’s your anchor. And it starts with one question. Am I reacting to new stimulus or to new data?",
+     "act": "show:anchor show:question",
+     "big": null,
+     "src": "HB 233",
+     "keep": [
+      "predefined methodology that serves as your mental checklist",
+      "Am I reacting to new stimulus or to new data?"
+     ],
+     "pages": [
+      29,
+      29
+     ]
+    },
+    {
+     "say": "Your feelings? The sample size is one: you. Nobody else in the market knows them, and no one cares. The bots and algos driving the bulk of the price action don’t have any.",
+     "act": "show:sample",
+     "big": null,
+     "src": "HB 234, 303",
+     "keep": [
+      "no one cares"
+     ],
+     "pages": [
+      29
+     ]
+    },
+    {
+     "say": "Here’s the switch, in real time. A trade goes against you and fear kicks in. Untrained, you sell in a panic before your stop is ever hit. Trained, you review your stop and your size, and you let the stop do its job.",
+     "act": "show:switch on:fear",
+     "big": null,
+     "src": "HB 242",
+     "keep": []
+    },
+    {
+     "say": "A big win, and euphoria. No swinging for the fence. Back to your sizing rules and the #1 rule of trading: PROTECT CAPITAL.",
+     "act": "on:euph",
+     "big": null,
+     "src": "HB 243",
+     "keep": [
+      "the #1 rule of trading: PROTECT CAPITAL"
+     ],
+     "readAs": "A big win, and euphoria. No swinging for the fence. Back to your sizing rules and the number one rule of trading: PROTECT CAPITAL.",
+     "pages": [
+      30
+     ]
+    },
+    {
+     "say": "A stock spikes and you’re not in it. Does it meet your criteria? No? Move on. There are always other trades.",
+     "act": "on:fomo",
+     "big": null,
+     "src": "HB 244",
+     "keep": [
+      "There are always other trades."
+     ],
+     "pages": [
+      30
+     ]
+    },
+    {
+     "say": "Every time you choose the process over the feeling, you’re training your brain. Structure over instinct. Math over hope.",
+     "act": "show:rewire",
+     "big": null,
+     "src": "HB 245",
+     "keep": []
+    },
+    {
+     "say": "And when nothing meets your rules? You sit on your hands. You do nothing, and you wait. Open your Handbook to Methodology Builds Repetition and read about the five weeks I went without a trade. Truth be told, I hate it. It’s still the job.",
+     "act": "show:soh",
+     "big": "$SOH",
+     "src": "HB 236, 240",
+     "keep": [
+      "Truth be told, I hate it."
+     ],
+     "pages": [
+      30
+     ]
+    },
+    {
+     "say": "Your turn. Twenty trades, two traders, the same wins and losses. One goes with the feeling. You make the other one’s calls.",
+     "act": "show:endB",
+     "big": null,
+     "src": "HB 242 to 245 (sets up Two traders, same trades)",
+     "keep": []
+    },
+    {
+     "say": "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success.",
+     "act": "end",
+     "big": null,
+     "src": "HB 238",
+     "keep": [
+      "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success."
+     ],
+     "pages": [
+      30
+     ]
+    }
+   ],
+   "take": "ch01-p1",
+   "audio": {
+    "file": "ch01-p1.m4a",
+    "times": [
+     0.0,
+     13.63,
+     26.7,
+     37.63,
+     50.07,
+     59.92,
+     72.64,
+     81.76,
+     89.38,
+     96.79,
+     111.64,
+     119.14
+    ],
+    "voice": "recorded",
+    "length": 127.63
+   },
+   "asks": [
+    {
+     "before": 4,
+     "prompt": "Why is a feeling a poor guide to a trade?",
+     "options": [
+      "It is always wrong",
+      "It is a sample of one: you",
+      "It is too slow"
+     ],
+     "correct": 1,
+     "note": "One data point, and nobody else in the market can see it."
+    },
+    {
+     "before": 5,
+     "prompt": "A trade goes against you and fear kicks in. What does the trained trader do?",
+     "options": [
+      "Sells before the stop is hit",
+      "Reviews the stop and size, then waits",
+      "Adds to the trade"
+     ],
+     "correct": 1,
+     "note": "The stop and size were set before the trade. Fear has nothing left to decide.",
+     "card": {
+      "text": "Trained, you review your stop and your size, and you let the stop do its job.",
+      "page": 30
+     }
+    },
+    {
+     "before": 7,
+     "prompt": "No setup meets your rules this week. What does a methodology trader do?",
+     "options": [
+      "Loosens a rule to stay active",
+      "Sits on hands and waits",
+      "Trades smaller anyway"
+     ],
+     "correct": 1,
+     "note": "Acting only when the setup fits the rules means long stretches of doing nothing.",
+     "card": {
+      "text": "You sit on your hands. You do nothing, and you wait.",
+      "page": 30
+     }
+    }
+   ]
+  },
+  "p2": {
+   "title": "Methodology Based on Probability",
+   "label": "Chapter 1 · Principle #2",
+   "end": [
+    "Feelings",
+    "Probability"
+   ],
+   "visuals": {
+    "basis": {
+     "type": "diagram",
+     "name": "p2Basis"
+    },
+    "loose": {
+     "type": "diagram",
+     "name": "p2Loose"
+    },
+    "blame": {
+     "type": "diagram",
+     "name": "p2Blame"
+    },
+    "filter": {
+     "type": "diagram",
+     "name": "p2Filter"
+    },
+    "echo": {
+     "type": "diagram",
+     "name": "p2Echo"
+    },
+    "repeat": {
+     "type": "diagram",
+     "name": "p2Repeat"
+    },
+    "odds": {
+     "type": "diagram",
+     "name": "p2Odds"
+    },
+    "roadmap": {
+     "type": "diagram",
+     "name": "p2Roadmap"
+    },
+    "litmus": {
+     "type": "diagram",
+     "name": "p2Litmus"
+    },
+    "questions": {
+     "type": "diagram",
+     "name": "p2Questions"
+    },
+    "ratio": {
+     "type": "diagram",
+     "name": "p2Ratio"
+    },
+    "minimum": {
+     "type": "diagram",
+     "name": "p2Minimum"
+    },
+    "notin": {
+     "type": "diagram",
+     "name": "p2Notin"
+    }
+   },
+   "cues": [
+    {
+     "say": "Another one of the core principles that guides my trading is this: my methodology is based on probability. Not on hope. Not on a hunch. On probability.",
+     "act": "title show:basis",
+     "big": null,
+     "src": "HB 251",
+     "keep": [
+      "my methodology is based on probability"
+     ],
+     "pages": [
+      31
+     ]
+    },
+    {
+     "say": "Most people start trading with a very loose approach: “I want to buy something that goes up.” And that is where their analysis ends. Most investors are happy just to pick the right direction, even if they end up losing money.",
+     "act": "show:loose",
+     "big": null,
+     "src": "HB 252",
+     "keep": [
+      "I want to buy something that goes up"
+     ],
+     "pages": [
+      31
+     ]
+    },
+    {
+     "say": "And when it goes wrong, most traders blame someone else. Why? Because they have no process they can use to go back and evaluate the steps that led to the failure.",
+     "act": "show:blame",
+     "big": null,
+     "src": "HB 252",
+     "keep": []
+    },
+    {
+     "say": "Here’s what usually happens. You decide you want to trade, you find something to trade, and then you go looking for support. Research reports. Twitter. YouTube. Self-proclaimed experts. More indicators, more lines on your chart. And somehow, you only keep the ones that agree with you.",
+     "act": "show:filter",
+     "big": null,
+     "src": "HB 253",
+     "keep": []
+    },
+    {
+     "say": "There’s a name for that: “confirmation bias,” and it is extremely dangerous and destructive. You believe it will go up. Someone else agrees. That means nothing about the probability that it will. Trading inside an echo chamber always leads to failure.",
+     "act": "show:echo",
+     "big": null,
+     "src": "HB 255",
+     "keep": [
+      "and it is extremely dangerous and destructive",
+      "means nothing about the probability that it will",
+      "Trading inside an echo chamber always leads to failure."
+     ],
+     "pages": [
+      32,
+      32,
+      32
+     ]
+    },
+    {
+     "say": "And even if you ARE right, and price goes your way, how are you going to repeat it on the next trade? And the next one?",
+     "act": "show:repeat",
+     "big": null,
+     "src": "HB 255",
+     "keep": []
+    },
+    {
+     "say": "You know what feels good? Making money. No anxiety in the middle of a trade. Knowing that if one goes against you, the loss won’t knock you out of the game. Put the odds in your favor and your anxiety drops.",
+     "act": "show:odds",
+     "big": null,
+     "src": "HB 252, 254",
+     "keep": [
+      "You know what feels good?",
+      "Put the odds in your favor and your anxiety drops."
+     ],
+     "pages": [
+      32,
+      31
+     ]
+    },
+    {
+     "say": "Every time you get into a car, you’ve already gone through the same steps. Do I have my keys? What’s the weather? Do I have enough gas? Successful trading needs that same road map. Too many traders jump in without one, and that leads to failure more often than not.",
+     "act": "show:roadmap",
+     "big": null,
+     "src": "HB 267",
+     "keep": [
+      "more often than not"
+     ],
+     "pages": [
+      33
+     ]
+    },
+    {
+     "say": "Here’s a litmus test. What are your trade decisions based on? Opinions? Feelings? A story? Or many micro-decisions, the sum of which is a statistical probability model? I always choose probability.",
+     "act": "show:litmus",
+     "big": null,
+     "src": "HB 269",
+     "keep": [
+      "the sum of which is a statistical probability model",
+      "I always choose probability."
+     ],
+     "pages": [
+      33,
+      33
+     ]
+    },
+    {
+     "say": "On every trade I ask: What is the probability I will lose money? What are the odds price moves my way, within the timeframe I have modeled for? What could I make? And what could I lose?",
+     "act": "show:questions",
+     "big": null,
+     "src": "HB 256 to 261",
+     "keep": [
+      "What is the probability I will lose money?",
+      "within the timeframe I have modeled for"
+     ],
+     "pages": [
+      32,
+      32
+     ]
+    },
+    {
+     "say": "Those answers give me my estimated gain, my estimated loss, and how long to give my thesis. Divide the estimated gain by the estimated loss, and you have my R-Value: the reward-to-risk ratio of the trade.",
+     "act": "show:ratio",
+     "big": null,
+     "src": "HB 262 to 266, 316",
+     "keep": [
+      "the reward-to-risk ratio of the trade"
+     ],
+     "readAs": "Those answers give me my estimated gain, my estimated loss, and how long to give my thesis. Divide the estimated gain by the estimated loss, and you have my R value: the reward-to-risk ratio of the trade.",
+     "pages": [
+      33
+     ]
+    },
+    {
+     "say": "I use a minimum R-Value of 2.0. The possible gain has to be at least twice the possible loss. If it is, I enter the trade. If it is not, I move on.",
+     "act": "show:minimum",
+     "big": null,
+     "src": "HB 278, 279",
+     "keep": [
+      "If it is not, I move on."
+     ],
+     "readAs": "I use a minimum R value of 2.0. The possible gain has to be at least twice the possible loss. If it is, I enter the trade. If it is not, I move on.",
+     "pages": [
+      34
+     ]
+    },
+    {
+     "say": "Notice what is not in that decision process. What I think or feel. How high I think it is going to go. How confident I am that I am going to make money.",
+     "act": "show:notin",
+     "big": null,
+     "src": "HB 280 to 283",
+     "keep": [
+      "Notice what is not in that decision process",
+      "How high I think it is going to go.",
+      "How confident I am that I am going to make money."
+     ],
+     "pages": [
+      34,
+      34,
+      34
+     ]
+    },
+    {
+     "say": "Every trade. Every day. These are not suggestions. They are requirements. They are rules.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch01-p2",
+   "audio": {
+    "file": "ch01-p2.m4a",
+    "times": [
+     0.4,
+     11.27,
+     25.1,
+     35.79,
+     56.84,
+     73.83,
+     81.69,
+     95.38,
+     113.28,
+     128.51,
+     141.05,
+     154.98,
+     166.64,
+     177.22
+    ],
+    "voice": "stand-in",
+    "length": 184.94
+   },
+   "asks": [
+    {
+     "before": 4,
+     "prompt": "You find five posts that all agree with your trade. What is it most likely?",
+     "options": [
+      "Probability",
+      "Confirmation bias",
+      "Due diligence"
+     ],
+     "correct": 1,
+     "note": "Looking for agreement after deciding is confirmation bias. Agreement is not data."
+    },
+    {
+     "before": 11,
+     "prompt": "Estimated gain $400, estimated loss $250. Trade, or move on?",
+     "options": [
+      "Trade it: it makes more than it risks",
+      "Move on: R is 1.6"
+     ],
+     "correct": 1,
+     "note": "$400 / $250 = 1.6, below the 2.0 minimum.",
+     "card": {
+      "text": "The possible gain has to be at least twice the possible loss. If it is not, I move on.",
+      "page": 34
+     }
+    }
+   ]
+  },
+  "p3": {
+   "title": "Story vs. Price",
+   "label": "Chapter 1 · Principle #3",
+   "end": [
+    "Stories",
+    "Price"
+   ],
+   "visuals": {
+    "secret": {
+     "type": "diagram",
+     "name": "p3Secret"
+    },
+    "time": {
+     "type": "diagram",
+     "name": "p3Time"
+    },
+    "path": {
+     "type": "diagram",
+     "name": "p3Path"
+    },
+    "battery": {
+     "type": "diagram",
+     "name": "p3Battery"
+    },
+    "years": {
+     "type": "diagram",
+     "name": "p3Years"
+    },
+    "sieve": {
+     "type": "diagram",
+     "name": "p3Sieve"
+    },
+    "pitches": {
+     "type": "diagram",
+     "name": "p3Pitches"
+    },
+    "gigo": {
+     "type": "diagram",
+     "name": "p3Gigo"
+    },
+    "machines": {
+     "type": "diagram",
+     "name": "p3Machines"
+    },
+    "crowd": {
+     "type": "diagram",
+     "name": "p3Crowd"
+    }
+   },
+   "cues": [
+    {
+     "say": "Here’s a secret only industry insiders know. They use it to take money from retail traders every single day. The story does not matter.",
+     "act": "title show:secret",
+     "big": null,
+     "src": "HB 286, 287 (they for we, Av 19 Oct)",
+     "keep": [
+      "The story does not matter."
+     ],
+     "pages": [
+      34
+     ]
+    },
+    {
+     "say": "What are you here for? The most money, in the shortest time, with the smallest risk. That means you are never in a trade long enough to find out if the story comes true. The industry sells you stories anyway. Why? Because stories go straight to what comes naturally: your feelings and emotions.",
+     "act": "show:time",
+     "big": null,
+     "src": "HB 288",
+     "keep": [
+      "your feelings and emotions"
+     ],
+     "pages": [
+      34
+     ]
+    },
+    {
+     "say": "Even with a lot of data behind it, a story is still a hypothesized path to a result someone wants. It is not based on math. It is not based on probability. And it changes the minute new information comes in.",
+     "act": "show:path",
+     "big": null,
+     "src": "HB 289",
+     "keep": [
+      "a hypothesized path"
+     ],
+     "pages": [
+      35
+     ]
+    },
+    {
+     "say": "Take a battery company with great new technology. Someday they are going to revolutionize the world. On the last call, management says this is the year it all turns around. Your internet group agrees. So you buy. It drops, and you buy more, because who doesn’t love a stock on sale? I don’t.",
+     "act": "show:battery",
+     "big": null,
+     "src": "HB 290, 291",
+     "keep": [
+      "Someday they are going to revolutionize the world."
+     ],
+     "pages": [
+      35
+     ]
+    },
+    {
+     "say": "Fast forward three years. If you are lucky, the stock is right where you bought it. Not one product has shipped. How did that story work out? The same way they always work out: they take twice as long, if you are lucky, and by the time they do, who knows what the stock price will be.",
+     "act": "show:years",
+     "big": null,
+     "src": "HB 292",
+     "keep": [
+      "How did that story work out? The same way they always work out: they take twice as long, if you are lucky, and by the time they do, who knows what the stock price will be."
+     ],
+     "pages": [
+      35
+     ]
+    },
+    {
+     "say": "I am not saying the fundamentals have no place. But you need a methodology anchored in math and probability that can filter the story. If the stock is going down, there is probably a good reason for it.",
+     "act": "show:sieve",
+     "big": null,
+     "src": "HB 293",
+     "keep": [
+      "If the stock is going down, there is probably a good reason for it."
+     ],
+     "pages": [
+      35
+     ]
+    },
+    {
+     "say": "I have sat through hundreds of due diligence meetings with public companies. Not one ever pitched me a bad story. Every single one of them had a great story. They are biased.",
+     "act": "show:pitches",
+     "big": null,
+     "src": "HB 294",
+     "keep": [
+      "Every single one of them had a great story.",
+      "They are biased."
+     ],
+     "pages": [
+      36,
+      36
+     ]
+    },
+    {
+     "say": "Stories feed your emotions, and your emotions feed the story. So I rely on data that cannot be argued or debated: price data.",
+     "act": "show:main build",
+     "big": null,
+     "src": "HB 300",
+     "keep": [
+      "data that cannot be argued or debated: price data"
+     ],
+     "pages": [
+      36
+     ]
+    },
+    {
+     "say": "Someone can argue with me about where price is headed. But they cannot argue that the $EOSE stock price closed at $11.17 on September 29, 2025.",
+     "act": "eose",
+     "big": null,
+     "src": "HB 300",
+     "keep": [
+      "$EOSE stock price closed at $11.17"
+     ],
+     "readAs": "Someone can argue with me about where price is headed. But they cannot argue that the E O S E stock price closed at $11.17 on September 29, 2025.",
+     "pages": [
+      36
+     ]
+    },
+    {
+     "say": "Professional or retail. Korea or Canada. One share or a million shares. Nobody can argue about price. It is what it is. It is THE universal data point.",
+     "act": "focus",
+     "big": null,
+     "src": "HB 300",
+     "keep": [
+      "It is what it is. It is THE universal data point."
+     ],
+     "pages": [
+      36
+     ]
+    },
+    {
+     "say": "The data you base your analysis on matters more than the analysis itself. Garbage in, garbage out.",
+     "act": "show:gigo",
+     "big": null,
+     "src": "HB 303",
+     "keep": []
+    },
+    {
+     "say": "So what if you fed your analysis the data used by the most market participants, data that cannot be debated? Who makes up the bulk of every day’s price action? Bots and algos. Do you think they are triggering off of stories or price?",
+     "act": "show:machines",
+     "big": null,
+     "src": "HB 303",
+     "keep": [
+      "the bulk of every day’s price action",
+      "Do you think they are triggering off of stories or price?"
+     ],
+     "pages": [
+      37,
+      37
+     ]
+    },
+    {
+     "say": "Think about it. If nobody else sees what you see, what moves price? And how would you know when others DO see it? You just said PRICE, didn’t you?",
+     "act": "show:crowd",
+     "big": null,
+     "src": "HB 304",
+     "keep": [
+      "You just said PRICE, didn’t you?"
+     ],
+     "pages": [
+      37
+     ]
+    },
+    {
+     "say": "The ability to read price pays you. Stories do not.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch01-p3",
+   "audio": {
+    "file": "ch01-p3.m4a",
+    "times": [
+     0.4,
+     9.68,
+     29.48,
+     44.2,
+     64.32,
+     83.86,
+     97.11,
+     108.47,
+     117.59,
+     130.89,
+     143.05,
+     150.52,
+     165.85,
+     176.08
+    ],
+    "voice": "stand-in",
+    "length": 180.69
+   },
+   "asks": [
+    {
+     "before": 5,
+     "prompt": "A stock with a great story keeps falling. What is price most likely telling you?",
+     "options": [
+      "It is on sale",
+      "There is probably a good reason",
+      "Nothing yet"
+     ],
+     "correct": 1,
+     "note": "The story can stay great while price says otherwise. Price is the data."
+    },
+    {
+     "before": 9,
+     "prompt": "Who makes up most of every day's price action?",
+     "options": [
+      "Retail traders",
+      "Bots and algos",
+      "Analysts"
+     ],
+     "correct": 1,
+     "note": "The machines bring most of the volume, and they trade price, not stories.",
+     "card": {
+      "text": "Who makes up the bulk of every day’s price action? Bots and algos.",
+      "page": 37
+     }
+    }
+   ]
+  },
+  "p4": {
+   "title": "Stops, Targets, and Timeframes",
+   "label": "Chapter 1 · Principle #4",
+   "end": [
+    "Gambling",
+    "Trading"
+   ],
+   "visuals": {
+    "gamble": {
+     "type": "diagram",
+     "name": "p4Gamble"
+    },
+    "trip": {
+     "type": "diagram",
+     "name": "p4Trip"
+    },
+    "steps6": {
+     "type": "diagram",
+     "name": "p4Steps6"
+    },
+    "kickout": {
+     "type": "diagram",
+     "name": "p4Kickout"
+    },
+    "stop": {
+     "type": "diagram",
+     "name": "p4Stop"
+    },
+    "recover": {
+     "type": "diagram",
+     "name": "p4Recover"
+    },
+    "target": {
+     "type": "diagram",
+     "name": "p4Target"
+    },
+    "window": {
+     "type": "diagram",
+     "name": "p4Window"
+    },
+    "double": {
+     "type": "diagram",
+     "name": "p4Double"
+    },
+    "events": {
+     "type": "diagram",
+     "name": "p4Events"
+    },
+    "trend": {
+     "type": "diagram",
+     "name": "p4Trend"
+    },
+    "shift": {
+     "type": "diagram",
+     "name": "p4Shift"
+    }
+   },
+   "cues": [
+    {
+     "say": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading. You are gambling. And you deserve to lose money.",
+     "act": "title show:gamble",
+     "big": null,
+     "src": "HB 307",
+     "keep": [
+      "you deserve to lose money"
+     ],
+     "pages": [
+      37
+     ]
+    },
+    {
+     "say": "Think about a trip. What will it cost? How long will it take? What are the chances you get there, and is it worth it? Don’t know? Then you deserve to become lost. And if you never thought about the obstacles along the way, what I call “Speedbumps,” your chances just got worse.",
+     "act": "show:trip",
+     "big": null,
+     "src": "HB 308",
+     "keep": [
+      "you deserve to become lost",
+      "Speedbumps"
+     ],
+     "pages": [
+      38,
+      15
+     ]
+    },
+    {
+     "say": "There is only one way to arrive at those estimates: a framework that measures the probability of success or failure. These are the six logic steps I use on every trade. Following them FORCES me to set a stop, a target, and a timeframe.",
+     "act": "show:steps6",
+     "big": null,
+     "src": "HB 307, 310",
+     "keep": [
+      "FORCES me"
+     ],
+     "pages": [
+      38
+     ]
+    },
+    {
+     "say": "Step one: PROTECT CAPITAL. Your first goal should be to not take the trade. Every step of my methodology is built to “kick me out of a trade.” I take it only when enough data points pass that I’m forced to. Struggling to put that first? Take the money you’re thinking of risking. Now work out how many hours at your job it took to earn it.",
+     "act": "show:kickout",
+     "big": null,
+     "src": "HB 312",
+     "keep": [
+      "Your first goal should be to not take the trade",
+      "kick me out of a trade."
+     ],
+     "pages": [
+      38,
+      38
+     ]
+    },
+    {
+     "say": "Step two: the stop. How much could you lose? Trading is not a video game. Do everything right, and you can still lose. Your stop is the price at which you are forced to accept that your trade thesis is wrong. For now, at least.",
+     "act": "show:stop",
+     "big": null,
+     "src": "HB 314",
+     "keep": [
+      "Trading is not a video game.",
+      "the price at which you are forced to accept that your trade thesis is wrong"
+     ],
+     "pages": [
+      38,
+      38
+     ]
+    },
+    {
+     "say": "Here’s why it matters. If you lose 20% on a trade, you need 25% on the next one just to get back. Lose 50%, and you need 100%. You do not need to be a statistician to see which recovery gain is more probable.",
+     "act": "show:recover",
+     "big": null,
+     "src": "HB 314",
+     "keep": [
+      "You do not need to be a statistician to see which recovery gain is more probable."
+     ],
+     "pages": [
+      38
+     ]
+    },
+    {
+     "say": "Step three: the target. Every trade must have a clear, measurable upside target. Without one, how do you measure whether the trade is worth the risk? The target and the stop give you your R-Value. If the potential gain does not justify the risk, skip the trade.",
+     "act": "show:target",
+     "big": null,
+     "src": "HB 316",
+     "keep": [
+      "Every trade must have a clear, measurable upside target.",
+      "If the potential gain does not justify the risk, skip the trade."
+     ],
+     "readAs": "Step three: the target. Every trade must have a clear, measurable upside target. Without one, how do you measure whether the trade is worth the risk? The target and the stop give you your R value. If the potential gain does not justify the risk, skip the trade.",
+     "pages": [
+      39,
+      39
+     ]
+    },
+    {
+     "say": "Step four: the timeframe. Not how long you think the profit will take. How long you are willing to leave your capital at risk. My stops come with a timeframe too: three days. If the trade is not working in my favor within three days, I close it.",
+     "act": "show:window",
+     "big": null,
+     "src": "HB 319, 320",
+     "keep": [
+      "the trade is not working in my favor within three days, I close it."
+     ],
+     "pages": [
+      39
+     ]
+    },
+    {
+     "say": "And whatever timeframe you come up with for your thesis, DOUBLE IT. My average trade has been about two weeks, so the shortest option I will buy is thirty days. Options lose value as time passes. Stocks don’t.",
+     "act": "show:double",
+     "big": null,
+     "src": "HB 321",
+     "keep": [
+      "DOUBLE IT"
+     ],
+     "pages": [
+      40
+     ]
+    },
+    {
+     "say": "Step five: binary events inside your timeframe. Earnings. News and social media posts. Macro data. FOMC days, options expiration, holidays. You can’t know the outcome, but you can measure whether they add too much risk. If they do, do not take the trade.",
+     "act": "show:events",
+     "big": null,
+     "src": "HB 322 to 328",
+     "keep": [
+      "If they do, do not take the trade."
+     ],
+     "readAs": "Step five: binary events inside your timeframe. Earnings. News and social media posts. Macro data. F O M C days, options expiration, holidays. You can’t know the outcome, but you can measure whether they add too much risk. If they do, do not take the trade.",
+     "pages": [
+      40
+     ]
+    },
+    {
+     "say": "Step six: the indexes. What is the broader market doing? Going long while SPY is strong? Great. Going short while SPY is rallying? You better have a good reason. It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+     "act": "show:trend",
+     "big": null,
+     "src": "HB 330",
+     "keep": [
+      "What is the broader market doing?",
+      "It is always better to trade in trend with the overall indexes than to counter-trend trade."
+     ],
+     "readAs": "Step six: the indexes. What is the broader market doing? Going long while S P Y is strong? Great. Going short while S P Y is rallying? You better have a good reason. It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+     "pages": [
+      40,
+      40
+     ]
+    },
+    {
+     "say": "Once you have worked through these steps, your thinking has moved. Away from what you want to happen, and what you “just know” will happen, to data points that tell you whether to consider the trade at all.",
+     "act": "show:shift",
+     "big": null,
+     "src": "HB 331",
+     "keep": [
+      "just know"
+     ],
+     "pages": [
+      17
+     ]
+    },
+    {
+     "say": "No defined stop, no defined target, no defined timeframe? Then your capital is at undue risk. And you deserve to lose money. Every single time.",
+     "act": "end",
+     "big": null,
+     "src": "HB 332 (in his voice, ceiling trim 20 Oct)",
+     "keep": [
+      "And you deserve to lose money. Every single time."
+     ],
+     "pages": [
+      41
+     ]
+    }
+   ],
+   "take": "ch01-p4",
+   "audio": {
+    "file": "ch01-p4.m4a",
+    "times": [
+     0.4,
+     13.62,
+     32.3,
+     48.14,
+     70.44,
+     86.17,
+     103.03,
+     120.61,
+     137.5,
+     152.29,
+     172.25,
+     191.65,
+     203.63
+    ],
+    "voice": "stand-in",
+    "length": 214.69
+   },
+   "asks": [
+    {
+     "before": 5,
+     "prompt": "You lose 20% on a trade. What gain gets you back to even?",
+     "options": [
+      "20%",
+      "25%",
+      "40%"
+     ],
+     "correct": 1,
+     "note": "The recovery is measured on what is left: 20 / 80 = 25%."
+    },
+    {
+     "before": 8,
+     "prompt": "Your thesis needs about two weeks. What timeframe do you plan for?",
+     "options": [
+      "Two weeks",
+      "Four weeks: double it",
+      "One week"
+     ],
+     "correct": 1,
+     "note": "Options lose value as time passes, so double the thesis timeframe."
+    },
+    {
+     "before": 10,
+     "prompt": "You want to go short while SPY is rallying hard. What do you need?",
+     "options": [
+      "Nothing extra",
+      "A good reason your stock can move against the index",
+      "A tighter stop"
+     ],
+     "correct": 1,
+     "note": "Trading against a strong index needs a reason you can name. Without one, that is your answer.",
+     "card": {
+      "text": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+      "page": 40
+     }
+    }
+   ],
+   "places": [
+    {
+     "before": 4,
+     "board": "p4StopPlace",
+     "kind": "line",
+     "prompt": "You are long from entry. Drag the stop to its side of entry.",
+     "note": "For a long trade the stop sits below entry: the price where the thesis is wrong, for now.",
+     "start": 200,
+     "ok": [
+      345,
+      520
+     ]
+    },
+    {
+     "before": 6,
+     "board": "p4TargetPlace",
+     "kind": "line",
+     "prompt": "Entry and stop are set. Drag the target so the gain is worth the risk.",
+     "note": "Gain at least twice the loss: an R-Value of 2.0 or more. Below that, skip the trade.",
+     "start": 290,
+     "ok": [
+      60,
+      172
+     ],
+     "at": 170,
+     "r": [
+      330,
+      410
+     ]
+    }
+   ]
+  }
+ },
+ "ch02": {
+  "p1": {
+   "title": "PROTECT CAPITAL",
+   "label": "Chapter 2 · Core Trading Rule #1",
+   "end": [
+    "Capital",
+    "Protect"
+   ],
+   "cues": [
+    {
+     "say": "Early ’90s. I get hired as a broker, and my training is one sentence: get on the phone and print some money. That was it. Nobody taught me how to trade. So for five years, I tried everything. CANSLIM. Dogs of the Dow. Moving average crossovers. Hot tips. Newsletters. Whatever I tried would sometimes work, but only for a while.",
+     "act": "title show:tried",
+     "big": null,
+     "src": "HB 362, 363",
+     "keep": [
+      "Whatever I tried would sometimes work, but only for a while."
+     ],
+     "readAs": "Early nineties. I get hired as a broker, and my training is one sentence: get on the phone and print some money. That was it. Nobody taught me how to trade. So for five years, I tried everything. CAN SLIM. Dogs of the Dow. Moving average crossovers. Hot tips. Newsletters. Whatever I tried would sometimes work, but only for a while.",
+     "pages": [
+      44
+     ]
+    },
+    {
+     "say": "And every time a style stopped working, I put my fist into a phone. I was up to number five. My firm told me one more and I was out.",
+     "act": "show:phones",
+     "big": null,
+     "src": "HB 365",
+     "keep": []
+    },
+    {
+     "say": "Then the guy in the office next door took pity on me. My mentor. He taught me options, he taught me to read price, and he taught me the one rule. My first job, on every trade, no matter how good it looks: PROTECT CAPITAL. Because, as he told me, if you do not have the coin, you do not get to play.",
+     "act": "show:mentor",
+     "big": null,
+     "src": "HB 366, 368",
+     "keep": [
+      "if you do not have the coin, you do not get to play."
+     ],
+     "pages": [
+      45
+     ]
+    },
+    {
+     "say": "That is where my Core Trading Rules came from. Five of them. What I trade, how I trade, when I trade. These are not tips. They are THE foundation upon which every single trade decision is made.",
+     "act": "show:rules",
+     "big": null,
+     "src": "HB 373",
+     "keep": [
+      "They are THE foundation upon which every single trade decision is made."
+     ],
+     "pages": [
+      46
+     ]
+    },
+    {
+     "say": "I think of them like guardrails. They don’t just keep me from going off a cliff. They keep me in my lane, focused, calm, and under control. And they let me go faster.",
+     "act": "show:guardrails",
+     "big": null,
+     "src": "HB 378",
+     "keep": [
+      "keep me in my lane, focused, calm, and under control"
+     ],
+     "pages": [
+      46
+     ]
+    },
+    {
+     "say": "Rule number one. PROTECT CAPITAL starts before the trade. You know what you’re risking before you enter. You know your loss, your target, your timeframe, and you stick to them. And every part of the process, the entry, the scaling, the stops, goes through one question.",
+     "act": "show:before",
+     "big": null,
+     "src": "HB 386, 393",
+     "keep": []
+    },
+    {
+     "say": "Does this action PROTECT CAPITAL? Risk too high, I don’t trade. I size to the risk. I respect my stop. I scale for profits. I stick to my plan. Every one of those is PROTECTING CAPITAL.",
+     "act": "show:question",
+     "big": null,
+     "src": "HB 395, 399, 403",
+     "keep": [
+      "Does this action PROTECT CAPITAL?"
+     ],
+     "pages": [
+      48
+     ]
+    },
+    {
+     "say": "Capital is your ticket to the game. And you can’t learn on paper. The lessons don’t stick. So my students don’t trade for thirty days, then they trade two contracts. Twenty thousand dollars or hundreds of millions, same rule.",
+     "act": "show:ticket",
+     "big": null,
+     "src": "HB 405, 406, 407",
+     "keep": []
+    },
+    {
+     "say": "If you are not actively working to preserve it, you are not trading. You are gambling.",
+     "act": "show:gamble",
+     "big": null,
+     "src": "HB 411",
+     "keep": [
+      "If you are not actively working to preserve it, you are not trading. You are gambling."
+     ],
+     "pages": [
+      50
+     ]
+    },
+    {
+     "say": "Trade with respect for your capital, or do not trade at all.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch02-p1",
+   "visuals": {
+    "tried": {
+     "type": "diagram",
+     "name": "c2p1Tried"
+    },
+    "phones": {
+     "type": "diagram",
+     "name": "c2p1Phones"
+    },
+    "mentor": {
+     "type": "diagram",
+     "name": "c2p1Mentor"
+    },
+    "rules": {
+     "type": "diagram",
+     "name": "c2p1Rules"
+    },
+    "guardrails": {
+     "type": "diagram",
+     "name": "c2p1Guardrails"
+    },
+    "before": {
+     "type": "diagram",
+     "name": "c2p1Before"
+    },
+    "question": {
+     "type": "diagram",
+     "name": "c2p1Question"
+    },
+    "ticket": {
+     "type": "diagram",
+     "name": "c2p1Ticket"
+    },
+    "gamble": {
+     "type": "diagram",
+     "name": "c2p1Gamble"
+    }
+   },
+   "audio": {
+    "file": "ch02-p1.m4a",
+    "times": [
+     0.4,
+     25.51,
+     35.09,
+     55.62,
+     69.21,
+     81.38,
+     99.91,
+     114.82,
+     130.18,
+     135.98
+    ],
+    "voice": "stand-in",
+    "length": 140.47
+   },
+   "asks": [
+    {
+     "before": 6,
+     "prompt": "Every part of his process is filtered through one question. Which?",
+     "options": [
+      "Will this make money?",
+      "Does this action PROTECT CAPITAL?",
+      "Is the story good?"
+     ],
+     "correct": 1,
+     "note": "Entry, scaling and stops all answer to it."
+    },
+    {
+     "before": 8,
+     "prompt": "If you are not actively working to preserve your capital, what are you doing?",
+     "options": [
+      "Investing",
+      "Gambling",
+      "Learning"
+     ],
+     "correct": 1,
+     "note": "Rule number one ends where it started: protect the capital, or you are not trading."
+    }
+   ]
+  },
+  "p2": {
+   "title": "Statistical Probability",
+   "label": "Chapter 2 · Core Trading Rule #2",
+   "end": [
+    "Opinion",
+    "Probability"
+   ],
+   "cues": [
+    {
+     "say": "Rule number two, in simple terms: put the odds in your favor or do not take the trade.",
+     "act": "title show:odds",
+     "big": null,
+     "src": "HB 416",
+     "keep": [
+      "put the odds in your favor or do not take the trade"
+     ],
+     "pages": [
+      50
+     ]
+    },
+    {
+     "say": "I hear it all the time. “This one has a high probability of success.” No. In reality it is just their own gut feeling. So dumb.",
+     "act": "show:gut",
+     "big": null,
+     "src": "HB 417",
+     "keep": []
+    },
+    {
+     "say": "When someone tells me they’re a trader, I ask three questions. What’s your target? What’s your stop? What’s your timeframe? Almost every time, the answers are vague. I’ll own it forever. I know it’s going up. I’ll never sell. That’s not a trader. That’s someone guessing with real money.",
+     "act": "show:three",
+     "big": null,
+     "src": "HB 421, 425, 429",
+     "keep": []
+    },
+    {
+     "say": "The pros on Wall Street already know this. Trading is about probability, not opinion. They don’t measure absolute return first. They measure the probability of success over a given period of time, and THEN total return.",
+     "act": "show:pros",
+     "big": null,
+     "src": "HB 430, 432",
+     "keep": [
+      "is about probability, not opinion.",
+      "and THEN total return"
+     ],
+     "pages": [
+      51,
+      52
+     ]
+    },
+    {
+     "say": "This isn’t about getting every trade right. Think of a hitter with a .300 average. He fails seven times out of ten, and he’s great. Two losses do not mean the system is broken. Two wins do not make you a genius. That is variance. Trust big sample sizes only.",
+     "act": "show:hitter",
+     "big": null,
+     "src": "HB 437, 439",
+     "keep": [
+      "Two losses do not mean the system is broken. Two wins do not make you a genius. That is variance. Trust big sample sizes only."
+     ],
+     "readAs": "This isn’t about getting every trade right. Think of a hitter with a three hundred average. He fails seven times out of ten, and he’s great. Two losses do not mean the system is broken. Two wins do not make you a genius. That is variance. Trust big sample sizes only.",
+     "pages": [
+      53
+     ]
+    },
+    {
+     "say": "I think about probability in two layers. Tier 1 is the math. Price discovery levels, the R-Value, the absolute gain and loss. If the Tier 1 numbers don’t work, I don’t take the trade, period.",
+     "act": "show:tier1",
+     "big": null,
+     "src": "HB 442",
+     "keep": [
+      "If the Tier 1 numbers don’t work, I don’t take the trade, period."
+     ],
+     "readAs": "I think about probability in two layers. Tier 1 is the math. Price discovery levels, the R value, the absolute gain and loss. If the Tier 1 numbers don’t work, I don’t take the trade, period.",
+     "pages": [
+      54
+     ]
+    },
+    {
+     "say": "Tier 2 is the weather report. Seasonality. Institutional buying. Broader momentum. You do not cancel the trip because of a headwind, but you pack accordingly.",
+     "act": "show:tier2",
+     "big": null,
+     "src": "HB 442",
+     "keep": [
+      "You do not cancel the trip because of a headwind"
+     ],
+     "pages": [
+      54
+     ]
+    },
+    {
+     "say": "Without it, you are guessing. With it, you are measuring.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch02-p2",
+   "visuals": {
+    "odds": {
+     "type": "diagram",
+     "name": "c2p2Odds"
+    },
+    "gut": {
+     "type": "diagram",
+     "name": "c2p2Gut"
+    },
+    "three": {
+     "type": "diagram",
+     "name": "c2p2Three"
+    },
+    "pros": {
+     "type": "diagram",
+     "name": "c2p2Pros"
+    },
+    "hitter": {
+     "type": "diagram",
+     "name": "c2p2Hitter"
+    },
+    "tier1": {
+     "type": "diagram",
+     "name": "c2p2Tier1"
+    },
+    "tier2": {
+     "type": "diagram",
+     "name": "c2p2Tier2"
+    }
+   },
+   "audio": {
+    "file": "ch02-p2.m4a",
+    "times": [
+     0.4,
+     6.44,
+     15.97,
+     36.22,
+     50.96,
+     70.03,
+     84.28,
+     96.07
+    ],
+    "voice": "stand-in",
+    "length": 100.15
+   },
+   "asks": [
+    {
+     "before": 4,
+     "prompt": "A sound setup loses twice in a row. Is the system broken?",
+     "options": [
+      "Yes",
+      "No: two losses are variance"
+     ],
+     "correct": 1,
+     "note": "A great hitter fails most at-bats. Only a large sample tells you anything."
+    },
+    {
+     "before": 6,
+     "prompt": "Tier 1 clears, and seasonality is a headwind. Do you cancel the trade?",
+     "options": [
+      "Cancel it",
+      "No: Tier 2 informs, it never decides"
+     ],
+     "correct": 1,
+     "note": "The weather report changes how you pack, not whether you go."
+    }
+   ]
+  },
+  "p3": {
+   "title": "Catching Momentum",
+   "label": "Chapter 2 · Core Trading Rule #3",
+   "end": [
+    "Early",
+    "Confirmed"
+   ],
+   "cues": [
+    {
+     "say": "Rule number three. Catching momentum means I enter after price has confirmed it’s moving my way. Not before. Wait for the train to actually leave the station in your direction, instead of jumping on and hoping it goes your way.",
+     "act": "title show:train",
+     "big": null,
+     "src": "HB 447",
+     "keep": [
+      "the train to actually leave the station in your direction"
+     ],
+     "pages": [
+      54
+     ]
+    },
+    {
+     "say": "I don’t understand why people are so passionate about being early. Calling the bottom before price has printed one. Is there a contest with really cool prizes I don’t know about?",
+     "act": "show:early",
+     "big": null,
+     "src": "HB 447",
+     "keep": []
+    },
+    {
+     "say": "Momentum is price movement plus volume. What makes price go up? More buyers than sellers. So why the heck don’t traders wait for that to actually happen before they risk money? Because they like pulling the slot machine handle.",
+     "act": "show:buyers",
+     "big": null,
+     "src": "HB 448",
+     "keep": [
+      "More buyers than sellers."
+     ],
+     "pages": [
+      54
+     ]
+    },
+    {
+     "say": "Most people go looking for momentum in an indicator. A moving average. The problem? By the time an indicator shows momentum, it’s already been happening for a while. You’re late.",
+     "act": "show:late",
+     "big": null,
+     "src": "HB 453",
+     "keep": []
+    },
+    {
+     "say": "What is an indicator made of? Price. Every indicator, every moving average, is a derivative of price. Old data, and not pure. So why use the copy when you can use the original? Price is the best representation of all available data that exists.",
+     "act": "show:copy",
+     "big": null,
+     "src": "HB 455, 480",
+     "keep": [
+      "Price is the best representation of all available data that exists."
+     ],
+     "pages": [
+      56
+     ]
+    },
+    {
+     "say": "Here’s how my mind works. Momentum is price and volume. Price moves when there are more buyers than sellers. Where does most of the volume come from? Retail? Nope. Bots and algos. Is there a way to know where they want to do business? Yup.",
+     "act": "show:chain",
+     "big": null,
+     "src": "HB 459, 461, 462",
+     "keep": [
+      "Retail? Nope. Bots and algos."
+     ],
+     "pages": [
+      56
+     ]
+    },
+    {
+     "say": "And price follows Newton’s whatever law of financial motion. Price at rest stays at rest. Price in motion stays in motion. Which one has the higher probability of moving? The one already moving.",
+     "act": "show:newton",
+     "big": null,
+     "src": "HB 482",
+     "keep": [
+      "Newton’s whatever law of financial motion"
+     ],
+     "pages": [
+      59
+     ]
+    },
+    {
+     "say": "I wait for the train to leave the station.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch02-p3",
+   "visuals": {
+    "train": {
+     "type": "diagram",
+     "name": "c2p3Train"
+    },
+    "early": {
+     "type": "diagram",
+     "name": "c2p3Early"
+    },
+    "buyers": {
+     "type": "diagram",
+     "name": "c2p3Buyers"
+    },
+    "late": {
+     "type": "diagram",
+     "name": "c2p3Late"
+    },
+    "copy": {
+     "type": "diagram",
+     "name": "c2p3Copy"
+    },
+    "chain": {
+     "type": "diagram",
+     "name": "c2p3Chain"
+    },
+    "newton": {
+     "type": "diagram",
+     "name": "c2p3Newton"
+    }
+   },
+   "audio": {
+    "file": "ch02-p3.m4a",
+    "times": [
+     0.4,
+     15.3,
+     26.63,
+     42.44,
+     55.08,
+     72.57,
+     90.15,
+     103.68
+    ],
+    "voice": "stand-in",
+    "length": 106.76
+   },
+   "asks": [
+    {
+     "before": 3,
+     "prompt": "An indicator has just shown momentum. Is that early, or late?",
+     "options": [
+      "Early",
+      "Late: the move has already been happening"
+     ],
+     "correct": 1,
+     "note": "Indicators are built from past price, so they arrive after the move has started.",
+     "card": {
+      "text": "By the time an indicator shows momentum, it’s already been happening for a while. You’re late.",
+      "page": 55
+     }
+    },
+    {
+     "before": 6,
+     "prompt": "Price at rest, or price already moving: which is likelier to move?",
+     "options": [
+      "Price at rest",
+      "Price already moving"
+     ],
+     "correct": 1,
+     "note": "Price in motion tends to stay in motion until something acts on it.",
+     "card": {
+      "text": "Price at rest stays at rest. Price in motion stays in motion.",
+      "page": 59
+     }
+    }
+   ]
+  },
+  "p4": {
+   "title": "Price Discovery",
+   "label": "Chapter 2 · Core Trading Rule #4",
+   "end": [
+    "Opinion",
+    "Data"
+   ],
+   "cues": [
+    {
+     "say": "Rule number four. Price discovery isn’t complicated. Where price discovery ends is the line between where there is price data and where there is not. On a Daily Chart, it is the high and low of the day. With candlesticks, it ends where the wicks end.",
+     "act": "title show:edge",
+     "big": null,
+     "src": "HB 485",
+     "keep": [
+      "On a Daily Chart, it is the high and low of the day."
+     ],
+     "pages": [
+      59
+     ]
+    },
+    {
+     "say": "Why does that matter? Because the bots and algos don’t do gray areas. Their language is 1s and 0s. Where there’s been price discovery, there’s data. 1s. Past it, there’s none. 0s. Where do you think the computers are going to pay attention?",
+     "act": "show:binary",
+     "big": null,
+     "src": "HB 471",
+     "keep": [
+      "language is 1s and 0s"
+     ],
+     "readAs": "Why does that matter? Because the bots and algos don’t do gray areas. Their language is ones and zeros. Where there’s been price discovery, there’s data. Ones. Past it, there’s none. Zeros. Where do you think the computers are going to pay attention?",
+     "pages": [
+      58
+     ]
+    },
+    {
+     "say": "Think of a price discovery level as the final score of the game for that day. Where did everyone stop discovering price most recently? That’s where the attention goes. Not the middle. The edges.",
+     "act": "show:score",
+     "big": null,
+     "src": "HB 467",
+     "keep": [
+      "the final score of the game for that day"
+     ],
+     "pages": [
+      57
+     ]
+    },
+    {
+     "say": "Look at a Daily Chart. Find where price tried to go higher, or lower, and failed. Draw a line at this level. Congratulations. You now know as much about what’s on the other side of that level as the bots and algos do. You’ve started to level the playing field.",
+     "act": "show:draw",
+     "big": null,
+     "src": "HB 492",
+     "keep": [
+      "Draw a line at this level."
+     ],
+     "pages": [
+      60
+     ]
+    },
+    {
+     "say": "Some people call these support and resistance. I don’t. And no, finding them doesn’t mean you never lose. Don’t be stupid. It means one more data point in your favor, and it’s built on math, not opinion.",
+     "act": "show:notsr",
+     "big": null,
+     "src": "HB 473, 474",
+     "keep": []
+    },
+    {
+     "say": "Now the part most people skip. A level isn’t broken because price poked through it at eleven in the morning. I wait for the daily close. A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+     "act": "show:close",
+     "big": null,
+     "src": "HB 515",
+     "keep": [
+      "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one."
+     ],
+     "pages": [
+      64
+     ]
+    },
+    {
+     "say": "Price discovery levels are where the bots and algos do business, so that is where I do mine.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch02-p4",
+   "visuals": {
+    "edge": {
+     "type": "diagram",
+     "name": "c2p4Edge"
+    },
+    "binary": {
+     "type": "diagram",
+     "name": "c2p4Binary"
+    },
+    "score": {
+     "type": "diagram",
+     "name": "c2p4Score"
+    },
+    "draw": {
+     "type": "diagram",
+     "name": "c2p4Draw"
+    },
+    "notsr": {
+     "type": "diagram",
+     "name": "c2p4Notsr"
+    },
+    "close": {
+     "type": "diagram",
+     "name": "c2p4Close"
+    }
+   },
+   "audio": {
+    "file": "ch02-p4.m4a",
+    "times": [
+     0.4,
+     16.71,
+     34.23,
+     47.28,
+     64.95,
+     79.26,
+     95.24
+    ],
+    "voice": "stand-in",
+    "length": 101.13
+   },
+   "asks": [
+    {
+     "before": 2,
+     "prompt": "Where do the bots and algos pay attention?",
+     "options": [
+      "Where there is price data",
+      "Where there is none yet"
+     ],
+     "correct": 0,
+     "note": "Machines read data. Where price has traded, there is data."
+    },
+    {
+     "before": 5,
+     "prompt": "Price pokes through the level at 11 a.m. and closes back below it. Is the level broken?",
+     "options": [
+      "Yes",
+      "No: there was no daily close beyond it"
+     ],
+     "correct": 1,
+     "note": "Only a daily close beyond the level confirms the break."
+    }
+   ],
+   "places": [
+    {
+     "before": 3,
+     "board": "c2p4DrawPlace",
+     "kind": "line",
+     "prompt": "Drag the line to where price tried to go higher and failed.",
+     "note": "The highs keep stopping at the same price. That is where price discovery ends, so that is where the line goes.",
+     "start": 420,
+     "ok": [
+      196,
+      226
+     ],
+     "at": 210
+    },
+    {
+     "before": 5,
+     "board": "c2p4ClosePlace",
+     "kind": "tap",
+     "prompt": "Which candle confirms the break of the level?",
+     "note": "B. A closed back below the level: an intraday poke. B closed above it: a daily close beyond the level.",
+     "taps": [
+      [
+       220,
+       140,
+       80,
+       270
+      ],
+      [
+       600,
+       140,
+       80,
+       200
+      ]
+     ],
+     "correct": 1
+    }
+   ]
+  },
+  "p5": {
+   "title": "Reading Charts Backwards",
+   "label": "Chapter 2 · Core Trading Rule #5",
+   "end": [
+    "Old data",
+    "Newest candle"
+   ],
+   "cues": [
+    {
+     "say": "Rule number five. I read charts backwards. Yes, backwards. Students think I’m crazy. I am, but not for that reason.",
+     "act": "title show:backwards",
+     "big": null,
+     "src": "HB 498",
+     "keep": [
+      "I am, but not for that reason"
+     ],
+     "pages": [
+      61
+     ]
+    },
+    {
+     "say": "Open a Daily Chart and the natural thing is to look at the whole thing. Mistake. Your brain goes hunting for a pattern. It’s been going up, so it’ll keep going up. And it’ll go up for as long as it did before. That bias makes the probability feel higher than it actually is.",
+     "act": "show:whole",
+     "big": null,
+     "src": "HB 499, 500",
+     "keep": [
+      "makes the probability feel higher than it actually is"
+     ],
+     "pages": [
+      62
+     ]
+    },
+    {
+     "say": "If that worked, you’d just pick anything that went up last year and make money on every trade. Does what price did a year ago predict the next move better than the last 60 to 90 days? Absolutely not.",
+     "act": "show:year",
+     "big": null,
+     "src": "HB 501",
+     "keep": [
+      "Absolutely not."
+     ],
+     "readAs": "If that worked, you’d just pick anything that went up last year and make money on every trade. Does what price did a year ago predict the next move better than the last sixty to ninety days? Absolutely not.",
+     "pages": [
+      62
+     ]
+    },
+    {
+     "say": "So, two months of lookback, at most. If the chart opens too long, close it and reopen it with the right lookback. Then put your eyes on the newest candle first. Every time.",
+     "act": "show:lookback",
+     "big": null,
+     "src": "HB 499, 503",
+     "keep": []
+    },
+    {
+     "say": "Find your 1Up, 2Up, 1Down and 2Down. Set your levels and alerts. Only then can you open the chart wider, and only as far back as you need to find those levels.",
+     "act": "show:levels",
+     "big": null,
+     "src": "HB 504",
+     "keep": [],
+     "readAs": "Find your one up, two up, one down and two down. Set your levels and alerts. Only then can you open the chart wider, and only as far back as you need to find those levels."
+    },
+    {
+     "say": "It seems like a small thing. It isn’t. It stops you finding what you want to find in data old enough to have stopped mattering.",
+     "act": "show:old",
+     "big": null,
+     "src": "HB 509",
+     "keep": [
+      "data old enough to have stopped mattering"
+     ],
+     "pages": [
+      63
+     ]
+    },
+    {
+     "say": "Older data introduces bias and dresses it up as insight.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch02-p5",
+   "visuals": {
+    "backwards": {
+     "type": "diagram",
+     "name": "c2p5Backwards"
+    },
+    "whole": {
+     "type": "diagram",
+     "name": "c2p5Whole"
+    },
+    "year": {
+     "type": "diagram",
+     "name": "c2p5Year"
+    },
+    "lookback": {
+     "type": "diagram",
+     "name": "c2p5Lookback"
+    },
+    "levels": {
+     "type": "diagram",
+     "name": "c2p5Levels"
+    },
+    "old": {
+     "type": "diagram",
+     "name": "c2p5Old"
+    }
+   },
+   "audio": {
+    "file": "ch02-p5.m4a",
+    "times": [
+     0.4,
+     10.36,
+     28.42,
+     41.86,
+     54.21,
+     66.14,
+     74.55
+    ],
+    "voice": "stand-in",
+    "length": 78.83
+   },
+   "asks": [
+    {
+     "before": 2,
+     "prompt": "Does what price did a year ago predict the next move better than the last two months?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "correct": 1,
+     "note": "The most recent data is the most useful for what price does next.",
+     "card": {
+      "text": "The most recent data is the most useful for predicting price in the immediate future.",
+      "page": 62
+     }
+    },
+    {
+     "before": 3,
+     "prompt": "How much lookback do you open a Daily Chart with?",
+     "options": [
+      "A year",
+      "No more than 60 to 90 days",
+      "Five years"
+     ],
+     "correct": 1,
+     "note": "Short lookback, newest candle first. If the chart opens too long, close it and reopen it.",
+     "card": {
+      "text": "I only use a lookback period of no more than 60-90 days when I open a price chart.",
+      "page": 62
+     }
+    }
+   ]
+  }
+ },
+ "ch03": {
+  "p1": {
+   "title": "Probability, the Measuring Unit",
+   "label": "Chapter 3 · A Word on Probability",
+   "end": [
+    "Bias",
+    "Probability"
+   ],
+   "cues": [
+    {
+     "say": "Every tool, every rule, every decision I make runs through this filter first: probability. It’s my measuring unit for one question: do I risk capital, or not?",
+     "act": "title show:filter",
+     "big": null,
+     "src": "HB 535, 536",
+     "keep": [
+      "runs through this filter first"
+     ],
+     "pages": [
+      66
+     ]
+    },
+    {
+     "say": "Here’s the honest reason. Put real money on the line, and humans are terrible at thinking it through. FOMO. YOLO. Ignore the rules. Ignore the losses. And I’m no different. So I put rules in front of myself, so the probability of doing something stupid is low.",
+     "act": "show:human",
+     "big": null,
+     "src": "HB 537, 539",
+     "keep": [
+      "the probability of doing something stupid is low"
+     ],
+     "pages": [
+      66
+     ]
+    },
+    {
+     "say": "Then I stack the small stuff. Every extra factor I can put in my favor, I do. I call those micro-data points, or micro-decisions.",
+     "act": "show:stack",
+     "big": null,
+     "src": "HB 536",
+     "keep": [
+      "micro-decisions"
+     ],
+     "pages": [
+      16
+     ]
+    },
+    {
+     "say": "Two tiers. Tier 1 is the maths and it decides. Standard deviation. Projected gain. Projected loss. The R. I run every one of them before I care how the answer comes out. They don’t clear? No trade. And liking the setup won’t change that.",
+     "act": "show:tier1",
+     "big": null,
+     "src": "HB 554",
+     "keep": [
+      "Tier 1 is the maths and it decides."
+     ],
+     "pages": [
+      69
+     ]
+    },
+    {
+     "say": "Then there’s Tier 2, the softer stuff. Seasonality. Institutional buying. Broader momentum. It never decides. It just tells me whether I’ve got the wind in my face, or at my back.",
+     "act": "show:tier2",
+     "big": null,
+     "src": "HB 538",
+     "keep": []
+    },
+    {
+     "say": "It was never luck, and it was never intuition. It has always been math.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch03-p1",
+   "visuals": {
+    "filter": {
+     "type": "diagram",
+     "name": "c3p1Filter"
+    },
+    "human": {
+     "type": "diagram",
+     "name": "c3p1Human"
+    },
+    "stack": {
+     "type": "diagram",
+     "name": "c3p1Stack"
+    },
+    "tier1": {
+     "type": "diagram",
+     "name": "c3p1Tier1"
+    },
+    "tier2": {
+     "type": "diagram",
+     "name": "c3p1Tier2"
+    }
+   },
+   "audio": {
+    "file": "ch03-p1.m4a",
+    "times": [
+     0.4,
+     12.2,
+     31.56,
+     42.42,
+     61.53,
+     75.37
+    ],
+    "voice": "stand-in",
+    "length": 80.63
+   },
+   "asks": [
+    {
+     "before": 3,
+     "prompt": "Two tiers. Which one decides whether there is a trade?",
+     "options": [
+      "Tier 1, the numbers",
+      "Tier 2, the conditions"
+     ],
+     "correct": 0,
+     "note": "Tier 1 is the measurement. If it does not clear, there is no trade."
+    },
+    {
+     "before": 4,
+     "prompt": "Every Tier 1 number clears, and seasonality is against you. Is it a trade?",
+     "options": [
+      "Yes: Tier 2 never disqualifies",
+      "No: the weather is wrong"
+     ],
+     "correct": 0,
+     "note": "Tier 2 tells you which way the wind is blowing. It never decides.",
+     "card": {
+      "text": "None of it disqualifies anything, it only tells me whether the wind is in my face or at my back.",
+      "page": 69
+     }
+    }
+   ]
+  },
+  "p2": {
+   "title": "Patterns Are Not an Edge",
+   "label": "Chapter 3 · A Word on Probability",
+   "end": [
+    "Seeing it",
+    "Measuring it"
+   ],
+   "cues": [
+    {
+     "say": "Your brain is wired to find patterns. Everywhere. Even where there are none. There’s a word for it: pareidolia.",
+     "act": "title show:pareidolia",
+     "big": null,
+     "src": "HB 539",
+     "keep": [
+      "pareidolia"
+     ],
+     "pages": [
+      66
+     ]
+    },
+    {
+     "say": "That’s great at night on a dark street. Something feels off, you cross the road. That is a probability calculation, by the way. On a chart, it’s a problem. It feels natural, so it feels reliable. It’s a false sense of safety.",
+     "act": "show:street",
+     "big": null,
+     "src": "HB 540",
+     "keep": [
+      "a probability calculation, by the way"
+     ],
+     "pages": [
+      67
+     ]
+    },
+    {
+     "say": "Most anyone can pick the short-term direction of a stock. Even my dogs could point out a gap on a chart. Big deal. If that were all it took, everyone would be rich.",
+     "act": "show:dogs",
+     "big": null,
+     "src": "HB 541",
+     "keep": [
+      "my dogs could point out a gap on a chart"
+     ],
+     "pages": [
+      67
+     ]
+    },
+    {
+     "say": "Seeing the pattern isn’t the gift. Wrapping it in probability is. Is the timing right? Will the trade pay you enough if it works? That is where probability comes in.",
+     "act": "show:wrap",
+     "big": null,
+     "src": "HB 541",
+     "keep": [
+      "That is where probability comes in."
+     ],
+     "pages": [
+      67
+     ]
+    },
+    {
+     "say": "By the time I get to the entry, I’ve worked so many logic steps that every data point I could put in my favor is there. Not a flashy indicator. Not a guru. Not a research report.",
+     "act": "show:steps",
+     "big": null,
+     "src": "HB 542",
+     "keep": []
+    },
+    {
+     "say": "Seeing a pattern is not an edge, and measuring what that pattern is likely to pay you is.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch03-p2",
+   "visuals": {
+    "pareidolia": {
+     "type": "diagram",
+     "name": "c3p2Pareidolia"
+    },
+    "street": {
+     "type": "diagram",
+     "name": "c3p2Street"
+    },
+    "dogs": {
+     "type": "diagram",
+     "name": "c3p2Dogs"
+    },
+    "wrap": {
+     "type": "diagram",
+     "name": "c3p2Wrap"
+    },
+    "steps": {
+     "type": "diagram",
+     "name": "c3p2Steps"
+    }
+   },
+   "audio": {
+    "file": "ch03-p2.m4a",
+    "times": [
+     0.4,
+     8.82,
+     25.42,
+     36.58,
+     48.14,
+     61.08
+    ],
+    "voice": "stand-in",
+    "length": 66.94
+   },
+   "asks": [
+    {
+     "before": 2,
+     "prompt": "Picking the short-term direction of a stock: how rare a skill is it?",
+     "options": [
+      "Rare: it is the edge",
+      "Common: almost anyone can do it"
+     ],
+     "correct": 1,
+     "note": "Direction is the easy part. The edge is in what comes with it.",
+     "card": {
+      "text": "Most anyone can correctly choose the short-term direction of a stock.",
+      "page": 67
+     }
+    },
+    {
+     "before": 3,
+     "prompt": "You are right about the direction. What turns it into a trade?",
+     "options": [
+      "The timing, and whether it pays enough",
+      "How sure you feel"
+     ],
+     "correct": 0,
+     "note": "Timing and pay are measured. Certainty is felt.",
+     "card": {
+      "text": "Seeing the pattern isn’t the gift. Wrapping it in probability is.",
+      "page": 67
+     }
+    }
+   ]
+  },
+  "p3": {
+   "title": "Variance, Expectancy and the 2.0 Minimum",
+   "label": "Chapter 3 · A Word on Probability",
+   "end": [
+    "Win rate",
+    "Expectancy"
+   ],
+   "cues": [
+    {
+     "say": "I’m going to tell you what’s going to happen, because I know it will. You’ll take a high-probability setup, follow every rule, do everything right, and lose money. And your first thought will be that the system doesn’t work. Wrong.",
+     "act": "title show:rightloss",
+     "big": null,
+     "src": "HB 544",
+     "keep": [
+      "do everything right, and lose money"
+     ],
+     "pages": [
+      68
+     ]
+    },
+    {
+     "say": "That’s variance, and variance is just math doing what math does. Think about the casino. The house doesn’t win every hand. It wins enough, over enough volume. You’re building a house edge, not a crystal ball.",
+     "act": "show:casino",
+     "big": null,
+     "src": "HB 545",
+     "keep": [
+      "variance is just math doing what math does",
+      "a house edge, not a crystal ball"
+     ],
+     "pages": [
+      68,
+      68
+     ]
+    },
+    {
+     "say": "The traders who blow up are not the ones who lose a trade. They’re the ones who abandon the whole process because of one loss.",
+     "act": "show:blowup",
+     "big": null,
+     "src": "HB 545",
+     "keep": [
+      "The traders who blow up are not the ones who lose a trade."
+     ],
+     "pages": [
+      68
+     ]
+    },
+    {
+     "say": "And probability alone is not enough. What matters is expectancy. How often you win and how much, against how often you lose and how much. If I take this trade one hundred times, what happens to my capital? That’s the only question worth answering.",
+     "act": "show:expectancy",
+     "big": null,
+     "src": "HB 546",
+     "keep": [
+      "If I take this trade one hundred times, what happens to my capital?"
+     ],
+     "pages": [
+      68
+     ]
+    },
+    {
+     "say": "A system that wins 80% of the time but lets losers run will eventually destroy your capital. A system that wins 45% of the time, with winners much bigger than losers, compounds. Which would you rather have? If you said the first one, start this chapter over.",
+     "act": "show:systems",
+     "big": null,
+     "src": "HB 547",
+     "keep": []
+    },
+    {
+     "say": "That’s why R-Value exists. Estimated gain over estimated loss, and I require a minimum of 2.0 on every trade. Risk a dollar to make at least two. And if I let one loss run to three times my defined risk, I’ve broken the model. Catch-up trading is how accounts die.",
+     "act": "show:rmin",
+     "big": null,
+     "src": "HB 548, 549",
+     "keep": [
+      "Risk a dollar to make at least two."
+     ],
+     "readAs": "That’s why R value exists. Estimated gain over estimated loss, and I require a minimum of 2.0 on every trade. Risk a dollar to make at least two. And if I let one loss run to three times my defined risk, I’ve broken the model. Catch-up trading is how accounts die.",
+     "pages": [
+      68
+     ]
+    },
+    {
+     "say": "Probability tells me the odds. Expectancy tells me whether those odds are worth playing.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch03-p3",
+   "visuals": {
+    "rightloss": {
+     "type": "diagram",
+     "name": "c3p3Rightloss"
+    },
+    "casino": {
+     "type": "diagram",
+     "name": "c3p3Casino"
+    },
+    "blowup": {
+     "type": "diagram",
+     "name": "c3p3Blowup"
+    },
+    "expectancy": {
+     "type": "diagram",
+     "name": "c3p3Expectancy"
+    },
+    "systems": {
+     "type": "diagram",
+     "name": "c3p3Systems"
+    },
+    "rmin": {
+     "type": "diagram",
+     "name": "c3p3Rmin"
+    }
+   },
+   "audio": {
+    "file": "ch03-p3.m4a",
+    "times": [
+     0.4,
+     14.68,
+     29.22,
+     37.07,
+     53.71,
+     72.23,
+     91.62
+    ],
+    "voice": "stand-in",
+    "length": 98.0
+   },
+   "asks": [
+    {
+     "before": 1,
+     "prompt": "You followed every rule on a high-probability setup and lost. What is it?",
+     "options": [
+      "Variance",
+      "Proof the system is broken"
+     ],
+     "correct": 0,
+     "note": "High probability is not certainty. Some losses come with following the rules."
+    },
+    {
+     "before": 4,
+     "prompt": "System A wins 80% but lets losers run. System B wins 45%, with winners much bigger than losers. Which compounds?",
+     "options": [
+      "System A",
+      "System B"
+     ],
+     "correct": 1,
+     "note": "How much you win and lose matters as much as how often."
+    },
+    {
+     "before": 5,
+     "prompt": "What is the minimum R-Value on every trade?",
+     "options": [
+      "1.5",
+      "2.0",
+      "3.0"
+     ],
+     "correct": 1,
+     "note": "Estimated gain over estimated loss, at least 2.0."
+    }
+   ],
+   "places": [
+    {
+     "before": 2,
+     "board": "c3p3BlowupPlace",
+     "kind": "tap",
+     "prompt": "This account blew up. Tap where it went wrong.",
+     "note": "B. The loss at A was one trade, kept at the stop. The blow-up is what came after: the process dropped because of one loss.",
+     "taps": [
+      [
+       320,
+       230,
+       80,
+       100
+      ],
+      [
+       440,
+       320,
+       260,
+       170
+      ]
+     ],
+     "correct": 1,
+     "names": [
+      "A, the one loss",
+      "B, what came after"
+     ],
+     "hint": "Tap A or B on the picture."
+    },
+    {
+     "before": 5,
+     "board": "c3p3RminPlace",
+     "kind": "line",
+     "prompt": "The gain is set at 2. The trade turns against you. Drag the line to the most this loss can reach.",
+     "note": "To the stop and no further: a loss of 1 keeps R at 2.0. Let it run to 3 and the same trade pays 0.7 for every 1 risked. The model is broken.",
+     "start": 420,
+     "ok": [
+      338,
+      362
+     ],
+     "at": 350,
+     "rl": [
+      440,
+      180
+     ]
+    }
+   ]
+  }
+ },
+ "ch04": {
+  "p1": {
+   "title": "Despite, Not Without",
+   "label": "Chapter 4 · Trading Despite Emotion",
+   "end": [
+    "Without",
+    "Despite"
+   ],
+   "cues": [
+    {
+     "say": "I used to teach a section called How to Trade Without Emotions. After a few years I threw it out. It’s impossible. What you can do is trade despite them.",
+     "act": "title show:despite",
+     "big": null,
+     "src": "HB 579",
+     "keep": [
+      "trade despite"
+     ],
+     "pages": [
+      72
+     ]
+    },
+    {
+     "say": "Thirty years in, I still feel all of it. A big winner, I’m excited. A loser stings. The difference is my brain switches to the analytical side in about five seconds. And yes, I have actually counted.",
+     "act": "show:five",
+     "big": null,
+     "src": "HB 580",
+     "keep": [
+      "And yes, I have actually counted"
+     ],
+     "pages": [
+      72
+     ]
+    },
+    {
+     "say": "How? Repetition. A methodology you can repeat, over and over, until your brain reaches for the analysis before the emotion has finished talking.",
+     "act": "show:reps",
+     "big": null,
+     "src": "HB 579, 667",
+     "keep": []
+    },
+    {
+     "say": "Start with fear of losing. I don’t fear losing. Losing is part of the game. Accept that you might lose before you enter, and that’s exactly what the stop is for. A stop sets the maximum loss I find acceptable.",
+     "act": "show:fear",
+     "big": null,
+     "src": "HB 589, 590",
+     "keep": [
+      "A stop sets the maximum loss I find acceptable."
+     ],
+     "pages": [
+      73
+     ]
+    },
+    {
+     "say": "Fear also wears a more respectable coat: the Pursuit of Perfection. Always one more thing to study before you’re ready. And then, at the button, “It just doesn’t FEEL right.” Of course it doesn’t. An unknown future can be scary.",
+     "act": "show:perfect",
+     "big": null,
+     "src": "HB 592, 596",
+     "keep": [
+      "Pursuit of Perfection"
+     ],
+     "pages": [
+      73
+     ]
+    },
+    {
+     "say": "And the last stage of fear is the “F it” stage. If you ever hear yourself say it, stop. Turn off your platform and walk away. I am being dead serious here.",
+     "act": "show:fit",
+     "big": null,
+     "src": "HB 600",
+     "keep": [
+      "I am being dead serious here."
+     ],
+     "readAs": "And the last stage of fear is the F it stage. If you ever hear yourself say it, stop. Turn off your platform and walk away. I am being dead serious here.",
+     "pages": [
+      75
+     ]
+    },
+    {
+     "say": "PROTECTING CAPITAL makes it entirely possible to learn to trade despite your emotions and achieve success.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch04-p1",
+   "visuals": {
+    "despite": {
+     "type": "diagram",
+     "name": "c4p1Despite"
+    },
+    "five": {
+     "type": "diagram",
+     "name": "c4p1Five"
+    },
+    "reps": {
+     "type": "diagram",
+     "name": "c4p1Reps"
+    },
+    "fear": {
+     "type": "diagram",
+     "name": "c4p1Fear"
+    },
+    "perfect": {
+     "type": "diagram",
+     "name": "c4p1Perfect"
+    },
+    "fit": {
+     "type": "diagram",
+     "name": "c4p1Fit"
+    }
+   },
+   "audio": {
+    "file": "ch04-p1.m4a",
+    "times": [
+     0.4,
+     10.8,
+     25.19,
+     35.69,
+     50.29,
+     65.69,
+     77.11
+    ],
+    "voice": "stand-in",
+    "length": 84.13
+   },
+   "asks": [
+    {
+     "before": 1,
+     "prompt": "After thirty years of trading, does he still feel emotion when he trades?",
+     "options": [
+      "No, he trained it out",
+      "Yes, all of it"
+     ],
+     "correct": 1,
+     "note": "The feelings never leave. What changed is how fast the analysis takes over.",
+     "card": {
+      "text": "Thirty years in, I still feel all of it. The difference is my brain switches to the analytical side in about five seconds.",
+      "page": 72
+     }
+    },
+    {
+     "before": 3,
+     "prompt": "How does he deal with the fear of losing on a trade?",
+     "options": [
+      "Avoids trades that might lose",
+      "Accepts the loss before entering, and sets a stop"
+     ],
+     "correct": 1,
+     "note": "The stop is the acceptance, in numbers."
+    }
+   ]
+  },
+  "p2": {
+   "title": "Know Them by Name",
+   "label": "Chapter 4 · Trading Despite Emotion",
+   "end": [
+    "Feeling",
+    "Named"
+   ],
+   "cues": [
+    {
+     "say": "You can’t interrupt something you can’t identify while it’s happening. So learn them by name.",
+     "act": "title show:names",
+     "big": null,
+     "src": "HB 674",
+     "keep": []
+    },
+    {
+     "say": "FOMO. Fear of missing out. It comes from jealousy. It pushes your risk up to where you’d have to be right so often it’s statistically impossible. FOMO is based on zero analysis and 100% emotion.",
+     "act": "show:fomo",
+     "big": null,
+     "src": "HB 603, 605",
+     "keep": [
+      "zero analysis and 100% emotion"
+     ],
+     "pages": [
+      75
+     ]
+    },
+    {
+     "say": "Exuberance. A string of winners and you’re the king of the world. The Superman Effect. You cannot fly. The only metric that matters is not winning or losing. It is: did you follow the trade rules?",
+     "act": "show:superman",
+     "big": null,
+     "src": "HB 613, 614",
+     "keep": [
+      "You cannot fly."
+     ],
+     "pages": [
+      76
+     ]
+    },
+    {
+     "say": "Regret. I wish I’d taken it, I knew it was a winner. No, you didn’t. Look at what stopped you and fix it. Five to ten minutes on a loss, then move on. Eyes forward.",
+     "act": "show:regret",
+     "big": null,
+     "src": "HB 622",
+     "keep": [
+      "Eyes forward."
+     ],
+     "pages": [
+      30
+     ]
+    },
+    {
+     "say": "Hope. Good, until it overrides your rules. Then it’s the Slot Machine Effect, pulling the handle for the rush. Take the money and set it on fire. At least you’ll be warm.",
+     "act": "show:hope",
+     "big": null,
+     "src": "HB 628, 630",
+     "keep": [
+      "Slot Machine Effect"
+     ],
+     "pages": [
+      78
+     ]
+    },
+    {
+     "say": "Greed. Wanting to make money isn’t greed. Flexing your rules in a winning trade is. Skipping the scale. Adding money. Adding time. Greed’s most basic result is adding risk.",
+     "act": "show:greed",
+     "big": null,
+     "src": "HB 633, 634",
+     "keep": [
+      "Greed’s most basic result is adding risk."
+     ],
+     "pages": [
+      79
+     ]
+    },
+    {
+     "say": "Learn to spot yours. Name them out loud if you have to.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch04-p2",
+   "visuals": {
+    "names": {
+     "type": "diagram",
+     "name": "c4p2Names"
+    },
+    "fomo": {
+     "type": "diagram",
+     "name": "c4p2Fomo"
+    },
+    "superman": {
+     "type": "diagram",
+     "name": "c4p2Superman"
+    },
+    "regret": {
+     "type": "diagram",
+     "name": "c4p2Regret"
+    },
+    "hope": {
+     "type": "diagram",
+     "name": "c4p2Hope"
+    },
+    "greed": {
+     "type": "diagram",
+     "name": "c4p2Greed"
+    }
+   },
+   "audio": {
+    "file": "ch04-p2.m4a",
+    "times": [
+     0.4,
+     7.06,
+     21.58,
+     35.71,
+     48.52,
+     61.03,
+     74.46
+    ],
+    "voice": "stand-in",
+    "length": 78.91
+   },
+   "asks": [
+    {
+     "before": 1,
+     "prompt": "Where does FOMO come from?",
+     "options": [
+      "Analysis",
+      "Jealousy",
+      "Boredom"
+     ],
+     "correct": 1,
+     "note": "Someone else's win, and the feeling you should have it too."
+    },
+    {
+     "before": 2,
+     "prompt": "Three winners in a row. What is the only measure that matters now?",
+     "options": [
+      "How much you made",
+      "Whether you followed the trade rules"
+     ],
+     "correct": 1,
+     "note": "Winning streaks feel like skill. The measure stays the rules.",
+     "card": {
+      "text": "The only metric that matters is not winning or losing. It is: did you follow the trade rules?",
+      "page": 76
+     }
+    },
+    {
+     "before": 5,
+     "prompt": "Wanting to make money from a trade: is that greed?",
+     "options": [
+      "Yes",
+      "No, unless you flex the plan to get more"
+     ],
+     "correct": 1,
+     "note": "Greed is adding risk the plan did not define: time, money, a skipped scale."
+    }
+   ],
+   "places": [
+    {
+     "before": 5,
+     "board": "c4p2GreedPlace",
+     "kind": "line",
+     "prompt": "You are in a winning trade, sized to your plan. Drag the line to the risk you carry from here.",
+     "note": "At the plan, or less as you scale. Never more. Wanting to make money is not greed; skipping the scale, adding money or adding time to a winner adds risk, and that is.",
+     "start": 200,
+     "ok": [
+      428,
+      520
+     ],
+     "at": 440
+    }
+   ]
+  },
+  "p3": {
+   "title": "Impatience, Anger, and Starting Small",
+   "label": "Chapter 4 · Trading Despite Emotion",
+   "end": [
+    "Activity",
+    "Patience"
+   ],
+   "cues": [
+    {
+     "say": "Impatience is different. The others hit you inside a trade. Impatience gets you into trades you should never have taken. It creeps in, first as restlessness, then as rationalization. Close enough. Good story. Two hours of nothing feels like falling behind.",
+     "act": "title show:impatience",
+     "big": null,
+     "src": "HB 640",
+     "keep": [
+      "first as restlessness, then as rationalization"
+     ],
+     "pages": [
+      79
+     ]
+    },
+    {
+     "say": "The market does not reward activity; it rewards patience. Sit on your hands. It’s not lazy. It’s one of the most disciplined things you can do. If you’re trading just to be trading, that is impatience with a brokerage account.",
+     "act": "show:patience",
+     "big": null,
+     "src": "HB 642",
+     "keep": [
+      "The market does not reward activity; it rewards patience.",
+      "impatience with a brokerage account"
+     ],
+     "pages": [
+      80,
+      80
+     ]
+    },
+    {
+     "say": "Anger costs the most. One night I traded the ES after hours, sure I was a great trader. The market went against me, and I set out to prove it wrong. Over 50 revenge trades in 15 minutes. Thirty thousand dollars. I only stopped because my family was waiting in the car for dinner.",
+     "act": "show:anger",
+     "big": null,
+     "src": "HB 652, 653, 654",
+     "keep": [],
+     "readAs": "Anger costs the most. One night I traded the E S after hours, sure I was a great trader. The market went against me, and I set out to prove it wrong. Over 50 revenge trades in 15 minutes. Thirty thousand dollars. I only stopped because my family was waiting in the car for dinner."
+    },
+    {
+     "say": "You’ll know revenge trading when you see it. If you start feeling it, stop. Turn off your screen and walk away for at least four hours.",
+     "act": "show:walk",
+     "big": null,
+     "src": "HB 655",
+     "keep": [
+      "Turn off your screen and walk away for at least four hours."
+     ],
+     "pages": [
+      81
+     ]
+    },
+    {
+     "say": "And don’t paper trade. Zero skin in the game, so you trade with more risk and less control. Paper trading is pretend trading, and no one has ever gotten rich pretend trading.",
+     "act": "show:paper",
+     "big": null,
+     "src": "HB 660",
+     "keep": [
+      "no one has ever gotten rich pretend trading"
+     ],
+     "pages": [
+      82
+     ]
+    },
+    {
+     "say": "Start small. Two contracts, for at least thirty days, whatever the size of the account. The goal isn’t to make money yet. It’s to feel the emotions with size that won’t blow you up, and find your kryptonite.",
+     "act": "show:small",
+     "big": null,
+     "src": "HB 661, 662",
+     "keep": []
+    },
+    {
+     "say": "They are the ones who feel all of it and follow their methodology anyway.",
+     "act": "end",
+     "big": null
+    }
+   ],
+   "take": "ch04-p3",
+   "visuals": {
+    "impatience": {
+     "type": "diagram",
+     "name": "c4p3Impatience"
+    },
+    "patience": {
+     "type": "diagram",
+     "name": "c4p3Patience"
+    },
+    "anger": {
+     "type": "diagram",
+     "name": "c4p3Anger"
+    },
+    "walk": {
+     "type": "diagram",
+     "name": "c4p3Walk"
+    },
+    "paper": {
+     "type": "diagram",
+     "name": "c4p3Paper"
+    },
+    "small": {
+     "type": "diagram",
+     "name": "c4p3Small"
+    }
+   },
+   "audio": {
+    "file": "ch04-p3.m4a",
+    "times": [
+     0.4,
+     19.48,
+     34.6,
+     55.0,
+     64.52,
+     76.64,
+     90.95
+    ],
+    "voice": "stand-in",
+    "length": 95.78
+   },
+   "asks": [
+    {
+     "before": 3,
+     "prompt": "Anger after a loss, and the urge to prove the market wrong. What do you do?",
+     "options": [
+      "Trade smaller until you are even",
+      "Stop, turn off the screen, walk away"
+     ],
+     "correct": 1,
+     "note": "Anger costs the most of the eight states. Distance first."
+    },
+    {
+     "before": 5,
+     "prompt": "A new student has a large account. How do they start?",
+     "options": [
+      "A tenth of the account",
+      "Two contracts, whatever the account size"
+     ],
+     "correct": 1,
+     "note": "Small size, real money: the emotions without the damage.",
+     "card": {
+      "text": "But no matter the total size of their accounts, I tell them to start trading with two contracts. Period.",
+      "page": 82
+     }
+    }
+   ],
+   "places": [
+    {
+     "before": 3,
+     "board": "c4p3WalkPlace",
+     "kind": "tap",
+     "prompt": "Revenge trading: you can feel it. How long do you walk away from the screen?",
+     "note": "At least four hours. Turn off the screen first, then the distance.",
+     "taps": [
+      [
+       420,
+       360,
+       110,
+       50
+      ],
+      [
+       540,
+       360,
+       110,
+       50
+      ],
+      [
+       660,
+       360,
+       110,
+       50
+      ],
+      [
+       780,
+       360,
+       110,
+       50
+      ]
+     ],
+     "correct": 3,
+     "names": [
+      "1 hour",
+      "2 hours",
+      "3 hours",
+      "4 hours"
+     ],
+     "hint": "Tap the hours on the picture."
+    }
+   ]
+  }
+ }
+}

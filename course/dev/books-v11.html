@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course on the V1.1 books</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<style>
+  /* Dev page for Av (30 Oct): what moved when the course switched to the
+     final V1.1 books. Filter by who acts; notes save to edits/books-v11.json. */
+  .wrap { max-width: 1280px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 8px; }
+  .filters button { font: 600 12px var(--display); letter-spacing: .1em; text-transform: uppercase; background: none; color: inherit;
+    border: 1px solid var(--line); padding: 8px 14px; cursor: pointer; }
+  .filters button.on { border-color: var(--red); color: var(--red); }
+  .item { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+  .item h3 { font-size: 21px; font-weight: 700; margin: 0 0 6px; }
+  .item .n { font: 500 13px var(--mono); opacity: .55; margin-right: 10px; }
+  .item p { font-family: var(--serif); font-size: 19px; line-height: 1.5; margin: 0 0 10px; max-width: 66ch; }
+  .ba { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 12px 0; }
+  .ba div { background: var(--ground); padding: 14px 16px; font-family: var(--serif); font-size: 17px; line-height: 1.45; }
+  .ba .label { display: block; margin-bottom: 6px; }
+  .rec { font-family: var(--display); font-size: 15px; font-weight: 700; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tags span { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--line); padding: 3px 8px; }
+  .tags .decide { border-color: var(--red); color: var(--red); }
+  .mono { font-family: var(--mono); font-size: 14px; }
+  .notes textarea { width: 100%; min-height: 110px; resize: vertical; font: inherit; font-size: 15px; line-height: 1.45;
+    background: #1b1b1b; color: #eee; border: 1px solid #333; padding: 10px 12px; }
+  .notes textarea:focus { outline: none; border-color: var(--red); }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .8; }
+  @media (max-width: 860px) { .item, .ba { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 30 Oct</div><h1>The course on the V1.1 books</h1>
+    <p class="lede">The course now reads the final HB and WB epubs, and its page numbers come from the Amazon print PDFs. This page lists what moved. One item needs your decision. The others are for the record. Notes save on their own to <code>course/dev/edits/books-v11.json</code>.</p></div>
+  <div class="filters" id="filters"></div>
+  <section id="items"></section>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+// [title, tag, text, before, after, recommendation]
+// tags: decide (Av), course (the course text changed), pages, book (book changed, not in the course yet), check (verified, nothing to do)
+const ITEMS = [
+  ["The Important Notice: the two books now differ", "decide",
+   "The course's Important Notice comes from the WB. The final WB shortened one paragraph. The final HB still carries the long version. The course now shows the WB's short version, because the books win. The two books disagree with each other, though.",
+   "HB V1.1 (and the old WB): The MrNotAdvice™ Discord community, website, newsletters, videos, social accounts, tools, and related content are educational only; material shared there is illustrative, not a recommendation to buy or sell any security. The author and publisher disclaim any liability, loss, or risk incurred directly or indirectly from the use of this book’s contents.",
+   "WB V1.1, now in the course: The MrNotAdvice™ Discord community, website, and related content are educational only; trade ideas shared there are illustrations, not recommendations. The author and publisher disclaim any liability, loss, or risk incurred directly or indirectly from the use of this book’s contents.",
+   "Recommended: keep the WB's version in the course (it is what the course quotes), and note the HB difference for the next HB edit. If the HB's longer version is the legal one, say so and the course will switch to it."],
+  ["Every HB page reference moved", "pages",
+   "The V1.1 Handbook has a Contents page and folio-less chapter divider pages, so the text sits later. 847 page references were rebuilt from the print PDF: 663 moved by 3 pages, 133 by 4, and the rest by 2 to 8 where text reflowed. Module 1 is now pages 27 to 84. Chapters: 1 is 27 to 42, 2 is 43 to 64, 3 is 65 to 70, 4 is 71 to 84. These match the HB's own Contents page.",
+   "Ch 1: pages 25 to 40. Module 1: pages 25 to 82.", "Ch 1: pages 27 to 42. Module 1: pages 27 to 84.", ""],
+  ["Six glossary terms pointed at the wrong page", "pages",
+   "This was in the old build too. For three terms (Confirmation Candle, Entry Level, SOH), the page lookup read the blank line after the term and landed on page 6. Three more, all list items (Nesting, Price Discovery, Price Discovery Levels), now find their own line. Each term now gives the page its line is on.",
+   "Confirmation Candle p. 6, Entry Level p. 6, SOH p. 6", "Confirmation Candle p. 158, Entry Level p. 86, SOH p. 29", ""],
+  ["Script line citations renumbered", "check",
+   "The video scripts cite HB lines (\"HB 230\"). The V1.1 text drops blank lines, so the numbers shift by 1 to 134. All 58 citations were remapped. None of them lands on a line whose wording changed. All 15 voiced videos still match their scripts, so no audio needs re-recording.",
+   "HB 230, HB 235, 311, 343", "HB 229, HB 234, 303, 335", ""],
+  ["HB wording edits", "check",
+   "Ten HB lines changed wording: the edition line (1st Ed. to V1.1), the paperback and ebook note, a closing quote after 1Up, a trailing space, the Ch 3 rule 10 numbering, @MrNotAdvice, two appendix headings now on one line, and a testimonial disclosure. The course quotes none of them. Every line the course quotes is still word for word in the HB.",
+   "", "", ""],
+  ["WB Ch 1 to 4 and Appendix B: unchanged", "check",
+   "Module 1's WB exercises and Appendix B Trading Math are word for word the same as the 7 Oct copy, so every drill number stands. The WB epub also matches the WB print in these parts.",
+   "", "", ""],
+  ["WB changes later in the book", "book",
+   "These chapters are not in the course yet. They will come in with their modules. Ch 5 adds \"Write it down. Chapter 6 asks what that number did to the trade idea.\" Ch 12 has a new sizing table. Ch 15 table headers now read \"Absolute Loss Adj\" and \"Stop Choice Adj\". In Ch 20, \"Self-evaluation rubric\" becomes \"Self-Audit: Screen Time\". In Ch 21, \"Self-Assessment: Skills Audit\" becomes \"Self-Audit\". Appendix C answers are reordered and add a ranking line.",
+   "", "", ""],
+  ["WB epub vs WB print: known gaps only", "check",
+   "Where the epub and print differ, it is your earlier decisions (the Ch 7 \"You will answer for this...\" line cut for layout) or WB print pages 118 to 119, which are stored as images. Nothing in Module 1 is affected.",
+   "", "", ""],
+  ["Chart images", "check",
+   "The epubs re-encoded every image, so none match the old files byte for byte. The course uses one book image: the EOSE chart in Ch 1 (HB img1). It is the same chart, checked by eye side by side. The chart list and WB outline were rebuilt for the new anchor ids.",
+   "", "", ""],
+];
+const LABEL = { all: "All", decide: "Decide", pages: "Pages", course: "Course text", book: "Book only", check: "Checked" };
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null, show = "all";
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/books-v11", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+const draw = () => document.querySelectorAll(".item").forEach(r => { r.style.display = show === "all" || r.dataset.tag === show ? "" : "none"; });
+fetch("edits/books-v11.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const f = document.getElementById("filters");
+  ["all", ...new Set(ITEMS.map(i => i[1]))].forEach(k => {
+    const n = k === "all" ? ITEMS.length : ITEMS.filter(i => i[1] === k).length;
+    const b = el("button", k === show ? "on" : "", `${LABEL[k]} (${n})`);
+    b.onclick = () => { show = k; f.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); draw(); };
+    f.append(b);
+  });
+  const host = document.getElementById("items");
+  ITEMS.forEach(([title, tag, text, before, after, rec], k) => {
+    const key = "item-" + (k + 1), row = el("div", "item"), main = el("div"), h3 = el("h3");
+    row.dataset.tag = tag;
+    h3.append(el("span", "n", String(k + 1).padStart(2, "0")), title);
+    main.append(h3, el("p", "", text));
+    if (before || after) {
+      const ba = el("div", "ba"), b = el("div"), a = el("div");
+      b.append(el("span", "label", "Before"), before); a.append(el("span", "label", "Now"), after);
+      ba.append(b, a); main.append(ba);
+    }
+    if (rec) main.append(el("p", "rec", rec));
+    const tg = el("div", "tags"); tg.append(el("span", tag === "decide" ? "decide" : "", LABEL[tag])); main.append(tg);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = tag === "decide" ? "Your call" : "Notes";
+    if (DB.notes[key]) ta.value = DB.notes[key].replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    row.append(main, box); host.append(row);
+  });
+  draw();
+});
+</script>
+</body>
+</html>

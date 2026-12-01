@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<title>Outstanding and assessment · Protect Capital</title>
+<link rel="icon" href="media/brand/icon-course-192.png">
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+/* Internal (Av, 3 Nov): the goals, what is outstanding, and Claude's
+   assessment against the research. Static text, updated at session end
+   with STATE.md. Notes per section save to course/dev/edits/status.json. */
+body { margin: 0; background: #0e0e0e; }
+.st { max-width: 920px; margin: 0 auto; padding: 24px 32px 90px; }
+.back { font-size: 14px; color: var(--dim); text-decoration: none; }
+.kick { font: 700 12px var(--display); letter-spacing: .2em; color: var(--red); margin-top: 14px; }
+h1 { font-size: 34px; margin: 6px 0 6px; }
+.asof { color: var(--dim); font-size: 14px; margin: 0; }
+.part { margin: 36px 0 0; padding-top: 18px; border-top: 2px solid var(--ink); }
+.part > h2 { font-size: 26px; margin: 0 0 4px; }
+.part > .sub { color: var(--dim); margin: 0 0 8px; font-size: 15px; }
+h3 { font-size: 22px; margin: 30px 0 4px; }
+h4 { font: 700 13px var(--display); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); margin: 22px 0 6px; }
+p, li { font-size: 16px; line-height: 1.55; }
+ol, ul { padding-left: 22px; margin: 6px 0 0; }
+li { margin: 6px 0; }
+li .why, .dim { color: var(--dim); }
+.goal { border-left: 3px solid var(--red); padding: 2px 0 2px 16px; margin: 14px 0; }
+.goal b { display: block; font: 700 12px var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin-bottom: 4px; }
+.goal p { margin: 0; font-size: 18px; }
+.rec { font-weight: 700; }
+.src { font: 500 12px var(--mono); color: var(--dim); margin-top: 6px; }
+code { font: 500 13px var(--mono); }
+a { color: var(--ink); }
+.tag { display: inline-block; font: 700 11px var(--display); letter-spacing: .08em; text-transform: uppercase; padding: 1px 6px; margin-right: 6px; border: 1.5px solid var(--line); color: var(--dim); }
+.tag.av { border-color: var(--red); color: var(--red); }
+.notes { margin: 18px 0 0; }
+.notes label { display: block; font: 700 12px var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin-bottom: 6px; }
+.notes textarea { width: 100%; box-sizing: border-box; min-height: 90px; background: #000; color: var(--ink); border: 1px solid var(--line); padding: 10px 12px; font: 15px/1.5 Inter, sans-serif; resize: vertical; }
+.notes textarea:focus { outline: none; border-color: var(--red); }
+.saved { font-size: 12px; color: var(--dim); }
+</style>
+</head>
+<body>
+<main class="st">
+  <a class="back" href="index.html">‹ Course home</a>
+  <div class="kick">INTERNAL · STATUS</div>
+  <h1>Outstanding and assessment</h1>
+  <p class="asof">As of 20 November 2026 (course direction; Ch 1 full-depth plan decided and the lesson restructured to it, new pieces as placeholders; Ch 1 P1 and P1b scripts written and voiced in Ava Premium; Modules 7 to 9 listed after the Capstone; type scale on; Reload button; Where this course fits now a mind map). Updated with STATE.md at the end of each session.</p>
+
+  <!-- ===================================================== goals -->
+  <section class="part" id="goals">
+    <h2>1. The goals</h2>
+    <div class="goal"><b>Course · north star (Av, 1 Nov)</b>
+      <p>The best place to learn options trading: real learning and real engagement that teach people. Top tier in content and presentation, grounded in deep research across pedagogy, trading, course design, memory, cognition, focus, retention, engagement, publishing, marketing, graphic and video design. Fun pieces are welcome as engagement.</p></div>
+    <div class="goal"><b>Course · full, self-contained Handbook companion (Av, 20 Nov; replaces the 1 Nov active companion)</b>
+      <p>A premium self-study course, built from the HB and faithful to it, that teaches every HB section in fresh words and fresh charts, so a student can learn from the course alone. HB included or bundled; explicit HB page pointers stay, each leading into a task. Modules 0 to 6 follow the HB, Module 1 free; advanced modules later: 7 Scalping, 8 LEAPs, 9 Advanced topics. Base course 16 to 20 active hours. Price set later. The books win any conflict.</p></div>
+    <div class="goal"><b>Course · content standard (Av, 31 Oct)</b>
+      <p>Every chapter built and checked against the approved standard. Amounts from the research reports. Fresh content: at most 20% HB word for word, aim 5 to 10% (Av, 20 Nov), no Workbook exercise repeated. Video in his recorded voice, never his face.</p></div>
+    <div class="goal"><b>App · PC The Drills (Av, 30 Oct to 3 Nov)</b>
+      <p>Short, fun drills on the course's named skills, a few minutes a day, so the calls become habits. Built on the course drills and developed in tandem with the course. Same app on the iPhone and the desktop. Focus now: finish the app.</p></div>
+    <div class="goal"><b>Progress, for both (Av)</b>
+      <p>Totals that only count up, comebacks after a miss, stamps for grading and completion. No streaks, no red for a miss, no composite scores.</p></div>
+    <div class="notes"><label for="n-goals">Notes on the goals</label><textarea id="n-goals" data-key="goals"></textarea><div class="saved"></div></div>
+  </section>
+
+  <!-- ===================================================== outstanding -->
+  <section class="part" id="outstanding">
+    <h2>2. Outstanding</h2>
+    <p class="sub">Split by who does it: Av first, then Claude. Task lists: the Command Deck (Rebuild 54), pc-course and pc-app.</p>
+
+    <h3>For Av</h3>
+    <div class="goal"><b>Ch 1 scripts P1 and P1b, for voice (20 Nov)</b>
+      <p><a href="scripts.html">Video scripts</a>, Chapter 1 · P1 and P1B: rewritten to the full depth plan. P1b tells week #5 in the course. Listen to each in Ava Premium on the page (the voice for now, Av, 20 Nov). Open: P1's last line, in context.</p></div>
+    <div class="goal"><b>Videos: timing and feedback (Av, 12 Nov)</b>
+      <p><a href="videos.html">Videos</a>: every video in course order with a feedback box; 15 of 61 made, the rest placeholders. Fixed 12 Nov: on this page Ch 1 P1 played its voice over a blank picture (P3 on the same page took over its animation); both now draw. The Ch 1 videos drift from the voice because picture changes inside a sentence are guessed from the text. Two answers needed: may Claude install Whisper (speech to text on this Mac, makes no voices) to time every word, now on the stand-in and later on the boss's recording; and one transition, a short fade (recommended) or the wipe. Direction (Av, 12 Nov): the boss reads the scripts.</p></div>
+    <div class="goal"><b>Your trade builder (Av, 12 Nov)</b>
+      <p><a href="trade-builder.html">Your trade builder</a>, a student page beside the deck, pre-trade page and glossary: the whole plan, one row per step of the step map (19, in course order). A row fills in when the student answers that step right themselves in a chapter's trade plan builder: their answer, the plan it came from, why, his rule line and the HB chapter, section heading and page. Steps worked for them do not count; the latest right answer wins. Steps 1 to 7 (Ch 1 to 4) fill now; 8 to 19 show the chapter they open in. Each builder links to it. Try it: Ch 1 to 4 Practice, then the page.</p></div>
+    <div class="goal"><b>Diagram cards, version D (Av, 12 Nov)</b>
+      <p><a href="dev/cards.html">Diagram cards</a>: all 55 D cards redrawn as pictures (12 Nov), no longer text flash cards. Each is a third picture of the idea, apart from B (on the chart) and C (the shape): a bell curve for 1SD, a melting ice cube for Theta, a hurdle for Absolute Gain, a traffic light for Blackout Conditions. Next: review A, B, C and D per term and leave notes, Pick or Redo.</p></div>
+    <div class="goal"><b>Building paused (Av, 9 Nov)</b>
+      <p>No new course or app material until three review sittings are done: the app on the iPhone (about 20 min), Ch 1 (about 45 min), and the boss's two questions (about 10 min). Claude folds in notes as they come. The lists below are parked until then.</p></div>
+    <div class="goal"><b>Reference card, draft (Av, 9 Nov)</b>
+      <p><a href="dev/refcard.html">Reference card</a>: six faces, three Letter sheets, notes box per face. Five decisions under the faces (three where the HB and WB disagree, one where the HB disagrees with itself, one chart generator fix). PDF in <code>pc-reference card/</code>.</p></div>
+    <div class="goal"><b>Trade journal, every page drafted (Av, 9 Nov)</b>
+      <p>268 pages at 8.5 × 11 (half-title on page 1, Av, 10 Nov), one quarter, weeks 1 to 12 then the Final week (no number 13). Av is building it in Affinity from placed single-page PDFs on spread masters A to J (pc-trade journal/affinity/pages; the page map names the file for every page): <a href="dev/tj-pack.html">Trade journal for Affinity</a>. Set in book type as the HB and WB (11 Nov): Garamond text, small-capital labels and running heads, Playfair page titles, the page number alone at the outer foot in Montserrat; the reference card the same, its black masthead gone; all 61 pages rebuilt, no fallback fonts, every page fits. Next for Av: look at the pages, then in Affinity update the linked PDFs and work through the <a href="dev/tj-fixes.html">corrections</a> (page number field now Montserrat 9 pt). First for Av: read the <a href="dev/tj-spec.html">spec</a> and the <a href="dev/tj-prompts.html">diary prompts</a> (then to the boss), print the <a href="dev/tj-spread.html">trading day spread</a> and fill it in for a week. For the boss: Friday entries, two against four contracts, the 1SD window, a real worked trade.</p></div>
+
+    <h4>Needed for Ch 1 sign-off</h4>
+    <ol>
+      <li><span class="tag av">Review</span><a href="dev/scripts-report.html">Script review</a>: all 58 scripts on their own and as a series, Handbook questions in section 6. Read Module 1 first, to set the voice for the rest (Av, 5 Nov).</li>
+      <li><span class="tag av">Read</span>The 35 short clips: <a href="scripts.html#clips-modules">Video scripts, Short clips</a>: module lines, chart drill reasons, human moments. From <a href="dev/voice-placements.html">Voice: where else it could go</a>.</li>
+      <li><span class="tag av">Watch</span>Ch 1 P1 and P3, to the stand-in take: <a href="videos.html">Videos</a>, feedback box beside each, or <a href="lesson.html?l=ch01&preview#p1">the lesson</a>. Timestamps for anything early, late or wrong. <span class="rec">Recommended: once on the laptop, once on the phone.</span></li>
+      <li><span class="tag av">Review</span>The video scripts: <a href="scripts.html">Video scripts</a>, all chapters, in full words, with a copy button. Edit and notes per script; also the on-screen Handbook tag. <span class="rec">Recommended: approve with notes, tag yes.</span></li>
+      <li><span class="tag av">Try</span>The feed, the Confirmation Bias drill: <a href="lesson.html?l=ch01&preview#practice">Ch 1 Practice</a>, second exercise. Its items and explanations are new copy to read.</li>
+      <li><span class="tag av">Try</span>Sure or Guess and the prequestions, Ch 1: <a href="lesson.html?l=ch01&preview#p1">Principle #1</a>, pages Before you read, Try it and Check yourself, then Practice and the chapter test. The 8 prequestions are new copy to read.</li>
+      <li><span class="tag av">Check</span>The Ch 1 P4 card "Two lists, one process" against the HB; P3 pacing notes.</li>
+      <li><span class="tag av">Try</span>The Ch 1 plan builder in three stages: <a href="lesson.html?l=ch01&preview#practice">Ch 1 Practice</a>, third exercise. Plan 1 asks the R-Value, plan 2 adds the timeframe, plan 3 adds the calendar and the index.</li>
+      <li><span class="tag av">Read</span>The 89 Ch 1 wrong option lines, for voice; Ch 2 to 4 wait on this: <a href="dev/wrong-why.html">Wrong option lines</a>.</li>
+      <li><span class="tag av">Sign off</span>Ch 1. Modules 2 to 6 content follows the Ch 2 to 4 work and the drill app updates (Av, 5 Nov).</li>
+    </ol>
+
+    <h4>Unblocks Claude's work</h4>
+    <ol>
+      <li><span class="tag av">Pick</span>The key-term cards: <a href="dev/cards.html">Diagram cards</a>. All four versions drawn; D redrawn as pictures 12 Nov. Review A to D, then pick. <span class="rec">Recommended: pick after the new D, one form per kind of term.</span></li>
+      <li><span class="tag av">Record</span>Stand-in takes for P2 to P4 into <code>reference/voice/</code>. P2 and P4 in the new player need them.</li>
+      <li><span class="tag av">Check</span>Indicator settings: MACD 12/26/9 and the 2 SD channel against your TradingView setup. The chart generator uses them, unchecked.</li>
+    </ol>
+
+    <h4>Try and review, no rush</h4>
+    <ol>
+      <li><span class="tag av">Read</span>The welcome (reworked 8 Nov) and Module 1 blurbs and Insider info, as someone who has never heard of PC, on the iPhone once Tailscale is on (still stopped 8 Nov). Start fresh first: the app's More tab. Holds the Module 2 to 5 rewrite.</li>
+      <li><span class="tag av">Try</span>The locked view: the app's More tab, Draft review, turn locks on, then tap a drill in Module 2 to 6. The unlock sheet has no payment behind it; the price is still to come.</li>
+      <li><span class="tag av">Try</span>Your if-then in the drills: finish Story or price?, write one, then miss a question. Four mindset drills (Ch 1 and 4); the course's if-then from the chapter Commitment wins when there is one.</li>
+      <li><span class="tag av">Try</span>The four Module 6 drills (app, Drills, Module 6), from HB Ch 20 and 21. Days 61 to 90 are not asked (the HB does not say); Ch 23 has no drill.</li>
+      <li><span class="tag av">Read</span>The glossary plain lines: the app's Glossary tab, 43 of 55 terms marked Plainly, under the HB wording (Av, 7 Nov, 3A). Also in the course popups and the glossary page (Av, 8 Nov). Drafted by Claude; edit any that miss.</li>
+      <li><span class="tag av">Set later</span>The app's own price as a one-off unlock, and whether it counts toward the course. No subscription (Av, 7 Nov).</li>
+      <li><span class="tag av">Try</span>The Drills tab on the phone: Today, the modules, the Training tab, the Charting drills, the new candles. Do the charts look right to a trader's eye? Is a round of 10 right? Tailscale must be on first: it was stopped on 6 Nov, so the phone link was down.</li>
+      <li><span class="tag av">Do</span>Install the drill app from Chrome (decided 6 Nov): open <a href="app.html">the app</a>, then the install icon in the address bar. No packaged desktop app for now. The course server now starts at login. A wide window shows draft notes on the right, stamped with the screen.</li>
+      <li><span class="tag av">Try</span>The app welcome, now seven steps for someone new to PC: Back, what an option is, who it is for, Where things are, and Module 1 free (<a href="app.html?welcome">app.html?welcome</a>), and the new Starting Line drill in Battlelines / Battlezones. Both are new copy to read. Not checked on the iPhone.</li>
+      <li><span class="tag av">Try</span>Your practice days: the app welcome (<a href="app.html?welcome">app.html?welcome</a>, step 6), Orientation after the Trader Commitment is signed, the line on the course home and the app's Review and More tabs. One plan, shared. Not yet checked on the iPhone.</li>
+      <li><span class="tag av">Try</span>Spaced review: the line on the course home, a chapter's start, <a href="review.html">Review</a>, and the app's Review tab. The date field on <a href="drills-review.html">the drill app review</a> jumps +3, +7 or +28 days, so you can see what comes back without waiting. Not yet checked on the iPhone.</li>
+      <li><span class="tag av">Review</span>The drill app: <a href="drills-review.html">PC The Drills (iPhone app, review)</a>, and the welcome copy on the phone.</li>
+      <li><span class="tag av">Watch</span>The paced video version, on laptop and phone. <span class="rec">Recommended: hold the motion designer until the boss's voice is in.</span></li>
+      <li><span class="tag av">Review</span><a href="video-research.html">Video research</a>: anything to add before presenting it.</li>
+    </ol>
+
+    <h4>Small decisions</h4>
+    <ol>
+      <li><span class="tag av">Decide</span>Spaced review, two rules: a right answer on Guess does not move an item on; chart drills and two-blank items count as a Guess. <span class="rec">Recommended: keep both as built.</span></li>
+      <li><span class="tag av">Look</span>"Where this course fits": the mind map is in Orientation (20 Nov); compare mind map 2 and the two orbits on <a href="dev/cards.html#fits">Diagram cards</a>, bottom. Links show when a name is hovered or tapped.</li>
+      <li><span class="tag av">Decide</span><a href="crossword.html">Crossword trial page</a>: keep, change or drop.</li>
+      <li><span class="tag av">Decide</span>Video: replace some cards with video, or keep both? P4 one visual or two?</li>
+      <li><span class="tag av">Decide</span>Stamps for production, and the five brand v2 decisions (pc-branding list).</li>
+      <li><span class="tag av">Report</span>Scrolling: what you see when it breaks. Not reproduced yet.</li>
+    </ol>
+
+    <h4>People and later</h4>
+    <ol>
+      <li><span class="tag av">Ask</span>The boss: which earnings rule governs, Ch 1, Ch 6 or Ch 18? Passing examples clear all three until he says (<a href="dev/step-map.html">step map</a>, section 5).</li>
+      <li><span class="tag av">Think</span>Who the three to five test students are, for after Ch 1 sign-off.</li>
+      <li><span class="tag av">Arrange</span>The boss records the approved scripts, all four once they are final.</li>
+      <li><span class="tag av">Write</span>The $EOSE case study, from your Discord posts (<a href="eose.html">placeholder page</a>).</li>
+      <li><span class="tag av">Arrange</span>The legal pass by counsel, before publishing.</li>
+    </ol>
+
+    <h3>For Claude</h3>
+
+    <h4>Waits on Av</h4>
+    <ul>
+      <li><b>The card picks:</b> key-term cards full screen with zoom on tap, then the card library.</li>
+      <li><b>The stand-in takes:</b> P2 and P4 in the new player.</li>
+      <li><b>Av's Ch 1 notes:</b> folded in as they arrive.</li>
+      <li><b>Whisper and the transition:</b> re-time Ch 1 P1 and P3 to the spoken word, one transition throughout.</li>
+      <li><b>Type sizes:</b> made the default on Av's yes.</li>
+      <li><b>Brand v3:</b> branding/v3 from v2 (candle rule, type scale, book type, diagram card style) on Av's yes, after the type sizes.</li>
+    </ul>
+
+    <h4>Next, in order (Av, 6 Nov: the drill app comes first, then the items below)</h4>
+    <ol>
+      <li>The Ch 2 to 4 videos: new scripts on the existing pictures, all 11, stand-in voice (Av, 6 Nov). The full new-player build follows each signed off script.</li>
+      <li>A why for every wrong option: Ch 2 to 4, after Av reads Ch 1.</li>
+      <li>The drill app updates, now first: Av's desktop review notes, chapter if-thens in scenario drills, payment placeholder, crossword minis, Module 6 drills; offline last.</li>
+      <li>Chart walk-throughs from $EOSE (voice placement 2), and start and end pages for Modules 2 to 6.</li>
+      <li>Full screen on the trainer, glossary and app pages.</li>
+      <li>A small test with three to five real students, after Ch 1 sign-off (Av, 3 Nov).</li>
+      <li>Modules 2 to 6 and the Capstone, to the standard (about five sixths of the course), one chapter at a time, with one drill per HB bias.</li>
+    </ol>
+
+    <h4>Before publishing</h4>
+    <ul>
+      <li>Remove the dev bar, draft locks, Internal links, every Note for Av and notes box; rewrite or remove Video research.</li>
+      <li>Audits: every chapter against the HB, HB pointers and pages, glossary popups, word for word.</li>
+    </ul>
+
+    <h4>Later</h4>
+    <ul>
+      <li>iPad version, after the phone app (Av, 3 Nov); female voice option; ecosystem diagram redraw; the course at phone width; hosting with logins and payment.</li>
+    </ul>
+    <div class="notes"><label for="n-out">Notes on what is outstanding</label><textarea id="n-out" data-key="outstanding"></textarea><div class="saved"></div></div>
+  </section>
+
+  <!-- ===================================================== assessment -->
+  <section class="part" id="assessment">
+    <h2>3. Assessment and feedback</h2>
+    <p class="sub">Claude's view against the goals, based on the research (<code>../research/learning.md</code> and <code>research/reports/</code>).</p>
+
+    <h3>Where it stands</h3>
+    <ul>
+      <li><b>Course:</b> Orientation and Module 1 (Ch 1 to 4) built, about one sixth of the course. Ch 1 is at the standard and with Av for review; Ch 2 to 4 are reworked bar their videos. Modules 2 to 6 and the Capstone have no content yet.</li>
+      <li><b>Scripts:</b> all 58 drafted in full words, plus 35 short clips; none of the new ones heard yet.</li>
+      <li><b>Video:</b> Ch 1 P1 finished to the stand-in voice, with its three questions; P3 in the new player, with its two questions, mix at -16 LUFS; P2 and P4 drafted; the 11 Ch 2 to 4 videos still on the older takes. All 58 scripts are drafted in full words (5 Nov); none of the new ones is voiced. The boss has not recorded yet.</li>
+      <li><b>App:</b> usable and reviewable, not finished. 47 drills by module, Module 1 free, each module with a stamp, and a Training tab of four repeatable exercises; Module 6 has none yet. Today opens the Drills tab: review due, then a mixed round of 10. Every chart drill draws a fresh checked chart in the HB grammar. The app keeps its own bests and stamps; the review queue stays shared with the course. Nothing from 6 Nov has been on the iPhone.</li>
+    </ul>
+
+    <h3>Strong already</h3>
+    <ul>
+      <li>Sourcing discipline: every claim traced to the HB or WB Appendix B; the books win.</li>
+      <li>An approved, research-backed content standard to build and check against.</li>
+      <li>A consistent look (Night grid B) and the HB chart grammar on the course plate.</li>
+      <li>Progress display that follows Av's rule, which the research backs on the downside.</li>
+      <li>Drill feedback that gives the rule and its source every time.</li>
+    </ul>
+
+    <h3>From the research, built</h3>
+    <ol>
+      <li><b>Spaced review, 4 Nov.</b> Key terms and every missed question come back after 3, 7 and 28 days (spacing beats cramming by g = 0.74; err long). Three correct returns and an item is secure.
+        <div class="src">learning.md §1, Cepeda et al. 2008; Rawson and Dunlosky 2022</div></li>
+      <li><b>Your practice days, 4 Nov</b> (which days, which block, the minimum, one if-then), in the app welcome and in Orientation, one plan shown back on the course home and the app's Review tab. The one completion tool with a randomised trial behind it (about 11 points on completion); it matches Av's own intention-with-a-floor system. The Trader Commitment covers rules, not schedule.
+        <div class="src">learning.md §1, Cornell CHERI working paper 165</div></li>
+      <li><b>"How sure are you?" on real questions, 5 Nov.</b> Confident mistakes are the ones that get corrected. Sure or Guess on Learn checks, practice and the chapter test, and in review; a confident miss returns tomorrow.
+        <div class="src">learning.md §1; Interactive web teaching methods.md</div></li>
+      <li><b>Prequestions before each HB reading, 5 Nov in Ch 1</b>, two per principle, tied to the HB pages: about g = 0.54 on the asked content. Fits the active companion directly. Ch 2 to 4 need only the questions.
+        <div class="src">learning.md §1, St. Hilaire 2022 (verify the 2024 figure before quoting)</div></li>
+    </ol>
+
+    <h3>From the research, not yet built (most valuable first)</h3>
+    <ol>
+      <li><b>App: the student's if-thens shown back</b> inside the matching scenario drill (rehearse the rule in the hot moment). Review first on return and the daily mixed round were built 6 Nov, on Today.
+        <div class="src">learning.md §1 and §2; Loewenstein 2005; Morewedge et al. 2015</div></li>
+      <li><b>Offline use.</b> The app has a manifest but no service worker, which the installable web app plan needs.
+        <div class="src">learning.md §5</div></li>
+      <li><b>One interactive drill per bias the HB names.</b> A game beat a video for lasting debiasing. "Find the feeling" and The feed (Confirmation Bias, 5 Nov) exist; the rest come with their modules.
+        <div class="src">learning.md §1, Morewedge et al. 2015</div></li>
+    </ol>
+
+    <h3>Presentation, against top tier</h3>
+    <ul>
+      <li>Video finish: the real voice, the motion craft and the sound. Top tier in approach, not yet in finish.</li>
+      <li>Answer feedback motion, course and app.</li>
+      <li>The course at phone width (parked under Later); the app is phone-first already.</li>
+      <li>Fixed 6 Nov: Battlelines and the other chart drills now draw a fresh checked chart every question.</li>
+    </ul>
+
+    <h3>Problems found</h3>
+    <ul>
+      <li>18 Nov, the Module 1 and drill app audit (Av asked): every Module 1 Handbook pointer checked by <code>tools/audit_m1.py</code>, 388, none off; every number in Module 1's own copy read against the HB, one fix (a 30-day option in the Ch 1 worked plan); glossary popups audited, none missed; ten thin deck card backs given the line that answers their question; word for word measured again: Module 1 18%, Ch 1 23% (its built videos 33%). Drill app: <a href="dev/drill-audit.html">Drill audit</a> samples every drill; every math question has its own Insider info (the formula with its numbers and a mental route, never the answer); the trailing stop is asked with a stop in place, never widened (HB Ch 14); In trend?, Edge or middle?, Candles and Gap charts made clear at phone width; Trade types, Name the setup, Option basics and Bots or algos filled from the HB; 300 questions per drill without an error. Chart generator: the Stick Save closes yesterday under the stop (decided 9 Nov), the SD channel runs over 45 days (HB Ch 5).</li>
+      <li>Fixed 12 Nov: on the Videos page Ch 1 P1 ran its voice and captions over a blank picture. The new player kept one shared list of animations, and P3, built on the same page, replaced P1's. Each player now keeps its own, and its own wipe masks. The lesson pages show one video at a time, so they were not affected. Fixed 18 Nov: space and the arrow keys now act on one player, the one last touched or started.</li>
+      <li>Fixed 5 Nov, from the Ch 1 HB check (106 quoted lines, every page reference): passing plans now clear all three earnings rules; the P2 video no longer says "four questions"; Key Takeaways says "number one killer". Open: the boss's call on which earnings rule governs.</li>
+      <li>Fixed 5 Nov: the Ch 2 "ten minutes of staring" item, a Ch 18 line, is out. The build now fails on a Ch 2 line from outside the chapter.</li>
+      <li>Fixed 5 Nov: the 2 P3 deck cards could not be earned, as the P3 video had no questions; both now asked and earning cards. The glossary sent R-Value step 5 to p. 246; now p. 34.</li>
+      <li>Fixed 5 Nov, from the Ch 1 deck card check: the fear card shows the fear line, the deck page and empty message match the new videos, and the P3 and P4 card backs give the answer. The P1 re-key was right. Ch 2 to 4 have similar thin backs ("Absolutely not.", "Start small."); left until each chapter is reworked.</li>
+      <li>Fixed 4 Nov: the P2 companion draft had a heading pasted into the sentence ("Handbook open at Every trade. Every day., the five steps."). It now says "Open your Handbook to the five steps in Chapter 1."; the on-screen Handbook tag carries the section heading.</li>
+      <li>Fixed 6 Nov: Ch 2 19%, Ch 3 14%, Ch 4 14%; the videos still run 30 to 34% until rebuilt. Before that, from 4 Nov: Ch 2 to 4 ran 28 to 30% HB word for word, above the 20% guide (a guide, Av, so the flow can win). Flagged 4 Nov, passage by passage: <a href="verbatim.html">Word for word, Ch 2 to 4</a>. Most of it is in the exercise explanations (55 to 66%), not the videos (9 to 17%), so the script rewrite alone will not reach the guide. Waiting on Av: the approach for the explanations.</li>
+      <li>Fixed 4 Nov: the math drills could serve Workbook worked examples and exercises (1,147 of 54,000 test draws); now 0, each case cited to its WB line. The Runner drawdown drill sometimes showed three options; now four.</li>
+      <li>Fixed 3 Nov: a glossary term showing one option (Rule 3 Catching Momentum); two math drills dropping to three options.</li>
+    </ul>
+    <div class="notes"><label for="n-ass">Notes on the assessment</label><textarea id="n-ass" data-key="assessment"></textarea><div class="saved"></div></div>
+  </section>
+</main>
+<script>
+(() => {
+  let notes = {}, timer;
+  const save = el => { el.textContent = "Saving"; clearTimeout(timer); timer = setTimeout(() => fetch("/dev-save/status", { method: "POST", body: JSON.stringify(notes) }).then(r => { el.textContent = r.ok ? "Saved" : "Not saved: is the course server running?"; }).catch(() => { el.textContent = "Not saved: is the course server running?"; }), 500); };
+  fetch("dev/edits/status.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(n => {
+    notes = n || {};
+    document.querySelectorAll(".notes textarea").forEach(ta => { ta.value = notes[ta.dataset.key] || ""; ta.addEventListener("input", () => { notes[ta.dataset.key] = ta.value; save(ta.nextElementSibling); }); });
+  });
+})();
+</script>
+</body>
+</html>

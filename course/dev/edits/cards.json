@@ -1,0 +1,408 @@
+{
+ "Slippage": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Nesting": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "B": 1,
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Blackout Conditions": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Straight Line Extrapolation": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Scale / Scaling": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Profit Drawdown Rule / The 50% Drawdown Rule": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Runners": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Stick Save": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Trigger Candle": {
+  "pick": [],
+  "redo": {
+   "D": 1
+  },
+  "note": ""
+ },
+ "Macro Trade": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Lotto Trade": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "LCD (Low Close Doji)": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "HCD (High Close Doji)": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Financial Physics": {
+  "pick": [
+   "A"
+  ],
+  "redo": {
+   "C": 1,
+   "D": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Dirty Downtrend / Dirty Uptrend": {
+  "pick": [
+   "A"
+  ],
+  "redo": {
+   "D": 1,
+   "C": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Core Trade": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "C": 1
+  },
+  "note": ""
+ },
+ "Confirmation Candle": {
+  "pick": [
+   "A"
+  ],
+  "redo": {
+   "D": 1
+  },
+  "note": ""
+ },
+ "1Up / 2Up / 1Down / 2Down": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Battlezones": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Battlezone Rules": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Doji Candle": {
+  "pick": [
+   "A"
+  ],
+  "redo": {
+   "C": 1,
+   "D": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Time Stop": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Leg In / Scale In": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Emotional Tolerance": {
+  "pick": [],
+  "redo": {
+   "D": 1
+  },
+  "note": ""
+ },
+ "DCA (Dollar Cost Averaging)": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Break Level": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Absolute Loss": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Battlelines": {
+  "pick": [
+   "B"
+  ],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Theta Decay": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "LEAPs (MrNotAdvice definition)": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Implied Volatility (IV)": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Point of Control (POC)": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Entry Level": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "1SD Calculation (1 Standard Deviation)": {
+  "pick": [
+   "D"
+  ],
+  "redo": {},
+  "note": ""
+ },
+ "Tier 2 Variables": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "D": 1
+  },
+  "note": ""
+ },
+ "Tier 1 Variables": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Rule 5 Reading Charts Backwards": {
+  "pick": [],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": ""
+ },
+ "Confirmation Bias": {
+  "pick": [],
+  "redo": {
+   "C": 2,
+   "D": 2,
+   "B": 2
+  },
+  "note": "too busy for the real world price.  A is close just make the price line more reflective of trading price"
+ },
+ "Micro-decisions": {
+  "pick": [
+   "C"
+  ],
+  "redo": {
+   "D": 18,
+   "B": 2,
+   "A": 1
+  },
+  "note": "A has a gesture to PROBABILITY, but could be clearer.  Micro-decisions accumulating towards greater probability"
+ },
+ "Rule 1 PROTECT CAPITAL": {
+  "pick": [
+   "C"
+  ],
+  "redo": {
+   "D": 2,
+   "B": 2,
+   "A": 1
+  },
+  "note": "keep c, but remove the double protect capital.  redo a as c but the style of a.  for b, try what you have but try it more like c. redo d based on the comments."
+ },
+ "Speedbumps": {
+  "pick": [
+   "A",
+   "D"
+  ],
+  "redo": {
+   "C": 1,
+   "B": 1
+  },
+  "note": ""
+ },
+ "Trade Thesis": {
+  "pick": [],
+  "redo": {
+   "C": 1,
+   "A": 1,
+   "B": 1,
+   "D": 1
+  },
+  "note": "d is interesting, but none of them work well"
+ },
+ "Binary Events": {
+  "pick": [
+   "A"
+  ],
+  "redo": {
+   "C": 1,
+   "D": 1,
+   "B": 1
+  },
+  "note": "redo b,c,d similar to a.  try different versions."
+ },
+ "Index Trends": {
+  "pick": [
+   "A",
+   "B"
+  ],
+  "redo": {
+   "D": 1,
+   "C": 1
+  },
+  "note": "i don't think any quite capture the probability of success part.  "
+ },
+ "Macro Data Drops": {
+  "pick": [],
+  "redo": {
+   "A": 1
+  },
+  "note": "a is interesting b/c it relates to Binary Events but the drops could be emphasized more.  d is interesting b/c it's showing the impact a drop can have, although the line is a HR rather "
+ }
+}

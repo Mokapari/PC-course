@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Your trade builder · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+/* Your trade builder (Av, 12 Nov): the whole trade plan, one row per step
+   of the step map (dev/step-map.html), in course order. A row fills in when
+   the student answers that step right themselves in a chapter's trade plan
+   builder (lesson.js, planCard, saved under Store "tb"); worked steps do not
+   count. The latest right answer wins. Steps not built yet show their chapter. */
+.tb-count { display: flex; align-items: baseline; gap: 12px; margin: 18px 0 8px; }
+.tb-count b { font: 700 54px/1 var(--big, "D-DIN Condensed"); color: var(--red); }
+.tb-mod { margin: 34px 0 0; padding-top: 10px; border-top: 2px solid var(--ink); font: 700 12px var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.tb-list { list-style: none; margin: 0; padding: 0; }
+.tb-step { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 14px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tb-n { font: 700 30px/1 var(--big, "D-DIN Condensed"); color: var(--dim); }
+.tb-step.on .tb-n { color: var(--red); }
+.tb-step h3 { margin: 0; font-size: 19px; }
+.tb-step .what { color: var(--dim); font-size: 15px; margin: 4px 0 0; }
+.tb-ans { margin: 10px 0 0; font-size: 17px; font-weight: 700; }
+.tb-ans .tick { color: var(--red); }
+.tb-from { color: var(--dim); font-size: 13px; margin: 2px 0 0; }
+.tb-why { font-size: 15px; margin: 8px 0 0; max-width: 62ch; }
+.tb-rule { margin: 8px 0 0; padding-left: 12px; border-left: 3px solid var(--red); font-size: 15px; max-width: 62ch; }
+.tb-hb { font: 600 13px var(--display); color: var(--dim); margin: 6px 0 0; }
+.tb-step.off h3 { color: var(--dim); }
+.tb-step .open { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--dim); }
+.tb-step .open a { color: var(--ink); }
+@media print { .tb-step { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap deck">
+  <p><a class="sub" id="back" href="index.html">← The course</a></p>
+  <div class="kicker">PROTECT CAPITAL</div>
+  <h1>Your trade builder</h1>
+  <p class="intro">The whole trade plan, step by step, in the order you will run it. Each chapter's trade plan builder adds its step. When you answer a step right yourself, it lands here with your answer, why, and where it is in the Handbook. By Chapter 19 it is the whole process, filled in by you.</p>
+  <div class="tb-count"><b id="n">0</b><span id="of"></span></div>
+  <div id="host"></div>
+  <p class="foot"><button class="btn" onclick="print()">Print it</button></p>
+</main>
+<script src="assets/store.js"></script>
+<script src="assets/course.js"></script>
+<script>
+const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k === "href") e.href = v; else if (v != null) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c)); return e; };
+document.getElementById("back").href = Course.link("index.html");
+// The step map (dev/step-map.html, Av, 5 Nov), in course order. key: the
+// builder's step key (lesson.js planSteps); steps 8 on are not built yet.
+// hb: chapter, section heading, print page, read from hb.txt.
+const STEPS = [
+  ["r", "ch01", "The R-Value", "Gain at the target over loss at the stop: at least 2.0.", "Principle #2: Methodology Based on Probability", 34],
+  ["time", "ch01", "The timeframe", "Your thesis timeframe, doubled.", "4. Establish the Timeframe", 40],
+  ["events", "ch01", "The calendar", "Binary events inside your window: does one kick the trade out?", "5. Identify All Known Possible Binary Events Within Your Trade Thesis Timeframe", 40],
+  ["index", "ch01", "The index", "In trend with the index, or counter-trend with no reason?", "6. Review Related Index Trends", 40],
+  ["level", "ch02", "The level", "Is the break confirmed: a daily close, or an intraday poke?", "Key Takeaways", 64],
+  ["tier2", "ch03", "Tier 2", "The weather report. It never kicks a trade out; Tier 1 decides.", "Key Takeaways", 70],
+  ["state", "ch04", "Your state", "Name your state before you enter.", "Key Takeaways", 83],
+  ["speedbumps", "ch05", "Speedbumps", "The POC and the SD lines between entry and target."],
+  ["expiration", "ch06", "The expiration", "At least thirty days, earnings checked against it."],
+  ["guardrails", "ch08", "The guardrails", "Trade size, stop distance, minimum move, Absolute Gain, Absolute Loss."],
+  ["edge", "ch10", "Edge or middle", "Is the trade at the edge of a Battlezone?"],
+  ["oneup", "ch11", "1Up and 2Up", "Find 1Up and 2Up (or 1Down and 2Down), with room between them."],
+  ["setup", "ch12", "The setup and the size", "Name the setup, then adjust the size for what is not perfect."],
+  ["stop", "ch14", "The stop", "Set it by Stop Choice; it triggers on the daily close only."],
+  ["rank", "ch15", "Rank the candidates", "Smallest projected loss first, then the better Stop Choice."],
+  ["scale", "ch16", "The first scale", "Plan the first scale, and the 3-day Time Stop behind it."],
+  ["morning", "ch17", "The morning gates", "The 1% market gap, no nested orders, the first 5 minutes, the first hour."],
+  ["prescreen", "ch18", "The pre-screen", "Five checks before you open a chart."],
+  ["whole", "ch19", "The whole process", "Start to finish on a fresh chart: your own plan."],
+];
+fetch("content/course.json").then(r => r.json()).then(C => {
+  const lesson = {}, modOf = {};
+  C.modules.forEach(m => m.lessons.forEach(l => { lesson[l.id] = l; modOf[l.id] = m; }));
+  const host = document.getElementById("host");
+  let filled = 0, lastMod = null, list;
+  STEPS.forEach(([key, ch, name, what, head, page], i) => {
+    const m = modOf[ch];
+    if (m !== lastMod) { host.append(h("div", { class: "tb-mod", text: `Module ${m.n} · ${m.title}` })); list = h("ol", { class: "tb-list" }); host.append(list); lastMod = m; }
+    const rec = Store.get("tb", key, null), n = +ch.slice(2), title = lesson[ch].title.replace(/^\d+\.\s*/, "");
+    const body = h("div", {}, h("h3", { text: name }), h("p", { class: "what", text: what }));
+    if (rec) {
+      filled++;
+      body.append(h("p", { class: "tb-ans" }, h("span", { class: "tick", text: "✓ " }), rec.ans),
+        h("p", { class: "tb-from", text: `${rec.plan}, Chapter ${+rec.ch.slice(2)}` }),
+        h("p", { class: "tb-why", text: rec.why }));
+      if (rec.rule) body.append(h("blockquote", { class: "tb-rule", text: rec.rule }));
+    } else if (page) {
+      body.append(h("p", { class: "open" }, "Not answered yet. ", h("a", { href: Course.link(`lesson.html?l=${ch}#practice`), text: `Chapter ${n}, Practice` })));
+    } else body.append(h("p", { class: "open", text: `Opens in Chapter ${n}, Module ${m.n}.` }));
+    if (page) body.append(h("p", { class: "tb-hb", text: `HB Chapter ${n} · ${title} · ${head} · p. ${page}` }));
+    list.append(h("li", { class: "tb-step " + (rec ? "on" : page ? "" : "off") }, h("div", { class: "tb-n", text: String(i + 1) }), body));
+  });
+  document.getElementById("n").textContent = filled;
+  document.getElementById("of").textContent = `of ${STEPS.length} steps filled in`;
+});
+</script>
+</body>
+</html>

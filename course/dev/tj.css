@@ -1,0 +1,208 @@
+/* The trade journal book pages (Av, 9 Nov): white page, black ink, red for stop
+   conditions only. 8.5 x 11 by default, body.s7x10 for the 7 x 10 print. */
+@font-face { font-family: "D-DIN"; src: url("../media/fonts/d-din/D-DIN.otf") format("opentype"); font-weight: 400; }
+@font-face { font-family: "D-DIN"; src: url("../media/fonts/d-din/D-DIN-Bold.otf") format("opentype"); font-weight: 700; }
+@font-face { font-family: "D-DIN Condensed"; src: url("../media/fonts/d-din/D-DINCondensed-Bold.otf") format("opentype"); font-weight: 700; }
+/* Book type (Av, 11 Nov): the journal follows the HB and WB. EB Garamond for text, labels and headings,
+   Playfair Display for page titles as the WB chapter titles, Montserrat for numerals and the page number,
+   D-DIN only where numbers are written or read. Installed files by name, one weight band each, so the real
+   Bold embeds and nothing is faked; Noto Sans Symbols 2 for any glyph Garamond lacks (as the WB). */
+@font-face { font-family: "TJ Text"; src: local("EBGaramond-Regular"), local("EB Garamond Regular"); font-weight: 100 549; }
+@font-face { font-family: "TJ Text"; src: local("EBGaramond-Bold"), local("EB Garamond Bold"); font-weight: 550 1000; }
+@font-face { font-family: "TJ Text"; src: local("EBGaramond-Italic"), local("EB Garamond Italic"); font-weight: 100 549; font-style: italic; }
+@font-face { font-family: "TJ Text"; src: local("EBGaramond-BoldItalic"), local("EB Garamond Bold Italic"); font-weight: 550 1000; font-style: italic; }
+@font-face { font-family: "TJ Mont"; src: local("Montserrat-Regular"), local("Montserrat Regular"); font-weight: 100 549; }
+@font-face { font-family: "TJ Mont"; src: local("Montserrat-Bold"), local("Montserrat Bold"); font-weight: 550 1000; }
+@font-face { font-family: "TJ Disp"; src: local("PlayfairDisplay-Regular"), local("Playfair Display Regular"); font-weight: 100 549; }
+@font-face { font-family: "TJ Disp"; src: local("PlayfairDisplay-Bold"), local("Playfair Display Bold"); font-weight: 550 1000; }
+@font-face { font-family: "TJ Sym"; src: local("NotoSansSymbols2-Regular"), local("Noto Sans Symbols 2"); }
+:root { --ink: #111; --dim: #5d5a55; --faint: #8c8881; --rule: #c9c6c0; --red: #C72026;
+  --ui: Inter, system-ui, sans-serif;
+  --sans: "TJ Text", "TJ Sym", serif; --text: var(--sans);
+  --disp: "TJ Disp", "TJ Text", "TJ Sym", serif;
+  --mont: "TJ Mont", "TJ Sym", sans-serif;
+  --num: "D-DIN", "TJ Mont", "TJ Sym", sans-serif; --big: var(--mont);
+  --hair: .5pt; --ink-rule: .75pt;
+  /* 8.5 x 11 */
+  --w: 8.5in; --h: 11in; --mt: .5in; --mb: .45in; --mi: .75in; --mo: .5in; --fs: 10pt; --wl: .28in; }
+body.s7x10 { --w: 7in; --h: 10in; --mt: .42in; --mb: .36in; --mi: .7in; --mo: .45in; --fs: 10pt; --wl: .26in; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #e9e7e3; color: var(--ink); font-family: var(--ui); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+/* screen */
+.top { max-width: 1500px; margin: 0 auto; padding: 24px 24px 8px; }
+.top h1 { font: 800 28px/1.1 var(--ui); margin: 0 0 8px; }
+.top p { max-width: 900px; margin: 0 0 8px; font-size: 15px; line-height: 1.5; color: #333; }
+.top .btns a { display: inline-block; font: 600 13px var(--ui); padding: 6px 12px; border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none; margin: 4px 6px 4px 0; }
+.top .btns a.on { background: var(--ink); color: #fff; }
+.spread { display: flex; justify-content: center; gap: 2px; padding: 12px 24px 28px; }
+.fit { max-width: 1500px; margin: 0 auto; padding: 0 24px; font: 600 13px var(--ui); }
+.fit.over { color: var(--red); }
+.notes { max-width: 1100px; margin: 0 auto 60px; padding: 0 24px; }
+.notes h2 { font: 800 18px var(--ui); border-top: 2px solid var(--ink); padding-top: 8px; }
+.notes textarea { width: 100%; min-height: 140px; font: 15px/1.45 var(--ui); padding: 8px; border: 1px solid #bbb; border-radius: 0; }
+.notes .saved { font-size: 12px; color: var(--dim); height: 16px; }
+
+/* the book page */
+.pg { width: var(--w); height: var(--h); background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.15); display: flex; flex-direction: column; overflow: hidden; font-size: var(--fs); line-height: 1.3; padding: var(--mt) var(--mi) var(--mb) var(--mo); }
+.pg.recto { padding: var(--mt) var(--mo) var(--mb) var(--mi); }
+.pg > * { flex: none; }
+.pg .grow { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+
+.hd { display: flex; align-items: flex-end; justify-content: space-between; gap: 10pt; border-bottom: 3px solid var(--ink); padding-bottom: 4pt; }
+.hd h1 { margin: 0; font: 800 2.5em/0.9 var(--sans); letter-spacing: -.02em; }
+.hd .meta { text-align: right; font: 600 .82em/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.hd .meta b { font-weight: 800; }
+.kick { display: flex; justify-content: space-between; white-space: nowrap; gap: 8pt; font: 600 .78em var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin: 3pt 0 0; }
+
+.sec { margin-top: 5.5pt; }
+.h { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; border-top: 2px solid var(--ink); padding-top: 3pt; margin-bottom: 3pt; }
+.h h2 { margin: 0; font: 800 .86em var(--sans); letter-spacing: .13em; text-transform: uppercase; }
+.h h2 .n { font: 700 1.5em/1 var(--big); margin-right: 4pt; letter-spacing: 0; }
+.h h2.stop { color: var(--red); }
+.h .src { font: 500 .74em var(--sans); letter-spacing: .08em; color: var(--faint); text-transform: uppercase; white-space: nowrap; }
+.rule { font-size: .86em; line-height: 1.32; color: #222; margin: 3pt 0 0; }
+.rule .red, .red { color: var(--red); }
+.rule b { font-weight: 700; }
+.num { font-family: var(--num); }
+
+/* fill-ins */
+.cb { display: inline-block; width: 1.05em; height: 1.05em; border: 1.3px solid var(--ink); vertical-align: -.2em; margin-right: 3pt; background: #fff; }
+.fl { display: inline-block; border-bottom: 1px solid var(--ink); height: 1.2em; vertical-align: bottom; }
+.lbl { font: 600 .74em var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.checks { display: flex; flex-wrap: wrap; gap: 4pt 10pt; }
+.checks span { white-space: nowrap; }
+
+/* SOH */
+.soh { border: 2.5px solid var(--ink); padding: 4pt 8pt; margin-top: 6pt; display: grid; grid-template-columns: auto 1fr; column-gap: 8pt; align-items: center; }
+.soh .cb { width: 1.6em; height: 1.6em; border-width: 2px; margin: 0; }
+.soh b { font: 800 1.12em var(--sans); letter-spacing: .02em; }
+.soh .why { display: flex; align-items: flex-end; gap: 4pt; margin-top: 4pt; }
+.soh .why .fl { flex: 1; }
+.soh small { display: block; font-size: .82em; color: var(--dim); margin-top: 2pt; }
+
+/* gap boxes */
+.gap { display: grid; grid-template-columns: repeat(3, 1fr) 1.5fr; gap: 8pt; align-items: end; }
+.gap .ix { border-bottom: 1px solid var(--ink); height: calc(var(--wl) * 1.05); display: flex; align-items: flex-end; justify-content: space-between; padding-bottom: 2pt; }
+.gap .ix span { font: 600 .74em var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+
+.banner { background: var(--ink); color: #fff; font: 800 .82em var(--sans); letter-spacing: .1em; text-transform: uppercase; padding: 4pt 7pt; margin-top: 6pt; text-align: center; }
+
+/* writing tables */
+table { border-collapse: collapse; width: 100%; }
+th { text-align: left; font: 700 .7em/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); padding: 0 4pt 2pt 0; border-bottom: 1.5px solid var(--ink); vertical-align: bottom; }
+td { height: var(--wl); border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule); padding: 0 4pt; vertical-align: bottom; font-size: .82em; color: var(--faint); }
+td:last-child { border-right: 0; }
+td.opt { font: 600 .74em var(--sans); letter-spacing: .04em; white-space: nowrap; }
+
+/* formula lines */
+.fx { display: grid; grid-template-columns: auto 1fr; gap: 3pt 8pt; align-items: end; margin-top: 4pt; font-size: .9em; }
+.fx > div:nth-child(odd) { font-weight: 700; white-space: nowrap; padding-bottom: 2pt; }
+.fx .line { display: flex; align-items: flex-end; gap: 4pt; white-space: nowrap; height: var(--wl); padding-bottom: 2pt; font-family: var(--num); }
+.fx .line .fl { flex: 1; min-width: .45in; }
+.fx .line .fl.s { flex: 0 0 .55in; }
+
+/* evening */
+.tasks { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto); grid-auto-flow: column; gap: 3pt 12pt; counter-reset: t; }
+.tasks div { counter-increment: t; display: flex; align-items: baseline; gap: 4pt; }
+.tasks div::before { content: counter(t); font: 700 1.2em/1 var(--big); width: .7em; }
+.counts { display: flex; gap: 12pt; margin-top: 5pt; align-items: flex-end; }
+.counts span { display: flex; align-items: flex-end; gap: 4pt; white-space: nowrap; }
+.counts .fl { width: .4in; }
+.ds { display: inline-flex; gap: 2pt; }
+.ds i { font: 700 .72em var(--sans); font-style: normal; border: 1.2px solid var(--ink); padding: 0 2pt; color: var(--ink); }
+
+/* worksheet */
+.ws { border: 1.5px solid var(--ink); padding: 4pt 7pt 4pt; margin-top: 5pt; }
+.ws .wh { display: flex; align-items: flex-end; gap: 10pt; flex-wrap: wrap; }
+.ws .wh .t { font: 800 .86em var(--sans); letter-spacing: .13em; text-transform: uppercase; }
+.ws .wh .sym { display: flex; align-items: flex-end; gap: 4pt; } .ws .wh .sym .fl { width: .85in; }
+.lv { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 6pt; margin-top: 4pt; }
+.lv div { border-bottom: 1px solid var(--ink); height: var(--wl); display: flex; align-items: flex-start; }
+.lv div span { font: 600 .68em/1.15 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--faint); }
+.road { display: flex; flex-wrap: wrap; gap: 2pt 10pt; margin-top: 3pt; align-items: flex-end; font-size: .88em; }
+.road .fl { width: .45in; }
+.gt td { font-size: .84em; color: var(--ink); vertical-align: middle; }
+.gt td.g { font: 700 1.3em/1 var(--big); width: 1.2em; color: var(--ink); border-right: 0; padding-left: 0; }
+.gt td.w { width: 34%; }
+.gt td.r { width: 15%; }
+.gt td.s { width: 15%; font: 700 .76em var(--sans); letter-spacing: .03em; color: var(--red); text-transform: uppercase; white-space: nowrap; }
+.gt td .sub { color: var(--dim); font-size: .92em; }
+.size { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 2pt 5pt; margin-top: 3pt; font-family: var(--num); font-size: .92em; }
+.size .k { font: 700 .8em var(--sans); letter-spacing: .06em; text-transform: uppercase; margin-right: 2pt; }
+.size .fl { width: .28in; }
+.size .fl.m { width: .6in; }
+.size small { font: 500 .78em var(--sans); color: var(--dim); }
+.order { display: flex; align-items: flex-end; gap: 6pt; margin-top: 3pt; }
+.order span { display: flex; align-items: flex-end; gap: 4pt; white-space: nowrap; }
+.order .fl { flex: 1; }
+
+.lines { flex: 1; min-height: calc(var(--wl) * 2); background-image: linear-gradient(to bottom, transparent calc(var(--wl) - 1px), var(--rule) calc(var(--wl) - 1px)); background-size: 100% var(--wl); }
+
+.ft { display: flex; justify-content: space-between; gap: 12pt; border-top: 1px solid var(--rule); padding-top: 3pt; margin-top: 6pt; font-size: .74em; color: var(--dim); }
+.ft b { color: var(--ink); }
+.recto .ft { flex-direction: row-reverse; }
+
+@media print {
+  html, body { background: #fff; }
+  .top, .notes, .fit, .part { display: none !important; }
+  .spread { display: block; padding: 0; }
+  .pg { box-shadow: none; break-after: page; }
+}
+
+/* ?nofolio, the Affinity masters (Av, 10 Nov): no printed page number, 0.4 in kept clear at the outer end of the
+   footer for Affinity's, the rule still full width */
+body.nofolio .folio { visibility: hidden; }  /* its 0.4 in slot stays: Affinity's number goes there */
+
+/* Page numbers: D-DIN Bold 9 pt on every printed page, to match Affinity's field on the masters (Av, 10 Nov) */
+.ft .folio { font: 700 9pt/1 var(--num) !important; color: var(--ink); align-self: center; }
+/* the running footer (TJ.footers, Av, 10 Nov): left page number then title, right page refs then number */
+.ft.run { flex-direction: row !important; align-items: baseline; }
+.ft.run .folio { display: inline-block; width: .4in; flex: none; }  /* one slot on every page, so the footer text starts in the same place on one-off pages and masters (Av, 10 Nov) */
+.recto .ft.run .folio { text-align: right; }
+.ft.run > span:last-child { text-align: right; }
+
+/* ===== The book layer (Av, 11 Nov): the journal set as the HB and WB =====
+   Measured from the print PDFs: text 10 to 11 pt EB Garamond, headings Garamond Bold, labels and running
+   heads 8 pt Garamond small capitals, chapter titles Playfair Display, the page number Montserrat 9 pt alone
+   at the outer foot. Hairlines in place of heavy rules; no black band. TJ.book() in tj.js turns every
+   capitals label into small capitals and sets each size to one the books use. */
+.pg { position: relative; font-family: var(--text); font-size: var(--fs); line-height: 1.25; }
+.hd { border-bottom: var(--ink-rule) solid var(--ink); padding-bottom: 3pt; }
+.hd h1 { font: 400 24pt/1 var(--disp); letter-spacing: 0; }
+.hd .meta { font-weight: 400; }
+.hd .meta b { font-weight: 700; }
+.kick { font-weight: 400; color: var(--dim); }
+.h { border-top: var(--hair) solid var(--ink); padding-top: 3pt; }
+.h h2 { font: 700 1.1em var(--text); letter-spacing: 0; text-transform: none; }
+.h h2 .n { font: 700 1em/1 var(--mont); margin-right: 5pt; }
+.h .src { font-weight: 400; }
+.rule { color: var(--ink); line-height: 1.25; }
+.lbl, th, .gap .ix span, .lv div span, .ws .wh .t, .soh .lbl { font-weight: 400; }
+.cb { border-width: var(--ink-rule); }
+.soh { border: var(--ink-rule) solid var(--ink); }
+.soh b { font: 700 1.1em var(--text); letter-spacing: 0; }
+.soh .cb { border-width: 1pt; }
+.banner { background: none; color: var(--ink); font-weight: 400; border-top: var(--hair) solid var(--ink); border-bottom: var(--hair) solid var(--ink); padding: 3pt 0; }
+th { border-bottom: var(--ink-rule) solid var(--ink); color: var(--dim); }
+td { border-bottom: var(--hair) solid var(--rule); border-right: var(--hair) solid var(--rule); }
+.ws { border: var(--hair) solid var(--ink); }
+.ds i { border-width: var(--hair); font-weight: 400; }
+.tasks div::before { font: 700 1em/1 var(--mont); }
+.gt td.g { font: 700 1em/1 var(--mont); }
+.gt td.s, .size .k, td.opt { font-weight: 400; }
+
+/* running head: 8 pt small capitals in the top margin, at the outer edge (WB) */
+.rh { position: absolute; top: calc(var(--mt) * .42); left: var(--mo); right: var(--mi); font: 400 8pt/1 var(--text);
+  font-variant-caps: all-small-caps; letter-spacing: .06em; color: var(--ink); text-align: left; }
+.recto .rh { left: var(--mi); right: var(--mo); text-align: right; }
+/* the foot: the page number alone at the outer edge, Montserrat 9 pt (WB); a quote, if the page carries one,
+   sits at the inner side in Garamond italic */
+.ft, .ft.run { border-top: 0; padding-top: 0; color: var(--dim); }
+.ft .folio, .ft.run .folio { font: 400 9pt/1 var(--mont) !important; color: var(--ink); }
+.ft .qt { font: italic 400 8pt/1.2 var(--text); color: var(--dim); }
+.rule.red, .rule .red, .red, .h h2.stop { color: var(--red); }
+.sec { margin-top: 4pt; }
+.h { padding-top: 2.5pt; margin-bottom: 2pt; }
+.h h2 { line-height: 1.15; }
+.pg td.o, .pg td.opt, .pg .led td.o, .pg .reg td.o { font-weight: 400; }

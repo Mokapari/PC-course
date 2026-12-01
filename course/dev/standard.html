@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The content standard</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (31 Oct): one standard for how much content a chapter
+     and a module carry. A proposal until Av approves it; then it moves into
+     OUTLINE.md and CLAUDE.md. Notes save to edits/standard.json. */
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 70ch; }
+  .sec ul { padding-left: 1.1em; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--mono); white-space: nowrap; }
+  td.now { color: var(--dim); }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .notes textarea { min-height: 120px; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · proposal for Av, 31 Oct</div><h1>The content standard</h1>
+    <p class="lede">One standard for every chapter and module, so content stops drifting. Every number comes from the course research in <code>research/reports/</code>, named under each section; your decisions are marked as yours. Where the research gives no number, none is set. Once you approve it, it goes into OUTLINE.md and CLAUDE.md and every chapter is built and checked against it. Notes save to <code>course/dev/edits/standard.json</code>.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+// [title, html]
+const SECS = [
+["Who does what",
+ `<table><tr><th>Product</th><th>Its job</th><th>Rule</th></tr>
+ <tr><td>Handbook</td><td>Teaches the method in his words</td><td>The source. If the course disagrees, the book wins.</td></tr>
+ <tr><td>Course</td><td>Trains the student to use it</td><td>Fresh content: new explanations, new cases, new decisions. Not the HB again.</td></tr>
+ <tr><td>Workbook</td><td>Practice exercises on paper</td><td>The course never repeats a WB exercise.</td></tr>
+ <tr><td>App</td><td>Drill training, a few minutes a day</td><td>Same skills as the course, short rounds, spaced review.</td></tr></table>
+ <p>Your sales line, if it stays true of every module: the course goes beyond the Handbook and works alongside it. <span class="ev">Evidence: companion courses sell application, not repetition; a second copy of a book sells only to people who want the format.</span></p>`],
+["How much of the Handbook a chapter uses",
+ `<table><tr><th>Measure</th><th>Standard</th><th>Module 1 now</th></tr>
+ <tr><td>HB words quoted word for word, share of the chapter's course text</td><td class="num">20% or less</td><td class="now num">26 to 34%</td></tr>
+ <tr><td>Learn segments</td><td>One per principle in the HB chapter, so the count follows the chapter</td><td class="now">More than the principles: stories and side points get their own cards</td></tr>
+ <tr><td>His stories</td><td class="num">1 per principle at most</td><td class="now">Most retold</td></tr></table>
+ <ul><li><b>The 20% is spent on</b> his rules, definitions and signature lines, each with the HB page.</li>
+ <li><b>Everything else is fresh:</b> the course's own explanation, worked charts, cases and answers (placeholders such as Stock XYZ, never invented results).</li>
+ <li><b>A story stays</b> only if it carries the principle; one that only entertains is cut. The rest is left to the book.</li></ul>
+ <p><span class="ev">Research: Course chapter value, recommendation 1 (20% ceiling; companions sell application, not repetition); Course teaching and structure, lesson template (one segment per HB principle) and tone (one story per principle; interesting but irrelevant material hurts learning, g = -0.33).</span></p>`],
+["A chapter: about 30 minutes",
+ `<table><tr><th>Part</th><th>Standard</th></tr>
+ <tr><td>Framing line</td><td>One line that ties the chapter to its theme (you, 31 Oct)</td></tr>
+ <tr><td>Before You Begin</td><td>Prediction questions, not graded</td></tr>
+ <tr><td>Learn, one segment per principle</td><td>His words for the rule; one annotated chart making one point; a short narrated video that ends on the exercise it explained; one retrieval check straight after, with Insider info</td></tr>
+ <tr><td>Faded practice</td><td>One step left open, then a clean chart</td></tr>
+ <tr><td>Chapter drill</td><td>1 to 3 minutes</td></tr>
+ <tr><td>Recap</td><td>The HB Summary and Key Takeaways; back to Before You Begin, their first answer beside their answer now</td></tr>
+ <tr><td>Grade and stamp</td><td></td></tr></table>
+ <p>About 30 minutes, drills and tests included, so about 10 to 12 active hours for the intro. Length follows the HB chapter: more principles, more segments. Weak segments are cut rather than padded. Module 1 now: 107 to 151 questions a chapter.</p>
+ <p><b>One change from the research:</b> its lesson template includes the Workbook parts. Your rule (no WB exercise repeated) replaces them with the faded practice and drill above.</p>
+ <p><span class="ev">Research: Intro length and module pricing (about 30 minutes a chapter; cut rather than pad); Course teaching and structure, lesson template; Interactive web teaching methods (short video ending on its exercise, Guo 2014, 6.9 million edX sessions).</span></p>`],
+["Every exercise earns its place",
+ `<ul><li><b>The student decides something:</b> predict, choose, place, compute, judge. Nothing that only reveals or moves.</li>
+ <li><b>New questions, not repeats.</b> A rule comes back as a new situation each time.</li>
+ <li><b>Every wrong option has its own why,</b> naming the mistake it shows, with one HB line and page.</li>
+ <li><b>Graded on process, never profit,</b> and the decision is graded before the outcome is shown.</li>
+ <li><b>Pitched at about 85% right</b> on first try.</li>
+ <li><b>No WB exercise repeated</b> (your rule), checked by the overlap report.</li>
+ <li><b>The test:</b> if a student did it perfectly, would they have practised the chapter's principle? If not, it goes.</li></ul>
+ <p><span class="ev">Research: testing transfers to new questions (d = 0.40) but not when first-try accuracy is poor; training is most efficient near 85% right; explained feedback per wrong option (Van der Kleij, Mertens); the top course complaints are exercises at the wrong level and generic feedback; interactivity pays when the learner must decide.</span></p>`],
+["A module",
+ `<table><tr><th>Part</th><th>Standard</th></tr>
+ <tr><td>Module brief</td><td>One screen recapping the terms it assumes; its framing lines tied to the themes of its chapters</td></tr>
+ <tr><td>Warm-up</td><td>5 to 8 mixed questions from earlier modules</td></tr>
+ <tr><td>Chapters</td><td>3 or 4, in HB order</td></tr>
+ <tr><td>Drills</td><td>5 to 8 scored, timed drills from the module's charts, with a mastery stamp</td></tr>
+ <tr><td>Case or scenarios</td><td>One case study, or 5 to 10 judgement scenarios graded on process</td></tr>
+ <tr><td>Playbook cards</td><td>What the student keeps, feeding the pre-trade page</td></tr>
+ <tr><td>Module test</td><td>Mixed, drawing on earlier modules too</td></tr></table>
+ <p>Next module opens on passing the test or after seven days, whichever comes first. Module 1 is free and built to exactly the paid standard (you, 31 Oct).</p>
+ <p><span class="ev">Research: Course teaching and structure, module template and release (floor, not ceiling); Intro length and module pricing (free module as the sample).</span></p>`],
+["What makes a module feel worth $99",
+ `<ul><li>Worked cases, drills the student finishes with an answer check, specific feedback, and something they keep.</li>
+ <li>The student sees their own gain: first answer beside answer now, mastery stamps. Never a trading result.</li>
+ <li>The module page states counts the buyer can check: chapters, worked charts, drills, scenarios.</li>
+ <li>Video: his voice over the charts and diagrams. Never his face (you, 31 Oct).</li>
+ <li>Nothing that is merely fine. Cut it rather than pad.</li></ul>
+ <p><span class="ev">Research: Course chapter value (buyers praise organised, practical courses with worked cases and a question after each video; effort feels like poorer learning unless the gain is shown; no study prices a feature, so $99 is a design target); Intro length and module pricing (counts, not hours).</span></p>`],
+["Order of work for each chapter",
+ `<ol><li>Pick the 2 or 3 skills from the HB chapter.</li>
+ <li>Write the content: the explanation, the cases, the decisions. Fresh, checked against the HB.</li>
+ <li>Write the video scripts from that content, in his voice, signature lines kept.</li>
+ <li>Build the exercises to the rules above.</li>
+ <li>Check: the numbers on this page, the overlap report, books win.</li>
+ <li>Then presentation: diagrams, cards, video look.</li></ol>`],
+];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/standard", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/standard.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

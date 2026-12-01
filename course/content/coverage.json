@@ -1,0 +1,435 @@
+{
+ "ch01": {
+  "draft": true,
+  "basis": "Share of the HB chapter's words, before its Summary and Key Takeaways, whose idea the course explains (video, step through, cards) and whose idea the student has to use (try cards, checks, drill, practice, test). Judged by Claude paragraph by paragraph, 2 Nov: tools/coverage_judge.py.",
+  "covered": [
+   {
+    "hb": "Principle #1, with Why You Need a Methodology, Methodology Builds Repetition and What It Means in Real Time",
+    "part": "P1"
+   },
+   {
+    "hb": "Principle #2: confirmation bias, the road map, the five steps for every trade",
+    "part": "P2"
+   },
+   {
+    "hb": "Principle #3: the story does not matter, the battery company, price as the data point",
+    "part": "P3"
+   },
+   {
+    "hb": "Principle #4: planning the trip, the six logic steps",
+    "part": "P4"
+   },
+   {
+    "hb": "Key Takeaways",
+    "part": "Recap"
+   }
+  ],
+  "hbOnly": [
+   {
+    "hb": "Principle #1, Summary",
+    "what": "Replacing emotion is a habit built by repetition",
+    "page": 31
+   },
+   {
+    "hb": "Principle #1, Summary",
+    "what": "His first five years as a professional, trying every methodology",
+    "page": 31
+   },
+   {
+    "hb": "Principle #2: Methodology Based on Probability",
+    "what": "The most successful traders follow a probability model they can measure against",
+    "page": 33
+   },
+   {
+    "hb": "Principle #2: Methodology Based on Probability",
+    "what": "When he deviates from the process, he sees what went wrong and corrects it",
+    "page": 33
+   },
+   {
+    "hb": "Principle #3: Story vs. Price",
+    "what": "Everyone reaches their own conclusions: whose story moves price?",
+    "page": 36
+   },
+   {
+    "hb": "Principle #4: Stops, Targets, and Timeframes",
+    "what": "The point is unyielding: without a framework there are no consistent returns",
+    "page": 38
+   }
+  ],
+  "adds": "Before You Begin, the chapter drill, practice, the chapter test and the commitment are new for the course.",
+  "verbatim": {
+   "hbCarried": 19,
+   "courseVerbatim": 25,
+   "source": "tools/hb_coverage.py, 1 Nov: 8 or more words in a row matching the HB. Limit: 20% of the HB chapter."
+  },
+  "explained": 91,
+  "practised": 69
+ },
+ "ch02": {
+  "draft": true,
+  "basis": "Share of the HB chapter's words, before its Summary and Key Takeaways, whose idea the course explains (video, step through, cards) and whose idea the student has to use (try cards, checks, drill, practice, test). Judged by Claude paragraph by paragraph, 2 Nov: tools/coverage_judge.py.",
+  "covered": [
+   {
+    "hb": "“PROTECT CAPITAL”: five years, five phones, the mentor",
+    "part": "P1"
+   },
+   {
+    "hb": "The Rules Were Born, Core Trading Rule #1, Capital Is Your Ticket to the Game",
+    "part": "P1"
+   },
+   {
+    "hb": "Core Trading Rule #2: three questions, the .300 hitter, the two tiers",
+    "part": "P2"
+   },
+   {
+    "hb": "Core Trading Rule #3, Derivatives, Price Discovery, The Professional Mindset",
+    "part": "P3"
+   },
+   {
+    "hb": "Core Trading Rule #4, A Note on Timing and Market Beliefs",
+    "part": "P4"
+   },
+   {
+    "hb": "Core Trading Rule #5: backwards, sixty to ninety days, newest candle first",
+    "part": "P5"
+   },
+   {
+    "hb": "Key Takeaways",
+    "part": "Recap"
+   }
+  ],
+  "hbOnly": [
+   {
+    "hb": "Chapter opening",
+    "what": "The pressure of supporting a family as a young broker",
+    "page": 44
+   },
+   {
+    "hb": "Chapter opening",
+    "what": "His mentor on the tone and the audience of a stock",
+    "page": 45
+   },
+   {
+    "hb": "Chapter opening",
+    "what": "How his mentor dealt with a broken rule",
+    "page": 45
+   },
+   {
+    "hb": "Chapter opening",
+    "what": "Humility and a teachable spirit",
+    "page": 46
+   },
+   {
+    "hb": "Chapter opening",
+    "what": "Two decades working with his mentor",
+    "page": 46
+   },
+   {
+    "hb": "The Rules Were Born",
+    "what": "A sense of inevitability backed by data",
+    "page": 47
+   },
+   {
+    "hb": "Core Trading Rule #1: PROTECT CAPITAL",
+    "what": "Being honest about why you trade: the slot machine thrill",
+    "page": 48
+   },
+   {
+    "hb": "Core Trading Rule #1: PROTECT CAPITAL",
+    "what": "Trading as paid entertainment and a dopamine hit",
+    "page": 48
+   },
+   {
+    "hb": "Core Trading Rule #1: PROTECT CAPITAL",
+    "what": "Traders chasing setups and commentary that agrees with them",
+    "page": 49
+   },
+   {
+    "hb": "Core Trading Rule #1: PROTECT CAPITAL",
+    "what": "Filtering through PROTECT CAPITAL to ride out the tough periods",
+    "page": 50
+   },
+   {
+    "hb": "Bottom Line",
+    "what": "Why the best professionals share PROTECT CAPITAL",
+    "page": 50
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "We are wired to work out small probabilities every day",
+    "page": 50
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "The Microsoft at $200 example",
+    "page": 51
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "Rules set beforehand that force responsibility for your decisions",
+    "page": 51
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "Retail tools with no basis in probability",
+    "page": 52
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "How stops, scaling and timeframes each raise the probability",
+    "page": 52
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "His opinion on headlines was irrelevant: stubborn and proud",
+    "page": 52
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "The effort and mindset shift of accepting the math",
+    "page": 52
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "Trusting probability lowered his anxiety",
+    "page": 53
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "Probability as a universal language",
+    "page": 53
+   },
+   {
+    "hb": "Core Trading Rule #2: Statistical Probability",
+    "what": "Everyone agrees that 2 means two",
+    "page": 54
+   },
+   {
+    "hb": "Core Trading Rule #3: Catching Momentum",
+    "what": "Most investors put a stock on a shelf and hope",
+    "page": 55
+   },
+   {
+    "hb": "Core Trading Rule #3: Catching Momentum",
+    "what": "The industry taught long-term holding, a low-probability structure",
+    "page": 55
+   },
+   {
+    "hb": "Price Discovery",
+    "what": "Pairing price data with levels raises the odds of catching momentum",
+    "page": 57
+   },
+   {
+    "hb": "A Note on Timing and Market Beliefs",
+    "what": "You cannot time the market? You can predict where price may struggle",
+    "page": 57
+   },
+   {
+    "hb": "Price Discovery",
+    "what": "Not calling the exact level: where volume is most likely to come in",
+    "page": 58
+   },
+   {
+    "hb": "The Professional Mindset",
+    "what": "The professional mindset: they do not buy and hope",
+    "page": 58
+   },
+   {
+    "hb": "The Professional Mindset",
+    "what": "What the good professionals use: levels, then probability",
+    "page": 58
+   },
+   {
+    "hb": "Core Trading Rule #4: Price Discovery",
+    "what": "The three rules combined into one repeatable methodology",
+    "page": 61
+   },
+   {
+    "hb": "Core Trading Rule #5: Reading Charts Backwards",
+    "what": "How much the technique reduces bias",
+    "page": 63
+   }
+  ],
+  "adds": "Before You Begin, the chapter drill, practice, the chapter test and the commitment are new for the course.",
+  "verbatim": {
+   "hbCarried": 20,
+   "courseVerbatim": 31,
+   "source": "tools/hb_coverage.py, 1 Nov: 8 or more words in a row matching the HB. Limit: 20% of the HB chapter."
+  },
+  "explained": 65,
+  "practised": 57
+ },
+ "ch03": {
+  "draft": true,
+  "basis": "Share of the HB chapter's words, before its Summary and Key Takeaways, whose idea the course explains (video, step through, cards) and whose idea the student has to use (try cards, checks, drill, practice, test). Judged by Claude paragraph by paragraph, 2 Nov: tools/coverage_judge.py.",
+  "covered": [
+   {
+    "hb": "Probability as the measuring unit, micro-decisions, rules in front of him, the two tiers",
+    "part": "P1"
+   },
+   {
+    "hb": "Pareidolia, direction is the easy part, timing and the pay, the steps stack",
+    "part": "P2"
+   },
+   {
+    "hb": "Variance, the house edge, expectancy, 80% or 45%, the 2.0 minimum",
+    "part": "P3"
+   },
+   {
+    "hb": "Key Takeaways",
+    "part": "Recap"
+   }
+  ],
+  "hbOnly": [
+   {
+    "hb": "A Word on Probability",
+    "what": "Every micro-decision is first about PROTECT CAPITAL, then probability",
+    "page": 67
+   }
+  ],
+  "adds": "Before You Begin, the chapter drill, practice, the chapter test and the commitment are new for the course.",
+  "verbatim": {
+   "hbCarried": 18,
+   "courseVerbatim": 28,
+   "source": "tools/hb_coverage.py, 1 Nov: 8 or more words in a row matching the HB. Limit: 20% of the HB chapter."
+  },
+  "explained": 94,
+  "practised": 94
+ },
+ "ch04": {
+  "draft": true,
+  "basis": "Share of the HB chapter's words, before its Summary and Key Takeaways, whose idea the course explains (video, step through, cards) and whose idea the student has to use (try cards, checks, drill, practice, test). Judged by Claude paragraph by paragraph, 2 Nov: tools/coverage_judge.py.",
+  "covered": [
+   {
+    "hb": "Despite, not without: the five-second switch",
+    "part": "P1"
+   },
+   {
+    "hb": "Fear of Losing: the stop, the Pursuit of Perfection, Failure to Launch, the “F it” stage",
+    "part": "P1"
+   },
+   {
+    "hb": "FOMO and Jealousy, Exuberance, Regret, Hope, Greed",
+    "part": "P2"
+   },
+   {
+    "hb": "Impatience, Anger and Revenge Trading, Final Note: no paper trading, two contracts",
+    "part": "P3"
+   },
+   {
+    "hb": "Key Takeaways",
+    "part": "Recap"
+   }
+  ],
+  "hbOnly": [
+   {
+    "hb": "Trading Despite Emotion",
+    "what": "Emotions as a killer of success in trading and in life",
+    "page": 72
+   },
+   {
+    "hb": "Trading Despite Emotion",
+    "what": "He is not a psychologist",
+    "page": 72
+   },
+   {
+    "hb": "Fear",
+    "what": "Fear as a useful emotion",
+    "page": 73
+   },
+   {
+    "hb": "Fear",
+    "what": "Fear of failure, and learning to recognise it",
+    "page": 73
+   },
+   {
+    "hb": "Fear of Losing",
+    "what": "Experience and confidence come only from trading",
+    "page": 74
+   },
+   {
+    "hb": "Fear of Losing",
+    "what": "Refusing to close a loser to avoid admitting it",
+    "page": 74
+   },
+   {
+    "hb": "Fear of Losing",
+    "what": "Closing winners too fast",
+    "page": 75
+   },
+   {
+    "hb": "FOMO and Jealousy",
+    "what": "The hours successful traders have put in",
+    "page": 75
+   },
+   {
+    "hb": "Exuberance",
+    "what": "Exuberance and ego are statistically stupid",
+    "page": 76
+   },
+   {
+    "hb": "Exuberance",
+    "what": "Needing your ego stroked",
+    "page": 76
+   },
+   {
+    "hb": "Regret",
+    "what": "Regret at every stage of trading",
+    "page": 77
+   },
+   {
+    "hb": "Regret",
+    "what": "Rewiring your brain as you learn the method",
+    "page": 77
+   },
+   {
+    "hb": "Regret",
+    "what": "The one regret worth having",
+    "page": 77
+   },
+   {
+    "hb": "Hope",
+    "what": "Irresponsible hope: the internet tip",
+    "page": 78
+   },
+   {
+    "hb": "Greed",
+    "what": "Greed from losing so often",
+    "page": 79
+   },
+   {
+    "hb": "Greed",
+    "what": "Greed is not good",
+    "page": 79
+   },
+   {
+    "hb": "Impatience",
+    "what": "Students who rush the final step of a clean analysis",
+    "page": 79
+   },
+   {
+    "hb": "Anger and Revenge Trading",
+    "what": "Losses are part of the process; anger at each one",
+    "page": 80
+   },
+   {
+    "hb": "Final Note",
+    "what": "You will feel all of these at some point",
+    "page": 81
+   },
+   {
+    "hb": "Final Note",
+    "what": "If you cannot learn to control your emotions, do not trade yet",
+    "page": 81
+   }
+  ],
+  "adds": "Before You Begin, the chapter drill, practice, the chapter test and the commitment are new for the course.",
+  "verbatim": {
+   "hbCarried": 19,
+   "courseVerbatim": 30,
+   "source": "tools/hb_coverage.py, 1 Nov: 8 or more words in a row matching the HB. Limit: 20% of the HB chapter."
+  },
+  "explained": 66,
+  "practised": 50
+ }
+}

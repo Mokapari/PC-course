@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal spread</title>
+<!-- The trade journal: one Monday to Thursday spread, left the morning, right the
+     evening (Av, 9 Nov). White book page, black ink, red for stop conditions only.
+     8.5 x 11 by default; ?size=7x10 prints the same pages at 7 x 10 to compare.
+     Every rule line traced to the HB or WB Appendix B, as on the reference card
+     and tj-spec.html. Notes save to edits/tj-spread.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="pagesize">@page { size: 8.5in 11in; margin: 0; }</style>
+<link rel="stylesheet" href="tj.css">
+</head>
+<body data-head="the trading day">
+<div class="top">
+  <h1>Trade journal: one trading day</h1>
+  <p>Draft for Av, 9 Nov. One Monday to Thursday spread from the spec (<a href="tj-spec.html">Trade journal spec</a>): left page the morning, right page the evening of the same day. White book page, black ink, red only where the page tells you to stop. Inside margins sit on the spine side. Print: Cmd+P, margins none, background graphics on, at the size shown. Print it and fill it in by hand through a real week; notes at the foot of this page.</p>
+  <div class="btns"><a href="?size=8.5x11" id="b85">8.5 × 11</a><a href="?size=7x10" id="b7">7 × 10</a></div>
+</div>
+<div class="fit" id="fit"></div>
+
+<div class="spread">
+<!-- ===================================================== LEFT: MORNING -->
+<section class="pg verso" id="p1">
+  <div class="hd"><h1>Morning</h1><div class="meta">Week <span class="fl" style="width:.35in"></span> · <b>Mon Tue Wed Thu</b><br>Date <span class="fl" style="width:1in"></span></div></div>
+  <div class="kick"><span>9:00 to 10:30 ET · execution only</span><span>Analysis was last night</span></div>
+
+  <div class="soh"><span class="cb"></span><div><b>SOH today. No qualifying setup, no trade.</b>
+    <div class="why"><span class="lbl">Reason</span><span class="fl"></span></div>
+    <small>It is not a failure. It is PROTECTING CAPITAL.</small></div></div>
+
+  <div class="sec"><div class="h"><h2>Before the bell</h2><span class="src">HB Ch 17 · 19 · App A</span></div>
+    <div class="checks"><span><span class="cb"></span>At the screen 30 min early</span><span><span class="cb"></span>Coffee</span><span><span class="cb"></span>Phone silenced</span><span><span class="cb"></span>Lists in hand</span><span><span class="cb"></span>Nothing nested, $0.01 only</span></div>
+  </div>
+
+  <div class="sec"><div class="h"><h2 class="stop">The index gap</h2><span class="src">HB Ch 17 · 19</span></div>
+    <div class="gap"><div class="ix"><span>Index</span><span>%</span></div><div class="ix"><span>Index</span><span>%</span></div><div class="ix"><span>Index</span><span>%</span></div>
+      <div class="checks"><span><span class="cb"></span>FOMC day or the 2 before</span></div></div>
+    <p class="rule"><b class="red">A gap of 1% or more, up or down: no new trades.</b> Screen off, enjoy your day.</p>
+  </div>
+
+  <div class="banner">Nothing in the first 5 minutes · profits, then stops, then new risk</div>
+
+  <div class="sec"><div class="h"><h2><span class="n">1</span>Profits: scale what is working</h2><span class="src">HB Ch 16</span></div>
+    <table><tr><th style="width:13%">Trade ID</th><th style="width:13%">Symbol</th><th style="width:12%">Profit %</th><th style="width:26%">Scale</th><th style="width:16%">Sold</th><th>Fill</th></tr>
+    <tr><td></td><td></td><td></td><td class="opt">1st · 2nd · 100%</td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td class="opt">1st · 2nd · 100%</td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td class="opt">1st · 2nd · 100%</td><td></td><td></td></tr></table>
+    <p class="rule">1st at 30 to 40%: half the contracts. 2nd at 50 to 70%: half of what remains. 100%: 1 to 4 Runners left. <span class="red">Profit back to 50% of its high after a scale: close all. No first scale by day 3: close the morning of day 4.</span></p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">2</span>Stops: the Stick Save watch</h2><span class="src">HB Ch 14 · 5-minute chart</span></div>
+    <table><tr><th style="width:13%">Trade ID</th><th style="width:13%">Symbol</th><th style="width:14%">Stop</th><th style="width:34%">First 5-minute candle</th><th>Closed at, or held</th></tr>
+    <tr><td></td><td></td><td></td><td class="opt">against · toward · sideways</td><td></td></tr>
+    <tr><td></td><td></td><td></td><td class="opt">against · toward · sideways</td><td></td></tr></table>
+    <p class="rule">Against you: close at the end of that candle. Toward the level: hold. Sideways: wait. 45 minutes, to 1 hour 15 only if already moving your way.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">3</span>New entries, smallest projected loss first</h2><span class="src">HB Ch 15 · 17</span></div>
+    <table><tr><th style="width:5%">#</th><th style="width:22%">Contract</th><th style="width:11%">Max</th><th style="width:11%">Entry</th><th style="width:11%">Adjusted</th><th style="width:11%">Break</th><th style="width:11%">Room</th><th>Fill or no fill</th></tr>
+    <tr><td class="opt">1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="opt">2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="opt">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="opt">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td class="opt">5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+    <p class="rule"><b>First:</b> price moving the thesis way, then beyond the Entry Level (adjusted with the first 5-minute candle, never beyond the original). Then the room check; short, Break Level − Entry Level:</p>
+    <div class="fx">
+      <div>Room</div><div class="line">( (<span class="fl s"></span> EL − <span class="fl s"></span> BL) × 80% ) + <span class="fl s"></span> option now = <span class="fl"></span></div>
+    </div>
+    <p class="rule"><span class="red">Over your maximum: adjust the Entry Level or pass. Never chase.</span> Slippage +$0.05 only if loss under 25%, R above 2.5 and the option at $1.00 or more.</p>
+  </div>
+
+  <div style="flex:1"></div><div class="sec"><div class="h"><h2><span class="n">4</span>Close out</h2><span class="src">HB Ch 17 · App A</span></div>
+    <div class="checks"><span><span class="cb"></span>Stop alert set</span><span><span class="cb"></span>Trade ID written</span><span><span class="cb"></span>Symbol off chart</span><span><span class="cb"></span>Screen off</span><span style="margin-left:auto">Minutes <span class="fl" style="width:.4in"></span> / 90</span></div>
+    <p class="rule red" style="font-weight:700">No fill in the first hour: the trade is dead.</p>
+  </div>
+
+  <div class="ft"><span><b>PROTECT CAPITAL</b> · Trade Journal</span><span>HB Ch 14 · 15 · 16 · 17 · 19 · App A</span></div>
+</section>
+
+<!-- ===================================================== RIGHT: EVENING -->
+<div id="p2" data-evening></div>
+</div>
+
+<div class="notes"><h2>Notes on this spread</h2><textarea id="note" placeholder="What did not fit, what you never used, what you reached for and could not find"></textarea><div class="saved" id="saved"></div></div>
+
+<script src="tj.js"></script>
+<script>TJ.init("tj-spread");</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+ "notes": {
+  "s2": "Phone: the coverage note pushes every lesson off the first screen: Applied and retested, 2 Nov.",
+  "s3": "Stamps count twice after a module redo: Applied and retested, 2 Nov.",
+  "s4": "The module test's grade page uses chapter wording: Applied and retested, 2 Nov.",
+  "s5": "After the last test question the foot still says “Finish the test”: Applied and retested, 2 Nov.",
+  "s6": "Key terms page: “Answer every check” does not say where the checks are: Applied and retested, 2 Nov.",
+  "s7": "Home: “0 of 0 drill answers right”: Applied and retested, 2 Nov.",
+  "s8": "“A round passes at 80%”, but 8-question drills need 7 of 8: Applied 2 Nov, changed from the recommendation: drills are 4, 5, 6 and 8 questions and a 4-question drill needs 4 of 4, so the intro lists each drill's own pass mark (\"80% or better: 7 of 8, 4 of 5 ...\").",
+  "s9": "“Today” changes at midnight UTC, not the student's midnight: Applied 2 Nov; not retested in the browser (needs a clock change).",
+  "s10": "Locks only on the module page: typed links open locked lessons: Av, 2 Nov: your recommendations please. Option A applied and retested.",
+  "s11": "A Redo grade still opens the next chapter: Av, 2 Nov: your recommendations please. Option A applied and retested.",
+  "s12": "Personal bests count rounds that did not pass: Av, 2 Nov: your recommendations please. Option A applied and retested.",
+  "s13": "Redo this module keeps the four rules on the pre-trade page: Av, 2 Nov: your recommendations please. Option A applied and retested.",
+  "s14": "“No trading” in Module 1 next to book lines about real money: Av, 2 Nov: your recommendations please. Option A applied and retested.",
+  "s15": "Small copy: Applied and retested, 2 Nov."
+ },
+ "saved": "2026-11-02"
+}

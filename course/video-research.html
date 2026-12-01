@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Video: the research · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+/* For Av (2 Nov): the video research as talking points, for presenting the
+   first video and where it sits against the research and the top tier
+   goal. Sources: research/reports/Top tier lesson video options.md,
+   Course teaching and structure.md, Video, fun, product split and
+   pricing.md. Edit only; comes out or is rewritten before publishing. */
+.vr { max-width: 1100px; }
+.vr .tp { list-style: none; padding: 0; margin: 20px 0 0; counter-reset: t; }
+.vr .tp li { counter-increment: t; border-top: 2px solid var(--ink); padding: 12px 0 14px 56px; position: relative; font-size: 18px; line-height: 1.5; max-width: 78ch; }
+.vr .tp li::before { content: counter(t, decimal-leading-zero); position: absolute; left: 0; top: 10px; font: 700 28px/1 var(--big, "D-DIN Condensed"); color: var(--red, #c72026); }
+.vr section { border-top: 2px solid var(--ink); margin-top: 40px; padding-top: 12px; }
+.vr section > h2 { font-size: 26px; margin: 4px 0 12px; }
+.vr section > h2 .n { display: block; font: 700 40px/0.9 var(--big, "D-DIN Condensed"); margin-bottom: 8px; }
+.vr p, .vr li { font-size: 17px; line-height: 1.55; max-width: 78ch; }
+.vr table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+.vr th, .vr td { text-align: left; vertical-align: top; padding: 9px 12px 9px 0; border-top: 1px solid var(--line); }
+.vr th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+.vr .ev { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); white-space: nowrap; }
+.vr .say { border-left: 4px solid var(--red, #c72026); padding: 6px 0 6px 16px; margin: 16px 0; font-size: 19px; font-weight: 600; max-width: 70ch; }
+.vr .num { font-family: var(--mono, "D-DIN"), sans-serif; }
+.vr .links a { margin-right: 18px; }
+.vr .note { color: var(--dim); font-size: 14px; }
+.vr textarea { width: 100%; min-height: 120px; font-size: 15px; }
+.vr .src li { font-size: 14px; }
+</style>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap vr" style="padding-bottom:96px">
+  <p><a class="sub" href="index.html">&larr; The course</a></p>
+  <div class="kicker">PROTECT CAPITAL · VIDEO RESEARCH</div>
+  <h1>Video: what the research says, and where our first video stands</h1>
+  <p class="intro">Talking points for presenting the first course video. Each point says where it comes from. <b>Evidence</b> marks a published finding with its source; <b>judgement</b> marks our reading of it. Research done 17 Oct and 2 Nov 2026. Edit only, for Av.</p>
+  <p class="links"><a href="lesson.html?l=ch01&amp;preview#p3">Watch it in the lesson (Ch 1, Principle #3)</a><a href="dev/proto/index.html">Prototype page, with the MP4</a></p>
+
+  <h2 style="margin-top:28px">The short version</h2>
+  <ol class="tp">
+    <li><b>The goal is the best place to learn options trading,</b> so the video has to teach, not just look good. Top tier here means the picture explains the idea at the moment the voice names it.</li>
+    <li><b>His voice over the charts, never his face, and no avatar.</b> A face on screen doesn't improve learning, and in a randomised study an AI-generated instructor lowered engagement.</li>
+    <li><b>The research rewards three things:</b> drawing on the chart in step with the voice, short segments the student can pace, and a real human voice. Expensive polish does little for learning.</li>
+    <li><b>AI video generators can't do our charts.</b> The best of 11 current models still gets about one on-screen word in four wrong, and none of them takes price data. Our charts must show exact prices, so they are drawn in code from the Handbook data.</li>
+    <li><b>So we built our own player, and it costs nothing to run.</b> The first video is Ch 1, Principle #3. It plays in the lesson, stays accurate to the Handbook, and renders to an MP4 in about a minute from the same code.</li>
+    <li><b>Where it stands:</b> the foundation is top-tier in approach, and the finish isn't there yet. The biggest lift still to come is the boss's own voice.</li>
+  </ol>
+
+  <section>
+    <h2><span class="n">1</span>The goal</h2>
+    <p>The north star (Av, 1 Nov): the best place to learn options trading, with real learning and real engagement, held to a high, research-backed standard. Video is one part of a lesson: Watch, then the Handbook open, then Try it and Check yourself. The video has to set up that practice, not replace it.</p>
+    <p>Fixed decisions behind the video work:</p>
+    <ul>
+      <li>His recorded voice over charts and diagrams; his face is never shown, with no clips and no avatar (Av, 31 Oct).</li>
+      <li>The student has the Handbook open, so the video sends them to the book for the stories and spends its time on the idea and the practice (Av, 1 and 2 Nov).</li>
+      <li>No stock clips, and no AI-generated footage, not even as backgrounds (Av, 2 Nov).</li>
+      <li>Charts are never invented: prices come from the Handbook charts or the course's checked chart generator.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>Why no face and no avatar</h2>
+    <table>
+      <tr><th>Finding</th><th>What it means for us</th><th>Strength</th></tr>
+      <tr><td>People don't necessarily learn better with an instructor's or agent's image on screen (Mayer's image principle).</td><td>A face doesn't buy learning.</td><td class="ev">Evidence</td></tr>
+      <tr><td>In a randomised study of 100 undergraduates, an AI-generated instructor scored lower on engagement than a human one (<span class="num">46.77</span> vs <span class="num">59.46</span>), with no difference in test scores (<span class="num">7.29</span> vs <span class="num">7.35</span>). Focus groups reported "distraction, discomfort, and disconnectedness".</td><td>An avatar costs engagement and gains nothing on learning.</td><td class="ev">Evidence, one study</td></tr>
+      <tr><td>The same paper reports that voice-over videos did better than instructor-on-screen videos for factual knowledge.</td><td>Voice over the picture is the stronger format.</td><td class="ev">Evidence, secondhand</td></tr>
+      <tr><td>A face competes with the chart for attention and screen space, and in trading a synthetic face of the author can read as a gimmick or a scam signal.</td><td>For a trading course, a face is a trust risk as well as a distraction.</td><td class="ev">Judgement</td></tr>
+      <tr><td>Avatar tools cost about $29 to $89 a month while producing, must re-render on every wording change, and need the person's consent.</td><td>Also the more expensive and less flexible route.</td><td class="ev">Evidence (pricing pages, Oct 2026)</td></tr>
+    </table>
+    <p class="say">"Studies show a face on screen doesn't help people learn, and an AI presenter put viewers off. So you hear him, and you watch the chart."</p>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>What makes lesson video work</h2>
+    <table>
+      <tr><th>Principle</th><th>Finding</th><th>In our video</th><th>Strength</th></tr>
+      <tr><td><b>Signalling</b></td><td>Marking what the voice is talking about helps (signalling meta-analysis, 29 experiments, d = <span class="num">0.38</span>).</td><td>Each change on screen is tied to a sentence of the voice, or a phrase inside it.</td><td class="ev">Evidence, strong</td></tr>
+      <tr><td><b>Dynamic drawing</b></td><td>Watching a diagram drawn while it is explained beats seeing it finished (Mayer, Fiorella and Stull 2020).</td><td>The level, the 11.17 tag and the callout draw in on the words "closed at $11.17".</td><td class="ev">Evidence</td></tr>
+      <tr><td><b>Animation that shows change</b></td><td>Animation beats static pictures on average by a small amount (d = <span class="num">0.37</span>; a later update, g = <span class="num">0.23</span>). It helps when the motion shows the content (d = <span class="num">0.40</span>), not when it decorates (d = <span class="num">−0.05</span>).</td><td>Motion only where something changes: the chart building, a path redrawn when new information arrives.</td><td class="ev">Evidence, meta-analyses</td></tr>
+      <tr><td><b>Segmenting and pacing</b></td><td>Learning in meaningful segments helps, and learner-paced segments improve transfer (Rey et al. 2019).</td><td>One idea per segment. The student can scrub, pause and replay, then goes straight to Try it.</td><td class="ev">Evidence, meta-analysis</td></tr>
+      <tr><td><b>A human voice</b></td><td>Modern text-to-speech matches human narration on test scores, but human voices tend to win on engagement and trust, and one small 2025 study found a human voice improved learning.</td><td>The boss records the voice; the computer voice is only a stand-in.</td><td class="ev">Evidence, mixed</td></tr>
+      <tr><td><b>Short and informal</b></td><td>Across 6.9 million edX sessions, shorter, informal videos held attention better (Guo, Kim and Rubin 2014).</td><td>About two minutes per video, his conversational voice.</td><td class="ev">Evidence</td></tr>
+      <tr><td><b>Coherence: no music</b></td><td>Removing extraneous material helps learning (coherence principle, a robust effect across reviews). Mayer counts background music and sounds as extraneous.</td><td>No music bed. Only soft sound cues on key moments, which signal rather than decorate.</td><td class="ev">Evidence; the music point is from memory, not re-checked</td></tr>
+      <tr><td><b>Polish</b></td><td>Higher production value showed little or no reliable effect on test scores, though it can raise how much people feel they learned.</td><td>Spend the effort on timing, drawing and clean audio, not cinematic gloss.</td><td class="ev">Evidence, mixed</td></tr>
+      <tr><td><b>Captions</b></td><td>Captions are required for access (WCAG 2.2, Level A). For fluent viewers, full captions on a busy chart can split attention.</td><td>Captions on by default with an off switch, timed to each sentence.</td><td class="ev">Evidence</td></tr>
+    </table>
+    <p class="say">"The research says the picture should draw what the voice is saying, at the moment it says it. That is what this video is built around."</p>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>Why not an AI video program</h2>
+    <table>
+      <tr><th>Kind of tool</th><th>What it does</th><th>Why it doesn't fit</th><th>Strength</th></tr>
+      <tr><td>Generative video (Veo, Runway, Kling, Luma)</td><td>Makes footage from a text prompt or an image.</td><td>In an October 2026 benchmark of 11 models, the best got about one on-screen word in four wrong (word error rate <span class="num">0.25</span>). Random character strings, the closest thing to prices, were hardest for every model. None of them takes a price series as input.</td><td class="ev">Evidence</td></tr>
+      <tr><td>Script-to-video (Vyond, Synthesia, Pictory and others)</td><td>Turns a script into a video using its own library.</td><td>The pictures come from their stock, avatars or templates. Vyond, for example, imports static SVG only and costs $99 a month.</td><td class="ev">Evidence, judgement</td></tr>
+      <tr><td>AI writing the animation code</td><td>A language model drafts the motion from the script, and a person checks every render.</td><td>This one fits. It keeps the prices tied to the chart data. In one 2026 study, AI-built animations beat slides on learning gain (d = <span class="num">0.67</span>), with expert review required.</td><td class="ev">Evidence, one study</td></tr>
+    </table>
+    <p>Studios at the very top (Kurzgesagt, Vox, Bloomberg graphics) use human motion designers, not AI generators. If we want to go further than our own pass, the next step is one short engagement with a motion designer to set a style and motion guide that we then build to in code <b>(judgement)</b>.</p>
+    <p class="say">"No AI video tool can draw an exact chart yet. Ours are drawn from the Handbook's data, so every price on screen is right."</p>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>The route we chose</h2>
+    <table>
+      <tr><th>Path</th><th>What it is</th><th>Cost</th><th>Decision</th></tr>
+      <tr><td>1</td><td>Polish the course's own in-browser player; his recorded voice</td><td>$0 (a microphone, about $170 to $400 one-off, if needed)</td><td>Chosen (Av, 2 Nov)</td></tr>
+      <tr><td>2</td><td>Path 1, plus the same scenes rendered to MP4 (HyperFrames, GSAP, FFmpeg; all free)</td><td>$0</td><td>Tested on one video; not yet part of the course</td></tr>
+      <tr><td>3</td><td>Path 2, plus a professional clone of his voice to patch changed lines without re-recording</td><td>About $22 a month while producing</td><td>Later, only for patches, after a clean recording</td></tr>
+      <tr><td>4</td><td>Rebuild the scenes in Remotion (React)</td><td>Free up to 3 employees, then $25 a seat a month</td><td>Not needed</td></tr>
+    </table>
+    <p>Hosting, if the MP4s are used: Mux lists 100,000 free delivery minutes a month and Bunny Stream has a $1 monthly minimum, so Module 1 would cost close to nothing at launch scale <b>(evidence for the price lists; the total is judgement)</b>. Inside the course, the player needs no video hosting at all: it is about 1 MB of audio per video plus the scene code.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>The first video: Ch 1, Principle #3, "Story vs. Price"</h2>
+    <table>
+      <tr><th>What</th><th>Detail</th></tr>
+      <tr><td>Script</td><td>The new companion script: his voice and signature lines kept, the battery story sent to the Handbook, $EOSE kept on screen because the case study picks it up. About 310 words, still waiting on review.</td></tr>
+      <tr><td>Length</td><td><span class="num">2:10</span>, in 12 parts and 40 sentences. Every picture change is tied to one of them.</td></tr>
+      <tr><td>The chart</td><td>The Handbook's $EOSE chart as the course redraws it, built candle by candle. The 11.17 level and tag follow the Handbook's chart style, and the source line ("prices measured from the book image, not market data") stays on screen.</td></tr>
+      <tr><td>Motion</td><td>One transition throughout: a cream plate wipes in behind a red edge, with a slow push inside it. Things arrive just ahead of the word that names them and hold until the voice moves on.</td></tr>
+      <tr><td>Sound</td><td>19 soft cues on key moments (a stamp, the price tag landing, "price"). The cues are made in code, with no stock audio and no music.</td></tr>
+      <tr><td>Phone</td><td>Full screen turns it sideways, with Play and captions kept on screen.</td></tr>
+      <tr><td>MP4</td><td>The same code rendered to 1080p, 30 fps, 11.5 MB in about a minute. Frames match the player; checked by eye at key moments.</td></tr>
+      <tr><td>Cost</td><td>$0. No new service, no subscription.</td></tr>
+    </table>
+    <p><b>Where it stands against top tier (judgement):</b></p>
+    <ul>
+      <li><b>At top-tier level already:</b> the approach (drawn in step with the voice), chart accuracy, type and layout, and the ability to make every video and an MP4 from one source.</li>
+      <li><b>Not there yet:</b> the voice (a computer stand-in until the boss records), finer motion craft (small anticipation and secondary motion), and richer visuals in a few sparse frames.</li>
+      <li><b>Next:</b> the boss records the approved scripts; the rest of Ch 1 gets built in this style, one video at a time, each reviewed; a motion designer for a style guide is optional.</li>
+    </ul>
+    <p class="say">"This is built the way the research says lesson video works: no face, the chart drawn as he speaks, every price exact. Once his voice is in, it's ours to scale across the course for next to nothing."</p>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>What we don't know yet</h2>
+    <ul>
+      <li>No study tests learning to read candlestick charts from video. The findings above come from other subjects.</li>
+      <li>Whether drawing in step with the voice still helps when there is no visible instructor at all is not established.</li>
+      <li>No one has measured how often AI-written scene code is right first time in these tools, so every render is checked by a person.</li>
+      <li>Whether voice-clone patches sound seamless next to a live take is untested; a blind comparison would tell us.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">8</span>Sources</h2>
+    <ul class="src">
+      <li>Mayer's image principle: <a href="https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/principles-based-on-social-cues-in-multimedia-learning/093C1CDE75CF486DACD4CABC325ABE47" target="_blank" rel="noopener">Cambridge Handbook of Multimedia Learning</a></li>
+      <li>AI-generated vs human instructor, 100 students: <a href="https://www.irrodl.org/index.php/irrodl/article/view/7815/6135" target="_blank" rel="noopener">IRRODL 2024</a></li>
+      <li>Signalling meta-analysis: <a href="https://rex.libraries.wsu.edu/esploro/outputs/journalArticle/A-meta-analysis-of-signaling-principle-in/99900601052901842" target="_blank" rel="noopener">Alpizar, Adesope and Wong 2020</a></li>
+      <li>Dynamic drawing: <a href="https://www.doi.org/10.1007/S11423-020-09749-6" target="_blank" rel="noopener">Mayer, Fiorella and Stull 2020</a></li>
+      <li>Animation vs static: <a href="https://www.sciencedirect.com/science/article/abs/pii/S0360131516301336" target="_blank" rel="noopener">Berney and Bétrancourt 2016</a>; Höffler and Leutner 2007 (cited in the report)</li>
+      <li>Segmenting: <a href="https://link.springer.com/article/10.1007/s10648-018-9456-4" target="_blank" rel="noopener">Rey et al. 2019</a></li>
+      <li>Voice: <a href="https://www.researchgate.net/publication/327795958_Text-to-Speech_Software_and_Learning_Investigating_the_Relevancy_of_the_Voice_Effect" target="_blank" rel="noopener">Craig and Schroeder 2018</a>; <a href="https://www.sciencedirect.com/science/article/abs/pii/S1096751625000430" target="_blank" rel="noopener">human vs TTS voice, 2025</a></li>
+      <li>Video length and style: <a href="https://learningatscale.acm.org/las2014/talks/paper_philip_guo2.pdf" target="_blank" rel="noopener">Guo, Kim and Rubin 2014</a></li>
+      <li>Coherence and other principles: <a href="https://doi.org/10.3102/00346543211052329" target="_blank" rel="noopener">Noetel et al. 2022, review of 29 systematic reviews</a></li>
+      <li>Production value: <a href="https://files.eric.ed.gov/fulltext/EJ1462252.pdf" target="_blank" rel="noopener">Journal of Educators Online</a></li>
+      <li>Captions: <a href="https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html" target="_blank" rel="noopener">W3C, WCAG 2.2 SC 1.2.2</a></li>
+      <li>Generative video text errors: <a href="https://aiweekly.co/alerts/hf-paper-vtr-bench-finds-best-video-gen-model-hits-025-word-error-rate" target="_blank" rel="noopener">VTR-Bench, Oct 2026</a>; <a href="https://arxiv.org/html/2505.04946v1" target="_blank" rel="noopener">T2VTextBench 2025</a></li>
+      <li>AI-written animation: <a href="https://arxiv.org/html/2604.05266" target="_blank" rel="noopener">LLM2Manim, 2026</a></li>
+      <li>Tools: <a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">HyperFrames</a>; <a href="https://gsap.com/community/standard-license/" target="_blank" rel="noopener">GSAP licence</a>; <a href="https://www.remotion.pro/" target="_blank" rel="noopener">Remotion pricing</a>; <a href="https://elevenlabs.io/pricing" target="_blank" rel="noopener">ElevenLabs pricing</a>; <a href="https://www.mux.com/pricing" target="_blank" rel="noopener">Mux pricing</a>; <a href="https://help.vyond.com/hc/en-us/articles/17215743329428-SVG-Import" target="_blank" rel="noopener">Vyond SVG import</a></li>
+      <li>Full reports: <code>research/reports/Top tier lesson video options.md</code> (2 Nov), <code>Course teaching and structure.md</code> (16 Oct), <code>Video, fun, product split and pricing.md</code> (17 Oct)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">9</span>Notes for Av</h2>
+    <textarea id="notes" placeholder="Anything to add or change before presenting"></textarea>
+    <p class="note" id="st">Notes save as you type.</p>
+  </section>
+</main>
+<script>
+const ta = document.getElementById("notes"), st = document.getElementById("st");
+let tm = null;
+fetch("dev/edits/video-research.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => { if (d) ta.value = d.notes || ""; });
+ta.oninput = () => { st.textContent = "Saving"; clearTimeout(tm); tm = setTimeout(() => fetch("/dev-save/video-research", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ notes: ta.value, saved: new Date().toISOString() }) }).then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; }), 500); };
+</script>
+</body>
+</html>

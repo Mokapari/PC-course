@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video prototype: Story vs. Price</title>
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="../../assets/course.css">
+<link rel="stylesheet" href="../../assets/theme-ng.css">
+<script src="../../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (2 Nov): one Ch 1 video built to the top tier
+     approach in research/reports/Top tier lesson video options.md. */
+  .wrap { max-width: 1280px; }
+  .notes-g { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); margin-top: 24px; padding-top: 14px; }
+  .notes-g p, .notes-g li { font-size: 16px; line-height: 1.55; max-width: 72ch; }
+  .notes-g textarea { width: 100%; min-height: 160px; font-size: 15px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 860px) { .notes-g { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · video prototype for Av, 2 Nov</div><h1>Story vs. Price: one Ch 1 video, built to the top tier approach</h1>
+    <p class="lede">Chapter 1, Principle #3, from the new companion script. The voice is a stand-in until the boss records. Space plays or pauses, the arrow keys jump 5 seconds, and the slider scrubs. Pacing and polish pass done 2 Nov: longer holds, a consistent transition, and soft sound cues on key moments.</p>
+    <p><button class="btn" id="savecues">Save sound cues</button> <span class="dim" style="font-size:13px">Dev: writes the cue times for tools/proto_mix.py.</span></p></div>
+  <div id="host"></div>
+  <div class="notes-g">
+    <div>
+      <p><b>The same video as an MP4.</b> It was rendered from the same scene code by HyperFrames with GSAP and FFmpeg: 1920 x 1080, 30 fps, 2:10, 11.5 MB, in about a minute on this Mac (re-rendered after the pacing pass). Every frame matches the player above, which shows the course can have both, the interactive player in the lessons and a file for samples, marketing or offline use.</p>
+      <video src="p3.mp4" controls preload="metadata" style="width:100%;display:block;background:#000"></video>
+    </div>
+    <div></div>
+  </div>
+  <div class="notes-g">
+    <div>
+      <p><b>What is new compared with the current videos.</b></p>
+      <ul>
+        <li><b>The picture draws what the voice says, as it says it.</b> Each change is tied to a sentence of the narration, or to a phrase inside it. This is signalling and dynamic drawing, the two things the research supports most.</li>
+        <li><b>Motion has a reason.</b> The bars grow, the path redraws when new information arrives, the chart builds candle by candle, the level and the 11.17 tag draw in the Handbook's grammar, the camera moves in on the close, and the machines turn red on "price".</li>
+        <li><b>Big type, made to read on a phone held sideways.</b> Nothing on screen is smaller than about 24 units in 1920, and most text is 30 to 190.</li>
+        <li><b>Every frame comes from the playback time alone.</b> Scrubbing lands on the exact picture, and the same code can render to MP4 later. That is the test you approved.</li>
+        <li><b>The $EOSE chart is the Handbook chart as the course already redraws it.</b> Its prices are measured from the book image, and the plate says so. No price is invented.</li>
+      </ul>
+      <p><b>Not in this prototype:</b> the boss's voice and pausing for a question mid-video.</p>
+    </div>
+    <div><div class="label">Notes</div><textarea id="notes" placeholder="Top tier or not? What to change?"></textarea></div>
+  </div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script src="../../assets/pv.js"></script>
+<script src="../../assets/pv-ch01-p3.js"></script>
+<script>
+window.PL = null;
+buildP3(document.getElementById("host"), "../../").then(p => { window.PL = p; }).catch(e => { document.getElementById("host").textContent = "Could not build: " + e.message; console.error(e); });
+const ta = document.getElementById("notes"), st = document.getElementById("st");
+let tm = null;
+fetch("../edits/video-proto.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => { if (d) ta.value = d.notes || ""; });
+ta.oninput = () => { st.textContent = "Saving"; clearTimeout(tm); tm = setTimeout(() => fetch("/dev-save/video-proto", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ notes: ta.value, saved: new Date().toISOString() }) }).then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; }), 500); };
+document.getElementById("savecues").onclick = () => fetch("/dev-save/pv-ch01-p3-sfx", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ cues: window.PL.sfx }) }).then(r => { st.textContent = r.ok ? "Cues saved" : "Not saved"; });
+</script>
+</body>
+</html>

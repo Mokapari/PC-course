@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Chart Trainer · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap">
+  <a class="back" id="back" href="index.html">&larr; Module</a>
+  <div class="trainer" id="trainer"></div>
+</main>
+<script src="assets/store.js"></script>
+<script src="assets/review.js"></script>
+<script src="assets/chart.js"></script>
+<script src="assets/diagrams.js"></script>
+<script src="assets/stamps.js"></script>
+<script src="assets/course.js"></script>
+<script src="assets/chartgen.js"></script>
+<script src="assets/chartbook.js"></script>
+<script src="assets/trainer.js"></script>
+<script>
+const m = new URLSearchParams(location.search).get("m") || "1";
+document.getElementById("back").href = Course.link("module.html?m=" + m);
+// The trainer opens with its module (audit, Av, 2 Nov).
+Promise.all([Course.load(), Trainer.ready]).then(() => {
+  const mod = Course.module(m), host = document.getElementById("trainer");
+  if (!mod || !Course.unlocked(mod)) { const p = document.createElement("h1"); p.textContent = "This module is not open yet."; host.append(p); return; }
+  Trainer.home(host, m, mod.title);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1203 @@
+{
+ "videos": [
+  {
+   "id": "p1",
+   "title": "Replace Emotion With Methodology",
+   "label": "Chapter 1 · Principle #1",
+   "old": {
+    "cues": [
+     {
+      "say": "One of the hardest transitions you’ll make as a trader is learning to replace emotion with methodology. Most traders get it in their heads. The gap is between knowing what to do and knowing how to do it. That’s what this lesson is for.",
+      "act": "title show:gap",
+      "src": "HB 229",
+      "keep": [
+       "learning to replace emotion with methodology"
+      ]
+     },
+     {
+      "say": "When it comes to trading, emotions are THE #1 killer of successful, repeatable trading. Sizing up at exactly the wrong time. Riding a loss past your stop until it’s one you have to explain at home.",
+      "act": "show:killer",
+      "src": "HB 230",
+      "keep": [
+       "emotions are THE #1 killer of successful, repeatable trading"
+      ]
+     },
+     {
+      "say": "They don’t go away. Not after thirty years, not ever. What changes is what you do with that first jolt. You learn to redirect that emotion into a structured analytical process.",
+      "act": "show:redirect",
+      "src": "HB 231",
+      "keep": [
+       "redirect that emotion into a structured analytical process"
+      ]
+     },
+     {
+      "say": "The tool for that is a predefined methodology that serves as your mental checklist. When the market gets loud, it’s your anchor. And it starts with one question. Am I reacting to new stimulus or to new data?",
+      "act": "show:anchor show:question",
+      "src": "HB 233",
+      "keep": [
+       "predefined methodology that serves as your mental checklist",
+       "Am I reacting to new stimulus or to new data?"
+      ]
+     },
+     {
+      "say": "Your feelings? The sample size is one: you. Nobody else in the market knows them, and no one cares. The bots and algos driving the bulk of the price action don’t have any.",
+      "act": "show:sample",
+      "src": "HB 234, 303",
+      "keep": [
+       "no one cares"
+      ]
+     },
+     {
+      "say": "Here’s the switch, in real time. A trade goes against you and fear kicks in. Untrained, you sell in a panic before your stop is ever hit. Trained, you review your stop and your size, and you let the stop do its job.",
+      "act": "show:switch on:fear",
+      "src": "HB 242",
+      "keep": []
+     },
+     {
+      "say": "A big win, and euphoria. No swinging for the fence. Back to your sizing rules and the #1 rule of trading: PROTECT CAPITAL.",
+      "act": "on:euph",
+      "src": "HB 243",
+      "keep": [
+       "the #1 rule of trading: PROTECT CAPITAL"
+      ]
+     },
+     {
+      "say": "A stock spikes and you’re not in it. Does it meet your criteria? No? Move on. There are always other trades.",
+      "act": "on:fomo",
+      "src": "HB 244",
+      "keep": [
+       "There are always other trades."
+      ]
+     },
+     {
+      "say": "Every time you choose the process over the feeling, you’re training your brain. Structure over instinct. Math over hope.",
+      "act": "show:rewire",
+      "src": "HB 245",
+      "keep": []
+     },
+     {
+      "say": "And when nothing meets your rules? You sit on your hands. You do nothing, and you wait. Open your Handbook to Methodology Builds Repetition and read about the five weeks I went without a trade. Truth be told, I hate it. It’s still the job.",
+      "act": "show:soh",
+      "src": "HB 236, 240",
+      "keep": [
+       "Truth be told, I hate it."
+      ]
+     },
+     {
+      "say": "Your turn. Twenty trades, two traders, the same wins and losses. One goes with the feeling. You make the other one’s calls.",
+      "act": "show:endB",
+      "src": "HB 242 to 245 (sets up Two traders, same trades)",
+      "keep": []
+     },
+     {
+      "say": "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success.",
+      "act": "end",
+      "src": "HB 238",
+      "keep": [
+       "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success."
+      ]
+     }
+    ],
+    "words": 377,
+    "verbatim": 23
+   },
+   "new": {
+    "cues": [
+     {
+      "say": "One of the hardest transitions you’ll make as a trader is learning to replace emotion with methodology. Most traders get it in their heads. The gap is between knowing what to do and knowing how to do it. That’s what this lesson is for.",
+      "src": "HB 229",
+      "act": "title show:gap",
+      "keep": [
+       "learning to replace emotion with methodology"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       44,
+       11
+      ]
+     },
+     {
+      "say": "When it comes to trading, emotions are THE #1 killer of successful, repeatable trading. Sizing up at exactly the wrong time. Riding a loss past your stop until it’s one you have to explain at home.",
+      "src": "HB 230",
+      "act": "show:killer",
+      "keep": [
+       "emotions are THE #1 killer of successful, repeatable trading"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       36,
+       14
+      ]
+     },
+     {
+      "say": "They don’t go away. Not after thirty years, not ever. What changes is what you do with that first jolt. You learn to redirect that emotion into a structured analytical process.",
+      "src": "HB 231",
+      "act": "show:redirect",
+      "keep": [
+       "redirect that emotion into a structured analytical process"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       31,
+       9
+      ]
+     },
+     {
+      "say": "The tool for that is a predefined methodology that serves as your mental checklist. When the market gets loud, it’s your anchor. And it starts with one question. Am I reacting to new stimulus or to new data?",
+      "src": "HB 233",
+      "act": "show:anchor show:question",
+      "keep": [
+       "predefined methodology that serves as your mental checklist",
+       "Am I reacting to new stimulus or to new data?"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       38,
+       20
+      ]
+     },
+     {
+      "say": "Your feelings? The sample size is one: you. Nobody else in the market knows them, and no one cares. The bots and algos driving the bulk of the price action don’t have any.",
+      "src": "HB 234, 303",
+      "act": "show:sample",
+      "keep": [
+       "no one cares"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       33,
+       0
+      ]
+     },
+     {
+      "say": "Here’s the switch, in real time. A trade goes against you and fear kicks in. Untrained, you sell in a panic before your stop is ever hit. Trained, you review your stop and your size, and you let the stop do its job.",
+      "src": "HB 242",
+      "act": "show:switch on:fear",
+      "keep": [],
+      "hb": null,
+      "big": null,
+      "new": "worked moment",
+      "verbatim": [
+       43,
+       0
+      ]
+     },
+     {
+      "say": "A big win, and euphoria. No swinging for the fence. Back to your sizing rules and the #1 rule of trading: PROTECT CAPITAL.",
+      "src": "HB 243",
+      "act": "on:euph",
+      "keep": [
+       "the #1 rule of trading: PROTECT CAPITAL"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       23,
+       9
+      ]
+     },
+     {
+      "say": "A stock spikes and you’re not in it. Does it meet your criteria? No? Move on. There are always other trades.",
+      "src": "HB 244",
+      "act": "on:fomo",
+      "keep": [
+       "There are always other trades."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       21,
+       0
+      ]
+     },
+     {
+      "say": "Every time you choose the process over the feeling, you’re training your brain. Structure over instinct. Math over hope.",
+      "src": "HB 245",
+      "act": "show:rewire",
+      "keep": [],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       19,
+       0
+      ]
+     },
+     {
+      "say": "And when nothing meets your rules? You sit on your hands. You do nothing, and you wait. Open your Handbook to Methodology Builds Repetition and read about the five weeks I went without a trade. Truth be told, I hate it. It’s still the job.",
+      "src": "HB 236, 240",
+      "act": "show:soh",
+      "keep": [
+       "Truth be told, I hate it."
+      ],
+      "hb": {
+       "head": "Chapter 1, Methodology Builds Repetition",
+       "line": 240,
+       "page": 30
+      },
+      "big": "$SOH",
+      "new": "story sent to the HB",
+      "verbatim": [
+       45,
+       0
+      ]
+     },
+     {
+      "say": "Your turn. Twenty trades, two traders, the same wins and losses. One goes with the feeling. You make the other one’s calls.",
+      "src": "HB 242 to 245 (sets up Two traders, same trades)",
+      "act": "show:endB",
+      "keep": [],
+      "hb": null,
+      "big": null,
+      "new": "bridge to Try it",
+      "verbatim": [
+       22,
+       0
+      ]
+     },
+     {
+      "say": "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success.",
+      "src": "HB 238",
+      "act": "end",
+      "keep": [
+       "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       22,
+       22
+      ]
+     }
+    ],
+    "words": 377,
+    "verbatim": 23
+   }
+  },
+  {
+   "id": "p2",
+   "title": "Methodology Based on Probability",
+   "label": "Chapter 1 · Principle #2",
+   "old": {
+    "cues": [
+     {
+      "say": "Another one of the core principles that guides my trading is this: my methodology is based on probability. Not on hope. Not on a hunch. On probability.",
+      "act": "title show:basis",
+      "src": "HB 251",
+      "keep": [
+       "my methodology is based on probability"
+      ]
+     },
+     {
+      "say": "Most people start trading with a very loose approach: “I want to buy something that goes up.” And that is where their analysis ends. Most investors are happy just to pick the right direction, even if they end up losing money.",
+      "act": "show:loose",
+      "src": "HB 252",
+      "keep": [
+       "I want to buy something that goes up"
+      ]
+     },
+     {
+      "say": "And when it goes wrong, most traders blame someone else. Why? Because they have no process they can use to go back and evaluate the steps that led to the failure.",
+      "act": "show:blame",
+      "src": "HB 252",
+      "keep": []
+     },
+     {
+      "say": "Here’s what usually happens. You decide you want to trade, you find something to trade, and then you go looking for support. Research reports. Twitter. YouTube. Self-proclaimed experts. More indicators, more lines on your chart. And somehow, you only keep the ones that agree with you.",
+      "act": "show:filter",
+      "src": "HB 253",
+      "keep": []
+     },
+     {
+      "say": "There’s a name for that: “confirmation bias,” and it is extremely dangerous and destructive. You believe it will go up. Someone else agrees. That means nothing about the probability that it will. Trading inside an echo chamber always leads to failure.",
+      "act": "show:echo",
+      "src": "HB 255",
+      "keep": [
+       "and it is extremely dangerous and destructive",
+       "means nothing about the probability that it will",
+       "Trading inside an echo chamber always leads to failure."
+      ]
+     },
+     {
+      "say": "And even if you ARE right, and price goes your way, how are you going to repeat it on the next trade? And the next one?",
+      "act": "show:repeat",
+      "src": "HB 255",
+      "keep": []
+     },
+     {
+      "say": "You know what feels good? Making money. No anxiety in the middle of a trade. Knowing that if one goes against you, the loss won’t knock you out of the game. Put the odds in your favor and your anxiety drops.",
+      "act": "show:odds",
+      "src": "HB 252, 254",
+      "keep": [
+       "You know what feels good?",
+       "Put the odds in your favor and your anxiety drops."
+      ]
+     },
+     {
+      "say": "Every time you get into a car, you’ve already gone through the same steps. Do I have my keys? What’s the weather? Do I have enough gas? Successful trading needs that same road map. Too many traders jump in without one, and that leads to failure more often than not.",
+      "act": "show:roadmap",
+      "src": "HB 267",
+      "keep": [
+       "more often than not"
+      ]
+     },
+     {
+      "say": "Here’s a litmus test. What are your trade decisions based on? Opinions? Feelings? A story? Or many micro-decisions, the sum of which is a statistical probability model? I always choose probability.",
+      "act": "show:litmus",
+      "src": "HB 269",
+      "keep": [
+       "the sum of which is a statistical probability model",
+       "I always choose probability."
+      ]
+     },
+     {
+      "say": "On every trade, I ask four questions. What is the probability I will lose money? What are the odds price moves my way, within the timeframe I have modeled for? What could I make? And what could I lose?",
+      "act": "show:questions",
+      "src": "HB 256 to 261",
+      "keep": [
+       "What is the probability I will lose money?",
+       "within the timeframe I have modeled for"
+      ]
+     },
+     {
+      "say": "Those answers give me my estimated gain, my estimated loss, and how long to give my thesis. Divide the estimated gain by the estimated loss, and you have my R-Value: the reward-to-risk ratio of the trade.",
+      "act": "show:ratio",
+      "src": "HB 262 to 266, 316",
+      "keep": [
+       "the reward-to-risk ratio of the trade"
+      ]
+     },
+     {
+      "say": "I use a minimum R-Value of 2.0. The possible gain has to be at least twice the possible loss. If it is, I enter the trade. If it is not, I move on.",
+      "act": "show:minimum",
+      "src": "HB 278, 279",
+      "keep": [
+       "If it is not, I move on."
+      ]
+     },
+     {
+      "say": "Notice what is not in that decision process. What I think or feel. How high I think it is going to go. How confident I am that I am going to make money.",
+      "act": "show:notin",
+      "src": "HB 280 to 283",
+      "keep": [
+       "Notice what is not in that decision process",
+       "How high I think it is going to go.",
+       "How confident I am that I am going to make money."
+      ]
+     },
+     {
+      "say": "Every trade. Every day. These are not suggestions. They are requirements. They are rules.",
+      "act": "end",
+      "src": "",
+      "keep": []
+     }
+    ],
+    "words": 495,
+    "verbatim": 35
+   },
+   "new": {
+    "cues": [
+     {
+      "say": "Principle #2: my methodology is based on probability. Not hope. Not a hunch.",
+      "src": "HB 251",
+      "act": "title show:basis",
+      "keep": [
+       "my methodology is based on probability"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       13,
+       0
+      ]
+     },
+     {
+      "say": "Most people start with “I want to buy something that goes up,” and that’s the whole analysis. When it goes wrong, they blame someone else. There’s no process to go back and check.",
+      "src": "HB 252",
+      "act": "show:loose show:blame",
+      "keep": [
+       "I want to buy something that goes up"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       33,
+       9
+      ]
+     },
+     {
+      "say": "So they go looking for anyone who agrees. That’s confirmation bias, and it is extremely dangerous and destructive. Agreement isn’t data. Trading inside an echo chamber always leads to failure.",
+      "src": "HB 253, 255",
+      "act": "show:echo",
+      "keep": [
+       "and it is extremely dangerous and destructive",
+       "Trading inside an echo chamber always leads to failure."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       30,
+       18
+      ]
+     },
+     {
+      "say": "I’m not going to retell the car keys and the gas tank. That’s in your Handbook, under Principle #2. Here’s the part you use.",
+      "src": "HB 267",
+      "act": "show:roadmap",
+      "keep": [],
+      "hb": {
+       "head": "Chapter 1, Principle #2: Methodology Based on Probability",
+       "line": 267,
+       "page": 33
+      },
+      "big": null,
+      "new": "story sent to the HB",
+      "verbatim": [
+       24,
+       0
+      ]
+     },
+     {
+      "say": "On every trade I ask: What is the probability I will lose money? What are the odds price moves my way, within the timeframe I have modeled for? What could I make? What could I lose?",
+      "src": "HB 256 to 261",
+      "act": "show:questions",
+      "keep": [
+       "What is the probability I will lose money?",
+       "within the timeframe I have modeled for"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       36,
+       9
+      ]
+     },
+     {
+      "say": "Divide the estimated gain by the estimated loss. That’s my R-Value: the reward-to-risk ratio of the trade. My minimum is 2.0.",
+      "src": "HB 266, 278, 316",
+      "act": "show:ratio",
+      "keep": [
+       "the reward-to-risk ratio of the trade"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       24,
+       11
+      ]
+     },
+     {
+      "say": "Let’s run one. Stock XYZ. Say the option could make $600 at the target and lose $300 at the stop. Six hundred over three hundred: 2.0. It clears. Now say it could make $500 for the same $300. That’s about 1.7. Is that 2.0 or better? If it is not, I move on.",
+      "src": "HB 274 to 279 (placeholder numbers, illustrative)",
+      "act": "show:minimum",
+      "keep": [
+       "If it is not, I move on."
+      ],
+      "hb": null,
+      "big": null,
+      "new": "worked moment",
+      "verbatim": [
+       53,
+       0
+      ]
+     },
+     {
+      "say": "Notice what is not in that decision process. What I think or feel. How confident I am that I am going to make money.",
+      "src": "HB 280 to 283",
+      "act": "show:notin",
+      "keep": [
+       "Notice what is not in that decision process",
+       "How confident I am that I am going to make money."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       24,
+       11
+      ]
+     },
+     {
+      "say": "Your turn. Open your Handbook to the five steps in Chapter 1. The next page puts them to work.",
+      "src": "HB 270 to 278 (sets up Every single trade)",
+      "act": "show:notin",
+      "keep": [],
+      "hb": {
+       "head": "Chapter 1, Every trade. Every day.",
+       "line": 273,
+       "page": 34
+      },
+      "big": null,
+      "new": "bridge to Try it",
+      "verbatim": [
+       19,
+       0
+      ]
+     },
+     {
+      "say": "Every trade. Every day. These are not suggestions. They are requirements. They are rules.",
+      "src": "HB 270, 271",
+      "act": "end",
+      "keep": [
+       "Every trade. Every day.",
+       "These are not suggestions. They are requirements. They are rules."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       14,
+       10
+      ]
+     }
+    ],
+    "words": 270,
+    "verbatim": 30
+   }
+  },
+  {
+   "id": "p3",
+   "title": "Story vs. Price",
+   "label": "Chapter 1 · Principle #3",
+   "old": {
+    "cues": [
+     {
+      "say": "Here’s a secret only industry insiders know. They use it to take money from retail traders every single day. The story does not matter.",
+      "act": "title show:secret",
+      "src": "HB 286, 287 (they for we, Av 19 Oct)",
+      "keep": [
+       "The story does not matter."
+      ]
+     },
+     {
+      "say": "What are you here for? The most money, in the shortest time, with the smallest risk. That means you are never in a trade long enough to find out if the story comes true. The industry sells you stories anyway. Why? Because stories go straight to what comes naturally: your feelings and emotions.",
+      "act": "show:time",
+      "src": "HB 288",
+      "keep": [
+       "your feelings and emotions"
+      ]
+     },
+     {
+      "say": "Even with a lot of data behind it, a story is still a hypothesized path to a result someone wants. It is not based on math. It is not based on probability. And it changes the minute new information comes in.",
+      "act": "show:path",
+      "src": "HB 289",
+      "keep": [
+       "a hypothesized path"
+      ]
+     },
+     {
+      "say": "Take a battery company with great new technology. Someday they are going to revolutionize the world. On the last call, management says this is the year it all turns around. Your internet group agrees. So you buy. It drops, and you buy more, because who doesn’t love a stock on sale? I don’t.",
+      "act": "show:battery",
+      "src": "HB 290, 291",
+      "keep": [
+       "Someday they are going to revolutionize the world."
+      ]
+     },
+     {
+      "say": "Fast forward three years. If you are lucky, the stock is right where you bought it. Not one product has shipped. How did that story work out? The same way they always work out: they take twice as long, if you are lucky, and by the time they do, who knows what the stock price will be.",
+      "act": "show:years",
+      "src": "HB 292",
+      "keep": [
+       "How did that story work out? The same way they always work out: they take twice as long, if you are lucky, and by the time they do, who knows what the stock price will be."
+      ]
+     },
+     {
+      "say": "I am not saying the fundamentals have no place. But you need a methodology anchored in math and probability that can filter the story. If the stock is going down, there is probably a good reason for it.",
+      "act": "show:sieve",
+      "src": "HB 293",
+      "keep": [
+       "If the stock is going down, there is probably a good reason for it."
+      ]
+     },
+     {
+      "say": "I have sat through hundreds of due diligence meetings with public companies. Not one ever pitched me a bad story. Every single one of them had a great story. They are biased.",
+      "act": "show:pitches",
+      "src": "HB 294",
+      "keep": [
+       "Every single one of them had a great story.",
+       "They are biased."
+      ]
+     },
+     {
+      "say": "Stories feed your emotions, and your emotions feed the story. So I rely on data that cannot be argued or debated: price data.",
+      "act": "show:main build",
+      "src": "HB 300",
+      "keep": [
+       "data that cannot be argued or debated: price data"
+      ]
+     },
+     {
+      "say": "Someone can argue with me about where price is headed. But they cannot argue that the $EOSE stock price closed at $11.17 on September 29, 2025.",
+      "act": "eose",
+      "src": "HB 300",
+      "keep": [
+       "$EOSE stock price closed at $11.17"
+      ]
+     },
+     {
+      "say": "Professional or retail. Korea or Canada. One share or a million shares. Nobody can argue about price. It is what it is. It is THE universal data point.",
+      "act": "focus",
+      "src": "HB 300",
+      "keep": [
+       "It is what it is. It is THE universal data point."
+      ]
+     },
+     {
+      "say": "The data you base your analysis on matters more than the analysis itself. Garbage in, garbage out.",
+      "act": "show:gigo",
+      "src": "HB 303",
+      "keep": []
+     },
+     {
+      "say": "So what if you fed your analysis the data used by the most market participants, data that cannot be debated? Who makes up the bulk of every day’s price action? Bots and algos. Do you think they are triggering off of stories or price?",
+      "act": "show:machines",
+      "src": "HB 303",
+      "keep": [
+       "the bulk of every day’s price action",
+       "Do you think they are triggering off of stories or price?"
+      ]
+     },
+     {
+      "say": "Think about it. If nobody else sees what you see, what moves price? And how would you know when others DO see it? You just said PRICE, didn’t you?",
+      "act": "show:crowd",
+      "src": "HB 304",
+      "keep": [
+       "You just said PRICE, didn’t you?"
+      ]
+     },
+     {
+      "say": "The ability to read price pays you. Stories do not.",
+      "act": "end",
+      "src": "",
+      "keep": []
+     }
+    ],
+    "words": 475,
+    "verbatim": 37
+   },
+   "new": {
+    "cues": [
+     {
+      "say": "Here’s a secret only industry insiders know. They use it on retail traders every single day. The story does not matter.",
+      "src": "HB 286, 287 (they for we, Av 19 Oct)",
+      "act": "title show:secret",
+      "keep": [
+       "The story does not matter."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       21,
+       8
+      ]
+     },
+     {
+      "say": "You want the most money, in the least time, with the least risk. So you’re never in a trade long enough to see if the story comes true. The industry sells you stories anyway, because stories go straight to your feelings and emotions.",
+      "src": "HB 288",
+      "act": "show:time",
+      "keep": [
+       "your feelings and emotions"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       43,
+       10
+      ]
+     },
+     {
+      "say": "However much data is behind it, a story is a hypothesized path to a result somebody wants. No math. No probability. And it changes the minute new information comes in.",
+      "src": "HB 289",
+      "act": "show:path",
+      "keep": [
+       "a hypothesized path"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       30,
+       0
+      ]
+     },
+     {
+      "say": "Open your Handbook to Principle #3 and read the battery company. You’ll know it. Maybe you’ve owned it. Three years on, nothing shipped, and the stock is where you bought it, if you’re lucky. How did that story work out?",
+      "src": "HB 290 to 292",
+      "act": "show:battery show:years",
+      "keep": [
+       "How did that story work out?"
+      ],
+      "hb": {
+       "head": "Chapter 1, Principle #3: Story vs. Price",
+       "line": 290,
+       "page": 35
+      },
+      "big": null,
+      "new": "story sent to the HB",
+      "verbatim": [
+       40,
+       0
+      ]
+     },
+     {
+      "say": "Fundamentals have their place. But you need a methodology that can filter the story. If the stock is going down, there is probably a good reason for it.",
+      "src": "HB 293",
+      "act": "show:sieve",
+      "keep": [
+       "If the stock is going down, there is probably a good reason for it."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       28,
+       19
+      ]
+     },
+     {
+      "say": "I’ve sat in hundreds of due diligence meetings. Every single one of them had a great story. They are biased.",
+      "src": "HB 294",
+      "act": "show:pitches",
+      "keep": [
+       "Every single one of them had a great story.",
+       "They are biased."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       20,
+       12
+      ]
+     },
+     {
+      "say": "So I rely on data that cannot be argued or debated: price data. Take $EOSE.",
+      "src": "HB 300",
+      "act": "show:main build",
+      "keep": [
+       "data that cannot be argued or debated: price data"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       15,
+       12
+      ]
+     },
+     {
+      "say": "Someone can argue with me about where it’s headed. Nobody can argue that the $EOSE stock price closed at $11.17 on September 29, 2025.",
+      "src": "HB 300",
+      "act": "eose",
+      "keep": [
+       "$EOSE stock price closed at $11.17"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       24,
+       9
+      ]
+     },
+     {
+      "say": "Professional or retail. Korea or Canada. One share or a million. It is what it is. It is THE universal data point. Remember $EOSE. We’ll come back to it.",
+      "src": "HB 300 (the return is the case study, Av 2 Nov)",
+      "act": "focus",
+      "keep": [
+       "It is what it is. It is THE universal data point."
+      ],
+      "hb": null,
+      "big": null,
+      "new": "$EOSE thread",
+      "verbatim": [
+       29,
+       11
+      ]
+     },
+     {
+      "say": "And who makes up the bulk of every day’s price action? Bots and algos. Do you think they are triggering off of stories or price?",
+      "src": "HB 303",
+      "act": "show:machines",
+      "keep": [
+       "the bulk of every day’s price action",
+       "Do you think they are triggering off of stories or price?"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       25,
+       22
+      ]
+     },
+     {
+      "say": "If nobody else sees your story, what moves price? You just said PRICE, didn’t you? Your turn: a great story on one side, the closes on the other.",
+      "src": "HB 304 (sets up the Try it cards)",
+      "act": "show:crowd",
+      "keep": [
+       "You just said PRICE, didn’t you?"
+      ],
+      "hb": null,
+      "big": null,
+      "new": "bridge to Try it",
+      "verbatim": [
+       28,
+       0
+      ]
+     },
+     {
+      "say": "The ability to read price pays you. Stories do not.",
+      "src": "HB 295",
+      "act": "end",
+      "keep": [
+       "The ability to read price pays you. Stories do not."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       10,
+       10
+      ]
+     }
+    ],
+    "words": 313,
+    "verbatim": 36
+   }
+  },
+  {
+   "id": "p4",
+   "title": "Stops, Targets, and Timeframes",
+   "label": "Chapter 1 · Principle #4",
+   "old": {
+    "cues": [
+     {
+      "say": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading. You are gambling. And you deserve to lose money.",
+      "act": "title show:gamble",
+      "src": "HB 307",
+      "keep": [
+       "you deserve to lose money"
+      ]
+     },
+     {
+      "say": "Think about a trip. What will it cost? How long will it take? What are the chances you get there, and is it worth it? Don’t know? Then you deserve to become lost. And if you never thought about the obstacles along the way, what I call “Speedbumps,” your chances just got worse.",
+      "act": "show:trip",
+      "src": "HB 308",
+      "keep": [
+       "you deserve to become lost",
+       "Speedbumps"
+      ]
+     },
+     {
+      "say": "There is only one way to arrive at those estimates: a framework that measures the probability of success or failure. These are the six logic steps I use on every trade. Following them FORCES me to set a stop, a target, and a timeframe.",
+      "act": "show:steps6",
+      "src": "HB 307, 310",
+      "keep": [
+       "FORCES me"
+      ]
+     },
+     {
+      "say": "Step one: PROTECT CAPITAL. Your first goal should be to not take the trade. Every step of my methodology is built to “kick me out of a trade.” I take it only when enough data points pass that I’m forced to. Struggling to put that first? Take the money you’re thinking of risking. Now work out how many hours at your job it took to earn it.",
+      "act": "show:kickout",
+      "src": "HB 312",
+      "keep": [
+       "Your first goal should be to not take the trade",
+       "kick me out of a trade."
+      ]
+     },
+     {
+      "say": "Step two: the stop. How much could you lose? Trading is not a video game. Do everything right, and you can still lose. Your stop is the price at which you are forced to accept that your trade thesis is wrong. For now, at least.",
+      "act": "show:stop",
+      "src": "HB 314",
+      "keep": [
+       "Trading is not a video game.",
+       "the price at which you are forced to accept that your trade thesis is wrong"
+      ]
+     },
+     {
+      "say": "Here’s why it matters. If you lose 20% on a trade, you need 25% on the next one just to get back. Lose 50%, and you need 100%. You do not need to be a statistician to see which recovery gain is more probable.",
+      "act": "show:recover",
+      "src": "HB 314",
+      "keep": [
+       "You do not need to be a statistician to see which recovery gain is more probable."
+      ]
+     },
+     {
+      "say": "Step three: the target. Every trade must have a clear, measurable upside target. Without one, how do you measure whether the trade is worth the risk? The target and the stop give you your R-Value. If the potential gain does not justify the risk, skip the trade.",
+      "act": "show:target",
+      "src": "HB 316",
+      "keep": [
+       "Every trade must have a clear, measurable upside target.",
+       "If the potential gain does not justify the risk, skip the trade."
+      ]
+     },
+     {
+      "say": "Step four: the timeframe. Not how long you think the profit will take. How long you are willing to leave your capital at risk. My stops come with a timeframe too: three days. If the trade is not working in my favor within three days, I close it.",
+      "act": "show:window",
+      "src": "HB 319, 320",
+      "keep": [
+       "the trade is not working in my favor within three days, I close it."
+      ]
+     },
+     {
+      "say": "And whatever timeframe you come up with for your thesis, DOUBLE IT. My average trade has been about two weeks, so the shortest option I will buy is thirty days. Options lose value as time passes. Stocks don’t.",
+      "act": "show:double",
+      "src": "HB 321",
+      "keep": [
+       "DOUBLE IT"
+      ]
+     },
+     {
+      "say": "Step five: binary events inside your timeframe. Earnings. News and social media posts. Macro data. FOMC days, options expiration, holidays. You can’t know the outcome, but you can measure whether they add too much risk. If they do, do not take the trade.",
+      "act": "show:events",
+      "src": "HB 322 to 328",
+      "keep": [
+       "If they do, do not take the trade."
+      ]
+     },
+     {
+      "say": "Step six: the indexes. What is the broader market doing? Going long while SPY is strong? Great. Going short while SPY is rallying? You better have a good reason. It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+      "act": "show:trend",
+      "src": "HB 330",
+      "keep": [
+       "What is the broader market doing?",
+       "It is always better to trade in trend with the overall indexes than to counter-trend trade."
+      ]
+     },
+     {
+      "say": "Once you have worked through these steps, your thinking has moved. Away from what you want to happen, and what you “just know” will happen, to data points that tell you whether to consider the trade at all.",
+      "act": "show:shift",
+      "src": "HB 331",
+      "keep": [
+       "just know"
+      ]
+     },
+     {
+      "say": "No defined stop, no defined target, no defined timeframe? Then your capital is at undue risk. And you deserve to lose money. Every single time.",
+      "act": "end",
+      "src": "HB 332 (in his voice, ceiling trim 20 Oct)",
+      "keep": [
+       "And you deserve to lose money. Every single time."
+      ]
+     }
+    ],
+    "words": 579,
+    "verbatim": 33
+   },
+   "new": {
+    "cues": [
+     {
+      "say": "No stop price. No target price. No idea how long your money will be at risk. Then you are not trading. You are gambling. And you deserve to lose money.",
+      "src": "HB 307",
+      "act": "title show:gamble",
+      "keep": [
+       "you deserve to lose money"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       30,
+       8
+      ]
+     },
+     {
+      "say": "The trip, and what I call “Speedbumps,” are in your Handbook, under Principle #4. Read it, then come back for the six logic steps. Following them FORCES me to set a stop, a target, and a timeframe.",
+      "src": "HB 308, 310",
+      "act": "show:trip show:steps6",
+      "keep": [
+       "Speedbumps",
+       "FORCES me"
+      ],
+      "hb": {
+       "head": "Chapter 1, Principle #4: Stops, Targets, and Timeframes",
+       "line": 308,
+       "page": 38
+      },
+      "big": null,
+      "new": "story sent to the HB",
+      "verbatim": [
+       37,
+       0
+      ]
+     },
+     {
+      "say": "Step one: PROTECT CAPITAL. Your first goal should be to not take the trade. Every step is built to kick me out. Try this: take what you’re about to risk, and work out how many hours at your job it took to earn it.",
+      "src": "HB 312",
+      "act": "show:kickout",
+      "keep": [
+       "Your first goal should be to not take the trade"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       44,
+       17
+      ]
+     },
+     {
+      "say": "Step two: the stop. The price where you are forced to admit your thesis is wrong. For now, at least. Trading is not a video game. You can do everything right and still lose.",
+      "src": "HB 314",
+      "act": "show:stop",
+      "keep": [
+       "Trading is not a video game."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       34,
+       13
+      ]
+     },
+     {
+      "say": "Lose 20%, and you need 25% just to get back. Lose 50%, and you need 100%. You do not need to be a statistician to see which recovery gain is more probable.",
+      "src": "HB 314",
+      "act": "show:recover",
+      "keep": [
+       "You do not need to be a statistician to see which recovery gain is more probable."
+      ],
+      "hb": null,
+      "big": null,
+      "new": "worked moment",
+      "verbatim": [
+       32,
+       19
+      ]
+     },
+     {
+      "say": "Step three: the target. Every trade must have a clear, measurable upside target. Target over stop gives you the R-Value. If the potential gain does not justify the risk, skip the trade.",
+      "src": "HB 316",
+      "act": "show:target",
+      "keep": [
+       "Every trade must have a clear, measurable upside target.",
+       "If the potential gain does not justify the risk, skip the trade."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       33,
+       21
+      ]
+     },
+     {
+      "say": "Step four: the timeframe. Not how long you think the profit takes. How long you’ll leave your capital at risk. My stops have one too: three days. Not working in three days? I close it.",
+      "src": "HB 319, 320",
+      "act": "show:window",
+      "keep": [],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       35,
+       0
+      ]
+     },
+     {
+      "say": "Whatever you come up with, DOUBLE IT. My average trade has been about two weeks, so I don’t buy an option under thirty days. Options lose value as time passes. Stocks don’t.",
+      "src": "HB 321",
+      "act": "show:double",
+      "keep": [
+       "DOUBLE IT"
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       32,
+       0
+      ]
+     },
+     {
+      "say": "Step five: binary events inside your timeframe. Earnings, news, macro data, FOMC days, options expiration, holidays. You can’t know how they land. If they add too much risk, do not take the trade.",
+      "src": "HB 322 to 328",
+      "act": "show:events",
+      "keep": [],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       33,
+       0
+      ]
+     },
+     {
+      "say": "Step six: the indexes. What is the broader market doing? It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+      "src": "HB 330",
+      "act": "show:trend",
+      "keep": [
+       "What is the broader market doing?",
+       "It is always better to trade in trend with the overall indexes than to counter-trend trade."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       27,
+       17
+      ]
+     },
+     {
+      "say": "Your turn. Three trades, six steps. Any step that fails, the trade is out.",
+      "src": "HB 310 to 331 (sets up The road: six logic steps)",
+      "act": "show:shift",
+      "keep": [],
+      "hb": null,
+      "big": null,
+      "new": "bridge to Try it",
+      "verbatim": [
+       14,
+       0
+      ]
+     },
+     {
+      "say": "No defined stop, no defined target, no defined timeframe? Your capital is at undue risk. And you deserve to lose money. Every single time.",
+      "src": "HB 332",
+      "act": "end",
+      "keep": [
+       "And you deserve to lose money. Every single time."
+      ],
+      "hb": null,
+      "big": null,
+      "new": null,
+      "verbatim": [
+       24,
+       12
+      ]
+     }
+    ],
+    "words": 375,
+    "verbatim": 29
+   }
+  }
+ ],
+ "totals": {
+  "oldWords": 1926,
+  "newWords": 1335,
+  "oldVerbatim": 33,
+  "newVerbatim": 29
+ }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="media/brand/icon-course-192.png">
+<title>Glossary · Protect Capital</title>
+<script src="assets/reload.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+</head>
+<body>
+<nav class="devbar" aria-label="FC site"><div class="wrap">
+  <a href="#">Member Hub</a><a class="on" href="index.html">Protect Capital Course</a><a href="#">Chart &amp; Research</a>
+  <span class="dev">Dev frame · FC supplies this bar</span>
+</div></nav>
+<main class="wrap glossary">
+  <p><a class="sub" href="index.html">← The course</a></p>
+  <div class="kicker">PROTECT CAPITAL</div>
+  <h1>Glossary</h1>
+  <p class="intro">Every rule and key term from the Handbook's Appendix A, word for word, with the chapter where the Handbook teaches it. The course follows the Handbook's order, so that is also the course chapter.</p>
+  <input class="gl-find" type="search" placeholder="Find a term" aria-label="Find a term">
+  <nav class="gl-letters" aria-label="Jump to letter"></nav>
+  <div id="gl"></div>
+</main>
+<script src="assets/diagrams.js"></script>
+<script>
+const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null && v !== false) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+const preview = new URLSearchParams(location.search).has("preview") ? "&preview=1" : "";
+
+fetch("content/glossary.json").then(r => r.json()).then(G => {
+  const root = document.getElementById("gl"), letters = document.querySelector(".gl-letters");
+  const where = e => e.hbCh == null ? null : e.hbCh === 0 ? `Handbook, Preface: ${e.hbTitle}` : `Handbook, Chapter ${e.hbCh}: ${e.hbTitle}`;
+  const course = e => e.lesson ? h("a", { class: "gl-go", href: `lesson.html?l=${e.lesson}${preview}`, text: `Taught in Chapter ${+e.lesson.slice(2)} →` })
+    : e.hbCh == null ? null : h("span", { class: "gl-soon", text: e.hbCh === 0 ? "Orientation" : `Course Chapter ${e.hbCh}, not built yet` });
+  const entry = e => {
+    const meta = h("div", { class: "gl-meta" }, h("span", { class: "label", text: e.source }), where(e) ? h("span", { text: where(e) }) : null, course(e));
+    const box = h("div", { class: "gl-entry", id: "t-" + e.term.toLowerCase().replace(/[^a-z0-9]+/g, "-") },
+      h("h3", { text: e.term.replace(/^Rule (\d) /, "Rule $1 · ") }), h("p", { text: e.def }), e.plain ? h("p", { class: "gloss-plain", text: e.plain }) : null, meta);
+    if (e.diagram && Diagrams.has(e.diagram)) {
+      const plate = h("div", { class: "plate gl-plate", hidden: true });
+      const btn = h("button", { class: "btn gl-show", text: "Show the diagram", onclick: () => {
+        if (!plate.firstChild) plate.append(Diagrams.term(e.diagram));
+        plate.hidden = !plate.hidden; btn.textContent = plate.hidden ? "Show the diagram" : "Hide the diagram"; } });
+      box.append(btn, plate);
+    }
+    return box;
+  };
+  const rules = G.entries.filter(e => e.group === "rule"), terms = G.entries.filter(e => e.group === "term");
+  root.append(h("h2", { class: "gl-head", id: "rules", text: "Core Trading Rules" }), ...rules.map(entry));
+  let last = "";
+  terms.forEach(e => {
+    const L = /^\d/.test(e.term) ? "#" : e.term.replace(/^\W+/, "")[0].toUpperCase();
+    if (L !== last) { root.append(h("h2", { class: "gl-head", id: "l-" + (L === "#" ? "0" : L), text: L })); letters.append(h("a", { href: "#l-" + (L === "#" ? "0" : L), text: L })); last = L; }
+    root.append(entry(e));
+  });
+  letters.prepend(h("a", { href: "#rules", text: "Rules" }));
+
+  document.querySelector(".gl-find").addEventListener("input", ev => {
+    const q = ev.target.value.trim().toLowerCase();
+    root.querySelectorAll(".gl-entry").forEach(x => { x.hidden = q && !x.textContent.toLowerCase().includes(q); });
+    root.querySelectorAll(".gl-head").forEach(hd => {
+      let n = hd.nextElementSibling, any = false;
+      while (n && !n.classList.contains("gl-head")) { if (!n.hidden) any = true; n = n.nextElementSibling; }
+      hd.hidden = !any;
+    });
+  });
+});
+</script>
+</body>
+</html>

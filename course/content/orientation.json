@@ -1,0 +1,296 @@
+{
+ "id": "orientation",
+ "number": 0,
+ "title": "Orientation",
+ "module": "Module 0 · Orientation",
+ "unlock": "Day 1",
+ "parts": [
+  {
+   "id": "welcome",
+   "kind": "course",
+   "title": "How this course works",
+   "note": "Drafted in MrNotAdvice's voice from the Handbook and Workbook. Needs his review before it ships.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "This course has one job: to get my methodology out of the books and into your hands. The Handbook explains it. The Workbook tests it. This course makes you practice it, over and over, until it is hardwired. Think batting practice, not a lecture."
+    },
+    {
+     "t": "p",
+     "x": "You need the Handbook for this course. Have it open beside you, print, PDF or ebook, the whole way through. This course does not replace it. It works with it. When a lesson sends you to a chapter and a section, go there and read it. Do not skim it. The Workbook is your practice on paper, for after the chapter."
+    },
+    {
+     "t": "p",
+     "x": "Every chapter runs in the same order. Repetition builds habit. By the third or fourth chapter you won’t have to think about where you are. That is by design."
+    },
+    {
+     "t": "ol",
+     "x": [
+      "Before You Begin. What the chapter teaches, a few questions to see where you start, and one gut call from you before I teach you anything.",
+      "Learn. Watch it explained, read it, then do it. A short video for each principle, in my words. Then a few questions you answer before you see my line and the page it is on. Then the checks.",
+      "Key Takeaways, then a drill against the clock.",
+      "Practice. Exercises built for this course. Try them as often as you like. Nothing here is graded.",
+      "The chapter test. Easier questions first, harder ones last. Every retake draws new questions.",
+      "Commitment. One rule from the chapter, in your words, for your rules card."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Your grade comes from the checks and the chapter test. Get it wrong here, where it costs you nothing, not in the market."
+    },
+    {
+     "t": "p",
+     "x": "The modules open on the same calendar I use with my own students. The first thirty days, no trading. Then two contracts. Then at ninety days, we look at what you have built. Everyone learns at a different pace, so treat the calendar as the minimum. It is not a race."
+    },
+    {
+     "t": "p",
+     "x": "None of this guarantees you a single dollar. Nothing does. What it gives you is a process you can measure yourself against, every trade. The trading is on you."
+    },
+    {
+     "t": "quote",
+     "x": "It is time to learn how to fish."
+    }
+   ]
+  },
+  {
+   "id": "notice",
+   "kind": "reading",
+   "title": "Important Notice",
+   "source": "Workbook, front matter",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "This book is educational only and reflects the author’s personal methodology and experience. Nothing here is personalized financial, investment, or tax advice, a solicitation to buy or sell any security, or a guarantee of any outcome. The author is not currently a licensed investment advisor, broker, or financial planner. Consult a qualified financial professional before investing."
+    },
+    {
+     "t": "p",
+     "x": "Trading options involves substantial risk of loss and is not suitable for all investors. Consider your financial situation and risk tolerance before trading. Past performance does not guarantee future results. Performance figures here are the author’s own and are not representative of what any reader may achieve. Results vary with discipline, position sizing, market conditions, capital, and adherence to the methodology."
+    },
+    {
+     "t": "p",
+     "x": "The MrNotAdvice™ Discord community, website, and related content are educational only; trade ideas shared there are illustrations, not recommendations. The author and publisher disclaim any liability, loss, or risk incurred directly or indirectly from the use of this book’s contents."
+    }
+   ]
+  },
+  {
+   "id": "baseball",
+   "kind": "reading",
+   "title": "Baseball, Speedbumps, & Probability",
+   "source": "Handbook, front matter",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "I have always loved the game of baseball. Sure, part of the reason is because some of my fondest memories are of my dad coaching me and my friends from the age of six all the way up to when I was a teen. My father (God rest his soul) was an incredible teacher and mentor, and it’s his example that I seek to follow. I remember, in the middle of a game as an eleven-year-old Little League catcher, I had an epiphany: baseball was all about odds. I realized, in the moment it took for the pitcher’s pitch to hit my glove, that in order to be good at baseball you had to have lots of opportunities. Opportunities at the plate and in the field. And if you have enough of them, you can “rely” on them to help you in your next at-bat or your next turn in the field. I was a weird kid in that way, but you get the point."
+    },
+    {
+     "t": "p",
+     "x": "Trading is like baseball in so many ways. From learning what pitches you are good at hitting, to converting that knowledge into muscle memory, to identifying what part of the strike zone is your sweet spot, to understanding that you’ll strike out sometimes. Baseball teaches you not only about trading, but also that just as anyone can learn to consistently hit a baseball, no matter their skill or experience, anyone can learn how to trade. It takes lots of repetition, good coaching, commitment, and heart. It takes time and patience, knowing that the more you repeat each sequence, the better you’ll get until it is “hardwired” into your brain and muscles."
+    },
+    {
+     "t": "h",
+     "x": "Muscle Memory is the Goal"
+    },
+    {
+     "t": "p",
+     "x": "Regardless of the skills you are learning, expecting immediate success because you have the best equipment and have read everything there is to know is unrealistic. But it’s what we love to do: expect immediate gratification for little to no effort or time commitment. We think that because we mentally understand something, it should “come easy.” I often tell my children there is nothing worth anything in life that is easy. All things of value have struggle associated with them. I love the book “The Road Less Traveled.” The message is simple: life is hard. Once you accept that, anything that’s difficult merely becomes a challenge, not an impossibility."
+    },
+    {
+     "t": "p",
+     "x": "Look around you at the people in your life who are successful. I am not just talking financially successful. I am talking LIFE SUCCESSFUL. These rare individuals seem to be “gliding” through life even though we’re all aware of the work and sacrifice they put in. It seems so “easy,” so “natural” for them to succeed. They have a joy about them, and it’s not because they are successful; the joy comes from knowing that they overcame obstacles, didn’t quit, and kept going."
+    },
+    {
+     "t": "p",
+     "x": "It is also because they’ve built muscle memory over the course of thousands of repetitions so that 90% of their analysis and decision-making happens without them even consciously thinking about it. This is exactly how I trade and how I teach people to trade. Interestingly, it’s also how I live my life."
+    },
+    {
+     "t": "p",
+     "x": "It is also why, when I take on a new student, I ask them to focus only on my material for the first sixty days. I don’t care how much they know or how smart they are because, frankly, if they were really successful, they wouldn’t be talking with me, just as if a baseball player were really successful, they wouldn’t be hiring a hitting coach. Humility of spirit is something I have seen in almost every successful person I have met. Again, I’m not only talking about monetary success. I’m talking about living a life where they have given it their all, truly committed, truly put the effort in. Money is a perverse measuring stick that others use to measure YOU. Do not allow others to measure your worth and value. Instead, YOU measure it by the amount of hard work and commitment you attack an endeavor with."
+    },
+    {
+     "t": "p",
+     "x": "A professional baseball player has taken so many swings that he no longer has to think, “I need to start swinging now” or “I don’t know how hard to swing the bat.” There are hundreds of micro-decisions that he makes and must consciously consider, but as he gains experience, that list of micro-decisions gets smaller and smaller as they become hardwired into his brain and muscles. By the time he gets to the plate, all he’s thinking about is waiting for his pitch because he knows where his sweet part of the strike zone is; he doesn’t even need to think about it. The best ones approach the plate without emotion, focused and confident in the inevitability of hitting the ball. He might not hit it every time, but he knows he will hit it enough to make a difference."
+    },
+    {
+     "t": "p",
+     "x": "So it’s with trading. I teach that first, you must learn to analyze and process data without bias or prejudice. Then you must practice in real time with real money, small amounts to begin with. By the time you do that, you have already started the process of rewiring your brain with new pathways that were built just to trade. And after a short period of time, my new students will start to find things are coming more easily and more quickly, and they start experiencing small bursts of success."
+    },
+    {
+     "t": "h",
+     "x": "Wait for Your Pitch"
+    },
+    {
+     "t": "p",
+     "x": "One of the hardest lessons for young batters is learning to wait for their pitch, or as I like to say when I coach young people, stop swinging at every freaking pitch. The best hitters know their strengths: if they handle curveballs better than fastballs, they don’t waste swings on anything else."
+    },
+    {
+     "t": "p",
+     "x": "They wait for the pitch in their zone for maximum power. Even then, they accept reality: no matter how good their mechanics are, they will not connect every time. In fact, the greatest hitters reach base less than one out of three trips to the plate. They know that once they make contact and put the ball in play, the rest is up to fate. It is not as if they decide to hit a double and then swing a different way to do it. So it’s with trading and PROTECTING CAPITAL."
+    },
+    {
+     "t": "p",
+     "x": "If you follow the same methodology every single trade, there is still no guarantee that trade will be profitable. But the odds shift meaningfully in your favor if you stick to the plan that got you there."
+    },
+    {
+     "t": "p",
+     "x": "Imagine a ballplayer who insists on playing in the rain. He strikes out three times, then wonders which part of his swing needs work. That’s like trading when market conditions are terrible. Or a batter who is terrible at hitting curveballs and yet still swings at them because “this time will be different.” That would be like deciding one day you are going to trade gold futures and expect to be successful. It is no different from a trader who knows the market is choppy but puts on trades anyway just because they “have to.” Or a trader who decides not to respect a predetermined stop level because they “just know this time will be different.” I bet reading that last sentence has you shaking your head in agreement. Don’t worry, it is completely fixable. But you cannot do it on your own; you have already tried that, no? What is the definition of insanity? Doing the same thing over and over again and expecting different results. It’s also the definition of stupidity and immaturity. Do not be stupid or immature."
+    },
+    {
+     "t": "p",
+     "x": "When a batter steps up to the plate, they do so with thousands of repetitions. They have hardwired their brain and muscle responses so that in the split second they see the ball leaving the pitcher’s hand, they know if it’s their pitch in their zone. There is zero chance they could consciously do this, so they have learned to rely on HABITS."
+    },
+    {
+     "t": "p",
+     "x": "And when YOU trade, you must wait for your setup in the market conditions you do best in, using the same methodology over and over again. If you break a rule, like not scaling for profit, you have deviated from your plan and greatly increased the chances of failure. When a trade passes all of those tests, you have to be ready to swing without thinking, but swing with the confidence of knowing that if you stick to the plan, you have a high chance of being successful. The way I trade, I do all of my thinking BEFORE the higher-stress moment of entering the trade, before fear or euphoria kick in. And I know that not every trade will be successful."
+    },
+    {
+     "t": "p",
+     "x": "What if I told you that during my career my winning trade percentage ranged from 45% to 70%? You might think those are low odds, but when you couple that with protecting capital, it makes all the difference in the world."
+    },
+    {
+     "t": "h",
+     "x": "Rely on the Averages"
+    },
+    {
+     "t": "p",
+     "x": "This concept is very difficult to grasp for a lot of people because it flips an entire cause-and-effect relationship on its head. Here’s what I mean. Most people look at averages as a goal, something to shoot for. In investing, that usually translates to average return goals for specific periods of time. But when you get enough samples of trades (after enough repetitions, popularized as the “10,000 hours” idea by Malcolm Gladwell in his book Outliers), you can “depend” on that statistical significance as a “magnet,” and you can be confident that unless market dynamics change drastically, your returns will “average” your historically significant return figure, as long as you stick to the plan."
+    },
+    {
+     "t": "p",
+     "x": "Also, my methodology is all about making the most money in the quickest amount of time with the least amount of risk. It’s designed to do better the more smart trades you take. Why? Statistical significance. My history with over 10,000 trades means that as long as I continue to do what I did for those 10,000 trades, statistics say that I have a high probability of duplicating those returns over the long term. More importantly, I know exactly what happens when I stray from my rules: I significantly reduce my odds of success because I am trying to do something that I have not practiced or that I don’t understand."
+    },
+    {
+     "t": "p",
+     "x": "Can you imagine a batter getting pissed at every strikeout or every time he got thrown out after getting a hit? They would last about as long as a trader who loses their mind every time they take a loss on a trade, or even worse, thinking they can fly every time they have a winning trade. The bottom line is that successful trading will create a level of “inevitability” to a method’s historical returns that can be relied upon for a greater level of confidence. This also helps to “short-circuit” the emotional response to both failure and success. You are not a robot, so you will always feel emotions. My methodology seeks to shorten the time it takes your brain to flip from the emotional side to the analytical side. Plus, as you have more success, you will start to expect it, the same way a great batter expects to hit the ball."
+    },
+    {
+     "t": "p",
+     "x": "What’s that? You don’t have 10,000 trades? You are in luck, because you can borrow mine. I have more than that. This book teaches the same methods I used to execute those 10,000 trades. That statistical significance should provide confidence that what I am about to share is backed by experience, knowledge, and statistical probability. It’s not a shortcut or an “easy button.” It takes work. But instead of measuring your success by how much money you make, you’ll learn to measure your success based on how well you follow the rules of your trading plan."
+    },
+    {
+     "t": "h",
+     "x": "The Roadmap to Profits: Speedbumps"
+    },
+    {
+     "t": "p",
+     "x": "As you can see, I am a big analogy guy, probably because I try to think of everything at its simplest level. When it comes to trading, if I am not picking up a metaphorical baseball bat, I am getting behind the wheel of my metaphorical car as I am about to embark on a trip."
+    },
+    {
+     "t": "p",
+     "x": "When you go on a trip by car, you want to know details such as: how long will it take to get there, how much gas do I need, is there construction, or is the road out between me and my destination? All of these data points create a probability picture in your mind, which guides your decision on whether to embark or not. Anyone telling you they’re leaving tomorrow without knowing any of those details would have a high probability of not reaching their destination. Just like trading."
+    },
+    {
+     "t": "p",
+     "x": "Before I enter a trade (embark on my trip), I do analysis and decide where I want to go (what’s my price target), how long it will take me to get there (my trade thesis time frame), and the cost for me to get there (possible profit and loss). But there is something else I want to know the minute I start on that trip: do I have any obstacles (Speedbumps) between me and my destination?"
+    },
+    {
+     "t": "p",
+     "x": "These Speedbumps are where price might encounter some resistance that could slow down momentum, and knowing where they are ahead of time is as useful as knowing when a bridge is out up ahead. It keeps you out of trouble and ensures that you are starting your trip (trade) on the right foot (with momentum). It also ensures that I’m rarely surprised when a trade encounters difficulty. Considering all the possible outcomes, good and bad, before I embark on a trade reduces the chance of getting caught up in emotions when I’m in the trade."
+    },
+    {
+     "t": "p",
+     "x": "I use technical analysis to find the “Speedbumps” on the road to profits with my trades. Yes, that sounds corny, I agree. But it’s the way I look at price and momentum, and it’s how technical analysis can be used in conjunction with statistics and probability to increase the chances of a trade being successful. Or keep doing it your way, since it has been so darn successful."
+    },
+    {
+     "t": "p",
+     "x": "Another analogy I use to describe my trading style is the train station analogy. Nearly all investors go to the train station, find a train they like, and board it without ever knowing if that train is going to go in the right direction, if it is headed to their destination, if it will get there on time, if the train has enough fuel, or if the track ahead has any problems that will delay their trip. They pay for the ticket and get on because that’s the most exciting part for them."
+    },
+    {
+     "t": "p",
+     "x": "The way I trade is that I wait for the train to actually leave the station so I know it is going in the right direction, that it is headed to my destination, that it has enough fuel, and that the track ahead is clear of obstacles. It seems obvious, and yet very few investors have the patience to trade like this because they’re afraid they will miss out. In fact, I would argue that the way I trade is actually more conservative than 90% of traders and investors. I do not try to predict when price will move in my direction. I wait until it does. How many times have you guessed the direction of a stock and been completely wrong? Well, I don’t guess."
+    },
+    {
+     "t": "p",
+     "x": "A final note while we’re driving. My methodology is meant to be the “guardrails” so you will not “blow yourself up” in a trading accident while you learn. Furthermore, you’re the student driver, and you are not alone. I am sitting next to you as your instructor, and I’ll do everything I can to make sure you don’t get hurt. You’ll make mistakes, but they won’t carry the risk of complete failure. It’s not a get-rich-quick scheme, nor is it a methodology where you must wait years for proof of whether it works or not. Instead, it’s a methodical, easily repeatable, step-based approach that is logical and backed by historical probability."
+    },
+    {
+     "t": "h",
+     "x": "Probability: Turn Your Brain Off and Go"
+    },
+    {
+     "t": "p",
+     "x": "Getting back to baseball, when a batter steps into the box after being a pro for years, do you think they stand there and go through all of the decisions and steps they have to make in order to ultimately decide whether to swing or not? Of course not. There is not enough time for any of that, just like the absolute worst time to make investment or trade decisions is “on the fly.”"
+    },
+    {
+     "t": "p",
+     "x": "It’s the batter’s muscle memory, the fact that he has internalized probability calculations (knowing his best pitch, for example), that enables him to decide in less than a second what he needs to do. He has the final benefit of probability on his side. He knows that if he does the same thing he has done hundreds or thousands of times, he will hit the ball enough to be a stats leader. More importantly, he knows that if he does NOT swing at pitches outside the part of the strike zone where he knows he has a high probability of success, he will not force himself into a slump."
+    },
+    {
+     "t": "p",
+     "x": "At the split second the pitch is released, the batter is relying on probability. But it’s more than probability. He’s relying on a condition of inevitability. When he steps to the plate, he BELIEVES and FEELS it’s inevitable that he will get a hit."
+    },
+    {
+     "t": "p",
+     "x": "That’s exactly how I feel when I trade: it’s inevitable that if I do the same thing on every trade (follow the rules), I will make money over time. Period. End of story. How much money I make is not entirely up to me, but the inevitability of making money never leaves. I’m not saying I believe I will make money on every trade. I’m saying that I know as a fact that over the course of many attempts, the end result will be a larger account balance."
+    },
+    {
+     "t": "p",
+     "x": "Just as a batter cannot tell you when he hits the ball whether it will go for a single, double, or triple, I cannot gauge whether or not a trade will be stopped out or will go for profits. What I do know is that if I don’t follow my plan, I will lose more often and eventually either the emotional or financial cost will become so great that I will be forced to quit. It is the same way with trading."
+    },
+    {
+     "t": "p",
+     "x": "It’s that high probability created by thousands of trades that gives you, the reader, a head start. You get to borrow from my 10,000 trades, along with the blunders and mistakes I made along the way, so your probability of success is higher from the beginning. It’s the confidence of knowing that I have gone before you and found the path with the highest probability of PROTECTING CAPITAL and success. It’s knowing that I have felt every emotion you will feel, the highs and the lows."
+    },
+    {
+     "t": "p",
+     "x": "Consider this: not once during my thirty-year career did I have a salary. My income was solely based on how much money I made for my clients. If I did not do a good job, I did not eat. That is a LOT of pressure and thankfully, I developed a plan on how I was going to trade which helped mitigate that pressure from the start."
+    },
+    {
+     "t": "p",
+     "x": "My methodology takes technical analysis, combines it with statistics and math, and wraps it in probability. It may sound complicated, but it is not. The key is that all the pieces fit together. Do not waste your time trying to adapt pieces of my methodology to your own; it will not work. Mine is not a methodology for merely “tweaking” your trading; it’s a complete overhaul of how you think, how you prepare, and how you execute. If you are serious about trading, focus on learning and practicing what follows."
+    },
+    {
+     "t": "p",
+     "x": "It is time to learn how to fish."
+    }
+   ]
+  },
+  {
+   "id": "fits",
+   "kind": "course",
+   "title": "Where this course fits",
+   "source": "New for the course · names from Handbook, Chapter 22",
+   "note": "New copy and map labels for you to test. No prices and no sign-up here; the one invitation stays at the end of the course.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The Handbook explains the methodology. The Workbook tests it. This course makes you practice it. Around them is everything else I have built, and all of it grows from one rule: PROTECT CAPITAL. People come into it from different places. None of it is needed to finish this course."
+    },
+    {
+     "t": "diagram",
+     "name": "fitsmap",
+     "kind": "mind1",
+     "caption": "Every part of it is in the Handbook, Chapter 22, except this course and the Drills app. Hover over or tap a name to see how it connects."
+    },
+    {
+     "t": "h",
+     "x": "Going deeper"
+    },
+    {
+     "t": "p",
+     "x": "The Handbook opens with its Preface and #1 Rule of Trading: A Preface. The Workbook opens with Discipline: A Preface and its Standards. Read them before Chapter 1."
+    }
+   ]
+  },
+  {
+   "id": "commitment",
+   "kind": "sign",
+   "title": "Trader Commitment",
+   "source": "Workbook, Trader Commitment",
+   "lines": [
+    "This Workbook is not a formality. It is a record of how I actually trade.",
+    "By signing below, I acknowledge the following:",
+    "I am responsible for every trade I take.",
+    "I accept that capital is real and loss is permanent.",
+    "I will define risk before entry, not after.",
+    "I will follow my rules even when I do not feel like it.",
+    "I will not justify, rationalize, or ignore behavior that violates my process.",
+    "I understand that consistency comes from discipline, not confidence.",
+    "I accept that shortcuts, exceptions, and excuses are the fastest way out of the game.",
+    "I understand that this commitment does not guarantee profits.",
+    "It guarantees accountability.",
+    "If I choose not to honor this commitment, I accept that my results are my fault."
+   ],
+   "resign": "Ninety days from now, after you have traded this methodology with real capital, come back to this page."
+  }
+ ]
+}

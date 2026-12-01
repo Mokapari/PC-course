@@ -1,0 +1,269 @@
+{
+ "modules": [
+  {
+   "n": 0,
+   "title": "Orientation",
+   "when": "Day 1",
+   "released": true,
+   "trainer": false,
+   "lessons": [
+    {
+     "id": "orientation",
+     "title": "Orientation",
+     "built": true
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "title": "Foundations & Mindset",
+   "when": "Days 1 to 30 · no trading",
+   "released": true,
+   "trainer": true,
+   "lessons": [
+    {
+     "id": "m01-start",
+     "title": "Module brief and warm-up",
+     "built": true
+    },
+    {
+     "id": "ch01",
+     "title": "1. Base Trading Principles",
+     "built": true
+    },
+    {
+     "id": "ch02",
+     "title": "2. Core Trading Rules & Reading Charts Backwards",
+     "built": true
+    },
+    {
+     "id": "ch03",
+     "title": "3. A Word on Probability",
+     "built": true
+    },
+    {
+     "id": "ch04",
+     "title": "4. Trading Despite Emotion",
+     "built": true
+    },
+    {
+     "id": "m01-end",
+     "title": "Module test and your rules card",
+     "built": true
+    }
+   ],
+   "counts": [
+    [
+     4,
+     "chapters"
+    ],
+    [
+     15,
+     "narrated videos"
+    ],
+    [
+     22,
+     "decision tools and exercises"
+    ],
+    [
+     60,
+     "trade plans to work"
+    ],
+    [
+     11,
+     "timed drills"
+    ],
+    [
+     84,
+     "test questions"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Tools",
+   "when": "Days 1 to 30 · no trading",
+   "released": false,
+   "trainer": true,
+   "lessons": [
+    {
+     "id": "ch05",
+     "title": "5. Charts & Indicators",
+     "built": false
+    },
+    {
+     "id": "ch06",
+     "title": "6. Option Basics",
+     "built": false
+    },
+    {
+     "id": "ch07",
+     "title": "7. Bots & Algos",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Reading the Chart",
+   "when": "Days 1 to 30 · no trading",
+   "released": false,
+   "trainer": true,
+   "lessons": [
+    {
+     "id": "ch08",
+     "title": "8. Global Trade Rules",
+     "built": false
+    },
+    {
+     "id": "ch09",
+     "title": "9. Intro to Charting",
+     "built": false
+    },
+    {
+     "id": "ch10",
+     "title": "10. Putting It All Together",
+     "built": false
+    },
+    {
+     "id": "ch11",
+     "title": "11. 1Up & 2Up, 1Down & 2Down",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Building the Trade",
+   "when": "Days 31 to 60 · 2 contracts",
+   "released": false,
+   "trainer": true,
+   "lessons": [
+    {
+     "id": "ch12",
+     "title": "12. Sizing & Trade Setups",
+     "built": false
+    },
+    {
+     "id": "ch14",
+     "title": "14. Setting Stops",
+     "built": false
+    },
+    {
+     "id": "ch15",
+     "title": "15. Position Sizing & Choosing Trade Ideas",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Executing & Managing",
+   "when": "Days 31 to 60 · 2 contracts",
+   "released": false,
+   "trainer": true,
+   "lessons": [
+    {
+     "id": "ch16",
+     "title": "16. Taking Profits & Scaling",
+     "built": false
+    },
+    {
+     "id": "ch17",
+     "title": "17. Morning Trade Execution",
+     "built": false
+    },
+    {
+     "id": "ch18",
+     "title": "18. Searching for Trade Candidates",
+     "built": false
+    },
+    {
+     "id": "ch19",
+     "title": "19. Putting the Process All Together",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Trader's Routine",
+   "when": "Days 61 to 90",
+   "released": false,
+   "trainer": false,
+   "lessons": [
+    {
+     "id": "ch20",
+     "title": "20. Schedule, Lifecycle, & Tech",
+     "built": false
+    },
+    {
+     "id": "ch21",
+     "title": "21. Skills & Calendar Progression",
+     "built": false
+    },
+    {
+     "id": "ch23",
+     "title": "23. In Closing",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": "C",
+   "title": "Capstone",
+   "when": "Day 90",
+   "released": false,
+   "trainer": false,
+   "lessons": [
+    {
+     "id": "capstone",
+     "title": "Journal review and the 90-day re-sign",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Scalping",
+   "when": "After the Capstone · advanced",
+   "released": false,
+   "trainer": false,
+   "lessons": [
+    {
+     "id": "m07",
+     "title": "Scalping",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "LEAPs",
+   "when": "After the Capstone · advanced",
+   "released": false,
+   "trainer": false,
+   "lessons": [
+    {
+     "id": "m08",
+     "title": "LEAPs",
+     "built": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Advanced Topics",
+   "when": "After the Capstone · advanced",
+   "released": false,
+   "trainer": false,
+   "lessons": [
+    {
+     "id": "m09",
+     "title": "Advanced Topics",
+     "built": false
+    }
+   ]
+  }
+ ]
+}

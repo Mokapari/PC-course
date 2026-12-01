@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board Options</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<style>
+  /* Draft page for Av (19 Oct): four ways to show each board, side by side.
+     Option 1 is the board as it stands; 2 to 4 are new. Pick one per board. */
+  .wrap { max-width: 1680px; }
+  .board { border-top: 1px solid var(--line); padding: 32px 0 40px; }
+  .board h2 { font-size: 22px; font-weight: 700; margin: 0 0 8px; }
+  .board .say { font-family: var(--serif); font-size: 18px; line-height: 1.5; max-width: 90ch; opacity: .85; margin: 0 0 18px; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .opt { border: 2px solid transparent; padding: 8px; }
+  .opt.picked { border-color: #C72026; }
+  .opt svg { width: 100%; height: auto; display: block; }
+  .opt .row { display: flex; align-items: center; gap: 12px; margin: 8px 0 6px; font-size: 14px; }
+  .opt .row b { font-family: var(--mono); font-weight: 500; opacity: .7; }
+  .opt label { cursor: pointer; display: flex; gap: 6px; align-items: center; }
+  .opt textarea { width: 100%; min-height: 64px; resize: vertical; font: inherit; font-size: 14px; line-height: 1.4;
+    background: #1b1b1b; color: #eee; border: 1px solid #333; padding: 8px 10px; }
+  .opt textarea:focus { outline: none; border-color: #C72026; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; z-index: 5; }
+  @page { size: letter landscape; margin: 0.3in; }
+  @media print {
+    .st, .opt textarea, .opt label, .page-head .lede, .page-head p:last-child { display: none; }
+    .board { break-before: page; border: 0; padding: 0; }
+    .board .say { font-size: 13px; margin-bottom: 8px; }
+    .wrap { max-width: none; padding: 0 !important; }
+    .page-head { padding: 0; margin: 0 0 4px; } .page-head h1 { font-size: 16px; margin: 0; } .page-head .label { display: none; }
+    .board h2 { font-size: 16px; margin: 0 0 2px; }
+    .board:first-of-type { break-before: avoid; }
+    .opts { grid-template-columns: 1fr 1fr !important; gap: 6px 14px; }
+    .opt { padding: 0; border: 0; break-inside: avoid; } .opt .row { margin: 2px 0 0; font-size: 11px; }
+    .opt svg { width: auto; max-width: 100%; height: 2.65in; }
+  }
+  @media (max-width: 900px) { .opts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · board options</div><h1 id="h">Board options</h1>
+    <p class="lede">Four ways to show each board's idea. Option 1 is the board as it stands, with your notes folded in; 2 to 4 are new. Pick the one that carries the idea best, and note anything to change. Picks and notes save on their own to <code>course/dev/edits/</code>.</p>
+    <p><a href="scenes.html?ch=ch01">Back to the storyboards</a></p></div>
+  <div id="list"></div>
+</main>
+<div class="st" id="st">Loading</div>
+<script src="../assets/chart.js"></script>
+<script src="../assets/diagrams.js"></script>
+<script src="../assets/video.js"></script>
+<script>
+const Q = new URLSearchParams(location.search), CH = Q.get("ch") || "ch01", VID = Q.get("v") || "p2";
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const FILE = `options-${CH}-${VID}`, st = document.getElementById("st");
+let DB = { picks: {}, notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/" + FILE, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+const loadScript = src => new Promise(ok => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ok; document.body.append(s); });
+Promise.all([Video.load("../"), fetch("edits/" + FILE + ".json").then(r => r.ok ? r.json() : null).catch(() => null), loadScript("options-" + VID + ".js")]).then(([V, d]) => {
+  if (d) DB = d; DB.picks = DB.picks || {}; DB.notes = DB.notes || {};
+  const spec = (V[CH] || {})[VID];
+  if (!spec) { st.textContent = "No video " + VID; return; }
+  document.getElementById("h").textContent = "Board options: " + spec.label.split("·").pop().trim() + ", " + spec.title;
+  // The script spoken over each board, from the cues.
+  const says = {}; let name = null;
+  spec.cues.forEach(c => { const sw = (c.act || "").split(" ").find(a => a.startsWith("show:")); if (sw) name = sw.slice(5); if (name && c.act !== "end") (says[name] = says[name] || []).push(c.say); });
+  const list = document.getElementById("list");
+  Object.keys(says).forEach(b => {
+    if (!spec.visuals[b]) return; // the chart scene ($EOSE) has no board to redraw
+    const base = spec.visuals[b].name, sec = el("section", "board"), opts = el("div", "opts");
+    sec.append(el("h2", "", b), el("p", "say", says[b].join(" ")), opts);
+    [base, base + "_2", base + "_3", base + "_4"].forEach((n, k) => {
+      if (!Diagrams.has(n)) return;
+      const o = el("div", "opt" + (DB.picks[b] === k + 1 ? " picked" : "")), row = el("div", "row"), lab = el("label"), r = el("input");
+      o.append(Diagrams.make(n, {}));
+      r.type = "radio"; r.name = "pick-" + b; r.checked = DB.picks[b] === k + 1;
+      r.onchange = () => { DB.picks[b] = k + 1; opts.querySelectorAll(".opt").forEach(x => x.classList.toggle("picked", x === o)); save(); };
+      lab.append(r, document.createTextNode("Pick this one"));
+      row.append(el("b", "", "Option " + (k + 1) + (k ? "" : ", current")), lab);
+      const ta = el("textarea"), key = b + "/" + (k + 1);
+      ta.placeholder = "Notes"; ta.value = DB.notes[key] || "";
+      ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = ta.value; else delete DB.notes[key]; save(); };
+      o.append(row, ta); opts.append(o);
+    });
+    list.append(sec);
+  });
+  st.textContent = "Ready";
+});
+</script>
+</body>
+</html>

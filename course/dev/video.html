@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narrated Videos</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · videos</div><h1>Narrated videos, Chapter 1</h1>
+    <p class="lede">One per principle, his words over the segment's own visual. The same player sits at the top of each Learn segment in the lesson. Scripts: reference/voice/SCRIPTS.md.</p></div>
+  <div id="list"></div>
+</main>
+<script src="../assets/chart.js"></script>
+<script src="../assets/diagrams.js"></script>
+<script src="../assets/video.js"></script>
+<script>
+Promise.all([Video.load("../"), fetch("../content/ch01.json").then(r => r.json())]).then(([V, L]) => {
+  const list = document.getElementById("list");
+  Object.entries(V.ch01).forEach(([id, spec]) => {
+    const p = L.parts.find(x => x.id === id);
+    const sec = document.createElement("section"); sec.className = "watch";
+    const h = document.createElement("h2"); h.textContent = spec.label + ": " + spec.title; h.style.fontSize = "20px";
+    sec.append(h); list.append(sec);
+    Video.mount(sec, spec, p.visual, "../");
+  });
+});
+</script>
+</body>
+</html>

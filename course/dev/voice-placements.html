@@ -1,0 +1,67 @@
+'<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice: where else it could go</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Decision page for Av (5 Nov), same form as standard.html.
+     Notes save to edits/voice-placements.json. */
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 70ch; }
+  .sec ul { padding-left: 1.1em; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--mono); white-space: nowrap; }
+  td.dim { color: var(--dim); }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .rec { font-weight: 700; }
+  .notes textarea { min-height: 120px; width: 100%; box-sizing: border-box; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 5 Nov</div><h1>Voice: where else it could go</h1>
+    <p class="lede">From the deep research of 5 Nov: what voice earns, where it belongs beyond the lesson videos, and where to keep it out.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const SECS = [["What the research says", "<p>Voice earns less than the textbooks claim. Plan on a learning effect of about d = 0.2 to 0.4 under good conditions: short, paced, visual material.</p>\n <table><tr><th>Finding</th><th>Figure</th><th>Meaning here</th></tr>\n <tr><td>Spoken over written words, wider syntheses</td><td class=\"num\">d = 0.24 to 0.25</td><td>Far below the old 0.72. Best when the system sets the pace.</td></tr>\n <tr><td>Human against modern text to audio</td><td>No reliable test difference; listeners rate the synthetic voice lower</td><td>The stand-in is fine for learning. His own voice buys warmth and credibility.</td></tr>\n <tr><td>Adding a face online</td><td class=\"num\">retention g = 0.06</td><td>Voice, never face looks safe for learning. The cost is motivation (g = 0.41), which his voice may partly recover. Untested.</td></tr>\n <tr><td>Feedback: explanation, answer, right or wrong</td><td class=\"num\">0.49, 0.32, 0.05</td><td>What is said matters more than how. A spoken “Correct” is worth almost nothing.</td></tr>\n <tr><td>Self-paced reading with narration</td><td>Benefit vanishes or reverses</td><td>Do not read the page aloud.</td></tr></table>\n <p><b>No study tested any of this in a trading course,</b> and none tested an author’s voice against no voice for completion. Almost all of it is short lab work.</p>\n <p><span class=\"ev\">Sources: Wang et al. 2016; Netland et al.; Beege et al. 2023; Van der Kleij et al. 2015; Stiller et al. 2009. Full report: research/reports/Voice overlay in course and app.md</span></p>"], ["Where else it could go, ranked", "<table><tr><th>#</th><th>Placement</th><th>Evidence</th><th>Size</th><th>Voice</th></tr>\n <tr><td class=\"num\">1</td><td><b>The reason, spoken after a missed chart drill.</b> Eyes stay on the chart. Chart drills only, one line per rule, reused across drills.</td><td>Moderate: the one direct study, on simulations (Fiorella 2012)</td><td>60 lines, 8 min</td><td>Stand-in, then his</td></tr>\n <tr><td class=\"num\">2</td><td><b>Stop and predict chart walk-throughs.</b> Chart held, short segment, stop, the student calls it, then his reasoning.</td><td>Parts strong (debrief d = .67, segmenting d = 0.32 to 0.36); the whole untested</td><td>6 at 3 min</td><td>His preferred</td></tr>\n <tr><td class=\"num\">3</td><td><b>Audio review:</b> question, pause, answer, on rules and definitions. For the walk or the commute, after the lesson.</td><td>Moderate: +10.1 points on questioned items at 2 to 3 weeks (Weinstock 2020)</td><td>6 at 6 min</td><td>Either</td></tr>\n <tr><td class=\"num\">4</td><td><b>Module opening and closing lines,</b> outside the video. See section 3.</td><td>None on voice; weak on organisers</td><td>15 clips, 3 min</td><td>His only</td></tr>\n <tr><td class=\"num\">5</td><td><b>Human moments:</b> first miss, coming back after a gap, a mastery stamp. Rare, and tied to events.</td><td>Weak: warmth, no learning effect</td><td>10 moments, 2 min</td><td>His only</td></tr>\n <tr><td class=\"num\">6</td><td><b>One framing line on Your pre-trade page,</b> before the student writes.</td><td>Adjacent: if-then plans work because the student writes them</td><td>Under 1 min</td><td>His only</td></tr>\n <tr><td class=\"num\">7</td><td><b>A short cue at drill start,</b> fading as skill grows.</td><td>Adjacent: self-talk, in the person’s own words</td><td>20 lines, 2 min</td><td>Either</td></tr>\n <tr><td class=\"num\">8</td><td><b>A spoken why on a worked example,</b> only with a diagram on screen.</td><td>No reliable gain over text</td><td>20 lines, 7 min</td><td>Either</td></tr></table>\n <p>All eight add about 77 finished minutes to the 106 in the scripts: 7 to 13 hours at audiobook rates, which are planning figures and a floor. Timing one sitting of 20 clips will replace them.</p>\n <p class=\"rec\">Recommended first batch: 1, 4 and 5, about 13 minutes of audio. Then 2. Audio review only after a device test.</p>"], ["Module lines: inside or outside the video?", "<p>You agreed a closing line in the last script of Modules 1 to 5, and they are in. The research suggests moving them out. No study tested this, so these are reasons, not results.</p>\n <table><tr><th>Option</th><th>For</th><th>Against</th></tr>\n <tr><td><b>A. Outside:</b> opening line on the module Brief, closing line on the module test’s result screen, as text with a tap to hear</td><td>Says “you can read the chart” after the student has shown it. Not repeated on a rewatch. Differs for pass or not yet. Changing it costs one clip. Right in both the Intro and the Full course.</td><td>A tap reaches fewer people. Modules 2 to 6 need start and end pages built.</td></tr>\n <tr><td><b>B. Inside, as now</b></td><td>Cheap. Everyone with sound on hears it.</td><td>Plays before the exercises and test. Repeats on every rewatch. A change shifts the cue times.</td></tr></table>\n <p><b>Also a wording flag.</b> “You can read the chart now” and “You can build a trade” are claims about what a student will achieve, which CLAUDE.md says to ask you about. They read better after a passed test. If they stay in the video, they should soften.</p>\n <p class=\"rec\">Recommended: A. Either way, record them as separate takes, so the choice stays open.</p>"], ["Where to keep the voice out", "<table><tr><th>Avoid</th><th>Why</th></tr>\n <tr><td>Reading Learn text, recaps or the Handbook aloud</td><td>The weakest case in the research. The phone’s screen reader covers access.</td></tr>\n <tr><td>A spoken “Correct” on every answer</td><td>Verdict-only feedback is 0.05, and it wears thin fast.</td></tr>\n <tr><td>Reading text questions aloud</td><td>No case that voice beats text there.</td></tr>\n <tr><td>Numbers or formulas heard and not shown</td><td>Speech disappears before it is processed. Worked sums stay on screen.</td></tr>\n <tr><td>Chart reasoning in a walking mode</td><td>Listening is weakest on inference, and the chart is gone.</td></tr>\n <tr><td>Voice inside timed, scored drills</td><td>The clock and the clip compete.</td></tr>\n <tr><td>A greeting at each app launch</td><td>The iPhone will not play it unprompted, and a fixed line wears out.</td></tr>\n <tr><td>A rule spoken at the hot moment as a discipline tool</td><td>In a small lab trading study a reminder at the limit did not change behaviour; pre-committed automatic selling did. Speak before the trade.</td></tr>\n <tr><td>Voice on a student’s own trade plan</td><td>Moves toward personal advice, which some voice vendors bar.</td></tr>\n <tr><td>Page numbers, chapter numbers or “next” in audio</td><td>They force re-records. Keep them as text.</td></tr></table>"], ["Rules for every clip", "<ul><li><b>Follows a tap.</b> An iPhone blocks unprompted sound. A “Voice on” setting lets the tap on Check start it.</li>\n <li><b>The words are on the page,</b> so nothing depends on hearing. A marketing survey found 69% sound off in public, 25% in private (2019, general video). No learning app publishes a figure.</li>\n <li><b>Recorded words match the page.</b> Then no separate transcript is needed. Walk-throughs need captions.</li>\n <li><b>Each line has an ID and a text check,</b> so a changed line flags its clip as stale. The scripts checker is the natural home.</li>\n <li><b>Record last,</b> after you sign a chapter off. Stand-in until then.</li>\n <li><b>The stand-in must not pass as him.</b> Some vendors require telling listeners it is AI. Human moments ship as text until he records.</li>\n <li><b>Not tested on a real iPhone.</b> Mute, lock and offline need a device test first. Audio review needs one long file per sitting, because locked-phone playback stopped between tracks in a 2023 bug report.</li></ul>"], ["Decided (Av, 5 Nov)", "<table><tr><th>Decision</th><th>Where it stands</th></tr>\n <tr><td>Module lines move outside the video</td><td>Done. Out of all five scripts; Module 1 shows them on the Brief and the test result, as text for now.</td></tr>\n <tr><td>Placements 1, 4 and 5 first, then 2; 3 waits for the device test; 6 to 8 dropped for now</td><td>Scripts for 1, 4 and 5 drafted: 35 clips, about 3 minutes, on <a href=\"../scripts.html#clips-modules\">Video scripts, Short clips</a>.</td></tr></table>"]];
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.append(x); return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/voice-placements", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/voice-placements.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

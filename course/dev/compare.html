@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagram Comparison</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<style>
+  /* Draft page for Av (20 Oct): each diagram as it is now, then four style A
+     options. Pick one per diagram; picks and notes save to course/dev/edits/. */
+  .wrap { max-width: 1680px; }
+  .item { border-top: 1px solid var(--line); padding: 28px 0 36px; }
+  .item .grp { font: 600 11px var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+  .item h2 { font-size: 22px; font-weight: 700; margin: 4px 0 6px; }
+  .item .meta { font-family: var(--serif); font-size: 17px; line-height: 1.45; max-width: 110ch; opacity: .85; margin: 0 0 14px; }
+  .item .meta b { font-family: var(--display); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; opacity: .7; margin-right: 6px; }
+  .cells { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .cell { border: 2px solid transparent; padding: 6px; display: flex; flex-direction: column; }
+  .cell.picked { border-color: #C72026; }
+  .cell .fig { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 120px; }
+  .cell .fig > * { width: 100%; }
+  .cell svg { width: 100%; height: auto; display: block; }
+  .cell img { width: 100%; height: auto; display: block; }
+  .cell .cap { font-size: 13px; line-height: 1.35; margin: 8px 0 4px; }
+  .cell .cap b { font-family: var(--mono); font-weight: 500; opacity: .75; margin-right: 8px; }
+  .cell label { cursor: pointer; display: inline-flex; gap: 6px; align-items: center; font-size: 13px; }
+  .cell textarea { width: 100%; min-height: 44px; resize: vertical; font: inherit; font-size: 13px; background: #1b1b1b; color: #eee; border: 1px solid #333; padding: 6px 8px; margin-top: 4px; }
+  .asis .cap b { color: var(--dim); }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; z-index: 5; }
+  .toc { columns: 3; font-size: 14px; line-height: 1.6; margin: 0 0 24px; }
+  .toc a { color: inherit; }
+  @page { size: letter landscape; margin: 0.3in; }
+  @media print {
+    html { background: #fff !important; }
+    body { background: #fff !important; color: #151413 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .item h2, .item .meta, .item .grp, .cell .cap, .page-head h1, .page-head .lede, .page-head .label { color: #151413 !important; opacity: 1 !important; }
+    .st, .cell textarea, .cell label, .toc-wrap { display: none; }
+    .item { break-before: page; border: 0; padding: 0; }
+    .page-head { break-after: page; }
+    .wrap { max-width: none; padding: 0 !important; }
+    .item h2 { font-size: 16px; margin: 0 0 2px; } .item .grp { font-size: 9px; }
+    .item .meta { font-size: 11.5px; margin: 0 0 6px; line-height: 1.35; }
+    .cells { gap: 6px 12px; grid-template-columns: repeat(3, 1fr) !important; }
+    .cell { padding: 0; border: 0; break-inside: avoid; }
+    .cell .fig { min-height: 0; height: 2.75in; }
+    .cell .fig > * { width: auto; max-width: 100%; max-height: 2.75in; }
+    .cell svg, .cell img { width: 100%; height: 2.75in; max-height: 2.75in; object-fit: contain; }
+    .cell .cap { font-size: 10px; margin: 2px 0 0; }
+  }
+  @media screen and (max-width: 900px) { .cells { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · diagram comparison</div><h1>Diagram comparison</h1>
+    <p class="lede">Every diagram not on an earlier comparison sheet: as it is now, then four options in style A. Pick the one that carries the idea best, and note anything to change. Picks and notes save on their own to <code>course/dev/edits/compare.json</code>.</p>
+    <div class="toc-wrap"><div class="toc" id="toc"></div></div></div>
+  <div id="list"></div>
+</main>
+<div class="st" id="st">Loading</div>
+<script src="../assets/chart.js"></script>
+<script src="../assets/diagrams.js"></script>
+<script src="compare-core.js"></script>
+<script src="compare-dark.js"></script>
+<script src="compare-eco.js"></script>
+<script src="compare-plates.js"></script>
+<script src="compare-exercises.js"></script>
+<script src="compare-drills.js"></script>
+<script src="compare-glossary.js"></script>
+<script src="compare-glossary2.js"></script>
+<script src="compare-glossary3.js"></script>
+<script>
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { picks: {}, notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/compare", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+const j = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+const files = { ch01: "../content/ch01.json", ch02: "../content/ch02.json", ch03: "../content/ch03.json", ch04: "../content/ch04.json",
+  orientation: "../content/orientation.json", glossary: "../content/glossary.json", hb: "../data/hb-img1.json", wb: "../data/wb-img1.json", asis: "edits/compare-asis.json", db: "edits/compare.json" };
+Promise.all(Object.values(files).map(j)).then(vals => {
+  const D = Object.fromEntries(Object.keys(files).map((k, i) => [k, vals[i]]));
+  if (D.db) DB = D.db; DB.picks = DB.picks || {}; DB.notes = DB.notes || {};
+  // The first object under x that passes the test.
+  D.find = (x, f) => { if (!x || typeof x !== "object") return null; if (!Array.isArray(x) && f(x)) return x; for (const v of Object.values(x)) { const r = D.find(v, f); if (r) return r; } return null; };
+  const list = document.getElementById("list"), toc = document.getElementById("toc");
+  let group = null;
+  CMP.items.forEach((it, n) => {
+    const sec = el("section", "item"); sec.id = it.id;
+    sec.append(el("div", "grp", it.group), el("h2", "", (n + 1) + ". " + it.title));
+    const meta = el("p", "meta");
+    meta.innerHTML = `<b>Where</b>${it.where} &nbsp; <b>The idea</b>${it.idea}` + (it.now ? ` &nbsp; <b>Now</b>${it.now}` : "");
+    sec.append(meta);
+    if (it.group !== group) { group = it.group; toc.append(el("div", "grp", group)); }
+    const a = el("a", "", (n + 1) + ". " + it.title); a.href = "#" + it.id; toc.append(a, el("br"));
+    const cells = el("div", "cells");
+    const cell = (k, fig, caption) => {
+      const c = el("div", "cell" + (k ? "" : " asis") + (DB.picks[it.id] === k ? " picked" : "")), f = el("div", "fig");
+      try { const node = fig(D); if (node) f.append(node); } catch (e) { f.append(el("p", "", "Error: " + e.message)); console.error(it.id, k, e); }
+      const cp = el("div", "cap"); cp.append(el("b", "", k ? "Option " + k : "As is"), document.createTextNode(caption || ""));
+      c.append(f, cp);
+      const lab = el("label"), r = el("input"); r.type = "radio"; r.name = "pick-" + it.id; r.checked = DB.picks[it.id] === k;
+      r.onchange = () => { DB.picks[it.id] = k; cells.querySelectorAll(".cell").forEach(x => x.classList.toggle("picked", x === c)); save(); };
+      lab.append(r, document.createTextNode(k ? "Pick this one" : "Keep as is"));
+      const ta = el("textarea"), key = it.id + "/" + k; ta.placeholder = "Notes"; ta.value = DB.notes[key] || "";
+      ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = ta.value; else delete DB.notes[key]; save(); };
+      c.append(lab, ta); cells.append(c);
+    };
+    cell(0, it.asis, it.asisCap || "");
+    it.opts.forEach(([caption, f], k) => cell(k + 1, f, caption));
+    sec.append(cells); list.append(sec);
+  });
+  st.textContent = "Ready: " + CMP.items.length + " diagrams";
+});
+</script>
+</body>
+</html>

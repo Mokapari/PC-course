@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal week pages</title>
+<!-- The trade journal: the Week Open spread (left the week ahead, right Sunday evening,
+     the same evening page as Monday to Thursday) and the Friday page, management only
+     (Av, 9 Nov). Shared look in tj.css, shared parts in tj.js. Notes save to
+     edits/tj-week.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="pagesize">@page { size: 8.5in 11in; margin: 0; }</style>
+<link rel="stylesheet" href="tj.css">
+<style>
+.wk th, .wk td { text-align: center; }
+.wk th:first-child, .wk td:first-child { text-align: left; color: var(--ink); font-size: .84em; width: 30%; }
+.wk td .cb { margin: 0; }
+.wk td.no { font: 700 .74em var(--sans); letter-spacing: .04em; color: var(--red); text-transform: uppercase; }
+.money { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 12pt; }
+.money div { border-bottom: 1px solid var(--ink); height: calc(var(--wl) * 1.2); display: flex; align-items: flex-start; justify-content: space-between; }
+.money div span { font: 600 .7em/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+.label-line { display: flex; align-items: flex-end; gap: 6pt; height: var(--wl); }
+.label-line .fl { flex: 1; }
+.spread.single { justify-content: flex-start; padding-left: calc(50% - var(--w)); }
+@media print { .spread.single { padding: 0 !important; } }
+.part { max-width: 1500px; margin: 8px auto 0; padding: 0 24px; font: 800 18px var(--ui); }
+</style>
+</head>
+<body data-head="the week">
+<div class="top">
+  <h1>Trade journal: Week Open and Friday</h1>
+  <p>Draft for Av, 9 Nov. The Week Open spread starts every week: left the week ahead, right Sunday evening, which is the same evening page as Monday to Thursday because the process runs Sunday through Thursday (HB Ch 19). Friday is one page, management only: no entry fields exist on it. Print: Cmd+P, margins none, background graphics on, at the size shown.</p>
+  <div class="btns"><a href="?size=8.5x11" id="b85">8.5 × 11</a><a href="?size=7x10" id="b7">7 × 10</a> <a href="tj-spread.html">The trading day spread</a></div>
+</div>
+<div class="fit" id="fit"></div>
+
+<div class="part">Week Open, a spread</div>
+<div class="spread">
+<!-- ===================================================== WEEK OPEN, LEFT -->
+<section class="pg verso" id="p1">
+  <div class="hd"><h1>Week Open</h1><div class="meta">Week <span class="fl" style="width:.35in"></span><br>Sunday <span class="fl" style="width:1in"></span></div></div>
+  <div class="kick"><span>The week ahead · before the evening list</span><span>New risk Monday to Thursday only</span></div>
+
+  <div class="sec"><div class="h"><h2>Carried from last week's close</h2><span class="src">Week Close, part 7</span></div>
+    <div class="label-line"><span class="lbl">One change this week</span><span class="fl"></span></div>
+  </div>
+
+  <div class="sec"><div class="h"><h2 class="stop">The events this week</h2><span class="src">HB Ch 17 · 19 · App A</span></div>
+    <table class="wk"><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th></tr>
+      <tr><td>Date</td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>FOMC day, or the 2 days before</td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td></tr>
+      <tr><td>Macro data out</td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>Earnings on my alert list</td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>OPEX, the third Friday</td><td></td><td></td><td></td><td></td><td><span class="cb"></span></td></tr>
+      <tr><td>Market holiday</td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td></tr>
+      <tr><td><b>New trades possible?</b></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td class="no">No</td></tr>
+    </table>
+    <p class="rule"><b class="red">FOMC day and the 2 days before: no new trades.</b> Earnings, macro data, OPEX and holidays are binary events: inside a trade's window, if one adds too much risk, the trade is not taken. No earnings within the next 8 days (the pre-screen).</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2>Positions carried in</h2><span class="src">HB Ch 14 · 16 · Open Position Tracker</span></div>
+    <table><tr><th style="width:11%">Trade ID</th><th style="width:20%">Contract</th><th style="width:11%">Entered</th><th style="width:16%">Day held</th><th style="width:16%">Scales</th><th style="width:9%">Stop</th><th style="width:9%">High %</th><th>Expires</th></tr>
+      <tr><td></td><td></td><td></td><td><span class="ds"><i>D1</i><i>D2</i><i>D3</i></span></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td><span class="ds"><i>D1</i><i>D2</i><i>D3</i></span></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td><span class="ds"><i>D1</i><i>D2</i><i>D3</i></span></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td><span class="ds"><i>D1</i><i>D2</i><i>D3</i></span></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td><span class="ds"><i>D1</i><i>D2</i><i>D3</i></span></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+    </table>
+    <p class="rule">Days count from the entry day. <span class="red">No first scale by day 3: close on the morning of day 4. After a scale, profit back to 50% of its high: close everything.</span> High % is the highest profit reached, for that rule.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2>The money, at the start of the week</h2><span class="src">HB Ch 15</span></div>
+    <div class="money"><div><span>Allocation</span><span>$</span></div><div><span>4% of it: the largest position</span><span>$</span></div><div><span>At risk in open positions</span><span>$</span></div></div>
+    <p class="rule">Size starts at 4% of the allocation and only steps down from there. Rounding never takes a position past 5%.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2>Alert sessions this week</h2><span class="src">HB Ch 18 · 30 minutes each</span></div>
+    <div class="checks"><span><span class="cb"></span>Session 1, on <span class="fl" style="width:.7in"></span></span><span><span class="cb"></span>Session 2, on <span class="fl" style="width:.7in"></span></span><span style="color:var(--dim)">Two a week, on whichever evenings suit you. The pages follow this spread.</span></div>
+  </div>
+
+  <div class="sec grow"><div class="h"><h2>Notes for the week</h2></div><div class="lines"></div></div>
+  <div class="ft"><span><b>PROTECT CAPITAL</b> · Trade Journal</span><span>HB Ch 14 · 15 · 16 · 17 · 18 · 19 · App A</span></div>
+</section>
+
+<!-- ===================================================== WEEK OPEN, RIGHT: the evening page -->
+<div id="p2" data-evening data-title="Sunday evening" data-meta="Prep for Monday"></div>
+</div>
+
+<div class="part">Friday, one page</div>
+<div class="spread single">
+<!-- ===================================================== FRIDAY -->
+<section class="pg verso" id="p3">
+  <div class="hd"><h1>Friday</h1><div class="meta">Week <span class="fl" style="width:.35in"></span><br>Date <span class="fl" style="width:1in"></span></div></div>
+  <div class="kick"><span>Management only · no new positions</span><span>HB Ch 19</span></div>
+
+  <div class="banner" style="margin-top:6pt">No new positions on a Friday · weekend headline risk and two days of Theta</div>
+
+  <div class="sec"><div class="h"><h2>Before the bell</h2><span class="src">HB Ch 17 · App A</span></div>
+    <div class="checks"><span><span class="cb"></span>At the screen 30 min early</span><span><span class="cb"></span>Coffee</span><span><span class="cb"></span>Phone silenced</span><span><span class="cb"></span>Stop list in hand</span><span><span class="cb"></span>Nothing nested, $0.01 only</span></div>
+  </div>
+
+  <div class="banner">Nothing in the first 5 minutes · profits, then stops</div>
+
+  <div class="sec"><div class="h"><h2><span class="n">1</span>Profits: scale what is working</h2><span class="src">HB Ch 16</span></div>
+    <table><tr><th style="width:13%">Trade ID</th><th style="width:13%">Symbol</th><th style="width:12%">Profit %</th><th style="width:26%">Scale</th><th style="width:16%">Sold</th><th>Fill</th></tr>
+    <tr><td></td><td></td><td></td><td class="opt">1st · 2nd · 100%</td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td class="opt">1st · 2nd · 100%</td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td class="opt">1st · 2nd · 100%</td><td></td><td></td></tr></table>
+    <p class="rule">1st at 30 to 40%: half the contracts. 2nd at 50 to 70%: half of what remains. 100%: 1 to 4 Runners left. <span class="red">Profit back to 50% of its high after a scale: close all.</span></p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">2</span>Stops: the Stick Save watch</h2><span class="src">HB Ch 14 · 5-minute chart</span></div>
+    <table><tr><th style="width:13%">Trade ID</th><th style="width:13%">Symbol</th><th style="width:14%">Stop</th><th style="width:34%">First 5-minute candle</th><th>Closed at, or held</th></tr>
+    <tr><td></td><td></td><td></td><td class="opt">against · toward · sideways</td><td></td></tr>
+    <tr><td></td><td></td><td></td><td class="opt">against · toward · sideways</td><td></td></tr></table>
+    <p class="rule">Against you: close at the end of that candle. Toward the level: hold. Sideways: wait. 45 minutes, to 1 hour 15 only if already moving your way.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2 class="stop"><span class="n">3</span>Time Stops due this morning</h2><span class="src">HB Ch 16</span></div>
+    <table><tr><th style="width:13%">Trade ID</th><th style="width:13%">Symbol</th><th style="width:20%">Entered</th><th style="width:20%">Profit %</th><th>Closed at</th></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td></tr></table>
+    <p class="rule"><span class="red">No first scale within 3 days of entry, counting the entry day: close on the morning of day 4,</span> up 10% or 20% or not.</p>
+  </div>
+
+  <div class="sec"><div class="h"><h2><span class="n">4</span>After the close: into the weekend</h2><span class="src">HB Ch 14</span></div>
+    <table><tr><th style="width:13%">Trade ID</th><th style="width:13%">Symbol</th><th style="width:15%">Old stop</th><th style="width:15%">New stop</th><th style="width:13%">Profit %</th><th style="width:13%">High %</th><th>Alert reset</th></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td><span class="cb"></span></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td><span class="cb"></span></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td><span class="cb"></span></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td><span class="cb"></span></td></tr></table>
+    <p class="rule">$0.01 beyond today's low (long) or high (short). Only the daily close triggers it. <span class="red">Never widen a stop.</span></p>
+  </div>
+
+  <div class="sec"><div class="checks"><span><span class="cb"></span>Stops updated</span><span><span class="cb"></span>Platform off</span><span style="margin-left:auto">Minutes <span class="fl" style="width:.4in"></span></span></div></div>
+  <div class="sec grow"><div class="h"><h2>Notes</h2></div><div class="lines"></div></div>
+  <div class="ft"><span><b>PROTECT CAPITAL</b> · Trade Journal · Sunday: the Week Open</span><span>HB Ch 14 · 16 · 17 · 19 · App A</span></div>
+</section>
+</div>
+
+<div class="notes"><h2>Notes on these pages</h2><textarea id="note" placeholder="Week Open, Sunday evening, Friday: what did not fit, what you never used, what you reached for and could not find"></textarea><div class="saved" id="saved"></div></div>
+
+<script src="tj.js"></script>
+<script>TJ.init("tj-week");</script>
+</body>
+</html>

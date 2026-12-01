@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Storyboards</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<style>
+  .wrap { max-width: 1680px; }
+  .sb { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 3fr); gap: 24px; margin: 0 0 36px; align-items: start; }
+  .sb svg { width: 100%; height: auto; display: block; }
+  .sb .lines p { margin: 0 0 10px; }
+  .sb .lines .src { opacity: .6; font-size: 13px; }
+  .chs a { margin-right: 18px; }
+  .grid #list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .grid .sb { display: block; margin: 0; }
+  .grid .sb .lines, .grid .sb .notes, .grid h2, .grid .page-head, .grid .sb:not(:has(svg)) { display: none; }
+  /* Notes: the right column, one field per board (Av, 19 Oct). */
+  .notes textarea { width: 100%; min-height: 150px; resize: vertical; font: inherit; font-size: 15px; line-height: 1.45;
+    background: #1b1b1b; color: #eee; border: 1px solid #333; padding: 10px 12px; }
+  .notes textarea:focus { outline: none; border-color: #C72026; }
+  .notes .label { margin-bottom: 6px; }
+  .notes .btn { margin-top: 8px; font-size: 13px; padding: 6px 10px; }
+  .notes .count { font-size: 12px; opacity: .6; margin-left: 8px; }
+  /* Edit mode: draft only. */
+  .edbar { position: fixed; right: 16px; bottom: 16px; z-index: 50; display: flex; gap: 8px; align-items: center;
+    background: #000; border: 1px solid #333; padding: 8px 10px; font-size: 13px; }
+  .edbar .st { opacity: .7; min-width: 90px; }
+  .help { font-size: 14px; opacity: .75; }
+  body.editing .sb svg { cursor: crosshair; }
+  body.editing .sb svg :is(text, rect, line, path, polyline, polygon, circle, ellipse):not(.bg):hover { outline: 1px dashed #C72026; }
+  .sb svg .sel { outline: 2px solid #C72026 !important; }
+  .sb svg .ghost { opacity: .15; }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · storyboards</div><h1 id="h">Video storyboards</h1>
+    <p class="lede">Each video's scenes in order, every part shown, with the script line spoken over it. The same scenes play in the lesson video and in "Step through it".</p>
+    <p class="help">Draft editing (bottom right, Edit on): click a piece to select it, drag to move it, arrow keys nudge (Shift for more), double-click a word to retype it, Delete hides it (it stays faint so you can bring it back), Esc lets go. Notes and edits save on their own to <code>course/dev/edits/</code>, where Claude reads them.</p>
+    <p class="chs"><a href="?ch=ch01">Chapter 1</a><a href="?ch=ch02">Chapter 2</a><a href="?ch=ch03">Chapter 3</a><a href="?ch=ch04">Chapter 4</a><a href="options.html?ch=ch01&amp;v=p2">P2 board options</a><a href="options.html?ch=ch01&amp;v=p3">P3 board options</a><a href="options.html?ch=ch01&amp;v=p4">P4 board options</a></p></div>
+  <div id="list"></div>
+</main>
+<div class="edbar"><span class="st" id="st">Loading</span><button class="btn" id="undo">Reset piece</button><button class="btn primary" id="ed">Edit on</button></div>
+<script src="../assets/chart.js"></script>
+<script src="../assets/diagrams.js"></script>
+<script src="../assets/video.js"></script>
+<script>
+const Q = new URLSearchParams(location.search), CH = Q.get("ch") || "ch02";
+// ?grid: scenes only, two across, for checking the drawing.
+if (Q.has("grid")) document.body.classList.add("grid");
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+// ------------------------------------------------------------ saved state
+// One file per chapter: { notes: {board: text}, edits: {board: {piece: {dx, dy, text, hidden}}} }.
+// A board is "<video>/<scene>"; a piece is its index among the scene's drawn
+// elements, so edits hold only while the scene's code is unchanged. Claude
+// folds them into diagrams.js and clears them.
+const FILE = "storyboard-" + CH, st = document.getElementById("st");
+let DB = { notes: {}, edits: {} }, saveT = null;
+const save = () => {
+  st.textContent = "Saving";
+  clearTimeout(saveT);
+  saveT = setTimeout(() => {
+    DB.saved = new Date().toISOString();
+    try { localStorage.setItem("pc-dev:" + FILE, JSON.stringify(DB)); } catch (e) {}
+    fetch("/dev-save/" + FILE, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+      .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; })
+      .catch(() => { st.textContent = "Not saved: server down"; });
+  }, 500);
+};
+const loadDB = () => fetch("../dev/edits/" + FILE + ".json").then(r => r.ok ? r.json() : null).catch(() => null)
+  .then(d => { DB = d || (() => { try { return JSON.parse(localStorage.getItem("pc-dev:" + FILE)); } catch (e) { return null; } })() || DB;
+    DB.notes = DB.notes || {}; DB.edits = DB.edits || {}; });
+
+// ------------------------------------------------------------ pieces
+const PIECES = "text, rect, line, path, polyline, polygon, circle, ellipse";
+const pieces = svg => [...svg.querySelectorAll(PIECES)];
+const apply = (e, ed) => {
+  if (!e.dataset.t0) e.dataset.t0 = e.getAttribute("transform") || " ";
+  const t0 = e.dataset.t0.trim();
+  const dx = ed && ed.dx || 0, dy = ed && ed.dy || 0;
+  if (dx || dy) e.setAttribute("transform", `translate(${dx} ${dy})${t0 ? " " + t0 : ""}`);
+  else if (t0) e.setAttribute("transform", t0); else e.removeAttribute("transform");
+  if (e.tagName === "text") { if (!e.dataset.s0) e.dataset.s0 = e.textContent; e.textContent = ed && ed.text != null ? ed.text : e.dataset.s0; }
+  e.classList.toggle("ghost", !!(ed && ed.hidden));
+};
+const boardEdits = b => DB.edits[b] || (DB.edits[b] = {});
+const tidy = b => { const E = DB.edits[b]; for (const k in E) { const v = E[k]; if (!v.dx && !v.dy && v.text == null && !v.hidden) delete E[k]; } if (!Object.keys(E).length) delete DB.edits[b]; };
+
+// ------------------------------------------------------------ edit mode
+let editing = false, sel = null; // sel: { e, svg, board, i }
+const edBtn = document.getElementById("ed");
+edBtn.onclick = () => { editing = !editing; document.body.classList.toggle("editing", editing); edBtn.textContent = editing ? "Edit off" : "Edit on"; if (!editing) pick(null); };
+const pick = s => { if (sel) sel.e.classList.remove("sel"); sel = s; if (sel) sel.e.classList.add("sel"); };
+const cur = () => boardEdits(sel.board)[sel.i] || (boardEdits(sel.board)[sel.i] = {});
+const commit = () => { apply(sel.e, DB.edits[sel.board] && DB.edits[sel.board][sel.i]); tidy(sel.board); save(); };
+document.getElementById("undo").onclick = () => { if (!sel) return; const E = DB.edits[sel.board]; if (E) delete E[sel.i]; apply(sel.e, null); tidy(sel.board); save(); };
+const hookBoard = (svg, board) => {
+  const ps = pieces(svg);
+  ps[0] && ps[0].classList.add("bg"); // the scene's background, never a piece to move
+  ps.forEach((e, i) => apply(e, (DB.edits[board] || {})[i]));
+  const unit = () => 960 / svg.getBoundingClientRect().width;
+  svg.addEventListener("pointerdown", ev => {
+    if (!editing) return;
+    const e = ev.target.closest(PIECES), i = ps.indexOf(e);
+    if (!e || i <= 0) { pick(null); return; }
+    ev.preventDefault();
+    pick({ e, svg, board, i });
+    const x0 = ev.clientX, y0 = ev.clientY, u = unit(), ed = cur(), dx0 = ed.dx || 0, dy0 = ed.dy || 0;
+    let moved = false;
+    const mv = m => { moved = true; ed.dx = Math.round(dx0 + (m.clientX - x0) * u); ed.dy = Math.round(dy0 + (m.clientY - y0) * u); apply(e, ed); };
+    const up = () => { removeEventListener("pointermove", mv); removeEventListener("pointerup", up); if (moved) commit(); };
+    addEventListener("pointermove", mv); addEventListener("pointerup", up);
+  });
+  svg.addEventListener("dblclick", ev => {
+    if (!editing) return;
+    const e = ev.target.closest("text"), i = ps.indexOf(e);
+    if (!e || i <= 0) return;
+    pick({ e, svg, board, i });
+    const t = prompt("New wording", e.textContent);
+    if (t == null) return;
+    cur().text = t === e.dataset.s0 ? null : t; commit();
+  });
+};
+addEventListener("keydown", ev => {
+  if (!editing || !sel || ev.target.closest("textarea, input")) return;
+  const step = ev.shiftKey ? 10 : 1, mv = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] }[ev.key];
+  if (mv) { ev.preventDefault(); const ed = cur(); ed.dx = (ed.dx || 0) + mv[0]; ed.dy = (ed.dy || 0) + mv[1]; commit(); }
+  else if (ev.key === "Delete" || ev.key === "Backspace") { ev.preventDefault(); const ed = cur(); ed.hidden = !ed.hidden; commit(); }
+  else if (ev.key === "Escape") pick(null);
+});
+
+// ------------------------------------------------------------ the boards
+const notesFor = board => {
+  const box = el("div", "notes"), ta = el("textarea");
+  ta.placeholder = "Notes on this board";
+  ta.value = DB.notes[board] || "";
+  ta.oninput = () => { if (ta.value.trim()) DB.notes[board] = ta.value; else delete DB.notes[board]; save(); };
+  box.append(el("div", "label", "Notes"), ta);
+  return box;
+};
+Promise.all([Video.load("../"), loadDB()]).then(([V]) => {
+  st.textContent = "Ready";
+  const list = document.getElementById("list");
+  Object.entries(V[CH] || {}).forEach(([vid, spec]) => {
+    list.append(el("h2", "", spec.label + ": " + spec.title));
+    let row = null, name = null;
+    spec.cues.forEach(c => {
+      const sw = (c.act || "").split(" ").find(a => a.startsWith("show:"));
+      if (sw && sw.slice(5) !== name) {
+        name = sw.slice(5);
+        const v = (spec.visuals || {})[name], board = vid + "/" + name;
+        row = el("div", "sb");
+        const pic = el("div"), lines = el("div", "lines");
+        if (v && Diagrams.has(v.name)) { const d = Diagrams.make(v.name, v); pic.append(d); const svg = d.tagName === "svg" ? d : d.querySelector("svg"); if (svg) hookBoard(svg, board); }
+        else pic.append(el("p", "", "(no scene: " + name + ")"));
+        lines.append(el("div", "label", name));
+        row.append(pic, lines, notesFor(board)); list.append(row);
+      }
+      if (c.act === "end") {
+        const e = el("div", "sb"), lines = el("div", "lines");
+        lines.append(el("p", "", c.say));
+        e.append(el("div", "label", "End card: " + spec.end.join(" / ")), lines, notesFor(vid + "/end"));
+        list.append(e);
+        // End card options drawn for review (Av, 19 Oct): <video>EndA, <video>EndB.
+        ["A", "B"].forEach(o => {
+          const n = vid + "End" + o; if (!Diagrams.has(n)) return;
+          const r = el("div", "sb"), pic = el("div"), svg = Diagrams.make(n, {});
+          pic.append(svg); hookBoard(svg.tagName === "svg" ? svg : svg.querySelector("svg"), vid + "/end" + o);
+          const ln = el("div", "lines"); ln.append(el("div", "label", "End card, option " + o), el("p", "", c.say));
+          r.append(pic, ln, notesFor(vid + "/end" + o)); list.append(r);
+        });
+        return;
+      }
+      if (row) { row.children[1].append(el("p", "", c.say)); if (c.src) row.children[1].append(el("p", "src", c.src)); }
+    });
+  });
+});
+</script>
+</body>
+</html>

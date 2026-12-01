@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal spec</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (9 Nov): the August TJ Framework V2 re-checked against
+     the current HB and WB, in the decision page format. Notes save to
+     edits/tj-spec.json. */
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 17px; line-height: 1.55; max-width: 70ch; }
+  .sec ul, .sec ol { padding-left: 1.1em; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--mono); white-space: nowrap; }
+  td.now { color: var(--dim); }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; padding: 1px 6px; margin-right: 6px; border: 1px solid currentColor; }
+  .tag.fix { color: #7f914a; } .tag.dec { color: #C72026; } .tag.boss { color: #d9a441; } .tag.ok { color: var(--dim); } .tag.new { color: #6aa0c8; }
+  .rec { font-weight: 700; }
+  .notes textarea { min-height: 120px; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · trade journal, for Av, 9 Nov</div><h1>Trade journal spec, re-checked</h1>
+    <p class="lede">The August draft (<code>pc-trade journal/TJ Framework and Reference Card Spec.pdf</code>, V2) was written against an older HB. Each section below is that draft, checked against today's HB and WB text and the reference card checks of 9 Nov. Tags: <span class="tag ok">Stands</span> the draft matches the books; <span class="tag fix">Fixed</span> the draft was wrong or out of date and this follows the book; <span class="tag new">New</span> a field the books do not name, offered as a tool; <span class="tag dec">Decide</span> yours; <span class="tag boss">Boss</span> on the boss list. The reference card half of the draft is already built (<a href="refcard.html">Reference card</a>), so it is left out here. Notes save to <code>course/dev/edits/tj-spec.json</code>.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+// [title, html]
+const SECS = [
+["What the journal is",
+ `<p>The HB teaches, the WB makes them reflect, the journal is what sits open on the desk at 9:00 and again after the close. Every field traces to a step, rule or number in the HB; a field that cannot be traced does not go in, unless it is marked New below.</p>
+ <table><tr><th>Decision</th><th>Draft</th><th>Now</th></tr>
+ <tr><td>Volume 1</td><td>Open: first 90 days or a general quarterly</td><td><span class="tag ok">Decided</span>General quarterly (you, 9 Nov). The 30, 60, 90 progression is one front matter page.</td></tr>
+ <tr><td>Length</td><td>13 weeks, one quarter</td><td><span class="tag ok">Stands</span>HB Ch 21 runs in 30 day steps; the WB Trader Commitment says "Ninety days from now... come back to this page."</td></tr>
+ <tr><td>Dating</td><td>Undated, numbered weeks</td><td><span class="tag ok">Stands</span>One edition that never expires.</td></tr>
+ <tr><td>Trim</td><td class="num">7 × 10 in</td><td>Keep, until one spread is printed and filled in by hand (section 11).</td></tr>
+ <tr><td>Binding</td><td>Perfect bound on KDP; coil or wire-o on Lulu as the premium edition</td><td>Keep. A journal that will not lie flat at 9:29 is a broken tool.</td></tr>
+ <tr><td>Interior</td><td>Black ink, white paper</td><td>Keep.</td></tr>
+ <tr><td>Price and print cost</td><td>About $4.40 a copy, $37.99 list, about $18 net</td><td><span class="tag fix">Not checked</span>August figures with no source. Left out until current KDP and Lulu quotes are in.</td></tr></table>
+ <p class="rec">Recommended: keep the draft's product decisions; set the price only from current quotes.</p>
+ <p><span class="ev">Sources: HB Ch 21; WB Trader Commitment; you, 9 Nov (general quarterly).</span></p>`],
+
+["The shape of the week",
+ `<table><tr><th>Day</th><th>Page</th><th>Pages</th></tr>
+ <tr><td>Sunday</td><td>Week Open: event check for the week, positions carried in with their Time Stop day count, Sunday evening prep</td><td class="num">2</td></tr>
+ <tr><td>Two evenings</td><td>Alert sessions, one page each</td><td class="num">2</td></tr>
+ <tr><td>Mon to Thu</td><td>Trading day spread: left the morning, right the evening</td><td class="num">8</td></tr>
+ <tr><td>Friday</td><td>Management only: scales, stops, Stick Save, weekend status. No entry fields printed.</td><td class="num">1</td></tr>
+ <tr><td></td><td>Week Close</td><td class="num">2</td></tr>
+ <tr><td></td><td>Diary, one prompt</td><td class="num">1</td></tr>
+ <tr><td></td><td><b>Each week</b></td><td class="num"><b>16</b></td></tr></table>
+ <p><span class="tag boss">Boss</span>Friday entries. The HB says it three ways: "I largely do not enter new trades on Friday" (Ch 19 body), "I do not open new positions on a Friday" (Ch 19 summary), "rarely open anything on a Friday" (Ch 19 takeaway 7). The layout assumes no entries on Friday, as you asked (9 Nov). If the boss allows them, Friday becomes a spread, the week becomes 17 pages and every week no longer opens on the same side, so the fix would be a blank page or a second Friday page.</p>
+ <p class="rec">Recommended: keep 16 pages with Friday as management only until the boss rules.</p>
+ <p><span class="ev">Sources: HB Ch 19 (process Sunday through Thursday), Ch 20 (90 and 60 minutes).</span></p>`],
+
+["Sit On Hands is the default",
+ `<p>Every morning page opens with an SOH line before any trade field: doing nothing is printed as the normal state and a trade is the exception. Every week close and month review counts SOH days as a positive number.</p>
+ <table><tr><th>Figure</th><th>Draft</th><th>The book</th></tr>
+ <tr><td>Tradeable share of the calendar</td><td class="now num">49%</td><td><span class="tag fix">Fixed</span><span class="num">175 of 365 = 48%</span> (HB Ch 17, App A)</td></tr>
+ <tr><td>Tradeable share of trading days</td><td class="num">69%</td><td><span class="tag ok">Stands</span>175 of 252</td></tr>
+ <tr><td>Planned entries that fill</td><td class="num">about 33%</td><td><span class="tag ok">Stands</span>HB Ch 15: "about a third"</td></tr></table>
+ <p>This is the line to lead the sales copy with: every other journal assumes you traded today.</p>
+ <p><span class="ev">Sources: HB Ch 15, Ch 17, App A (SOH).</span></p>`],
+
+["Left page: the morning",
+ `<p>The morning runs in a fixed order with one sum in it, the room check. All analysis is the night before.</p>
+ <ol><li>At the screen by 9:00: coffee, phone silenced, entry list and Stick Save list in hand.</li>
+ <li>Index gap: <b>1% or more</b>, either way, means no new trades. Screen off, enjoy your day.</li>
+ <li>Never nest. $0.01 placeholder tickets only.</li>
+ <li>After the first 5 minutes: profits first, scale open positions.</li>
+ <li>Then stops: the Stick Save watch, on the 5-minute.</li>
+ <li>New entries, ranked by smallest projected loss: price moving the thesis way and beyond the Entry Level, then the room check, then fill or no fill with slippage noted.</li>
+ <li>Filled: stop alert set, symbol off the chart, screen off, Trade ID written. No fill in the first hour: dead.</li></ol>
+ <table><tr><th>Item</th><th>Draft</th><th>Now</th></tr>
+ <tr><td>Gap wording</td><td>1% or more</td><td><span class="tag ok">Decided</span>1% or more (you, 9 Nov). HB Ch 19 step 7 and App A still say "more than 1%": an HB edit.</td></tr>
+ <tr><td>Slippage</td><td>+$0.05 if loss under 25% and R over 2.5; never under $1.00</td><td><span class="tag fix">Fixed</span>All three: loss under 25%, R above 2.5, option at $1.00 or more (HB Ch 17; you, 9 Nov).</td></tr>
+ <tr><td>Stick Save</td><td>Toward = hold, away = sell, sideways = wait</td><td><span class="tag fix">Fixed</span>HB Ch 14 is candle by candle: first candle keeps going against you, close at its end; toward the level, hold; sideways, wait; first candle that turns against you, close. 45 minutes, to 1 hour 15 only if already moving your way.</td></tr>
+ <tr><td>Time box</td><td>Minutes at screen, of 90</td><td><span class="tag ok">Stands</span>HB Ch 20.</td></tr></table>
+ <p class="rec">Recommended: print the morning exactly as the reference card's Stops and Entries face, so the card and the journal never show two versions of one list.</p>
+ <p><span class="ev">Sources: HB Ch 14, 17, 19, 20, App A §3; reference card checks, 9 Nov.</span></p>`],
+
+["Right page: the evening and the worksheet",
+ `<p>The Ch 20 evening list in order, then two candidate worksheets (most evenings give none to two), then a diary strip. 60 minutes, printed as a field.</p>
+ <table><tr><th>Item</th><th>Draft</th><th>Now</th></tr>
+ <tr><td>Gate order</td><td>4% road, gain, loss, R</td><td><span class="tag fix">Fixed</span>HB Ch 19 and App A: the close beyond the level, then Absolute Gain 40%, Absolute Loss 25%, R 2.0. The 4% open road is checked when the levels are drawn (Ch 11), so it sits on the alert line, not in the gates.</td></tr>
+ <tr><td>Stop choices</td><td>1st, 2nd (−1%), 3rd (−2%), max 3%</td><td><span class="tag fix">Fixed</span>Add the 3rd choice floor: "must be a 1% to 3% inverse move" (HB Ch 14).</td></tr>
+ <tr><td>Size step-down</td><td>4%, −1, −2, −1, −1, +1 if loss under 20%</td><td><span class="tag fix">Fixed</span>The +1% only after a step down for another reason, never above 4% (HB Ch 15). Dirty trend −1% at least (Ch 12).</td></tr>
+ <tr><td>Contracts</td><td>Even number, minimum 4</td><td><span class="tag fix">Fixed</span>HB Ch 15: four is the design, prefer even, never one by accident. Between two counts round up, never past 5% (Ch 8, 15).</td></tr>
+ <tr><td>Rule of thumb</td><td>1% stock, about 10% option</td><td><span class="tag fix">Fixed</span>8 to 10% (WB App B; you, 9 Nov).</td></tr>
+ <tr><td>1SD window</td><td>Stock × IV × √(days ÷ 365)</td><td><span class="tag boss">Boss</span>HB Ch 8 says 3 trading days, WB App B days to expiration. Print the WB formula until he rules, as the card does.</td></tr></table>
+ <p class="rec">Recommended: the step-down printed as visible arithmetic, as the draft has it, so a skipped deduction shows as a gap on the page.</p>
+ <p><span class="ev">Sources: HB Ch 8, 11, 12, 14, 15, 19, 20, App A; WB App B; you, 9 Nov.</span></p>`],
+
+["The alert session page",
+ `<p>Two a week, 30 minutes each, printed as a hard stop. Pre-screen boxed at the top, before a chart is opened: price above $10, average volume above 1 million shares a day, optionable, no earnings within 8 days, no gap-prone ADRs. Ten lines for symbol, 2Up, 2Down. A cleaning block for dead alerts.</p>
+ <table><tr><th>Item</th><th>Draft</th><th>Now</th></tr>
+ <tr><td>Cadence</td><td>Flagged: 1 to 2 days against twice</td><td><span class="tag fix">Fixed in the HB</span>Twice a week throughout now (Ch 18, 19).</td></tr>
+ <tr><td>Cleaning</td><td>A cleaning block each session</td><td><span class="tag ok">Stands</span>"Every time you do your twice-weekly chart review, take a few minutes to remove alerts that are no longer valid" (HB Ch 18).</td></tr>
+ <tr><td>Where I looked</td><td>Finviz 52-week list, gappers, volume movers, heard it somewhere</td><td><span class="tag fix">Fixed</span>The HB Ch 18 sources, as on the card: big green day, the 10 largest losers; big red day, the 10 largest gainers; stocks that gapped; most volume or movement. No named screener.</td></tr>
+ <tr><td>"Level is obvious? Y/N"</td><td>A column</td><td><span class="tag ok">Stands</span>"If you cannot see a clean level in a few seconds, move on" (Ch 18).</td></tr></table>
+ <p><span class="ev">Sources: HB Ch 18, 19, 20.</span></p>`],
+
+["The week close",
+ `<p>Rules before money: the order is the argument of the book.</p>
+ <table><tr><th>Part</th><th>Draft</th><th>Now</th></tr>
+ <tr><td>1 Rule adherence</td><td>Rule broken, times, cost, Trade IDs</td><td><span class="tag ok">Stands</span></td></tr>
+ <tr><td>2 Days not traded, as wins</td><td>SOH, event, gapped open days; days traded of 4</td><td><span class="tag ok">Stands</span></td></tr>
+ <tr><td>3 Throughput</td><td>Alerts set, cleaned, triggered, worksheets, cleared, attempted, filled, fill rate</td><td><span class="tag ok">Stands</span>"About a third filling is the method working."</td></tr>
+ <tr><td>4 Capital</td><td>Preserved, then at risk, then gained</td><td><span class="tag dec">Decide</span>"Capital preserved by not trading" has no measure in the HB: any number written there is a guess. <span class="rec">Recommended: drop that line; keep at risk, realised, net.</span></td></tr>
+ <tr><td>5 Time</td><td>Morning, evening, alert minutes against 2.5 hours a day</td><td><span class="tag ok">Stands</span>HB Ch 19, 20.</td></tr>
+ <tr><td>6 The ones I passed on</td><td>Why, what it did, was passing still correct</td><td><span class="tag new">New</span>Not in the HB. Keep: it grades the decision, not the outcome.</td></tr>
+ <tr><td>7 One change next week</td><td></td><td><span class="tag new">New</span>Keep.</td></tr></table>
+ <p><span class="ev">Sources: HB Ch 15, 17, 19, 20.</span></p>`],
+
+["Front matter, 18 pages",
+ `<table><tr><th>Page</th><th>Now</th></tr>
+ <tr><td>Title, copyright and disclaimer, contents</td><td>Disclaimer as the HB carries it.</td></tr>
+ <tr><td>How to use this journal (2)</td><td>One worked week, annotated, saying most pages show no trade and that is correct. Stock XYZ placeholders, never a real ticker or result.</td></tr>
+ <tr><td>My Guardrails (2), signed</td><td>The HB numbers pre-printed with an initial box each. <span class="tag fix">Fixed</span> as on the card: contracts wording (no "odd number" under Never), OPEX listed with binary events and not as a 12 day blackout, 48% of the calendar, "buy an option with under 30 days left".</td></tr>
+ <tr><td>Baseline snapshot (1)</td><td>Allocation, positions carried in, place in the 90 days.</td></tr>
+ <tr><td>Quarter event calendar (2)</td><td>FOMC days and the 2 before; OPEX third Fridays; macro data; earnings for anything on the alert list.</td></tr>
+ <tr><td>Alert register (4)</td><td>Quarter long, with the cleaned column.</td></tr>
+ <tr><td>Open position tracker (2)</td><td>Trade ID, contract, entry, D1 D2 D3 Time Stop boxes, trailing stop, three scale boxes, highest profit reached (for the Profit Drawdown Rule).</td></tr>
+ <tr><td>Where I am in the 90 days (1)</td><td><span class="tag fix">Fixed</span>HB Ch 21: days 1 to 30 no live trading; 31 to 60 two contracts only; after 90, decide whether to allocate more. The draft's "Day 61+, sizing up" is not in the HB. Two contracts against the four of Ch 15: <span class="tag boss">Boss</span>.</td></tr></table>
+ <p><span class="tag dec">Decide</span>The panic page. The WB section the draft calls "When It Happens, Read This" is now "When You Don't Follow the Rules..." (twelve situations, each sent to a chapter). Print it inside the cover, or point to it?
+ <span class="rec">Recommended: a one line pointer to the WB page and "My Kryptonite", not a reprint. The WB is a separate purchase and the course rule is never to repeat a WB exercise.</span></p>
+ <p><span class="ev">Sources: HB Ch 15, 17, 21, App A; WB front matter.</span></p>`],
+
+["Month, quarter and the back",
+ `<p><b>Month review (4 pages, after weeks 4, 8, 12):</b> size drift (HB Ch 4, 12), fill rate against a third, time against 2.5 hours, rule breaks and which one most, "what did I do that I told myself I would not do", the 90 day progression.</p>
+ <p><b>Quarter close (6 pages):</b> rule break totals and cost; SOH and event days; best and worst decision, not outcome; Time Stops, Stick Saves, Profit Drawdown triggers; Guardrails rewritten for next quarter, re-signed like the WB Trader Commitment. The draft's "capital preserved" line goes, as in section 7.</p>
+ <p><b>Appendices.</b> The draft's A to I (morning list, evening list and pre-screen, guardrails, size, stops, scales, math, events, glossary) are the six reference card faces, already traced to the HB on 9 Nov.</p>
+ <p><span class="tag dec">Decide</span><span class="rec">Recommended: print the six card faces as the appendix, one face a page, from the same source.</span> One source for both, and the 15 appendix pages drop to about 6. Kept as drafted: the Trade Log index (Q1-001 and on, <span class="tag new">New</span>), the quarter rule break grid (<span class="tag new">New</span>), ruled pages.</p>
+ <p>Cross references: the HB still has no Chapter 13 (12 runs to 14), so no table may name one.</p>
+ <p><span class="ev">Sources: HB Ch 4, 12, 14, 16, 21; WB Trader Commitment; reference card, 9 Nov.</span></p>`],
+
+["Still open",
+ `<table><tr><th>Question</th><th>Who</th><th>Recommended</th></tr>
+ <tr><td>Friday entries (section 2)</td><td><span class="tag boss">Boss</span></td><td>Management only until he rules</td></tr>
+ <tr><td>Two contracts in days 31 to 60 against the four of Ch 15</td><td><span class="tag boss">Boss</span></td><td>Print both in place, as the card does</td></tr>
+ <tr><td>1SD window: 3 trading days or days to expiration</td><td><span class="tag boss">Boss</span></td><td>The WB formula until then</td></tr>
+ <tr><td>The diary prompts</td><td><span class="tag dec">Decide</span></td><td>Claude drafts them from HB sentences in his voice; the boss edits. Generic prompts make a journal feel unauthored.</td></tr>
+ <tr><td>Volume numbering and price</td><td><span class="tag dec">Decide</span></td><td>Number the volumes (Volume 1, 2...) since the Guardrails page carries forward; price after quotes</td></tr>
+ <tr><td>Reference card bundled with the coil edition</td><td><span class="tag dec">Decide</span></td><td>Settle the bundle before a card price</td></tr></table>`],
+
+["Next",
+ `<ol><li>You read this page and leave notes.</li>
+ <li>Claude builds one trading-day spread at 7 × 10 as a printable page, the way the reference card was built: left the morning, right the evening with both worksheets.</li>
+ <li>You print it and fill it in by hand through one real week. That finds more layout problems than any screen review.</li>
+ <li>Revise, then the Week Open, alert session, Friday and Week Close pages the same way.</li>
+ <li>Then the front matter, the reviews, and the appendix from the card. Affinity after the pages are settled.</li></ol>
+ <p class="rec">Recommended: step 2 next, after your notes here.</p>`],
+];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/tj-spec", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/tj-spec.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

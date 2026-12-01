@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal diary prompts</title>
+<!-- The diary prompts (Av, 9 Nov): one a week, each a line from the HB Key Takeaways
+     (checked word for word against hb.txt) and a question in his voice, for the boss to edit.
+     Data in tj-prompts.json, which the diary page and the page map also read. Notes save to
+     edits/tj-prompts.json. -->
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 24px; margin-top: 8px; }
+  .sec h2 { font-size: 20px; font-weight: 700; margin: 6px 0 10px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .quote { font-size: 19px; line-height: 1.45; font-weight: 700; margin: 0 0 10px; max-width: 64ch; }
+  .prompt { font-size: 17px; line-height: 1.5; margin: 0 0 8px; max-width: 64ch; border-top: 1px solid var(--line); padding-top: 8px; }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .mr { color: #C72026; }
+  .notes textarea { min-height: 110px; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · trade journal, for Av and the boss, 9 Nov</div><h1>The diary prompts</h1>
+    <p class="lede">One a week, on the diary page after each Week Close. Each is his own line from the HB Key Takeaways, checked word for word, then one question in his voice. The order runs the quarter: how success is measured, the emotions, the process, the mornings, then the larger sample. Weeks 4, 8 and 12 look back over the month, before each Month Review. See one on the page: <a href="tj-close.html?week=1#d1">diary, week 1</a> (change <code>week=</code> for the others). Notes save to <code>course/dev/edits/tj-prompts.json</code>; the boss's edits go in the same boxes.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/tj-prompts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+Promise.all([fetch("tj-prompts.json").then(r => r.json()), fetch("edits/tj-prompts.json").then(r => r.ok ? r.json() : null).catch(() => null)]).then(([P, d]) => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  P.forEach(p => {
+    const key = "w" + p.week, sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", p.week < 13 ? String(p.week) : "F"), (p.label || "Week " + p.week) + ": " + p.theme);
+    main.append(h2, el("p", "quote", "“" + p.quote + "”"), el("p", "prompt", p.prompt));
+    const ev = el("p", "ev", p.ch + " · word for word");
+    if (p.week % 4 === 0 && !p.label) ev.append(el("span", "mr", " · before Month Review " + p.week / 4));
+    main.append(ev);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Keep, change the question, or a better HB line"; ta.value = DB.notes[key] || "";
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta); sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>

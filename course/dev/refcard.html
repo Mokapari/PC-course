@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reference Card</title>
+<!-- The reference card: Set A from the August draft, with Set C's larger setup
+     charts and Set B's day in order (Av, 9 Nov). White paper, PC brand, charts
+     from chartgen.js drawn by chartbook.js. Every figure traced to the HB or
+     WB Appendix B. Print to PDF at Letter, no margins. Notes save to
+     edits/refcard.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: "D-DIN"; src: url("../media/fonts/d-din/D-DIN.otf") format("opentype"); font-weight: 400; }
+@font-face { font-family: "D-DIN"; src: url("../media/fonts/d-din/D-DIN-Bold.otf") format("opentype"); font-weight: 700; }
+@font-face { font-family: "D-DIN Condensed"; src: url("../media/fonts/d-din/D-DINCondensed-Bold.otf") format("opentype"); font-weight: 700; }
+:root { --ink: #111; --dim: #5d5a55; --faint: #8c8881; --rule: #d9d6d0; --red: #C72026; --black: #000; --level: #ee8f3e;
+  --sans: Inter, system-ui, sans-serif; --num: "D-DIN", Inter, sans-serif; --big: "D-DIN Condensed", "D-DIN", Inter, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #e9e7e3; color: var(--ink); font-family: var(--sans); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+/* screen: face on the left, notes on the right */
+.top { max-width: 1240px; margin: 0 auto; padding: 28px 24px 8px; }
+.top h1 { font: 800 28px/1.1 var(--sans); margin: 0 0 8px; }
+.top p { max-width: 760px; margin: 0 0 8px; font-size: 15px; line-height: 1.5; color: #333; }
+.row { display: grid; grid-template-columns: 8.5in minmax(260px, 1fr); gap: 24px; max-width: 1240px; margin: 0 auto 32px; padding: 0 24px; align-items: start; }
+.side { position: sticky; top: 16px; font-size: 14px; line-height: 1.45; }
+.side h2 { font: 700 13px var(--sans); letter-spacing: .12em; text-transform: uppercase; border-top: 2px solid var(--ink); padding-top: 8px; margin: 0 0 8px; }
+.side textarea { width: 100%; min-height: 160px; font: 14px/1.45 var(--sans); padding: 8px; border: 1px solid #bbb; border-radius: 0; background: #fff; }
+.side .saved { font-size: 12px; color: var(--dim); height: 16px; }
+.fit { font: 600 12px var(--sans); margin-bottom: 8px; }
+.fit.over { color: var(--red); }
+
+/* the printed face */
+.face { width: 8.5in; height: 11in; padding: .42in .5in .36in; background: #fff; display: flex; flex-direction: column; overflow: hidden; position: relative; box-shadow: 0 1px 6px rgba(0,0,0,.15);
+  font-size: 8pt; line-height: 1.32; }
+.mast { background: var(--black); color: #fff; display: flex; align-items: center; gap: 10pt; padding: 0 12pt 0 0; height: .5in; flex: none; }
+.mast img { height: .5in; width: .5in; object-fit: cover; display: block; }
+.mast .t { font: 800 19pt/1 var(--sans); letter-spacing: -.01em; }
+.mast .wm { margin-left: auto; text-align: right; font: 700 6.8pt/1.35 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
+.mast .wm b { color: var(--red); font-weight: 800; }
+.q { font: 600 9pt/1.3 var(--sans); padding: 5pt 0 0; flex: none; }
+.q b { color: var(--red); }
+.body { flex: 1; display: flex; flex-direction: column; gap: 7pt; padding-top: 7pt; min-height: 0; }
+.body > * { flex: none; }
+.foot { flex: none; border-top: 1px solid var(--rule); padding-top: 4pt; margin-top: 6pt; display: flex; justify-content: space-between; gap: 12pt; font-size: 6.5pt; line-height: 1.3; color: var(--dim); }
+.foot span:last-child { text-align: right; white-space: nowrap; }
+/* ?journal: the six faces as pages 252 to 257 of the trade journal (Av, 10 Nov). Journal margins (0.75 in inside,
+   scaled to fit), "The Handbook at a glance" in the masthead, the journal's running footer with its page number. */
+body.journal .face { padding: .5in .75in .45in .5in; }
+body.journal .face.recto { padding: .5in .5in .45in .75in; }
+body.journal .face > * { zoom: .966; }
+body.journal .foot { font-size: 6.4pt; align-items: baseline; }
+body.journal .foot .folio { font: 700 9pt/1 "D-DIN", Inter, sans-serif; color: #111; margin-right: 8pt; }
+body.journal .face.recto .foot .folio { margin: 0; }
+body.journal .foot b { color: #111; }
+
+
+.sec { border-top: 2px solid var(--ink); padding-top: 3.5pt; }
+.h { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; margin-bottom: 3pt; }
+.h h3 { margin: 0; font: 800 7pt var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+.h h3.stop { color: var(--red); }
+.h .src { font: 500 6.5pt var(--sans); letter-spacing: .08em; color: var(--faint); text-transform: uppercase; white-space: nowrap; }
+.g2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: .22in; }
+.g2 > * { min-width: 0; }
+.g3 { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: .16in; }
+p { margin: 0 0 3pt; }
+.small { font-size: 6.8pt; color: var(--dim); line-height: 1.3; }
+.red { color: var(--red); }
+.num { font-family: var(--num); }
+b, strong { font-weight: 700; }
+
+/* the nine numbers */
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: .16in; row-gap: 5pt; }
+.tile { border-top: 1px solid var(--rule); padding-top: 3pt; display: grid; grid-template-columns: .62in 1fr; column-gap: 6pt; align-items: center; }
+.tile .n { font: 700 25pt/.9 var(--big); letter-spacing: -.01em; }
+.tile .n.red { color: var(--red); }
+.tile .l { font: 700 6.8pt/1.25 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
+.tile .s { font: 400 6.6pt/1.25 var(--sans); color: var(--dim); text-transform: none; letter-spacing: 0; display: block; margin-top: 1pt; }
+
+table { border-collapse: collapse; width: 100%; }
+td, th { text-align: left; vertical-align: top; padding: 2.1pt 6pt 2.1pt 0; border-bottom: 1px solid var(--rule); }
+th { font: 700 6.6pt var(--sans); letter-spacing: .1em; text-transform: uppercase; border-bottom: 1.5px solid var(--ink); }
+td.k { font-weight: 700; white-space: nowrap; }
+td.r, th.r { text-align: right; padding-right: 0; }
+.mtx td { font-size: 7pt; line-height: 1.22; padding-top: 1.6pt; padding-bottom: 1.6pt; }
+.mtx td.k { width: .78in; }
+ol, ul { margin: 0; padding-left: 13pt; }
+li { margin-bottom: 1.6pt; }
+ol.steps { padding-left: 0; list-style: none; counter-reset: s; }
+ol.steps li { counter-increment: s; position: relative; padding-left: 12pt; }
+ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; font: 700 8pt var(--num); }
+.never { columns: 2; column-gap: .22in; padding-left: 0; list-style: none; }
+.never li { break-inside: avoid; padding-left: 9pt; position: relative; }
+.never li::before { content: ""; position: absolute; left: 0; top: .5em; width: 4pt; height: 1.5px; background: var(--red); }
+
+.chart { min-width: 0; }
+.chart .ttl { display: flex; justify-content: space-between; align-items: baseline; font: 800 9pt var(--sans); margin-bottom: 1pt; }
+.chart .ttl span { font: 600 6.5pt var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
+.chart svg { display: block; width: 100%; height: auto; }
+.cap { font-size: 7pt; line-height: 1.28; margin-top: 2pt; color: #222; }
+
+/* the tradeable year */
+.year { display: flex; height: 14pt; margin: 2pt 0 2pt; }
+.year div { display: flex; align-items: center; padding-left: 4pt; font: 700 7.5pt var(--num); color: #fff; }
+.year .f { background: #000; }
+.year .g { background: #5d5a55; }
+.year .t { background: #fff; color: var(--ink); border: 1.5px solid var(--ink); }
+/* the day */
+.clock { position: relative; height: 40pt; margin: 2pt 0 0; }
+.clock .bar { position: absolute; top: 18pt; height: 12pt; display: flex; align-items: center; justify-content: center; font: 700 6.6pt var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+.clock .on { background: #111; color: #fff; }
+.clock .off { border: 1px dashed var(--faint); color: var(--faint); }
+.clock .tk { position: absolute; top: 0; font: 700 9pt var(--num); transform: translateX(-50%); text-align: center; white-space: nowrap; }
+.clock .tk i { display: block; font: 400 6.5pt var(--sans); color: var(--dim); font-style: normal; }
+.clock .tk.l { transform: none; text-align: left; } .clock .tk.r { transform: translateX(-100%); text-align: right; }
+.ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6pt; align-items: start; }
+.ladder > div { border-top: 2px solid var(--ink); padding-top: 2pt; }
+.ladder .n { font: 700 20pt/1 var(--big); }
+.ladder .l { font: 700 6.6pt var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+.gates { list-style: none; padding: 0; margin: 0; counter-reset: g; }
+.gates li { counter-increment: g; display: grid; grid-template-columns: 16pt 1fr auto; align-items: baseline; border-bottom: 1px solid var(--rule); padding: 2.6pt 0; margin: 0; }
+.gates li::before { content: counter(g); font: 700 13pt/1 var(--big); }
+.gates li b { font-size: 8.4pt; }
+.gates li em { font-style: normal; font: 700 7pt var(--sans); letter-spacing: .04em; color: var(--red); text-transform: uppercase; white-space: nowrap; }
+.go { background: #000; color: #fff; font: 800 7pt var(--sans); letter-spacing: .12em; text-transform: uppercase; padding: 4pt 6pt; margin-top: 4pt; }
+
+/* the life of a trade */
+.lane { font: 800 6.6pt var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin: 4pt 0 2pt; }
+.flow { display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 10pt; }
+.flow.f4 { grid-template-columns: repeat(4, 1fr); }
+.st { border-top: 2px solid var(--ink); padding-top: 2pt; position: relative; display: flex; flex-direction: column; }
+.st:not(:last-child)::after { content: "\2192"; position: absolute; right: -9pt; top: -1pt; font: 700 9pt var(--sans); }
+.st i { font: 700 16pt/1 var(--big); font-style: normal; }
+.st > b { font-size: 8pt; display: block; margin: 1pt 0; }
+.st p { font-size: 7pt; line-height: 1.27; margin: 0 0 2pt; flex: 1; }
+.st em { font: 700 6.6pt/1.25 var(--sans); font-style: normal; color: var(--red); text-transform: uppercase; letter-spacing: .03em; border-top: 1px solid var(--rule); padding-top: 2pt; }
+/* worked examples */
+.ex { row-gap: 5pt; }
+.ex > div { border-top: 1px solid var(--rule); padding-top: 2pt; }
+.ex b { font-size: 8pt; } .ex p { margin: 1pt 0; font-size: 8pt; line-height: 1.35; }
+/* glossary */
+.gloss { columns: 2; column-gap: .22in; margin: 0; }
+.gloss dt { font-weight: 700; font-size: 7.6pt; break-after: avoid; margin-top: 2.4pt; }
+.gloss dd { margin: 0; font-size: 7.3pt; line-height: 1.27; break-before: avoid; break-inside: avoid; }
+/* faces 5 and 6 carry less, so they read larger */
+#f5 .body, #f6 .body { gap: 12pt; font-size: 8.6pt; }
+#f5 td, #f6 td { padding-top: 2.8pt; padding-bottom: 2.8pt; }
+#f5 .ex p { font-size: 9pt; } #f5 .ex b { font-size: 8.8pt; }
+#f6 .gloss dt { font-size: 8.4pt; margin-top: 3.4pt; } #f6 .gloss dd { font-size: 8pt; }
+#f6 .ladder .n { font-size: 26pt; }
+/* the checks for Av, screen only */
+.checks { max-width: 1240px; margin: 0 auto 60px; padding: 0 24px; }
+.checks h2 { font: 800 22px var(--sans); border-top: 2px solid var(--ink); padding-top: 10px; }
+.chk { display: grid; grid-template-columns: 1fr minmax(260px, 380px); gap: 24px; border-top: 1px solid #c9c6c0; padding: 12px 0; font-size: 14.5px; line-height: 1.5; }
+.chk .tag { font: 700 11px var(--sans); letter-spacing: .1em; text-transform: uppercase; padding: 2px 6px; border: 1.5px solid currentColor; margin-right: 6px; }
+.chk .tag.fix { color: #2d6a2d; } .chk .tag.dec { color: var(--red); }
+.chk textarea { width: 100%; min-height: 70px; font: 14px/1.45 var(--sans); padding: 8px; border: 1px solid #bbb; border-radius: 0; }
+.chk .rec { font-weight: 700; }
+
+/* ===== Book type (Av, 11 Nov): the card follows the journal and the books. EB Garamond text, labels in
+   small capitals, Playfair face titles, Montserrat display numerals; hairlines; the black masthead goes on
+   the standalone card and the journal faces alike. Charts stay style 3 (Inter words, D-DIN numbers). */
+@font-face { font-family: "TJ Text"; src: local("EBGaramond-Regular"), local("EB Garamond Regular"); font-weight: 100 549; }
+@font-face { font-family: "TJ Text"; src: local("EBGaramond-Bold"), local("EB Garamond Bold"); font-weight: 550 1000; }
+@font-face { font-family: "TJ Text"; src: local("EBGaramond-Italic"), local("EB Garamond Italic"); font-weight: 100 549; font-style: italic; }
+@font-face { font-family: "TJ Mont"; src: local("Montserrat-Regular"), local("Montserrat Regular"); font-weight: 100 549; }
+@font-face { font-family: "TJ Mont"; src: local("Montserrat-Bold"), local("Montserrat Bold"); font-weight: 550 1000; }
+@font-face { font-family: "TJ Disp"; src: local("PlayfairDisplay-Regular"), local("Playfair Display Regular"); font-weight: 100 549; }
+@font-face { font-family: "TJ Sym"; src: local("NotoSansSymbols2-Regular"), local("Noto Sans Symbols 2"); }
+.face { --sans: "TJ Text", "TJ Sym", serif; --big: "TJ Mont", "TJ Sym", sans-serif; --num: "D-DIN", "TJ Text", "TJ Sym", sans-serif; font-family: var(--sans); line-height: 1.25; }
+.face .chart svg, .face svg { font-family: Inter, sans-serif; }
+.mast { background: none; color: var(--ink); height: auto; padding: 0 0 3pt; border-bottom: .75pt solid var(--ink); align-items: flex-end; }
+.mast img { display: none; }
+.mast .t { font: 400 24pt/1 "TJ Disp", serif; letter-spacing: 0; }
+.mast .wm { font-weight: 400; color: var(--ink); }
+.mast .wm b { color: var(--ink); font-weight: 700; }
+.q { font-weight: 400; font-size: 10pt; }
+.sec { border-top: .5pt solid var(--ink); }
+.h h3 { font-size: 8pt; font-weight: 700; }
+th { border-bottom: .75pt solid var(--ink); }
+td, th { border-bottom-width: .5pt; }
+.tile { border-top-width: .5pt; }
+.tile .n { font-size: 19pt; }
+.ladder > div, .st { border-top: .75pt solid var(--ink); }
+.go { background: none; color: var(--ink); border-top: .5pt solid var(--ink); border-bottom: .5pt solid var(--ink); padding: 3pt 0; text-align: center; }
+.foot { border-top: 0; }
+.rh { position: absolute; top: .22in; left: .5in; right: .75in; font: 400 8pt/1 var(--sans); font-variant-caps: all-small-caps; letter-spacing: .06em; color: var(--ink); }
+.face.recto .rh { left: .75in; right: .5in; text-align: right; }
+body.journal .foot .folio { font: 400 9pt/1 "TJ Mont", sans-serif; margin: 0; }
+body.journal .foot .qt { font: italic 400 8pt/1.2 var(--sans); color: var(--dim); }
+
+@media print {
+  @page { size: letter; margin: 0; }
+  html, body { background: #fff; }
+  .top, .side, .checks { display: none !important; }
+  .row { display: block; margin: 0; padding: 0; max-width: none; }
+  .face { box-shadow: none; page-break-after: always; break-after: page; }
+}
+@media (max-width: 1100px) { .row { grid-template-columns: 1fr; overflow-x: auto; } .side { position: static; } }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>Reference Card</h1>
+  <p>Draft for Av, 9 Nov. Three double-sided Letter sheets (A4 safe), six faces: The Rules, The Process, The Chart, Stops and Entries, The Math, Getting Paid. Built on the HB, with the best of the August sets and the trade journal draft. White paper, the PC look. Charts are generated Stock XYZ, each checked against its HB rule before it is drawn. Every figure is traced to the HB or WB Appendix B; where the draft or the books disagree, it is listed under the faces. Print: Cmd+P, Letter, margins none, background graphics on.</p>
+  <p><button id="svgx" style="font:600 14px Inter,sans-serif;padding:8px 14px;border:2px solid #111;background:#fff;cursor:pointer">Export the charts as SVG</button> <span id="svgmsg" style="font-size:14px;color:#555"></span></p>
+</div>
+
+<!-- ============================================================ FACE 1 -->
+<div class="row" id="f1">
+<section class="face">
+  <div class="mast"><img src="../media/brand/suit-mark.png" alt=""><div class="t">The Rules</div><div class="wm"><b>Protect Capital</b><br>Sheet 1 · Front</div></div>
+  <div class="q">Does this action PROTECT CAPITAL? <b>If the answer is no, you do not proceed.</b></div>
+  <div class="body">
+    <div class="sec">
+      <div class="h"><h3>The numbers</h3><span class="src">HB Ch 6, 8, 15 · These are not a menu</span></div>
+      <div class="tiles">
+        <div class="tile"><div class="n">40%</div><div class="l">Minimum Absolute Gain<span class="s">projected, at the 1SD target</span></div></div>
+        <div class="tile"><div class="n red">25%</div><div class="l">Maximum Absolute Loss<span class="s">average below 20%</span></div></div>
+        <div class="tile"><div class="n">2.0</div><div class="l">Minimum R<span class="s">average closer to 2.5</span></div></div>
+        <div class="tile"><div class="n red">3%</div><div class="l">Maximum stop<span class="s">inverse move in the underlying; 2.5% average, most 1% to 2%</span></div></div>
+        <div class="tile"><div class="n">4%</div><div class="l">Open road<span class="s">entry to target, clear of Speedbumps</span></div></div>
+        <div class="tile"><div class="n">4%</div><div class="l">Maximum position<span class="s">of the allocation; rounding never past 5%</span></div></div>
+        <div class="tile"><div class="n red">3</div><div class="l">Day Time Stop<span class="s">no first scale by the close of day 3: close the morning of day 4</span></div></div>
+        <div class="tile"><div class="n">30</div><div class="l">Days to expiration, minimum<span class="s">structure: two months out, at the money</span></div></div>
+        <div class="tile"><div class="n">4</div><div class="l">Contracts<span class="s">the designed structure; prefer even; never one by accident</span></div></div>
+      </div>
+      <p class="small" style="margin-top:4pt">Pull one out and the math underneath the whole structure falls apart. A stopped-out 4% position costs about 1% of total capital.</p>
+    </div>
+
+    <div class="g2">
+      <div class="sec">
+        <div class="h"><h3>The five core rules</h3><span class="src">HB Appendix A</span></div>
+        <table>
+          <tr><td class="k">1 Protect Capital</td><td>Every micro-decision runs through one question.</td></tr>
+          <tr><td class="k">2 Statistical Probability</td><td>Put the odds in your favor or do not take the trade. Tier 1 first, no feelings.</td></tr>
+          <tr><td class="k">3 Catching Momentum</td><td>Wait for the train to leave the station. A daily close beyond the level is the only confirmation.</td></tr>
+          <tr><td class="k">4 Price Discovery</td><td>Where price discovery ends is where the game is played.</td></tr>
+          <tr><td class="k">5 Reading Charts<br>Backwards</td><td>Newest candle first, 60 to 90 days of lookback. The older the data, the more bias.</td></tr>
+        </table>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>Tier 1 and Tier 2</h3><span class="src">HB Appendix A</span></div>
+        <table>
+          <tr><td class="k">Tier 1<br><span class="small">go or no-go</span></td><td>Price discovery levels, R, Absolute Gain and Absolute Loss. If Tier 1 does not work, there is no trade.</td></tr>
+          <tr><td class="k">Tier 2<br><span class="small">soft</span></td><td>Seasonality, institutional buying, broader momentum. Never disqualifies a trade. The weather report: the wind in your face or at your back.</td></tr>
+        </table>
+        <div class="h" style="margin-top:6pt"><h3>Trade types</h3><span class="src">HB Ch 12</span></div>
+        <table>
+          <tr><td class="k">Core</td><td>every day; starts at 4%, only ever smaller</td></tr>
+          <tr><td class="k">Macro</td><td>2% maximum, 50% hard stop; rare</td></tr>
+          <tr><td class="k">Lotto</td><td>1% maximum, all or none; very rare</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="sec">
+        <div class="h"><h3 class="stop">Blackout: no new trades</h3><span class="src">HB Ch 17, 19 · Appendix A</span></div>
+        <table>
+          <tr><td>FOMC announcement day and the 2 days before</td><td class="r num"><b>24</b> days a year</td></tr>
+          <tr><td>Pre-market index gap of 1% or more, either way</td><td class="r num"><b>53</b> days a year, avg</td></tr>
+          <tr><td>Fridays, as a rule: weekend risk, 2 days of Theta</td><td class="r">rarely</td></tr>
+        </table>
+        <p class="small" style="margin-top:3pt">Binary events inside the trade window: earnings (none within 8 days), macro data drops, OPEX on the third Friday, holidays. If one adds too much risk, the trade is not taken.</p>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>The tradeable year</h3><span class="src">HB Ch 17</span></div>
+        <div class="small">252 trading days</div>
+        <div class="year"><div class="f" style="width:9.5%">24</div><div class="g" style="width:21%">53</div><div class="t" style="width:69.5%">175 tradeable</div></div>
+        <div class="small" style="display:flex;gap:10pt"><span>■ FOMC</span><span style="color:#5d5a55">■ gaps</span></div>
+        <p style="margin-top:3pt"><b>175 days: 48% of the calendar, 69% of trading days.</b></p>
+        <p class="small"><b style="color:var(--ink)">SOH, sit on your hands.</b> No qualifying setup, no trade. It is not a failure. It is protecting capital.</p>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="h"><h3 class="stop">Never</h3><span class="src">HB Ch 6, 8, 14, 15, 17, 19</span></div>
+      <ul class="never">
+        <li>Dollar cost average into a loser</li>
+        <li>Add to a winner without a full new analysis</li>
+        <li>Nest an order before the open</li>
+        <li>Chase above your computed maximum price</li>
+        <li>Enter with a single contract by accident</li>
+        <li>Use a market order on an option</li>
+        <li>Widen a stop; it moves your way only</li>
+        <li>Let intraday price trigger a stop</li>
+        <li>Enter, exit or scale in the first 5 minutes</li>
+        <li>Buy an option with under 30 days left</li>
+        <li>Hold a trade through earnings inside its window</li>
+        <li>Take a trade when no Stop Choice fits inside 3%</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <div class="h"><h3>Catch yourself</h3><span class="src">HB Ch 8, 14, 16, 19</span></div>
+      <table>
+        <tr><td class="k">Straight Line Extrapolation</td><td>a stock up 10% today does not owe you another thousand tomorrow</td></tr>
+        <tr><td class="k">FOMO</td><td>paying more for the option than the math allows</td></tr>
+        <tr><td class="k">Cheap stop</td><td>tagged intraday, then price reverses and runs without you</td></tr>
+        <tr><td class="k">Nesting</td><td>a real order loaded before the open: showing the market maker your cards</td></tr>
+        <tr><td class="k">Emotional Tolerance</td><td>the thick skin for wins and losses, built through small size</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>MrNotAdvice · PROTECT CAPITAL. Educational only, not personal financial advice. Options trading involves substantial risk of loss. Past performance does not guarantee future results.</span><span>HB Ch 6 · 8 · 12 · 14 to 17 · 19 · App A</span></div>
+</section>
+<aside class="side"><div class="fit"></div><h2>Notes: The Rules</h2><textarea data-k="f1"></textarea><div class="saved"></div></aside>
+</div>
+
+<!-- ============================================================ FACE 2 -->
+<div class="row" id="f2">
+<section class="face">
+  <div class="mast"><img src="../media/brand/suit-mark.png" alt=""><div class="t">The Process</div><div class="wm"><b>Every trade, in order</b><br>Sheet 1 · Back</div></div>
+  <div class="q">Four go or no-go points, each a big flashing do-not-proceed sign. <b>Fail one and the analysis stops there.</b></div>
+  <div class="body">
+    <div class="sec">
+      <div class="h"><h3>The life of a trade</h3><span class="src">HB Ch 12, 14 to 20 · App A</span></div>
+      <div class="lane">Evening · the analysis</div>
+      <div class="flow">
+        <div class="st"><i>1</i><b>The alert</b><p>2Up or 2Down alert triggers on a <b>daily close</b> beyond the level.</p><em>wick only: nothing to do</em></div>
+        <div class="st"><i>2</i><b>The gain</b><p>Option value at the 1SD target. <b>40% or more.</b></p><em>under 40%: stop</em></div>
+        <div class="st"><i>3</i><b>The stop and the loss</b><p>Stop Choice inside a 3% move; option loss <b>25% or less.</b></p><em>no stop fits, over 25%: stop</em></div>
+        <div class="st"><i>4</i><b>The R</b><p>Gain ÷ loss. <b>2.0 or more.</b></p><em>under 2.0: stop</em></div>
+        <div class="st"><i>5</i><b>The size</b><p>Start at 4%, step down, rank by smallest loss. Write the contract and the maximum price.</p><em>sized to zero: no trade</em></div>
+      </div>
+      <div class="lane">Next morning · the execution</div>
+      <div class="flow f4">
+        <div class="st"><i>6</i><b>The open</b><p>Index gap under 1%. Profits first, then stops, then new risk. Nothing in the first 5 minutes.</p><em>gap of 1% or more: no new trades</em></div>
+        <div class="st"><i>7</i><b>The entry</b><p>Price moving your way <b>and</b> beyond the Entry Level, then the room check.</p><em>no room: adjust or pass; never chase</em></div>
+        <div class="st"><i>8</i><b>The fill</b><p>Alert at the stop, symbol off the chart, screen off.</p><em>no fill in the first hour: dead</em></div>
+        <div class="st"><i>9</i><b>The management</b><p>Trail after every close. Scale at 30–40%, 50–70%, 100%; keep 1 to 4 Runners.</p><em>stop, Time Stop day 4, or profit back to 50% of its high: out</em></div>
+      </div>
+      <p class="small" style="margin-top:4pt">Most of this ends in no trade, and that is the methodology working: about a third of planned entries fill. Usually no more than five trades in a day. There are always other trades.</p>
+    </div>
+
+    <div class="sec">
+      <div class="h"><h3>The shape of the day</h3><span class="src">HB Ch 19, 20 · not to scale</span></div>
+      <div class="clock">
+        <div class="tk l" style="left:0">9:00<i>at the screen</i></div>
+        <div class="tk" style="left:14%">9:30<i>the open</i></div>
+        <div class="tk" style="left:26%">9:35<i>first candle closes</i></div>
+        <div class="tk" style="left:46%">10:30<i>screen off</i></div>
+        <div class="tk" style="left:76%">16:00<i>the close</i></div>
+        <div class="tk r" style="left:100%">+60 min<i>platform off</i></div>
+        <div class="bar on" style="left:0;width:46%">90 minutes at the screen</div>
+        <div class="bar off" style="left:46%;width:30%">screen off</div>
+        <div class="bar on" style="left:76%;width:24%">60 minutes</div>
+      </div>
+      <p class="small">90 + 60 = 2.5 hours, maximum. Spending more time will not produce better results. Sunday through Thursday; rarely anything new on a Friday.</p>
+    </div>
+
+    <div class="g2">
+      <div>
+        <div class="sec">
+          <div class="h"><h3>Twice a week · alerts</h3><span class="src">HB Ch 18, 20 · 30 min</span></div>
+          <p><b>Pre-screen before you open a chart:</b> price above $10 · average volume above 1 million shares a day · optionable · no earnings within 8 days · no gap-prone ADRs.</p>
+          <p>2Up and 2Down alerts on 5 to 10 charts a session, triggered by the <b>daily close only</b>. If you cannot see a clean level in a few seconds, move on.</p>
+          <table>
+            <tr><td>Big green day</td><td>the 10 largest losers</td></tr>
+            <tr><td>Big red day</td><td>the 10 largest gainers</td></tr>
+            <tr><td>Stocks that gapped that day</td><td>any screener</td></tr>
+            <tr><td>Most volume or movement</td><td>any screener</td></tr>
+          </table>
+          <p class="small" style="margin-top:2pt">It does not matter where the idea came from.</p>
+        </div>
+        <div class="sec" style="margin-top:7pt">
+          <div class="h"><h3>Your first 90 days</h3><span class="src">HB Ch 21</span></div>
+          <table>
+            <tr><td class="k num">1 to 30</td><td>Learning only. No live trading. Practise until it is muscle memory.</td></tr>
+            <tr><td class="k num">31 to 60</td><td>Practise with 2 contracts only: scaling, stops and the emotions that go with them.</td></tr>
+            <tr><td class="k num">After 90</td><td>Decide whether to allocate more.</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>Every evening, in order</h3><span class="src">HB Ch 19, 20 · max 60 min</span></div>
+        <ol class="steps">
+          <li>Chart all triggered alerts. Confirm the daily close was beyond the level.</li>
+          <li>Do worksheets for valid candidates: 1SD, gain, loss, R. One miss and you stop. Do not go looking for a trade that works.</li>
+          <li>Update stops for active trades.</li>
+          <li>List tomorrow's entries: the option contract code and the maximum price you can pay. Rank by smallest projected loss, then better Stop Choice.</li>
+          <li>List tomorrow's stop trades.</li>
+          <li>Put 2Up and 2Down on at least three new charts.</li>
+        </ol>
+        <p class="small" style="margin-top:3pt">Then shut off the platform. A two-hour workflow beats a ten-hour obsession.</p>
+        <div class="h" style="margin-top:6pt"><h3>Financial Physics</h3><span class="src">HB App A</span></div>
+        <p>Price at rest stays at rest, and price in motion stays in motion, unless acted upon by an outside force. After a three-candle trend, price is likely to continue or return to it.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Analysis in the evening, execution in the morning.</span><span>HB Ch 12 · 14 to 21 · App A</span></div>
+</section>
+<aside class="side"><div class="fit"></div><h2>Notes: The Process</h2><textarea data-k="f2"></textarea><div class="saved"></div></aside>
+</div>
+
+<!-- ============================================================ FACE 3 -->
+<div class="row" id="f3">
+<section class="face">
+  <div class="mast"><img src="../media/brand/suit-mark.png" alt=""><div class="t">The Chart</div><div class="wm"><b>Levels and setups</b><br>Sheet 2 · Front</div></div>
+  <div class="q">The level is what matters, not the shape of the candle. <b>Only the daily close counts.</b></div>
+  <div class="body">
+    <div class="g2">
+      <div class="sec chart" id="c-ups"><div class="h"><h3>1 · Find the levels</h3><span class="src">HB Ch 11 · newest candle first</span></div></div>
+      <div class="sec">
+        <div class="h"><h3>2 · Wait for a close</h3><span class="src">HB Ch 9, 14</span></div>
+        <div class="g2" style="column-gap:8pt"><div class="chart" id="c-poke"></div><div class="chart" id="c-break"></div></div>
+        <p class="cap">A daily close beyond a Battleline is the final score. A wick through it is a bot testing the waters.</p>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="sec chart" id="c-zone"><div class="h"><h3>3 · Battlezones</h3><span class="src">HB Ch 10 · App A</span></div></div>
+      <div class="sec chart" id="c-bumps"><div class="h"><h3>4 · Speedbumps</h3><span class="src">HB Ch 5, 8</span></div></div>
+    </div>
+
+    <div class="sec">
+      <div class="h"><h3>5 · The four setups</h3><span class="src"><b style="color:#ee8f3e">- - -</b> level &nbsp;<b class="red">- - -</b> 1st stop &nbsp;· HB Ch 12 · long shown, short is the mirror</span></div>
+      <div class="g2" style="row-gap:5pt">
+        <div class="chart" id="c-lcd"></div>
+        <div class="chart" id="c-hcd"></div>
+        <div class="chart" id="c-bo"></div>
+        <div class="chart" id="c-gap"></div>
+      </div>
+      <table class="mtx" style="margin-top:3pt">
+        <tr><th></th><th>LCD</th><th>HCD</th><th>Breakout</th><th>Gap</th></tr>
+        <tr><td class="k">Trigger</td><td>low of a downtrend of 3 lower highs and 3 lower lows</td><td>high of an uptrend of 3 higher highs and 3 higher lows</td><td>a daily close beyond the Break Level</td><td>a close back beyond the gap's edge, the Break Level</td></tr>
+        <tr><td class="k">Confirmation</td><td><span class="red">close above the trigger high, within 2 days</span></td><td><span class="red">close below the trigger low, within 2 days</span></td><td>the same candle; no time limit</td><td>the same candle</td></tr>
+        <tr><td class="k">Entry</td><td><b>next day only</b></td><td><b>next day only</b></td><td>any later morning; live until a close back across</td><td>that close, or the next open</td></tr>
+        <tr><td class="k">1st stop<br><span class="small">confirmation candle</span></td><td>$0.01 below its low</td><td>$0.01 above its high</td><td>$0.01 beyond its far end</td><td>$0.01 beyond its far end</td></tr>
+        <tr><td class="k">Target</td><td>where the downtrend began</td><td>where the uptrend began</td><td>the next Battleline, 2Up or 2Down</td><td>the far side; over 8%, the middle first</td></tr>
+        <tr><td class="k">Watch</td><td colspan="2">2 lower highs, 3 lower lows (or the mirror) is Dirty: size down at least 1%</td><td>about 80% of trades. After a 3-candle trend, wait for 3 sideways</td><td>gaps are natural Battlezones</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>Charts: illustrative Stock XYZ, generated and checked against the HB rule. Not market data.</span><span>HB Ch 5 · 9 to 12 · 14 · App A</span></div>
+</section>
+<aside class="side"><div class="fit"></div><h2>Notes: The Chart</h2><textarea data-k="f3"></textarea><div class="saved"></div></aside>
+</div>
+
+<!-- ============================================================ FACE 4 -->
+<div class="row" id="f4">
+<section class="face">
+  <div class="mast"><img src="../media/brand/suit-mark.png" alt=""><div class="t">Stops and Entries</div><div class="wm"><b>The daily close and the 5-minute</b><br>Sheet 2 · Back</div></div>
+  <div class="q">A stop greater than 3% is not a stop. <b>It's a slow-motion loss.</b></div>
+  <div class="body">
+    <div class="g2">
+      <div class="sec">
+        <div class="h"><h3>1 · Stop Choice Checkoff</h3><span class="src">HB Ch 14 · in order</span></div>
+        <div class="chart" id="c-stops"></div>
+        <p class="cap"><b class="red">No stop may exceed a 3% inverse move. None fit: no trade.</b> The 3rd must still be a 1% to 3% move. Round long stops down to .09, short up to .01; never an even number.</p>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>2 · Trail it</h3><span class="src">HB Ch 14</span></div>
+        <div class="chart" id="c-trail"></div>
+        <p class="cap">After the entry day closes, the stop goes to the entry candle's low (long) or high (short). Then $0.01 beyond the previous day's low or high, after every close. <b>Only the daily close triggers it. Never widen it.</b></p>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="h"><h3>3 · If a stop triggered: the Stick Save</h3><span class="src">HB Ch 14, 17 · 5-minute chart</span></div>
+      <div class="g2" style="align-items:start;grid-template-columns:1.15fr .85fr">
+        <div class="chart" id="c-stick"></div>
+        <div>
+          <p>Stopped on a daily close? Before closing the trade, watch the next morning on the 5-minute chart.</p>
+          <table>
+            <tr><td>First candle keeps going against you</td><td><b class="red">close at the end of that candle</b></td></tr>
+            <tr><td>Going toward the stop level</td><td>hold</td></tr>
+            <tr><td>Going sideways</td><td>wait</td></tr>
+            <tr><td>First candle that turns against you</td><td><b class="red">close the trade</b></td></tr>
+          </table>
+          <p class="small" style="margin-top:3pt">The window is 45 minutes, to 1 hour 15 only if price is already moving your way. No save: take the loss and move on. Your first loss is your best loss.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="sec">
+        <div class="h"><h3>4 · The morning, in order</h3><span class="src">HB Ch 17, 19 · App A</span></div>
+        <ol class="steps">
+          <li>At the screen 30 minutes before the open. Coffee, phone silenced, the list in hand.</li>
+          <li><span class="red"><b>Check the major indexes.</b> A gap of 1% or more, up or down: no new trades.</span> Screen off, enjoy your day.</li>
+          <li>Never nest an order. A $0.01 placeholder ticket is not nesting: it can never fill.</li>
+          <li>After the first 5 minutes: <b>scale profitable positions</b> before any new trade.</li>
+          <li>Then <b>stops</b>: watch for a Stick Save on anything stopped at yesterday's close.</li>
+          <li>Watch the candidates on the 5-minute chart.</li>
+          <li>Run the room check. Over your maximum: adjust the Entry Level or pass.</li>
+          <li>Filled: alert at the stop, symbol off the chart, screen off.</li>
+          <li><span class="red">No fill within the first hour and the trade is no longer valid.</span></li>
+          <li>After the close: trail the stops, set new alerts, update tomorrow's list.</li>
+        </ol>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>5 · The entry, on the 5-minute</h3><span class="src">HB Ch 17</span></div>
+        <p><b>Two steps first, in this order:</b> price going in the thesis direction, then price beyond the Entry Level. Only then the room check.</p>
+        <table>
+          <tr><td class="k">Adjusted Entry Level</td><td>the first 5-minute candle's high or low; later, a recent candle's open, close or range, or a level built this morning. Never beyond the original.</td></tr>
+          <tr><td class="k">Room, long</td><td class="num">((Entry Level − Break Level) × 80%) + option now</td></tr>
+          <tr><td class="k">Room, short</td><td class="num">((Break Level − Entry Level) × 80%) + option now</td></tr>
+          <tr><td class="k">Before the bell</td><td>spread $0.15 to $0.20: expect the ask less $0.05. $0.25 or more: the ask less $0.10.</td></tr>
+          <tr><td class="k">Slippage</td><td>+$0.05 to the maximum only if loss under 25%, R above 2.5, option at $1.00 or more.</td></tr>
+        </table>
+        <p class="small" style="margin-top:3pt">The 80% is not Delta. It is deliberately high, so if the trade still works at 80%, it works.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Profits first, then stops, then new risk.</span><span>HB Ch 14 · 17 · 19 · App A</span></div>
+</section>
+<aside class="side"><div class="fit"></div><h2>Notes: Stops and Entries</h2><textarea data-k="f4"></textarea><div class="saved"></div></aside>
+</div>
+
+<!-- ============================================================ FACE 5 -->
+<div class="row" id="f5">
+<section class="face">
+  <div class="mast"><img src="../media/brand/suit-mark.png" alt=""><div class="t">The Math</div><div class="wm"><b>Gates and sizing</b><br>Sheet 3 · Front</div></div>
+  <div class="q">Either the math works or it does not. <b>My opinion does not matter.</b></div>
+  <div class="body">
+    <div class="g2">
+      <div class="sec">
+        <div class="h"><h3>1 · The gates, in order</h3><span class="src">HB Ch 19 · App A</span></div>
+        <ol class="gates">
+          <li><span><b>The close</b><br><span class="small">alert triggered: close beyond the level?</span></span><em>no close, stop</em></li>
+          <li><span><b>Absolute Gain</b><br><span class="small">option value at the 1SD target</span></span><em>under 40%, stop</em></li>
+          <li><span><b>Absolute Loss</b><br><span class="small">option value at the stop</span></span><em>over 25%, stop</em></li>
+          <li><span><b>R</b><br><span class="small">gain ÷ loss</span></span><em>under 2.0, stop</em></li>
+        </ol>
+        <div class="go">All clear: now size it</div>
+        <p class="small" style="margin-top:3pt">At R 2.0 you break even winning 33% of the time: 1 ÷ (1 + R). That margin is the edge (WB App B).</p>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>2 · The formulas</h3><span class="src">WB Appendix B</span></div>
+        <table>
+          <tr><td class="k">1SD move</td><td class="num">stock price × IV × √(days ÷ 365)</td></tr>
+          <tr><td class="k">% move</td><td class="num">(target − entry) ÷ entry × 100; 4% or more</td></tr>
+          <tr><td class="k">Absolute Gain</td><td class="num">(option now − entry) ÷ entry × 100</td></tr>
+          <tr><td class="k">Absolute Loss</td><td class="num">(entry − option now) ÷ entry × 100</td></tr>
+          <tr><td class="k">R</td><td class="num">Absolute Gain ÷ Absolute Loss</td></tr>
+          <tr><td class="k">Rule of thumb</td><td>1% in the stock, roughly 8 to 10% in the option. A sanity check, never the calculator.</td></tr>
+        </table>
+        <p class="small" style="margin-top:3pt"><b style="color:var(--ink)">IV:</b> use the IV of the specific contract, never the monthly IV. The math is calibrated for the two-month structure.</p>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="h"><h3>3 · Worked, step by step</h3><span class="src">the examples in WB Appendix B</span></div>
+      <div class="g3 ex">
+        <div><b>1SD move</b><p class="num">$50 × 0.40 × √(30 ÷ 365)<br>= $50 × 0.40 × 0.2867 = <b>$5.73</b></p><span class="small">stock $50, IV 0.40, 30 days</span></div>
+        <div><b>% move</b><p class="num">($52 − $50) ÷ $50 × 100 = <b>4.0%</b></p><span class="small">stock $50, 1Up target $52: it clears</span></div>
+        <div><b>R</b><p class="num">gain $5.40 − $3.00 = $2.40<br>loss $3.00 − $2.00 = $1.00<br>R = $2.40 ÷ $1.00 = <b>2.4</b></p><span class="small">entry $3.00, target value $5.40, stop value $2.00</span></div>
+        <div><b>Absolute Gain</b><p class="num">($4.20 − $3.00) ÷ $3.00 × 100 = <b>40.0%</b></p><span class="small">entry $3.00, now $4.20: the first scale window</span></div>
+        <div><b>Absolute Loss</b><p class="num">($3.00 − $2.35) ÷ $3.00 × 100 = <b>21.7%</b></p><span class="small">inside the 25% ceiling</span></div>
+        <div><b>Room</b><p class="num">(($52.00 − $50.50) × 80%) + $3.10 = <b>$4.30</b></p><span class="small">over your maximum fill: adjust or pass</span></div>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="sec">
+        <div class="h"><h3>4 · Size it down</h3><span class="src">HB Ch 12, 15</span></div>
+        <table>
+          <tr><th>Condition</th><th class="r">Size</th></tr>
+          <tr><td><b>Start, always</b></td><td class="r num"><b>4%</b></td></tr>
+          <tr><td>Forced to the 2nd Stop Choice</td><td class="r num red">−1%</td></tr>
+          <tr><td>Forced to the 3rd Stop Choice</td><td class="r num red">−2%</td></tr>
+          <tr><td>Projected Absolute Loss 20% to 25%</td><td class="r num red">−1%</td></tr>
+          <tr><td>Projected R below 2.5</td><td class="r num red">−1%</td></tr>
+          <tr><td>Dirty Downtrend or Dirty Uptrend</td><td class="r num red">−1% at least</td></tr>
+          <tr><td>Loss below 20%, after a step down</td><td class="r num">may add 1% back, never above 4%</td></tr>
+        </table>
+        <p style="margin-top:3pt"><b>Risk first, percentage second, contracts last.</b> Between two counts, round up, never past 5%. Four contracts is the design; prefer even; never one by accident. Size to zero is the filter working.</p>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>5 · Why 30 days is the floor</h3><span class="src">HB Ch 6</span></div>
+        <div class="chart" id="c-theta"></div>
+        <p class="cap">What the option must gain every day just to stay flat, on $1.00 of time value losing $0.01 a day. The structure sits two months out.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>MrNotAdvice · PROTECT CAPITAL. Educational only, not personal financial advice. Options trading involves substantial risk of loss. Past performance does not guarantee future results.</span><span>HB Ch 6 · 8 · 12 · 15 · 19 · WB App B</span></div>
+</section>
+<aside class="side"><div class="fit"></div><h2>Notes: The Math</h2><textarea data-k="f5"></textarea><div class="saved"></div></aside>
+</div>
+
+<!-- ============================================================ FACE 6 -->
+<div class="row" id="f6">
+<section class="face">
+  <div class="mast"><img src="../media/brand/suit-mark.png" alt=""><div class="t">Getting Paid</div><div class="wm"><b>The money and the words</b><br>Sheet 3 · Back</div></div>
+  <div class="q">Locking in profits is PROTECTING CAPITAL. <b>Take the freaking win. Ring the bell.</b></div>
+  <div class="body">
+    <div class="sec">
+      <div class="h"><h3>1 · The scale schedule</h3><span class="src">HB Ch 16 · WB Appendix B</span></div>
+      <div class="g2">
+        <div class="ladder">
+          <div><div class="n">30–40%</div><div class="l">First scale</div><div class="small">sell 50% of the contracts, always</div></div>
+          <div><div class="n">50–70%</div><div class="l">Second</div><div class="small">sell 50% of what remains</div></div>
+          <div><div class="n">100%</div><div class="l">Last</div><div class="small">1 to 4 Runners left</div></div>
+        </div>
+        <div>
+          <p><b class="red">After any scale, profit falls to 50% of the highest reached: close everything.</b> No questions asked.</p>
+          <p><b class="red">Time Stop:</b> no first scale within 3 days of entry, counting the entry day: close the morning of day 4, up 10% or 20% or not.</p>
+          <p class="small">The first scale typically takes about two thirds of the principal off the table.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="sec">
+        <div class="h"><h3>2 · Liquidity and orders</h3><span class="src">HB Ch 6, 18</span></div>
+        <table>
+          <tr><td class="k">Stock volume</td><td>above 1 million shares a day</td></tr>
+          <tr><td class="k">Open interest</td><td>at least 100 contracts</td></tr>
+          <tr><td class="k">Contract volume</td><td>at least 50 to 100 a day</td></tr>
+          <tr><td class="k">Spread</td><td><span class="red">over $0.10 to $0.15 under $1.00, or over 10% above: no trade</span></td></tr>
+          <tr><td class="k">Orders</td><td>never a market order. Limit at the midpoint, work toward the ask; on the exit, toward the bid.</td></tr>
+        </table>
+      </div>
+      <div class="sec">
+        <div class="h"><h3>3 · The Greeks I use</h3><span class="src">HB Ch 6</span></div>
+        <p><b>Theta.</b> The fixed daily loss of time value, the only fully predictable input to an option's price.</p>
+        <p><b>Gamma,</b> at the market level only, a glance. Negative: dealers buy rallies and sell dips, amplifying moves. Positive: they sell rallies and buy dips, dampening them.</p>
+        <p><b>IV crush.</b> After earnings, IV collapses and the option with it: right on direction, still losing. Why I do not trade through earnings.</p>
+        <p class="small">The rest of the alphabet exists so that hedge funds can justify their fees.</p>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="h"><h3>4 · The words</h3><span class="src">HB Appendix A</span></div>
+      <dl class="gloss">
+        <dt>1Up · 2Up · 1Down · 2Down</dt><dd>the first and second price discovery levels above and below price. 1 is entry, 2 is target, 4% of open road between.</dd>
+        <dt>Absolute Gain · Loss</dt><dd>the projected gain on the option at the target (40% minimum) and loss at the stop (25% maximum).</dd>
+        <dt>Battleline</dt><dd>a level where previous price discovery ended. Every entry and stop is set on one.</dd>
+        <dt>Battlezone</dt><dd>the area between two Battlelines. Price heads for the middle first; trade the edges.</dd>
+        <dt>Binary event</dt><dd>an event whose outcome cannot be predicted: earnings, news, macro data, FOMC, OPEX, holidays.</dd>
+        <dt>Break Level</dt><dd>the level price must close beyond to confirm a setup. Also the 3rd Choice Stop.</dd>
+        <dt>Confirmation Candle</dt><dd>the candle that closes beyond the Trigger Candle's range. Entry is the next day.</dd>
+        <dt>Dirty trend</dt><dd>most but not all of an LCD or HCD trend. Tradeable at least 1% smaller.</dd>
+        <dt>Entry Level</dt><dd>1Up or 1Down, adjusted on the morning with the first 5-minute candle.</dd>
+        <dt>Nesting</dt><dd>loading an order before the open at your real price. Never done.</dd>
+        <dt>Price discovery</dt><dd>where price stopped going up or down: a candle's high or low, wicks included. Data on one side, none on the other.</dd>
+        <dt>R</dt><dd>Absolute Gain ÷ Absolute Loss. Minimum 2.0, average closer to 2.5.</dd>
+        <dt>Runners</dt><dd>the last 1 to 4 contracts, held while price keeps trending.</dd>
+        <dt>SOH</dt><dd>sit on hands. Deliberate inaction when no setup qualifies. It is protecting capital.</dd>
+        <dt>Speedbumps</dt><dd>POC, 200DMA, 50DMA, all-time and 52-week highs. None within 4% of entry.</dd>
+        <dt>Stick Save</dt><dd>a stop triggered on the close that price reclaims the next morning.</dd>
+        <dt>Time Stop</dt><dd>no first scale in 3 days of entry: close on the morning of day 4.</dd>
+        <dt>Trigger Candle</dt><dd>the candle that sets the level being broken: the low of the downtrend (LCD), the high of the uptrend (HCD).</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="foot"><span>MrNotAdvice · PROTECT CAPITAL. Educational only, not personal financial advice. Options trading involves substantial risk of loss. Past performance does not guarantee future results.</span><span>HB Ch 6 · 16 · 18 · App A · WB App B</span></div>
+</section>
+<aside class="side"><div class="fit"></div><h2>Notes: Getting Paid</h2><textarea data-k="f6"></textarea><div class="saved"></div></aside>
+</div>
+
+<!-- ============================================================ CHECKS -->
+<div class="checks">
+  <h2>Checks against the books</h2>
+  <p style="font-size:15px;max-width:820px">Every figure on the August draft was traced to the HB or WB Appendix B. <span class="tag fix">Fixed</span> means the card now follows the book. <span class="tag dec">Decide</span> means the books disagree with each other; the card shows what is marked recommended until you say otherwise.</p>
+  <div id="checks"></div>
+</div>
+
+<script src="../assets/chartgen.js"></script>
+<script src="../assets/chartbook.js"></script>
+<script>
+// ------------------------------------------------------------ the checks
+const CHECKS = [
+  ["fix", "Contracts: the draft said \"even numbers only\" and put \"an odd number\" under Never.", "HB Ch 15: four contracts is where the methodology runs as designed; \"Prefer even numbers... An odd number is not wrong. It is untidy.\" Never a single contract. The card says: the designed structure; prefer even; never one by accident."],
+  ["fix", "Rounding: the draft said \"Even contracts, minimum 4, round down.\"", "HB Ch 8 and Ch 15: between two contract counts, round up, never past 5% of the portfolio."],
+  ["dec", "Adding size back. The draft showed \"Absolute Loss below 20%: +1%\" as a plain row.", "HB Ch 15: \"If the position has already been stepped down for another reason and the loss is that clean, I might add 1% back, never going above 4%.\" HB Ch 12 says \"I do not adjust trade sizes up\" and the summary says 4% \"the only direction it travels is down\". The card follows Ch 15, with its condition. <span class=\"rec\">Decided (Av, 9 Nov): Ch 15 on the card; the Ch 12 wording goes to the boss.</span>"],
+  ["fix", "The tradeable year: the draft said 49% of the calendar.", "HB Ch 17 and Appendix A: 175 of 365 is 48%; 69% of the 252 trading days."],
+  ["fix", "OPEX: the draft listed it as a blackout of 12 days a year.", "The HB gives no count. OPEX is a binary event to avoid in trade planning (HB Ch 1 step 5, Appendix A), not part of the Ch 17 blackout arithmetic. The card lists it with the binary events."],
+  ["fix", "The gates: the draft ran 4% road, gain, loss, R.", "HB Ch 19 and Appendix A: the close beyond the level, then gain 40%, loss 25%, R 2.0. Ch 20 counts four go or no-go points. The 4% open road is checked when the levels are drawn (Ch 11) and stays on The Numbers."],
+  ["fix", "3rd Stop Choice: the draft left out its floor.", "HB Ch 14: \"The 3rd Choice Stop must be a 1% to 3% inverse move in the underlying. Anything less and normal daily volatility will trigger it.\""],
+  ["dec", "Rule of thumb: 1% in the stock is how much in the option?", "HB Ch 8: \"roughly a 10% move\". WB Appendix B: \"roughly 8 to 10%\". The card uses the WB range. <span class=\"rec\">Decided (Av, 9 Nov): the WB range.</span>"],
+  ["dec", "The index gap: \"1% or more\" or \"more than 1%\"?", "HB Ch 17 takeaway: \"A gap of 1% or more\". HB Ch 19 step 7 and Appendix A: \"more than 1%\". The card uses 1% or more. <span class=\"rec\">Decided (Av, 9 Nov): 1% or more.</span>"],
+  ["dec", "The 1SD window.", "HB Ch 8: the 40% gain comes from a 1SD move \"for a time period of 3 trading days\". WB Appendix B: Stock Price × IV × √(Days to Expiration ÷ 365). The card prints the WB formula as written. <span class=\"rec\">Decided (Av, 9 Nov): a question for the boss; the card prints the WB formula until then.</span>"],
+  ["fix", "Slippage: the draft said \"Never under $1.00\".", "WB Appendix B: add $0.05 only when all three hold: loss below 25%, R above 2.5, option price above $1.00."],
+  ["fix", "Added from the HB, missing in the draft: the Gap target over 8% (the middle first), the Breakout wait after a 3-candle trend, the Dirty trend size cut, the Stick Save candle by candle.", "HB Ch 12 and Ch 14."],
+  ["dec", "The Stick Save chart in the app.", "chartgen.js \"stick\" (used by the drill app) draws yesterday's last candles closing above the stop, then a gap down at the open. HB Ch 14: the stop is triggered by the daily close, so yesterday closes under the stop and the save is the next morning's move back above it. The card redraws yesterday's candles under the stop. <span class=\"rec\">Decided (Av, 9 Nov): fix chartgen the same way when building resumes.</span>"],
+  ["dec", "Slippage at exactly $1.00.", "HB Ch 17: no slippage \"if the target fill price of the option is less than $1.00\", so $1.00 itself qualifies. WB Appendix B: only when the \"option price is above $1.00\". The card follows the HB: $1.00 or more. <span class=\"rec\">Decided (Av, 9 Nov): the HB wording on the card; the WB gets the one-word fix.</span>"],
+  ["fix", "The trade journal draft (pc-trade journal, Aug) listed HB conflicts. Checked against the current HB:", "Alert cadence is now twice a week throughout (Ch 18, 19). Rounding now agrees: round up between two contract counts, never past 5% (Ch 8, 15). Contracts: Ch 15 now says four is the design and fewer works when the size allows, so Ch 21's 2 contracts for days 31 to 60 no longer contradicts it; the card shows both in place. The index gap wording is the open item above."],
+  ["fix", "Taken from the trade journal draft, each checked against the HB:", "Battlezones (trade the edges), entry timing on the 5-minute (the two immutable steps, the adjusted Entry Level, fill estimates from the spread), the contract's own IV, IV crush, Financial Physics, the first 90 days, five trades a day, a third of entries filling. Left out: its 5.5 × 8.5 card size (the August draft found body type fell to 5.9pt at that size) and its gate order (4% road first), which the HB Ch 19 order replaces."],
+  ["fix", "Charts: hollow and solid black candles, labels on top of each other, a cut-off stop diagram.", "Now generated Stock XYZ in the HB grammar on white: the 6 Nov candles, orange dashed levels with price tags, red for stops, black callout leaders. Each chart passes its HB check in chartgen.js before it is drawn."],
+];
+document.getElementById("checks").innerHTML = CHECKS.map(([k, a, b], i) => `<div class="chk"><div><span class="tag ${k}">${k === "fix" ? "Fixed" : "Decide"}</span><b>${a}</b><br>${b}</div><div><textarea data-k="c${i}" placeholder="Note for this item"></textarea><div class="saved"></div></div></div>`).join("");
+
+// ------------------------------------------------------------ notes
+let DB = {};
+const save = () => fetch("/dev-save/refcard", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) }).then(r => r.ok);
+fetch("edits/refcard.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  DB = d || {};
+  document.querySelectorAll("textarea[data-k]").forEach(t => {
+    t.value = DB[t.dataset.k] || "";
+    let tm; t.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => { DB[t.dataset.k] = t.value; save().then(ok => { t.nextElementSibling.textContent = ok ? "Saved" : "Not saved"; }); }, 500); });
+  });
+});
+
+// ------------------------------------------------------------ charts
+// Candles from chartgen (fixed seeds, so every chart is the same on every load), drawn by
+// chartbook in style 3 on white. Levels carry price tags only. Every word sits on a black
+// leader whose arrow tip lands on the end of the wick (or the edge of the body, for a
+// close), placed here by a search that keeps text and leaders off candles, level lines,
+// tags, the axis and each other. CHARTCHECK lists anything still touching (Av, 9 Nov:
+// "text on candles, arrows not pointing to the candles well").
+const B = PCBook, G = PCGen, NS = "http://www.w3.org/2000/svg";
+const PAPER = Object.assign({}, B.STYLES.plate, { bg: "#ffffff", lblSize: 17, axSize: 14, caption: null });
+const RED = "#c72026";
+const H = (d, i) => d.ohlc[i][1], L = (d, i) => d.ohlc[i][2], O = (d, i) => d.ohlc[i][0], C = (d, i) => d.ohlc[i][3];
+const r2 = v => Math.round(v * 100) / 100;
+const box = (id, title, sub) => { const host = document.getElementById(id); if (title) { const t = document.createElement("div"); t.className = "ttl"; t.innerHTML = `${title}<span>${sub || ""}</span>`; host.appendChild(t); } return host; };
+const mk = (tag, attrs, parent, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; };
+const CHARTS = [];
+
+// level: { p, from, red, tag } · draws the chart with levels only, then evens out the tags
+// ?journal (Av, 10 Nov): the page is set before any chart draws, and each chart draws at a scale where its
+// smallest text prints at 7 pt or more; word placement then runs at that size, so nothing collides.
+const JOURNAL = new URLSearchParams(location.search).has("journal");
+if (JOURNAL) document.body.classList.add("journal");
+const PT = 7.05, JH = 1;
+function jscale(host, w0, minUnits) {
+  if (!JOURNAL) return 1;
+  const ppu = host.getBoundingClientRect().width / w0;  // rendered px per chart unit, the face zoom included
+  return Math.max(1, PT / (minUnits * ppu * .75));
+}
+function draw(host, d, levels, o = {}) {
+  const style = o.style || PAPER;
+  const K = jscale(host, o.w || 560, Math.min(style.axSize, style.lblSize - 2));
+  if (K > 1) o = Object.assign({}, o, { w: (o.w || 560) / K, h: (o.h || 132) / K * JH });
+  const ann = levels.map(l => l.t ? l : ({ t: "level", p: l.p, from: l.from, color: l.red ? RED : undefined, tag: l.tag === false ? false : undefined, tagText: l.p.toFixed(2) }));
+  const c = B.draw(host, d, Object.assign({ style, ann, width: o.w || 560, height: o.h || 132, gutter: 1.4, headroom: .2 }, o, { style }));
+  c.d = d; c.S = style; c.id = host.id; c.wsize = K > 1 ? style.axSize + 1 : style.lblSize;  // journal: words about 7.5 pt, axis 7 pt
+  c.X0 = 10; c.X1 = c.W - c.R - (o.profile ? 70 : 0); c.top = 12;
+  const svg = c.svg, reds = levels.filter(l => l.red && l.tag !== false).map(l => l.p.toFixed(2));
+  const tags = [...svg.querySelectorAll("rect")].filter(r => +r.getAttribute("height") === 24 && r.nextElementSibling && r.nextElementSibling.tagName === "text");
+  tags.forEach(r => { if (reds.includes(r.nextElementSibling.textContent)) { r.setAttribute("fill", RED); r.nextElementSibling.setAttribute("fill", "#fff"); } });
+  // tags that would overlap are spread apart, a few passes until none touch
+  for (let pass = 0; pass < 12; pass++) { let moved = false; tags.sort((a, b) => a.getAttribute("y") - b.getAttribute("y"));
+    for (let k = 1; k < tags.length; k++) { const a = tags[k - 1], b = tags[k], ov = +a.getAttribute("y") + 26 - +b.getAttribute("y");
+      if (ov > 0) { moved = true; [[a, -ov / 2], [b, ov / 2]].forEach(([r, dy]) => { r.setAttribute("y", +r.getAttribute("y") + dy); const t = r.nextElementSibling; t.setAttribute("y", +t.getAttribute("y") + dy); }); } }
+    if (!moved) break; }
+  c.tags = tags;
+  // no axis price under or touching a tag
+  svg.querySelectorAll("text").forEach(t => { if (+t.getAttribute("x") !== c.W - 12) return; const ty = +t.getAttribute("y"); if (tags.some(r => ty > +r.getAttribute("y") - 4 && ty < +r.getAttribute("y") + 40)) t.setAttribute("visibility", "hidden"); });
+  // thin the price axis: keep a label only if it sits 26 units clear of the last one kept
+  let lastY = -1e9; [...svg.querySelectorAll("text")].filter(t => +t.getAttribute("x") === c.W - 12 && t.getAttribute("visibility") !== "hidden").sort((a, b) => a.getAttribute("y") - b.getAttribute("y"))
+    .forEach(t => { const ty = +t.getAttribute("y"); if (ty - lastY < 26) t.setAttribute("visibility", "hidden"); else lastY = ty; });
+  const defs = mk("defs", {}, svg), m = mk("marker", { id: "tip-" + host.id, viewBox: "0 0 10 10", refX: 10, refY: 5, markerWidth: 6.5, markerHeight: 6.5, orient: "auto" }, defs);
+  mk("path", { d: "M0 0 L10 5 L0 10 z", fill: "#111" }, m);
+  c.extra = []; c.words = []; CHARTS.push(c);
+  return c;
+}
+
+// what text must not touch, as boxes in chart units
+function obstacles(c) {
+  const out = [], bb = (e, padX = 0, padY = 0) => { const b = e.getBBox(); return { x0: b.x - padX, y0: b.y - padY, x1: b.x + b.width + padX, y1: b.y + b.height + padY, e }; };
+  c.svg.querySelectorAll("g.candles rect").forEach(r => out.push(Object.assign(bb(r, 2, 2), { k: "candle" })));
+  c.svg.querySelectorAll("g.candles line").forEach(l => out.push(Object.assign(bb(l, 3, 1), { k: "wick" })));
+  c.svg.querySelectorAll(":scope > g:not(.candles) line").forEach(l => out.push(Object.assign(bb(l, 1, 3), { k: "line" })));
+  // a plotted series is many short segments, not one big box
+  c.svg.querySelectorAll(":scope > g:not(.candles) polyline").forEach(l => { const pts = l.getAttribute("points").trim().split(/\s+/).map(q => q.split(",").map(Number));
+    for (let k = 1; k < pts.length; k++) { const [x0, y0] = pts[k - 1], [x1, y1] = pts[k]; out.push({ x0: Math.min(x0, x1) - 1, x1: Math.max(x0, x1) + 1, y0: Math.min(y0, y1) - 3, y1: Math.max(y0, y1) + 3, k: "line" }); } });
+  c.tags.forEach(r => out.push(Object.assign(bb(r, 3, 3), { k: "tag" })));
+  c.svg.querySelectorAll("text").forEach(t => { if (t.getAttribute("visibility") === "hidden" || t.closest(".word")) return; out.push(Object.assign(bb(t, 3, 2), { k: "text" })); });
+  c.extra.forEach(b => out.push(b));
+  return out;
+}
+const hit = (b, obs, skip) => obs.some(o => o !== skip && o.x1 > b.x0 && o.x0 < b.x1 && o.y1 > b.y0 && o.y0 < b.y1);
+const segHits = (x0, y0, x1, y1, obs, stopShort) => { const n = Math.ceil(Math.hypot(x1 - x0, y1 - y0) / 2.5); for (let k = 0; k <= n; k++) { const f = k / n; if (Math.hypot((x1 - x0) * (1 - f), (y1 - y0) * (1 - f)) < stopShort) break; const px = x0 + (x1 - x0) * f, py = y0 + (y1 - y0) * f; if (obs.some(o => o.k !== "line" && px > o.x0 && px < o.x1 && py > o.y0 && py < o.y1)) return true; } return false; };
+
+// The point a word points at. at: "hi" wick top, "lo" wick bottom, "closeL"/"closeR" the close
+// at the body's left or right edge, or { x, p } a point on a line.
+function target(c, w) {
+  const d = c.d, i = w.i, bw = Math.max(2, c.sx * .62) / 2;
+  if (w.at === "hi") return { x: c.x(i), y: c.y(H(d, i)) - 1.5, dir: -1 };
+  if (w.at === "lo") return { x: c.x(i), y: c.y(L(d, i)) + 1.5, dir: 1 };
+  if (w.at === "close") return { x: c.x(i), y: c.y(C(d, i)), dir: 0, bw: bw + 1.5 };
+  if (w.at === "closeL") return { x: c.x(i) - bw - 1.5, y: c.y(C(d, i)), dir: 0, side: -1 };
+  if (w.at === "closeR") return { x: c.x(i) + bw + 1.5, y: c.y(C(d, i)), dir: 0, side: 1 };
+  return { x: w.x, y: c.y(w.p), dir: w.dir || 0, side: w.side };
+}
+
+// place one word: search positions round the target, keep the first clear one nearest it
+function word(c, w) {
+  const S = c.S, size = c.wsize || S.lblSize, lh = size + 4, lines = String(w.text).split("\n");
+  const g = mk("g", { class: "word" }, c.svg);
+  const probe = mk("text", { "font-size": size, "font-weight": S.lblWeight, "font-family": "Inter, sans-serif" }, g);
+  lines.forEach((ln, k) => mk("tspan", { x: 0, dy: k ? lh : 0 }, probe, ln));
+  const pb = probe.getBBox(), tw = pb.width, th = pb.height; probe.remove();
+  const T = target(c, w), obs = obstacles(c);
+  const sides = T.side ? [T.side] : (w.side ? [w.side, -w.side] : [1, -1]);
+  const dys = T.dir ? [...Array(24)].map((_, k) => T.dir * (12 + k * 5)) : [...Array(40)].map((_, k) => (k % 2 ? 1 : -1) * (4 + Math.floor(k / 2) * 5));
+  let best = null;
+  for (const sd of sides) for (let dx = T.dir === 0 || w.x != null ? 12 : 18; dx <= 330; dx += 8) for (const dy of dys) {
+    const tipx = T.bw ? T.x + sd * T.bw : T.x;
+    const ky = T.y + dy, kx = tipx + sd * Math.min(dx, 26);            // knee of the leader
+    const tx = sd > 0 ? tipx + sd * dx + 6 : tipx + sd * dx - 6 - tw;   // text box left edge
+    const mid = ky, b = { x0: tx - 2, y0: mid - th / 2 - 1, x1: tx + tw + 2, y1: mid + th / 2 + 1 };
+    if (b.x0 < c.X0 || b.x1 > c.X1 - 4 || b.y0 < 2 || b.y1 > c.Y1 + 2) continue;
+    if (hit(b, obs)) continue;
+    const ex = sd > 0 ? tx - 4 : tx + tw + 4;                             // leader leaves the text here
+    if (segHits(ex, ky, kx, ky, obs, 0) || segHits(kx, ky, tipx, T.y, obs, 7)) continue;
+    const score = Math.hypot(dx, dy) + (sd !== sides[0] ? 25 : 0);
+    if (!best || score < best.score) best = { score, tx, ky, kx, ex, b, tipx };
+  }
+  if (!best) { g.remove(); c.words.push({ text: w.text, failed: true }); return; }
+  const { tx, ky, kx, ex, b, tipx } = best; T.x = tipx;
+  mk("path", { d: `M${ex} ${ky} L${kx} ${ky} L${T.x} ${T.y}`, fill: "none", stroke: "#111", "stroke-width": 1.4, "marker-end": `url(#tip-${c.id})` }, g);
+  const t = mk("text", { "font-size": size, "font-weight": S.lblWeight, fill: "#1a1a1a", "font-family": "Inter, sans-serif" }, g);
+  lines.forEach((ln, k) => mk("tspan", { x: tx, y: ky - th / 2 + size * .82 + k * lh }, t, ln));
+  c.extra.push(Object.assign({}, b, { k: "word" }));
+  // the leader is an obstacle for later words too
+  const seg = (x0, y0, x1, y1) => c.extra.push({ x0: Math.min(x0, x1) - 2, x1: Math.max(x0, x1) + 2, y0: Math.min(y0, y1) - 2, y1: Math.max(y0, y1) + 2, k: "leader" });
+  seg(ex, ky, kx, ky); const n = 6; for (let k = 0; k < n; k++) seg(kx + (T.x - kx) * k / n, ky + (T.y - ky) * k / n, kx + (T.x - kx) * (k + 1) / n, ky + (T.y - ky) * (k + 1) / n);
+  c.words.push({ text: w.text, failed: false });
+}
+const words = (c, list) => list.forEach(w => word(c, w));
+
+// 1. levels: 1Up, 2Up, 1Down, 2Down
+(() => { const raw = G.build("ups", 3), m = raw.marks, d = Object.assign({}, raw, { priceStep: 2 }), last = d.ohlc.length - 1;
+  const host = document.getElementById("c-ups");
+  const c = draw(host, d, [
+    { p: m.up[1].price, from: m.up[1].i }, { p: m.up[0].price, from: m.up[0].i }, { p: m.dn[0].price, from: m.dn[0].i }, { p: m.dn[1].price, from: m.dn[1].i },
+    { t: "measure", i: last, off: -1.6, p0: m.up[0].price, p1: m.up[1].price, text: (m.gu * 100).toFixed(1) + "%" },
+  ], { h: 152, gutter: 4, headroom: .6 });
+  words(c, [
+    { i: m.up[1].i, at: "hi", text: "2Up · target" }, { i: m.up[0].i, at: "hi", text: "1Up · entry" },
+    { i: m.dn[1].i, at: "lo", text: "2Down · target" }, { i: m.dn[0].i, at: "lo", text: "1Down · entry" },
+  ]);
+  const p = document.createElement("p"); p.className = "cap"; p.innerHTML = "Walk left from today's candle: the first high above it is the 1Up, the next the 2Up; the same downward. <b>At least 4% from 1 to 2</b>, clear of Speedbumps (POC, 200DMA, 50DMA, all-time and 52-week highs), or skip to the next pair."; host.appendChild(p);
+})();
+
+// 2. wick or close
+(() => { const st = Object.assign({}, PAPER, { axSize: 16, lblSize: 18 });
+  const one = (id, kind, seed, ttl, sub, w) => { const raw = G.build(kind, seed), m = raw.marks, d = B.tail(raw, 8, m.last + 1), i = m.last - d.off;
+    const c = draw(box(id, ttl, sub), d, [{ p: m.level, from: 0 }], { w: 300, h: 150, headroom: .5, gutter: 1, style: st });
+    words(c, [Object.assign({ i }, w)]); };
+  one("c-poke", "poke", 2, "No trade", "wick through", { at: "hi", text: "closed back\nunder" });
+  one("c-break", "breakout", 4, "Valid", "close beyond", { at: "close", text: "closed\nbeyond" });
+})();
+
+// 3. setups: the last 10 candles; orange the level, red the 1st stop
+(() => {
+  { const raw = G.build("lcd", 5), m = raw.marks, d = B.tail(raw, 10, m.confirm + 1), t = m.trigger - d.off, c0 = m.confirm - d.off;
+    const c = draw(box("c-lcd", "LCD", "bullish reversal · entry next day only"), d, [{ p: H(d, t), from: t }, { p: r2(L(d, c0) - .01), from: c0, red: true }], { headroom: .45 });
+    words(c, [{ i: t, at: "lo", text: "trigger: low\nof the downtrend" }, { i: c0, at: "close", text: "closes above\nthe trigger high" }]); }
+  { const raw = G.build("hcd", 6), m = raw.marks, d = B.tail(raw, 10, m.confirm + 1), t = m.trigger - d.off, c0 = m.confirm - d.off;
+    const c = draw(box("c-hcd", "HCD", "bearish reversal · entry next day only"), d, [{ p: L(d, t), from: t }, { p: r2(H(d, c0) + .01), from: c0, red: true }], { headroom: .45 });
+    words(c, [{ i: t, at: "hi", text: "trigger: high\nof the uptrend" }, { i: c0, at: "close", text: "closes below\nthe trigger low" }]); }
+  { const raw = G.build("breakout", 7), m = raw.marks, d = B.tail(raw, 12, m.last + 1), i = m.last - d.off;
+    const c = draw(box("c-bo", "Breakout", "continuation · about 80% of trades"), d, [{ p: m.level, from: 0 }, { p: r2(L(d, i) - .01), from: i, red: true }], { headroom: .45 });
+    words(c, [{ i, at: "close", text: "closes beyond the Break Level:\ntrigger = confirmation" }]); }
+  { const raw = G.build("gap", 8), m = raw.marks, d = B.tail(raw, Math.min(raw.ohlc.length, m.brk - m.gap + 4), m.brk + 1), i = m.brk - d.off, g = m.gap - d.off;
+    const c = draw(box("c-gap", "Gap", "re-entry · entry that close or next open"), d, [{ p: m.gapTop, from: g - 1 }, { p: m.gapBot, from: g }, { p: r2(L(d, i) - .01), from: i, red: true }], { headroom: .4 });
+    words(c, [{ i: g, at: "hi", text: "gap edge:\nthe Break Level" }, { i, at: "close", text: "closes back\ninto the gap" }]); }
+})();
+
+// 4. stop choice checkoff on a breakout's confirmation candle, HB Ch 14 order, widest first:
+// the candle's low, its open, the Break Level. A chart where the candle opened below the level.
+(() => { let raw, m, seed = 9;
+  for (; seed < 200; seed++) { raw = G.build("breakout", seed); m = raw.marks; const q = raw.ohlc[m.last], rg = q[1] - q[2];
+    if (q[0] < m.level && (q[0] - q[2]) > .25 * rg && (m.level - q[0]) > .25 * rg) break; }
+  const d = B.tail(raw, 4, m.last + 1), i = m.last - d.off, rg = H(d, i) - L(d, i), lo = r2(L(d, i) - .01);
+  const c = draw(document.getElementById("c-stops"), d, [{ p: m.level, from: 0 }, { p: r2(O(d, i)), from: i, red: true }, { p: lo, from: i, red: true }],
+    { w: 640, h: 198, gutter: 6, min: Math.min(...d.ohlc.map(q => q[2]), lo) - rg * .04, max: H(d, i) + rg * .04 });
+  const px = c.x(i) + c.sx * .5;
+  words(c, [
+    { x: px, p: m.level, side: 1, dir: -1, text: "3rd · Break Level · −2% size" },
+    { x: px, p: r2(O(d, i)), side: 1, dir: -1, text: "2nd · open or midpoint · −1%" },
+    { x: px, p: lo, side: 1, dir: -1, text: "1st · the low − $0.01" },
+  ]);
+})();
+
+// 5. trailing stop: stairs under the lows
+(() => { const raw = G.build("trail", 10), m = raw.marks, d = B.tail(raw, Math.min(raw.ohlc.length, m.exit - m.entry + 3), m.exit + 1), e = m.entry - d.off, x = m.exit - d.off;
+  const c = draw(document.getElementById("c-trail"), d, [], { h: 165, headroom: .35 });
+  let s = L(d, e), path = "";
+  for (let k = e + 1; k <= x; k++) { const cand = k === e + 1 ? L(d, e) : r2(L(d, k - 1) - .01); s = Math.max(s, cand); const x0 = c.x(k) - c.sx / 2, x1 = c.x(k) + c.sx / 2; path += `${path ? "L" : "M"}${x0} ${c.y(s)} L${x1} ${c.y(s)} `;
+    c.extra.push({ x0, x1, y0: c.y(s) - 3, y1: c.y(s) + 3, k: "line" }); }
+  const g = mk("g", {}, c.svg); mk("path", { d: path, fill: "none", stroke: RED, "stroke-width": 2.2, "stroke-dasharray": "6 4" }, g);
+  words(c, [{ i: e, at: "lo", text: "entry day" }, { i: x, at: "close", text: "first close under\nthe stop: out" }]);
+})();
+
+// the stick save, 5-minute. HB Ch 14: the stop was triggered by yesterday's daily close, so
+// yesterday's last candles close under it; this morning price closes back above it inside
+// 45 minutes. chartgen's "stick" draws it so since 18 Nov (the redraw that stood in is gone).
+(() => { const d = G.build("stick", 11), m = d.marks, st = m.stop;
+  const c = draw(document.getElementById("c-stick"), d, [{ p: st, from: 0, red: true }, { t: "vline", i: m.open }], { h: 290, headroom: .4 });
+  words(c, [
+    { i: 2, at: "close", text: "yesterday closed\nunder the stop" },
+    { x: c.x(m.open) - c.sx / 2, p: Math.max(...d.ohlc.map(q => q[1])), side: 1, text: "the open" },
+    { i: m.save, at: "close", text: "closes back above:\nStick Save" },
+  ]);
+})();
+
+// SVG export for Affinity: one file per chart. Arrowheads become plain triangles and the white
+// text halos go (Affinity reads neither markers nor paint-order reliably); hidden axis prices
+// are dropped. Saved through the dev server, then split into files by tools/refcard_svg.py.
+function exportSVG() {
+  const names = { "c-ups": "3-1-find-the-levels", "c-poke": "3-2a-wick-no-trade", "c-break": "3-2b-close-valid", "c-lcd": "3-5a-lcd", "c-hcd": "3-5b-hcd", "c-bo": "3-5c-breakout", "c-gap": "3-5d-gap",
+    "c-zone": "3-3-battlezones", "c-bumps": "3-4-speedbumps", "c-stops": "4-1-stop-choice-checkoff", "c-trail": "4-2-trail-it", "c-stick": "4-3-stick-save", "c-theta": "5-5-theta-floor" };
+  const out = {};
+  for (const id in names) {
+    const src = document.querySelector("#" + id + " svg"), svg = src.cloneNode(true), vb = svg.getAttribute("viewBox").split(" ").map(Number);
+    svg.setAttribute("xmlns", NS); svg.setAttribute("width", vb[2]); svg.setAttribute("height", vb[3]); svg.removeAttribute("style"); svg.removeAttribute("class");
+    mk("rect", { x: 0, y: 0, width: vb[2], height: vb[3], fill: "#ffffff" }, null); svg.insertBefore(mk("rect", { x: 0, y: 0, width: vb[2], height: vb[3], fill: "#ffffff" }), svg.firstChild);
+    svg.querySelectorAll("[visibility=hidden]").forEach(e => e.remove());
+    svg.querySelectorAll("text").forEach(t => { t.removeAttribute("paint-order"); t.removeAttribute("stroke"); t.removeAttribute("stroke-width"); t.removeAttribute("stroke-linejoin"); if (!t.getAttribute("font-family")) t.setAttribute("font-family", "Inter"); });
+    // markers to triangles
+    const markers = {}; svg.querySelectorAll("marker").forEach(m => { const p = m.querySelector("path"); markers[m.id] = { fill: p.getAttribute("fill"), w: +m.getAttribute("markerWidth") }; });
+    svg.querySelectorAll("[marker-end],[marker-start]").forEach(e => {
+      let pts; if (e.tagName === "line") pts = [[+e.getAttribute("x1"), +e.getAttribute("y1")], [+e.getAttribute("x2"), +e.getAttribute("y2")]];
+      else { const n = (e.getAttribute("d").match(/-?[\d.]+/g) || []).map(Number); pts = []; for (let k = 0; k + 1 < n.length; k += 2) pts.push([n[k], n[k + 1]]); }
+      const tri = (ref, tip, from) => { const m = markers[(ref.match(/#([^)]+)/) || [])[1]]; if (!m) return; const sw = +(e.getAttribute("stroke-width") || 1), len = m.w * sw, ang = Math.atan2(tip[1] - from[1], tip[0] - from[0]), wid = len / 2;
+        const bx = tip[0] - len * Math.cos(ang), by = tip[1] - len * Math.sin(ang), px = -Math.sin(ang) * wid, py = Math.cos(ang) * wid;
+        e.parentNode.insertBefore(mk("path", { d: `M${tip[0]} ${tip[1]} L${bx + px} ${by + py} L${bx - px} ${by - py} Z`, fill: m.fill }), e.nextSibling); };
+      if (e.getAttribute("marker-end")) tri(e.getAttribute("marker-end"), pts[pts.length - 1], pts[pts.length - 2]);
+      if (e.getAttribute("marker-start")) tri(e.getAttribute("marker-start"), pts[0], pts[1]);
+      e.removeAttribute("marker-end"); e.removeAttribute("marker-start"); });
+    svg.querySelectorAll("defs").forEach(d => d.remove());
+    out[names[id]] = '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(svg);
+  }
+  return fetch("/dev-save/refcard-svg", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(out) }).then(r => r.ok ? Object.keys(out).length : 0);
+}
+document.getElementById("svgx").onclick = () => exportSVG().then(n => document.getElementById("svgmsg").textContent = n ? `${n} charts saved to edits/refcard-svg.json; ask Claude to write the files.` : "Not saved");
+
+// Battlezones (HB Ch 10, App A): price that breaks into a zone heads for the middle first;
+// trades are taken at the edges, never the middle (the midpoint is the "Starting Line").
+(() => { const raw = G.build("battlezone", 12), m = raw.marks, [z0, z1, lo, hi] = m.zone, d = B.tail(raw, Math.min(raw.ohlc.length, z1 - z0 + 16), z1 + 8), o = d.off, mid = r2((lo + hi) / 2);
+  const host = document.getElementById("c-zone");
+  const c = draw(host, d, [{ p: hi, from: z0 - o }, { p: lo, from: z0 - o }, { p: mid, from: z0 - o, tag: false }], { h: 140, headroom: .25 });
+  c.svg.querySelectorAll(":scope > g:not(.candles) line").forEach(l => { if (Math.abs(+l.getAttribute("y1") - c.y(mid)) < .5) { l.setAttribute("stroke", "#8c8881"); l.setAttribute("stroke-width", 1.2); l.removeAttribute("marker-end"); } });
+  words(c, [{ x: c.x(z1 - o) + c.sx, p: mid, text: "the middle: no trade" }, { x: c.x(z0 - o + 1), p: hi, text: "edge: trade here" }]);
+  const p = document.createElement("p"); p.className = "cap"; p.innerHTML = "Two Battlelines make a Battlezone. Price that breaks into it heads for the middle first, by reversion to the mean. <b>Trade the edges, never the middle.</b>"; host.appendChild(p);
+})();
+
+// Speedbumps (HB Ch 5, 8): the 200DMA, 50DMA and POC, computed from the candles shown
+(() => { const raw = G.build("indicators", 13), m = raw.marks, d = B.tail(raw, 60), off = d.off, n = d.ohlc.length;
+  const cut = a => a.slice(a.length - n);
+  const host = document.getElementById("c-bumps");
+  // the profile and POC come from the whole generated series, not just the 60 candles shown
+  const dd = Object.assign({}, d, { marks: { prof: m.prof } });
+  const c = draw(host, dd, [{ t: "line", pts: cut(m.m50), color: "#5d5a55", w: 1.8 }, { t: "line", pts: cut(m.m200), color: "#111", w: 2.2 }], { h: 150, headroom: .4, profile: true });
+  const P = dd.marks.prof, top = P.rows.indexOf(Math.max(...P.rows)), poc = P.lo + (top + .5) * P.w;
+  words(c, [{ x: c.x(n - 1), p: cut(m.m200)[n - 1], text: "200DMA" }, { x: c.x(n - 14), p: cut(m.m50)[n - 14], dir: 1, text: "50DMA" }, { x: c.X1 + 40, p: poc, side: -1, text: "POC, the volume magnet" }]);
+  const p = document.createElement("p"); p.className = "cap"; p.innerHTML = "Levels enough traders watch that price pauses there: POC, 200DMA, 50DMA, all-time and 52-week highs. <b>One within 4% of entry: no trade.</b>"; host.appendChild(p);
+})();
+
+// the check: any word, tag or axis price touching a candle, a line or another word
+window.CHARTCHECK = () => CHARTS.map(c => {
+  const bad = c.words.filter(w => w.failed).map(w => "not placed: " + w.text.replace("\n", " "));
+  const obs = obstacles(c), wb = c.extra.filter(e => e.k === "word");
+  wb.forEach((b, k) => { const o = obs.find(o => o.k !== "word" && o.k !== "leader" && o.x1 > b.x0 && o.x0 < b.x1 && o.y1 > b.y0 && o.y0 < b.y1); if (o) bad.push("word touches " + o.k); });
+  c.tags.forEach(r => { const b = r.getBBox(); if (obs.some(o => (o.k === "candle" || o.k === "wick" || o.k === "word") && o.x1 > b.x && o.x0 < b.x + b.width && o.y1 > b.y && o.y0 < b.y + b.height)) bad.push("tag touches"); });
+  return [c.id, bad];
+}).filter(([, b]) => b.length);
+
+// theta: the daily gain needed to stay flat, HB Ch 6 ($1.00 time value, $0.01 a day)
+(() => { const host = document.getElementById("c-theta"), W = 560, Hh = 250, x0 = 46, x1 = 540, y0 = 18, y1 = 200;
+  const X = dd => x0 + (100 - dd) / 80 * (x1 - x0), Y = v => y1 - v / 6 * (y1 - y0);
+  let s = `<svg viewBox="0 0 ${W} ${Hh}" style="background:#fff;font-family:Inter">`;
+  [0, 1, 2, 3, 4, 5, 6].forEach(v => s += `<text x="${x0 - 8}" y="${Y(v) + 5}" text-anchor="end" font-size="14" font-family="D-DIN" fill="#3a3833">${v}%</text>`);
+  s += `<rect x="${X(30)}" y="${y0}" width="${x1 - X(30)}" height="${y1 - y0}" fill="#c72026" opacity=".07"/>`;
+  s += `<line x1="${X(30)}" x2="${X(30)}" y1="${y0}" y2="${y1}" stroke="#c72026" stroke-width="2" stroke-dasharray="7 5"/>`;
+  s += `<text x="${X(30) - 8}" y="${y0 + 14}" text-anchor="end" font-size="16" font-weight="700" fill="#c72026">never under 30 days</text>`;
+  let pts = []; for (let dd = 100; dd >= 20; dd -= 1) pts.push(`${X(dd)},${Y(100 / dd)}`);
+  s += `<polyline points="${pts.join(" ")}" fill="none" stroke="#111" stroke-width="2.4"/>`;
+  [[100, "1%"], [50, "2%"], [30, "3.33%"], [20, "5%"]].forEach(([dd, t]) => { s += `<circle cx="${X(dd)}" cy="${Y(100 / dd)}" r="4.5" fill="#111"/><text x="${X(dd) + (dd <= 30 ? -10 : 8)}" y="${Y(100 / dd) - (dd <= 30 ? 2 : 10)}" text-anchor="${dd <= 30 ? "end" : "start"}" font-size="16" font-weight="700" font-family="D-DIN">${t}</text>`; });
+  s += `<line x1="${x0}" x2="${x1}" y1="${y1}" y2="${y1}" stroke="#111" stroke-width="1.5"/>`;
+  [100, 80, 60, 50, 40, 30, 20].forEach(dd => s += `<text x="${X(dd)}" y="${y1 + 20}" text-anchor="middle" font-size="14" font-family="D-DIN" fill="#3a3833">${dd}</text>`);
+  s += `<text x="${(x0 + x1) / 2}" y="${y1 + 42}" text-anchor="middle" font-size="14" fill="#3a3833">days to expiration</text></svg>`;
+  host.innerHTML = s;
+  const K = jscale(host, W, 14);
+  if (K > 1) host.querySelectorAll("text").forEach(t => t.setAttribute("font-size", +t.getAttribute("font-size") * K));
+})();
+
+
+// ?journal: pages 252 to 257 of the trade journal (Av, 10 Nov)
+if (JOURNAL) {
+  document.querySelectorAll(".face").forEach((f, k) => {
+    const verso = k % 2 === 0, page = 252 + k;
+    f.classList.add(verso ? "verso" : "recto");
+    f.querySelector(".mast .wm").innerHTML = `Face ${k + 1} of 6`;  // the running head names the section (Av, 11 Nov)
+    // as the journal pages (Av, 11 Nov): running head at the top, the page number alone at the outer foot,
+    // a quote kept at the inner side; the chapter list goes (each section keeps its HB tag)
+    const foot = f.querySelector(".foot"), [a] = [...foot.children].map(x => x.textContent.trim());
+    const quote = /Educational only/.test(a) || /^Charts:/.test(a) ? "" : a;
+    const folio = `<span class="folio">${page}</span>`, qt = quote ? `<span class="qt">${quote}</span>` : "<span></span>";
+    foot.innerHTML = verso ? folio + qt : qt + folio;
+    const rh = document.createElement("div"); rh.className = "rh";
+    rh.textContent = verso ? "PROTECT CAPITAL the trade journal" : "the handbook at a glance";
+    f.prepend(rh);
+  });
+  // no HTML text under 7 pt as printed: the faces are zoomed to .966 for the journal margins
+  const els = [...document.querySelectorAll(".face *")].filter(e => !(e instanceof SVGElement) && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()));
+  const px = els.map(e => parseFloat(getComputedStyle(e).fontSize)), min = PT / .966 * 96 / 72;
+  els.forEach((e, i) => { e.style.fontSize = Math.max(px[i], min) + "px"; });
+}
+// ------------------------------------------------------------ book type: capitals labels to small capitals (Av, 11 Nov)
+(() => {
+  const els = [...document.querySelectorAll(".face *")].filter(e => !(e instanceof SVGElement) && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()));
+  const cs = els.map(e => { const c = getComputedStyle(e); return { tt: c.textTransform, w: +c.fontWeight }; });
+  els.forEach((e, i) => { if (cs[i].tt !== "uppercase") return;
+    e.style.textTransform = "lowercase"; e.style.fontVariantCaps = "all-small-caps"; e.style.letterSpacing = ".05em"; if (cs[i].w < 700) e.style.fontWeight = "400"; });
+})();
+// ------------------------------------------------------------ fit check
+document.fonts.ready.then(() => setTimeout(() => {
+  window.FIT = [...document.querySelectorAll(".face")].map((f, k) => { const b = f.querySelector(".body"), over = b.scrollHeight - b.clientHeight;
+    const lab = f.parentNode.querySelector(".fit"); lab.textContent = over > 1 ? `Over the page by ${over}px` : "Fits the page"; lab.classList.toggle("over", over > 1); return over; });
+}, 300));
+</script>
+</body>
+</html>

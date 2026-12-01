@@ -1,0 +1,132 @@
+/* Night grid, a design study for the course. From the deck's theme tab 5
+   (../../deck/DESIGN.md, "Tab 5. Night grid"): Swiss structure on near
+   black, PC red the only colour, 2px ink rules in place of boxes, square
+   corners, big condensed numerals.
+   ng-a: night grid layout, PC brand type kept (Montserrat, EB Garamond,
+         JetBrains Mono); DIN Condensed only for the big numerals.
+   ng-b: the course look (Av, 31 Oct). Night grid with Inter throughout
+         (a free web font close to Helvetica Neue, so Windows and Android
+         see the same), D-DIN for numbers.
+   Cream plates (visuals, video, chart drills) are left as they are. */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+/* D-DIN, free under the SIL Open Font License (media/fonts/d-din/). */
+@font-face { font-family: "D-DIN"; src: url("../media/fonts/d-din/D-DIN.otf") format("opentype"); font-weight: 400; }
+@font-face { font-family: "D-DIN"; src: url("../media/fonts/d-din/D-DIN-Bold.otf") format("opentype"); font-weight: 700; }
+@font-face { font-family: "D-DIN Condensed"; src: url("../media/fonts/d-din/D-DINCondensed-Bold.otf") format("opentype"); font-weight: 700; }
+
+html[data-theme^="ng"] {
+  --black: #0e0e0e;
+  --ground: #0e0e0e;
+  --raised: #161616;
+  --line: #262626;
+  --ink: #f0eee9;
+  --dim: #8b8984;
+  --red-ink: #3a1c1d;
+  --big: "D-DIN Condensed", "Helvetica Neue", sans-serif;
+}
+html[data-theme="ng-b"] {
+  --display: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "D-DIN", "Helvetica Neue", sans-serif;
+}
+html[data-theme="ng-b"] .reading,
+html[data-theme="ng-b"] .lcard .words { font-size: 18px; line-height: 1.55; }
+html[data-theme="ng-b"] .lcard .key { font-size: 22px; font-weight: 500; }
+html[data-theme="ng-b"] .epigraph { font-style: normal; font-size: 24px; }
+
+/* square corners, no fills */
+html[data-theme^="ng"] .btn,
+html[data-theme^="ng"] textarea,
+html[data-theme^="ng"] input,
+html[data-theme^="ng"] .gl-find,
+html[data-theme^="ng"] .dk-card,
+html[data-theme^="ng"] .plan,
+html[data-theme^="ng"] .soh-cal li,
+html[data-theme^="ng"] .plan-gate li::before,
+html[data-theme^="ng"] .pt-box,
+html[data-theme^="ng"] svg.pa,
+html[data-theme^="ng"] .rail li button::before { border-radius: 0; }
+html[data-theme^="ng"] .btn { background: transparent; }
+html[data-theme^="ng"] .btn.primary { background: var(--red); }
+html[data-theme^="ng"] .btn.pick.sel,
+html[data-theme^="ng"] .btn.pick.right { background: var(--ink); color: var(--black); border-color: var(--ink); }
+html[data-theme^="ng"] textarea,
+html[data-theme^="ng"] input[type="text"],
+html[data-theme^="ng"] input[type="number"] { background: transparent; }
+html[data-theme^="ng"] .answer,
+html[data-theme^="ng"] .setup,
+html[data-theme^="ng"] .quick,
+html[data-theme^="ng"] .plan,
+html[data-theme^="ng"] .diary { background: transparent; border: 0; border-top: 2px solid var(--ink); padding-left: 0; padding-right: 0; }
+html[data-theme^="ng"] .sort-card,
+html[data-theme^="ng"] .rules-card { border: 0; border-top: 2px solid var(--ink); padding-left: 0; padding-right: 0; }
+
+/* frame */
+html[data-theme^="ng"] .devbar { background: var(--ground); }
+html[data-theme^="ng"] .label { color: var(--ink); letter-spacing: .14em; font-size: 12px; }
+
+/* home: masthead. The current title band (black, fades to the page) and
+   its sizes stay (Av, 31 Oct); the title is set in all small caps. */
+html[data-theme^="ng"] .hero { background: #000; }
+html[data-theme^="ng"] .hero-fade { background: linear-gradient(to bottom, #000, var(--ground)); }
+html[data-theme^="ng"] .hero .wrap { align-items: start; }
+/* cap top of the kicker on the top of the collar (15px into the 220px mark) */
+html[data-theme^="ng"] .hero .kicker { line-height: 1; margin-top: 9.5px; }
+@media (max-width: 640px) { html[data-theme^="ng"] .hero .kicker { margin-top: 0; } }
+html[data-theme^="ng"] .hero h1 { font-variant-caps: all-small-caps; letter-spacing: .02em; font-size: clamp(48px, 9vw, 96px); line-height: .9; }
+
+/* home: totals, ruled, big numerals */
+html[data-theme^="ng"] .totals { background: none; border: 0; border-top: 2px solid var(--ink); gap: 0 24px; margin: 0 0 56px; }
+html[data-theme^="ng"] .totals > div { background: none; padding: 12px 0 0; }
+html[data-theme^="ng"] .totals b { font: 700 64px/0.9 var(--big); padding-top: 14px; }
+html[data-theme^="ng"] .totals span { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+
+/* home: modules on the two-column grid */
+html[data-theme^="ng"] .mod { grid-template-columns: 160px 1fr auto; gap: 24px; padding: 14px 0 22px; align-items: start; }
+html[data-theme^="ng"] .mod:first-child { border-top: 2px solid var(--ink); }
+html[data-theme^="ng"] .mod:last-child { border-bottom: 0; }
+html[data-theme^="ng"] .mod .n { font: 700 64px/0.85 var(--big); color: var(--ink); padding-top: 8px; }
+html[data-theme^="ng"] .mod.locked .n { color: var(--faint); }
+html[data-theme^="ng"] .mod h2 { font-size: 22px; padding-top: 6px; }
+html[data-theme^="ng"] .mod .state { padding-top: 8px; }
+@media (max-width: 760px) { html[data-theme^="ng"] .mod { grid-template-columns: 64px 1fr; } html[data-theme^="ng"] .mod .n { font-size: 44px; } }
+
+/* module page */
+html[data-theme^="ng"] .page-head h1 { font-weight: 700; font-size: clamp(40px, 7vw, 72px); line-height: .95; letter-spacing: -.01em; }
+html[data-theme^="ng"] .page-head .lede { font-size: 18px; }
+html[data-theme^="ng"] .steps li:first-child { border-top: 2px solid var(--ink); }
+html[data-theme^="ng"] .steps li:last-child { border-bottom: 0; }
+html[data-theme^="ng"] .steps a, html[data-theme^="ng"] .steps .row { grid-template-columns: 160px 1fr auto; gap: 24px; }
+
+/* lesson */
+html[data-theme^="ng"] .rail { background: var(--ground); border-right: 1px solid var(--line); }
+html[data-theme^="ng"] .rail li.on button::before { border-radius: 0; }
+html[data-theme^="ng"] .col { max-width: 904px; }
+html[data-theme^="ng"] .part-head { border-top: 2px solid var(--ink); padding-top: 12px; }
+html[data-theme^="ng"] .part-head h2 { font-weight: 700; font-size: clamp(32px, 5vw, 52px); line-height: 1; letter-spacing: -.01em; }
+html[data-theme^="ng"] .part-foot { border-top: 2px solid var(--ink); }
+html[data-theme^="ng"] .checks { border-top: 2px solid var(--ink); }
+
+html[data-theme^="ng"] .lcard { display: grid; grid-template-columns: 160px minmax(0, 1fr); column-gap: 24px; border-top: 2px solid var(--ink); padding: 12px 0 30px; }
+html[data-theme^="ng"] .lcard:first-child { border-top: 2px solid var(--ink); padding-top: 12px; }
+html[data-theme^="ng"] .lcard > .k { grid-column: 1; grid-row: 1 / span 20; display: block; margin: 0; }
+html[data-theme^="ng"] .lcard > :not(.k) { grid-column: 2; }
+html[data-theme^="ng"] .lcard .k::before { display: block; font: 700 56px/0.85 var(--big); color: var(--ink); padding-top: 10px; margin-bottom: 12px; }
+html[data-theme^="ng"] .lcard .k h3 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; line-height: 1.4; }
+html[data-theme^="ng"] .lcard .key { border-left: 0; border-top: 2px solid var(--red); padding: 12px 0 0; }
+@media (max-width: 760px) {
+  html[data-theme^="ng"] .lcard { display: block; }
+  html[data-theme^="ng"] .lcard .k::before { font-size: 40px; }
+  html[data-theme^="ng"] .lcard .k { margin-bottom: 12px; }
+  html[data-theme^="ng"] .steps a, html[data-theme^="ng"] .steps .row { grid-template-columns: 1fr auto; }
+}
+
+/* drills app */
+html[data-theme^="ng"] .app-top,
+html[data-theme^="ng"] .app-tabs { background: var(--ground); }
+html[data-theme^="ng"] .app-top { border-bottom: 2px solid var(--ink); }
+html[data-theme^="ng"] .app-list { border-top: 2px solid var(--ink); }
+html[data-theme^="ng"] .app-mods button.on { background: var(--ink); color: var(--black); }
+html[data-theme^="ng"] .app-modtitle { font-size: 28px; }

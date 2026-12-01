@@ -1,0 +1,8295 @@
+{
+ "series": "The Weekly Crossword",
+ "count": 52,
+ "puzzles": [
+  {
+   "n": 1,
+   "title": "No. 1: The Method: the foundations",
+   "theme": "The Method: the foundations",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "CASH",
+     "clue": "Also a position",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 0,
+     "c": 9,
+     "answer": "SOH",
+     "clue": "Sit On Hands, for short: deliberate inaction when no setup qualifies (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 5,
+     "answer": "GAP",
+     "clue": "Empty space when price opens far from the prior close",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 8,
+     "answer": "BEAR",
+     "clue": "Expects prices to fall",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 3,
+     "c": 2,
+     "answer": "THESIS",
+     "clue": "Trade ___: entry, stop, target, timeframe and the reasoning that ties them (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 5,
+     "answer": "BASEBALL",
+     "clue": "The sport behind the HB's 'Wait for Your Pitch' (HB front matter)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "MACRO",
+     "clue": "___ data drops: CPI, PPI, employment reports, GDP (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "MICRODECISION",
+     "clue": "Every step of the trade process is one (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 11,
+     "c": 5,
+     "answer": "FOMO",
+     "clue": "Fear of missing out (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 18,
+     "dir": "A",
+     "r": 11,
+     "c": 10,
+     "answer": "SEC",
+     "clue": "US markets regulator, created in 1934 (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 19,
+     "dir": "A",
+     "r": 12,
+     "c": 1,
+     "answer": "SPY",
+     "clue": "The index trend is typically measured by it (HB Ch 1)",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "CRASH",
+     "clue": "A sudden, steep fall",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "HIGH",
+     "clue": "Top of the candle",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "CAPITAL",
+     "clue": "Rule 1: PROTECT ___ (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "SPEEDBUMPS",
+     "clue": "Levels between entry and target that could slow or stop momentum (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 2,
+     "c": 11,
+     "answer": "RVALUE",
+     "clue": "Absolute Gain divided by Absolute Loss (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 1,
+     "answer": "EARNINGS",
+     "clue": "Reports the HB counts among Binary Events (HB Ch 1)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 8,
+     "c": 4,
+     "answer": "LOW",
+     "clue": "Bottom of the candle",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 9,
+     "c": 6,
+     "answer": "EGO",
+     "clue": "What has to stay out of the trade",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 9,
+     "c": 8,
+     "answer": "IPO",
+     "clue": "A company's first sale of shares (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "D",
+     "r": 9,
+     "c": 11,
+     "answer": "OPEX",
+     "clue": "Options expiration, the third Friday of each month, for short (HB Ch 6)",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "No. 2: Options",
+   "theme": "Options",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 3,
+     "answer": "ROLL",
+     "clue": "Close one option and open another, usually further out",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 8,
+     "answer": "DELTA",
+     "clue": "The Greek for how much an option's price changes per $1 move in the stock",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 1,
+     "answer": "ATTHEMONEY",
+     "clue": "Strike equal to the stock price (3 words)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "HEDGE",
+     "clue": "Position taken to offset risk",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 6,
+     "c": 9,
+     "answer": "ALGO",
+     "clue": "Trading robot, for short",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "NET",
+     "clue": "After costs",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 6,
+     "answer": "RATES",
+     "clue": "What the Fed sets",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 2,
+     "answer": "MARKETMAKER",
+     "clue": "Firm that quotes both a bid and an ask (2 words)",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "FILL",
+     "clue": "Your order, executed",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "WORTHLESS",
+     "clue": "How an out-of-the-money option expires",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "PUT",
+     "clue": "Option that gives the right to sell",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "BREAKEVEN",
+     "clue": "Stock price where an option trade neither makes nor loses",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "answer": "LEVERAGE",
+     "clue": "Control more stock with less money",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 3,
+     "c": 7,
+     "answer": "CONTRACTS",
+     "clue": "Options you hold",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "HOLDER",
+     "clue": "The buyer of an option",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 9,
+     "c": 3,
+     "answer": "CALL",
+     "clue": "Option that gives the right to buy",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "No. 3: Charts",
+   "theme": "Charts",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "answer": "TRENDLINE",
+     "clue": "Drawn along the highs or the lows to show direction",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "DAILY",
+     "clue": "Chart where each candle is one day",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 3,
+     "c": 8,
+     "answer": "BODY",
+     "clue": "Thick part of a candle, open to close",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "MOVINGAVERAGE",
+     "clue": "Indicator tracking the mean close over a set number of days (2 words)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "TREND",
+     "clue": "The general direction price is moving",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 7,
+     "answer": "VOLUME",
+     "clue": "Number of shares traded in a period",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "PRICEACTION",
+     "clue": "Reading the candles themselves, not indicators (2 words)",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 8,
+     "answer": "MACD",
+     "clue": "Indicator built from the gap between two moving averages (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 4,
+     "answer": "FEE",
+     "clue": "Cost of a trade",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "BREAKOUT",
+     "clue": "Price pushes through a level that had held it",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "answer": "RSI",
+     "clue": "Momentum oscillator scaled 0 to 100 (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "answer": "DOUBLEBOTTOM",
+     "clue": "Two lows at about the same level (2 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "ETF",
+     "clue": "Fund that trades like a stock (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 1,
+     "c": 3,
+     "answer": "ALLTIMEHIGH",
+     "clue": "The highest price a stock has ever reached (3 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 3,
+     "c": 6,
+     "answer": "FLAG",
+     "clue": "Short pause after a sharp move, sloping against it",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 8,
+     "c": 6,
+     "answer": "RANGE",
+     "clue": "The space between the high and the low",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "No. 4: Trader Psychology",
+   "theme": "Trader Psychology",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "BAR",
+     "clue": "One period on a chart",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "answer": "CAP",
+     "clue": "Market ___: total value of a company's shares",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 0,
+     "c": 8,
+     "answer": "DOUBT",
+     "clue": "Second-guessing a valid setup",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "DISCIPLINE",
+     "clue": "Following your rules when it hurts",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "answer": "EMOTION",
+     "clue": "What the method takes out of the decision",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 2,
+     "answer": "CONFIDENCE",
+     "clue": "Comes from following the process, not from one win",
+     "theme": true
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 11,
+     "c": 1,
+     "answer": "DENIAL",
+     "clue": "Holding a loser and calling it long term",
+     "theme": true
+    },
+    {
+     "n": 18,
+     "dir": "A",
+     "r": 12,
+     "c": 7,
+     "answer": "REGRET",
+     "clue": "Feeling about the trade you did not take, or did",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "BID",
+     "clue": "Highest price a buyer will pay",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "answer": "RISK",
+     "clue": "What you size before you think about reward",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "CPI",
+     "clue": "Monthly inflation report (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "OVERTRADING",
+     "clue": "Taking far more trades than your setups justify",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "TILT",
+     "clue": "Poker word for playing emotionally after a loss",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "answer": "SITONHANDS",
+     "clue": "SOH, spelled out (3 words)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 2,
+     "c": 5,
+     "answer": "PANIC",
+     "clue": "Selling at any price",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 4,
+     "c": 1,
+     "answer": "HERD",
+     "clue": "The crowd, in market talk",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 4,
+     "c": 3,
+     "answer": "COOLDOWN",
+     "clue": "A break after a big loss",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 5,
+     "c": 11,
+     "answer": "PATIENCE",
+     "clue": "Waiting for your setup, not any setup",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 9,
+     "c": 5,
+     "answer": "FEAR",
+     "clue": "Greed's partner in moving markets",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "D",
+     "r": 10,
+     "c": 1,
+     "answer": "GDP",
+     "clue": "Quarterly measure of the economy (abbr.)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "No. 5: Market History",
+   "theme": "Market History",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 3,
+     "answer": "WIN",
+     "clue": "A trade that made money",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 0,
+     "c": 7,
+     "answer": "BUBBLE",
+     "clue": "Prices far above value, until they are not",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "answer": "GOLDSTANDARD",
+     "clue": "System that pegged currency to bullion (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 5,
+     "answer": "ASK",
+     "clue": "Lowest price a seller will take",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "HALT",
+     "clue": "A pause in trading ordered by an exchange or regulator",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 6,
+     "c": 9,
+     "answer": "ZONE",
+     "clue": "The area between two levels",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "EDGE",
+     "clue": "A house ___, not a crystal ball (HB)",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 6,
+     "answer": "RED",
+     "clue": "A day in loss",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 9,
+     "answer": "ODDS",
+     "clue": "Put them in your favor",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "DUTCH",
+     "clue": "The ___ East India Company issued early publicly traded shares",
+     "theme": true
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 11,
+     "c": 6,
+     "answer": "NYSE",
+     "clue": "Largest US stock exchange (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 18,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "TICKER",
+     "clue": "Short symbol for a stock, like XYZ",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "BIGBOARD",
+     "clue": "Nickname of New York's oldest stock exchange (2 words)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "WALLSTREET",
+     "clue": "New York home of the stock exchange (2 words)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "answer": "NASDAQ",
+     "clue": "Exchange that opened in 1971 as the first electronic stock market",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "BLACKTUESDAY",
+     "clue": "October 29, 1929 (2 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "BLACKMONDAY",
+     "clue": "October 19, 1987 (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 2,
+     "c": 12,
+     "answer": "DEPRESSION",
+     "clue": "The Great ___ followed the 1929 crash",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 9,
+     "c": 4,
+     "answer": "CBOE",
+     "clue": "Chicago exchange that opened in 1973 as the first for listed options (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "D",
+     "r": 10,
+     "c": 0,
+     "answer": "PIT",
+     "clue": "Where floor traders shouted orders",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "No. 6: The Market Calendar",
+   "theme": "The Market Calendar",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 2,
+     "answer": "MAY",
+     "clue": "Sell in ___ and go away, says the old saying",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 6,
+     "answer": "MONDAY",
+     "clue": "First day of the trading week",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "SEPTEMBER",
+     "clue": "Often called the weakest month for stocks",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 3,
+     "c": 10,
+     "answer": "TAX",
+     "clue": "Due on realized gains, in most cases",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 5,
+     "answer": "GAIN",
+     "clue": "Loss's opposite",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "CLOSINGBELL",
+     "clue": "Ends the session at 4:00 Eastern (2 words)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "SEASONALITY",
+     "clue": "Patterns that repeat at the same time each year",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "MINUTES",
+     "clue": "FOMC meeting record, released three weeks after the meeting",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "JOBS",
+     "clue": "___ report: the monthly employment release, often on a Friday",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "SANTA",
+     "clue": "___ Claus rally: the last days of December into early January",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 3,
+     "answer": "AFTERHOURS",
+     "clue": "Evening session once regular trading ends (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "answer": "OPENINGBELL",
+     "clue": "Starts the session at 9:30 Eastern (2 words)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 1,
+     "answer": "WICK",
+     "clue": "Thin line above or below a candle's body",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 5,
+     "answer": "GUIDANCE",
+     "clue": "A company's forecast, given with earnings",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 5,
+     "c": 11,
+     "answer": "SPLIT",
+     "clue": "One share becomes several",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 6,
+     "c": 9,
+     "answer": "FED",
+     "clue": "US central bank, for short",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "No. 7: Trading Math",
+   "theme": "Trading Math",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 8,
+     "answer": "ALERT",
+     "clue": "Price notice on your phone",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "answer": "NEWS",
+     "clue": "Headlines that move a stock",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 6,
+     "answer": "RETURNS",
+     "clue": "What you earn on capital",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "STATISTICS",
+     "clue": "Rule 2 rests on them",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 6,
+     "answer": "OUTLIER",
+     "clue": "A result far from the rest",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 7,
+     "answer": "MEDIAN",
+     "clue": "The middle value",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 0,
+     "answer": "PERCENT",
+     "clue": "Out of a hundred",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 7,
+     "answer": "SAMPLE",
+     "clue": "___ size: enough trades for the math to show",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "POSITIONSIZE",
+     "clue": "How many contracts you buy, set by risk (2 words)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "RUN",
+     "clue": "A strong move up",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "answer": "DEVIATION",
+     "clue": "Standard ___",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 6,
+     "answer": "FRACTION",
+     "clue": "Part of a whole",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 3,
+     "c": 0,
+     "answer": "CASINO",
+     "clue": "The HB's picture of an edge over enough volume",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "VARIANCE",
+     "clue": "Two wins do not make you a genius. That is ___ (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 6,
+     "c": 10,
+     "answer": "DIP",
+     "clue": "Buy the ___",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 8,
+     "answer": "BETA",
+     "clue": "A stock's sensitivity to moves in the market",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "No. 8: Trader Slang",
+   "theme": "Trader Slang",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 2,
+     "answer": "SMARTMONEY",
+     "clue": "Institutions, as retail sees them (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "APE",
+     "clue": "Meme-stock retail trader, in slang",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "answer": "MOON",
+     "clue": "Where a stock is said to be going",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 6,
+     "c": 9,
+     "answer": "REKT",
+     "clue": "Wrecked, in trader slang",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 7,
+     "c": 2,
+     "answer": "FAKEOUT",
+     "clue": "A breakout that fails",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "BEARISH",
+     "clue": "Expecting prices to fall",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 9,
+     "c": 9,
+     "answer": "RIP",
+     "clue": "Buy the dip, sell the ___",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 1,
+     "answer": "PAPERHANDS",
+     "clue": "Sells at the first wobble (2 words)",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "FALLINGKNIFE",
+     "clue": "Don't try to catch one (2 words)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "STONKS",
+     "clue": "Meme spelling of stocks",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "answer": "HODL",
+     "clue": "Crypto slang for holding through drops, from a famous misspelling",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "answer": "FADE",
+     "clue": "Trade against the move",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "answer": "SELLOFF",
+     "clue": "A wave of selling",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 1,
+     "c": 11,
+     "answer": "YOLO",
+     "clue": "All-in bet, in slang (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 10,
+     "answer": "TENDIES",
+     "clue": "Profits, in forum slang (from chicken tenders)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "answer": "LAMBO",
+     "clue": "Car promised in too many forum posts",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 6,
+     "c": 7,
+     "answer": "FUD",
+     "clue": "Fear, uncertainty and doubt (abbr.)",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "No. 9: The Method: Chapter 2, the five rules",
+   "theme": "The Method: Chapter 2, the five rules",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "BACKWARDS",
+     "clue": "Rule 5: Reading Charts ___ (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 9,
+     "answer": "BULL",
+     "clue": "Expects prices to rise",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 4,
+     "answer": "MOMENTUM",
+     "clue": "Rule 3: Catching ___ (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "WEATHERREPORT",
+     "clue": "Tier 2 variables, in his words: the ___ (2 words, HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "PROBABILITY",
+     "clue": "Rule 2: Statistical ___ (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 11,
+     "c": 3,
+     "answer": "FUND",
+     "clue": "Pooled money, managed",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 8,
+     "answer": "INDEX",
+     "clue": "A basket of stocks tracked as one number",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "BOND",
+     "clue": "A loan you can trade",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "answer": "ABSOLUTEGAIN",
+     "clue": "The minimum theoretical profit the contract must produce for a valid trade (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "DEGEN",
+     "clue": "Trader who takes wild bets, in slang",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "SLUMP",
+     "clue": "A long fall",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 4,
+     "c": 1,
+     "answer": "MEME",
+     "clue": "___ stocks: the 2021 retail craze",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 3,
+     "answer": "RATIO",
+     "clue": "Reward to risk, for one",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "BOTS",
+     "clue": "They and algos pay attention at price discovery levels (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 7,
+     "answer": "TRAIN",
+     "clue": "Wait for it to leave the station before you enter (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 6,
+     "c": 9,
+     "answer": "OPTION",
+     "clue": "The right, not the obligation, to buy or sell",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "PLAN",
+     "clue": "Every trade needs one before entry",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "No. 10: Options",
+   "theme": "Options",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "INTHEMONEY",
+     "clue": "A call with a strike below the stock price is this (3 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "WHALE",
+     "clue": "A very big player",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 8,
+     "answer": "RULES",
+     "clue": "Write them down, then follow them",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 1,
+     "answer": "DUMP",
+     "clue": "Pump and ___",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 4,
+     "answer": "INTRINSIC",
+     "clue": "___ value: what an option is worth if exercised right now",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "THETA",
+     "clue": "The Greek for time decay",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 3,
+     "answer": "UNDERLYING",
+     "clue": "The stock an option is based on",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "OUTOFTHEMONEY",
+     "clue": "A call with a strike above the stock price is this (4 words)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "answer": "EXERCISE",
+     "clue": "Use an option's right to buy or sell the stock",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 11,
+     "answer": "PREMIUM",
+     "clue": "Price paid for an option",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 4,
+     "answer": "EXPIRATION",
+     "clue": "The date an option contract ends",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 0,
+     "answer": "SETUP",
+     "clue": "The pattern you wait for",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 6,
+     "c": 2,
+     "answer": "BELL",
+     "clue": "Rung to open and close the day",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 8,
+     "c": 10,
+     "answer": "CHAIN",
+     "clue": "Option ___: the list of strikes and expirations",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 9,
+     "c": 8,
+     "answer": "CALM",
+     "clue": "The state to trade in",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 9,
+     "c": 12,
+     "answer": "VEGA",
+     "clue": "The Greek for sensitivity to implied volatility",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "No. 11: Charts",
+   "theme": "Charts",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "DOWNTREND",
+     "clue": "Lower highs and lower lows",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 8,
+     "answer": "OPEN",
+     "clue": "First price of the day",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "answer": "RETEST",
+     "clue": "Price coming back to a level it just broke",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 1,
+     "answer": "LIMIT",
+     "clue": "Order with a set price",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 4,
+     "c": 7,
+     "answer": "CLOSE",
+     "clue": "Last price of the day",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 2,
+     "answer": "BREAKDOWN",
+     "clue": "Price falls through a level that had held it",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 9,
+     "answer": "PEAK",
+     "clue": "The top",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "HOPE",
+     "clue": "Not a strategy",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 4,
+     "answer": "REVERSAL",
+     "clue": "When a trend turns around",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "answer": "DOUBLETOP",
+     "clue": "Two peaks at about the same level (2 words)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "RESISTANCE",
+     "clue": "Level where sellers have tended to cap price",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 1,
+     "answer": "RALLY",
+     "clue": "A sharp run higher",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 3,
+     "answer": "TIMEFRAME",
+     "clue": "Daily, weekly or hourly: the chart's ___",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 4,
+     "c": 5,
+     "answer": "TRIANGLE",
+     "clue": "Pattern of converging trendlines",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "GREEKS",
+     "clue": "Delta, gamma, theta, vega and rho, together",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "LOSS",
+     "clue": "Gain's opposite",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "No. 12: Trader Psychology",
+   "theme": "Trader Psychology",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "GREEN",
+     "clue": "A day in profit",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 8,
+     "answer": "FLOOR",
+     "clue": "Where traders stood before screens took over",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "MANIA",
+     "clue": "Tulip ___",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 5,
+     "answer": "JOURNAL",
+     "clue": "Where you write every trade down",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 6,
+     "c": 6,
+     "answer": "ROUTINE",
+     "clue": "Same steps, every morning",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "GREED",
+     "clue": "Fear's partner in moving markets",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 2,
+     "answer": "SPECTATOR",
+     "clue": "Without capital you are one with an opinion, says the HB",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 6,
+     "answer": "BIAS",
+     "clue": "Confirmation ___: seeing what you want to see",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "GAMBLING",
+     "clue": "Trading without a stop, target and timeframe, says the HB",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "EXIT",
+     "clue": "Where you get out",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "answer": "LONG",
+     "clue": "Owning it",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 7,
+     "answer": "EUPHORIA",
+     "clue": "The feeling often found near a top",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 4,
+     "c": 2,
+     "answer": "STRESS",
+     "clue": "Small position sizes keep it down",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 4,
+     "answer": "MINDSET",
+     "clue": "How you think about the trade, not the trade itself",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "REVENGE",
+     "clue": "___ trading: chasing a loss back",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 8,
+     "c": 9,
+     "answer": "FOCUS",
+     "clue": "One setup at a time",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "No. 13: Market History",
+   "theme": "Market History",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "answer": "BITCOIN",
+     "clue": "Digital currency launched in 2009",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "SWING",
+     "clue": "___ trade: held days to weeks",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 7,
+     "answer": "TULIP",
+     "clue": "Flower at the heart of a Dutch mania in the 1630s",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 4,
+     "c": 4,
+     "answer": "RECESSION",
+     "clue": "Economic downturn",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "DOTCOM",
+     "clue": "The internet bubble that burst in 2000",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 6,
+     "c": 7,
+     "answer": "TICK",
+     "clue": "Smallest price move",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 8,
+     "c": 2,
+     "answer": "TICKERTAPE",
+     "clue": "Paper strip that printed prices before screens (2 words)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 10,
+     "c": 1,
+     "answer": "MEAN",
+     "clue": "Average, to a statistician",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 10,
+     "c": 8,
+     "answer": "SHARE",
+     "clue": "A unit of ownership",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 12,
+     "c": 5,
+     "answer": "ENTRY",
+     "clue": "Where you get in",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "ASSET",
+     "clue": "Something of value you own",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "answer": "BAILOUT",
+     "clue": "Rescue money, as in 2008",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "answer": "FLASHCRASH",
+     "clue": "May 6, 2010: a sudden plunge and rebound inside an hour (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "answer": "DROP",
+     "clue": "A fall in price",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 6,
+     "c": 3,
+     "answer": "CHICAGO",
+     "clue": "City of the options and futures pits",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 7,
+     "c": 6,
+     "answer": "LEHMAN",
+     "clue": "Bank whose 2008 collapse deepened the financial crisis",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "No. 14: The Market Calendar",
+   "theme": "The Market Calendar",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "WITCHING",
+     "clue": "Triple ___: quarterly expiry of options and futures together",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "EGO",
+     "clue": "Leave it at the door, says the HB (HB front matter)",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 4,
+     "answer": "LOW",
+     "clue": "The day's bottom",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 4,
+     "answer": "DIVIDEND",
+     "clue": "Cash a company pays its shareholders",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 7,
+     "c": 5,
+     "answer": "GAP",
+     "clue": "Jump between one close and the next open",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "answer": "SEC",
+     "clue": "Securities and Exchange Commission (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 5,
+     "answer": "SUMMER",
+     "clue": "Season often known for light volume",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 11,
+     "c": 0,
+     "answer": "QUARTER",
+     "clue": "Three months of a company's year",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 6,
+     "answer": "YEAREND",
+     "clue": "December 31, for the books",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "WEEKEND",
+     "clue": "Two days the market is closed but time still passes",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "HOLIDAY",
+     "clue": "Market closed",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "HALFDAY",
+     "clue": "Short session around some holidays (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "answer": "PREMARKET",
+     "clue": "Trading before the opening bell",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 2,
+     "answer": "CALENDAR",
+     "clue": "Where you check for binary events before a trade",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 6,
+     "answer": "JANUARY",
+     "clue": "___ effect: small caps said to do well at the start of the year",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 7,
+     "c": 12,
+     "answer": "REWARD",
+     "clue": "Risk's partner",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "No. 15: Trading Math",
+   "theme": "Trading Math",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "answer": "ALPHA",
+     "clue": "Return above a benchmark",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "CALL",
+     "clue": "Right to buy at the strike",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 6,
+     "answer": "PUT",
+     "clue": "Right to sell",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 10,
+     "answer": "IPO",
+     "clue": "Initial public offering (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 2,
+     "answer": "BREAKEVEN",
+     "clue": "Neither a gain nor a loss",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 6,
+     "c": 2,
+     "answer": "LEVEL",
+     "clue": "Price line where something happened before",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 6,
+     "c": 8,
+     "answer": "CHART",
+     "clue": "Price drawn over time",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "DECIMAL",
+     "clue": "___ point: the dot in 2.0",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 9,
+     "answer": "NET",
+     "clue": "Final, after costs",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 2,
+     "answer": "RATES",
+     "clue": "Interest levels",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 10,
+     "c": 9,
+     "answer": "BEAR",
+     "clue": "The bull's opposite",
+     "theme": false
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 12,
+     "c": 1,
+     "answer": "DECAY",
+     "clue": "What time does to an option's value",
+     "theme": false
+    },
+    {
+     "n": 18,
+     "dir": "A",
+     "r": 12,
+     "c": 7,
+     "answer": "TARGET",
+     "clue": "Where you plan to take profit",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "HOUSE",
+     "clue": "It does not win every hand, but it wins enough (HB)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "FOMO",
+     "clue": "Chasing feeling (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "answer": "COMPOUND",
+     "clue": "Interest on interest",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 10,
+     "answer": "WINRATE",
+     "clue": "Share of trades that make money (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 4,
+     "c": 2,
+     "answer": "BELLCURVE",
+     "clue": "The normal distribution, by its shape (2 words)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 5,
+     "answer": "AVERAGE",
+     "clue": "Sum divided by count",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 8,
+     "c": 11,
+     "answer": "TRADE",
+     "clue": "One round trip, in and out",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": "No. 16: Trader Slang",
+   "theme": "Trader Slang",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "FEE",
+     "clue": "Charge for a trade",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 8,
+     "answer": "PUMP",
+     "clue": "___ and dump",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "DIAMONDHANDS",
+     "clue": "Never sells, in slang (2 words)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 6,
+     "c": 6,
+     "answer": "BULLISH",
+     "clue": "Expecting prices to rise",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 8,
+     "c": 2,
+     "answer": "BAGHOLDER",
+     "clue": "Stuck with shares nobody wants",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 10,
+     "c": 2,
+     "answer": "SQUEEZE",
+     "clue": "Short ___: shorts forced to buy back",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "CANDLE",
+     "clue": "One bar on a chart: open, high, low and close",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 8,
+     "answer": "FILL",
+     "clue": "Order completed",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "answer": "RETAIL",
+     "clue": "Individual traders, as opposed to institutions",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "QUANT",
+     "clue": "Math-driven trader",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 4,
+     "answer": "CHOP",
+     "clue": "Sideways market that cuts traders up",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 0,
+     "answer": "DEADCAT",
+     "clue": "___ bounce: brief rise after a big fall (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 3,
+     "c": 6,
+     "answer": "DUMBMONEY",
+     "clue": "Late buyers, as the pros see them (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 6,
+     "c": 4,
+     "answer": "RUGPULL",
+     "clue": "Crypto scam where the developers vanish with the money (2 words)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 12,
+     "answer": "HOPIUM",
+     "clue": "Hope as a drug, in slang",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 10,
+     "c": 8,
+     "answer": "ETF",
+     "clue": "Exchange-traded fund (abbr.)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": "No. 17: The Method: Chapters 5 to 7",
+   "theme": "The Method: Chapters 5 to 7",
+   "difficulty": "Easy",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 6,
+     "answer": "SUPPORT",
+     "clue": "Level where buyers have tended to step in",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "CAP",
+     "clue": "Large-___ stock: a company of great market value",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 4,
+     "answer": "WORTHLESS",
+     "clue": "Up to 90% of short-dated, out-of-the-money options expire this way (HB Ch 6)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 4,
+     "c": 1,
+     "answer": "THETADECAY",
+     "clue": "The only predictable variable in an option's price (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 8,
+     "answer": "BAR",
+     "clue": "A candle's plainer cousin on a price chart",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 4,
+     "answer": "BID",
+     "clue": "What the market will pay you for a contract right now (HB Ch 6)",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 1,
+     "answer": "ENTRYLEVEL",
+     "clue": "Set at 1Up or 1Down, then adjusted with the first 5-minute candle (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 5,
+     "answer": "BODY",
+     "clue": "The difference between a candle's open and close (HB Ch 9)",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "UPTREND",
+     "clue": "Higher highs and higher lows",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "BATTLELINES",
+     "clue": "Levels where previous price discovery ended, above and below price (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 5,
+     "answer": "VOLATILITY",
+     "clue": "Implied ___: the price variance the market expects (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 2,
+     "c": 12,
+     "answer": "SPEEDBUMP",
+     "clue": "The POC is a major one (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 3,
+     "c": 3,
+     "answer": "LEAPS",
+     "clue": "Options with more than 90 days of time value, by his definition (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 9,
+     "answer": "MAGNET",
+     "clue": "What the POC acts as for price (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 7,
+     "answer": "HERD",
+     "clue": "Crowd of traders",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": "No. 18: Options",
+   "theme": "Options",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "SELLTOCLOSE",
+     "clue": "Order that exits a long option position (3 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 2,
+     "c": 10,
+     "answer": "RHO",
+     "clue": "The Greek for sensitivity to interest rates",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 4,
+     "c": 6,
+     "answer": "RSI",
+     "clue": "Relative Strength Index (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 4,
+     "c": 10,
+     "answer": "PIT",
+     "clue": "Trading floor area",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 5,
+     "c": 3,
+     "answer": "BASE",
+     "clue": "Flat area before a move",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "ASK",
+     "clue": "What the market will make you pay to buy a contract (HB Ch 6)",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "answer": "CBOE",
+     "clue": "Where listed options trading began (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 3,
+     "answer": "ROLL",
+     "clue": "Move a position to a later expiration",
+     "theme": true
+    },
+    {
+     "n": 18,
+     "dir": "A",
+     "r": 11,
+     "c": 7,
+     "answer": "STRIKE",
+     "clue": "Price at which an option can be exercised",
+     "theme": true
+    },
+    {
+     "n": 19,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "MACD",
+     "clue": "Momentum indicator (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "EXTRINSIC",
+     "clue": "___ value: the time and volatility part of an option's price",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "TIMEVALUE",
+     "clue": "The part of an option's price that decays to zero by expiration (2 words)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "COVEREDCALL",
+     "clue": "Income strategy: sell an option against stock you hold (2 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "answer": "OPENINTEREST",
+     "clue": "Number of option contracts not yet closed or exercised (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "EUROPEAN",
+     "clue": "___-style options can generally be exercised only at expiration",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "FLOAT",
+     "clue": "Shares available to trade",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 7,
+     "c": 12,
+     "answer": "HEDGE",
+     "clue": "Protection against a move",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 10,
+     "c": 3,
+     "answer": "RED",
+     "clue": "Down, on the screen",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "D",
+     "r": 10,
+     "c": 5,
+     "answer": "LOT",
+     "clue": "A block of shares",
+     "theme": false
+    },
+    {
+     "n": 17,
+     "dir": "D",
+     "r": 10,
+     "c": 10,
+     "answer": "WIN",
+     "clue": "Profitable trade",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": "No. 19: Charts",
+   "theme": "Charts",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 10,
+     "answer": "GDP",
+     "clue": "The economy's output measure (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "WEEKLY",
+     "clue": "Chart where each candle covers one week",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "CONSOLIDATION",
+     "clue": "Price moving sideways in a tight range",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "answer": "CPI",
+     "clue": "Inflation release the HB lists among macro data drops (abbr., HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 5,
+     "answer": "VOLUME",
+     "clue": "Shares traded",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "ALLTIMEHIGH",
+     "clue": "Record price for a stock (3 words)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 1,
+     "answer": "CANDLESTICK",
+     "clue": "Japanese style of chart bar",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 5,
+     "answer": "GAIN",
+     "clue": "Profit",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "ALGO",
+     "clue": "With bots, the bulk of every day's price action (HB Ch 1)",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "PENNANT",
+     "clue": "Small triangle after a sharp move",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "answer": "WICK",
+     "clue": "A candle's shadow",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "answer": "FED",
+     "clue": "It sets interest rates, for short",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 10,
+     "answer": "DIVERGENCE",
+     "clue": "Price and indicator moving in different directions",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 2,
+     "answer": "PULLBACK",
+     "clue": "A dip within an uptrend",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 7,
+     "c": 8,
+     "answer": "HALT",
+     "clue": "Trading pause",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 5,
+     "answer": "FLAG",
+     "clue": "Pattern with a pole",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": "No. 20: Trader Psychology",
+   "theme": "Trader Psychology",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 1,
+     "answer": "TILT",
+     "clue": "Emotional state after a bad beat, in poker",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 0,
+     "c": 7,
+     "answer": "HIGH",
+     "clue": "Top of the day's trading",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 5,
+     "answer": "PATIENCE",
+     "clue": "Virtue of the waiting trader",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "ODDS",
+     "clue": "Baseball was all about them, the author realized as a catcher (HB front matter)",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 2,
+     "answer": "OVERTRADING",
+     "clue": "Taking too many trades",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "FEAR",
+     "clue": "Emotion behind panic selling",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 10,
+     "answer": "TAX",
+     "clue": "Levy on gains",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 2,
+     "answer": "CONFIDENCE",
+     "clue": "What a clean process builds",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 4,
+     "answer": "SUNKCOST",
+     "clue": "___ fallacy: staying in because of what you already lost (2 words)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "LOSSAVERSION",
+     "clue": "Losses hurt more than gains feel good (2 words)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "HINDSIGHT",
+     "clue": "___ bias: it was obvious, afterwards",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 6,
+     "answer": "CAPITULATION",
+     "clue": "Giving up and selling everything, often near a bottom",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 0,
+     "answer": "JOBS",
+     "clue": "Payrolls report subject",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 8,
+     "answer": "HABIT",
+     "clue": "Repetition turns rules into this",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 6,
+     "c": 1,
+     "answer": "NEWS",
+     "clue": "Headlines",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 8,
+     "c": 11,
+     "answer": "ALERT",
+     "clue": "Set at 2Up and 2Down, triggered only by a daily close (HB glossary)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": "No. 21: Market History",
+   "theme": "Market History",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "answer": "MAY",
+     "clue": "Month in an old sell-and-go-away saying",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "answer": "BRETTONWOODS",
+     "clue": "1944 conference that set the postwar currency system (2 words)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 6,
+     "c": 7,
+     "answer": "CRASH",
+     "clue": "Market collapse",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "BLACKTUESDAY",
+     "clue": "October 29, 1929, by name (2 words)",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 0,
+     "answer": "BUTTONWOOD",
+     "clue": "___ Agreement: the 1792 pact seen as the start of the New York Stock Exchange",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "APE",
+     "clue": "Retail holder in the 2021 meme-stock craze, in slang",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "RUN",
+     "clue": "Streak of gains",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "NASDAQ",
+     "clue": "Tech-heavy US exchange",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 5,
+     "answer": "STAGFLATION",
+     "clue": "High inflation with stagnant growth, as in the 1970s",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 1,
+     "c": 10,
+     "answer": "SOUTHSEA",
+     "clue": "___ Company: its 1720 bubble ruined many investors (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 2,
+     "c": 2,
+     "answer": "RIP",
+     "clue": "Sharp rally, in slang",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 7,
+     "answer": "TICKER",
+     "clue": "Stock symbol",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 1,
+     "answer": "HODL",
+     "clue": "Hold, as first mistyped in a 2013 forum post",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 5,
+     "c": 3,
+     "answer": "DUTCH",
+     "clue": "Like the 1630s tulip traders",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 8,
+     "c": 11,
+     "answer": "YIELD",
+     "clue": "Income as a percent of price",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 10,
+     "c": 1,
+     "answer": "FUD",
+     "clue": "Doubt-spreading, in crypto slang (abbr.)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": "No. 22: The Market Calendar",
+   "theme": "The Market Calendar",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 2,
+     "answer": "CLOSINGBELL",
+     "clue": "Signal that ends regular trading (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 1,
+     "answer": "SANTA",
+     "clue": "Claus of the year-end rally",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "BETA",
+     "clue": "Measure of how much a stock moves with the market",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 2,
+     "answer": "REBALANCE",
+     "clue": "What funds often do at quarter end to reset weights",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "MOON",
+     "clue": "A rocket's goal, in slang",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 10,
+     "c": 7,
+     "answer": "EXPIRY",
+     "clue": "Option end date, for short",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "CASH",
+     "clue": "The HB treats its allocation of this as a hedge (HB Ch 12)",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 9,
+     "answer": "EDGE",
+     "clue": "Small advantage that pays over many trades",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "PLAN",
+     "clue": "Entry, stop, target and timeframe, written down",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "SEPTEMBER",
+     "clue": "Month with a weak reputation",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "BLACKMONDAY",
+     "clue": "The 1987 stock market crash, by its day (2 words)",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 5,
+     "answer": "SEASONALITY",
+     "clue": "Calendar patterns in price",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 3,
+     "c": 2,
+     "answer": "AFTERHOURS",
+     "clue": "Trading once the regular session ends (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 3,
+     "c": 7,
+     "answer": "GUIDANCE",
+     "clue": "Outlook management gives",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 7,
+     "c": 0,
+     "answer": "MEME",
+     "clue": "Viral joke, or a kind of stock",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 10,
+     "c": 9,
+     "answer": "PCE",
+     "clue": "The Fed's preferred inflation gauge (abbr.)",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "title": "No. 23: Trading Math",
+   "theme": "Trading Math",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "STOCK",
+     "clue": "Shares in a company",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 6,
+     "answer": "BROKER",
+     "clue": "Who routes your order",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 1,
+     "answer": "VARIANCE",
+     "clue": "Two losses do not mean the system is broken; that is this (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 2,
+     "answer": "DEVIATION",
+     "clue": "Departure from the norm",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 2,
+     "answer": "SAMPLE",
+     "clue": "Trust big ___ sizes only (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 7,
+     "c": 9,
+     "answer": "TAPE",
+     "clue": "Reading the ___: watching trades print",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "POSITIONSIZE",
+     "clue": "Number of contracts in a trade (2 words)",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 9,
+     "answer": "REKT",
+     "clue": "Wiped out, in slang",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "answer": "ZONE",
+     "clue": "Price band",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "RETURN",
+     "clue": "Profit as a percent",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 3,
+     "answer": "CORRELATION",
+     "clue": "How two things move together",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 5,
+     "answer": "BASISPOINT",
+     "clue": "One hundredth of a percent (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 4,
+     "c": 12,
+     "answer": "FADE",
+     "clue": "Bet against the latest move",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 9,
+     "answer": "OUTLIER",
+     "clue": "Data point far from the pack",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 7,
+     "c": 0,
+     "answer": "DIP",
+     "clue": "Brief fall in price",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 9,
+     "c": 7,
+     "answer": "NYSE",
+     "clue": "Wall Street exchange (abbr.)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "title": "No. 24: Trader Slang",
+   "theme": "Trader Slang",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 1,
+     "answer": "SMARTMONEY",
+     "clue": "Institutional players (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 3,
+     "answer": "LAMBO",
+     "clue": "Dream car of crypto forums",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 9,
+     "answer": "DUMP",
+     "clue": "Sell fast and hard",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 8,
+     "answer": "DEGEN",
+     "clue": "Gambler of the forums",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "FAKEOUT",
+     "clue": "Breakout that reverses",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 7,
+     "answer": "OPTION",
+     "clue": "Contract for the right to buy or sell",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "COPIUM",
+     "clue": "What traders take after a loss, in slang",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 2,
+     "answer": "BEARISH",
+     "clue": "Leaning toward lower prices",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "FALLINGKNIFE",
+     "clue": "Stock dropping too fast to buy (2 words)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "YOLO",
+     "clue": "You only live once (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "TENDIES",
+     "clue": "Gains, in forum slang",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "SELLOFF",
+     "clue": "Broad decline",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 12,
+     "answer": "OPEN",
+     "clue": "Start of the session",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 7,
+     "answer": "STONKS",
+     "clue": "Meme word for stocks",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 7,
+     "c": 10,
+     "answer": "SIGMA",
+     "clue": "Greek letter for standard deviation",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 7,
+     "c": 12,
+     "answer": "INDEX",
+     "clue": "SPY tracks one",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "title": "No. 25: The Method: Chapters 8 and 9",
+   "theme": "The Method: Chapters 8 and 9",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 0,
+     "c": 6,
+     "answer": "VEGA",
+     "clue": "Volatility Greek",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "RATIO",
+     "clue": "R-Value is one",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 1,
+     "c": 9,
+     "answer": "BELL",
+     "clue": "It rings at the start and end of the session",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 3,
+     "c": 3,
+     "answer": "TIMESTOP",
+     "clue": "No first scale within 3 days? Close on the morning of day 4 (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 5,
+     "c": 3,
+     "answer": "LIMIT",
+     "clue": "___ order: buy at this price or better",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "BREAKLEVEL",
+     "clue": "The price must close beyond it to confirm a setup (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 2,
+     "answer": "DCA",
+     "clue": "Adding to a losing position to cut cost basis; never done (abbr., HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 5,
+     "answer": "STRESS",
+     "clue": "Pressure",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "CALM",
+     "clue": "Opposite of panic",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "DOJI",
+     "clue": "Candle whose open and close are nearly equal (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "ABSOLUTELOSS",
+     "clue": "The maximum estimated hit to the contract if the stop is triggered (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 1,
+     "c": 12,
+     "answer": "LEDGER",
+     "clue": "Record of every trade",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 2,
+     "c": 6,
+     "answer": "LEGIN",
+     "clue": "Rare two-tranche entry, used only with LEAPs (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 3,
+     "c": 3,
+     "answer": "TOLERANCE",
+     "clue": "Emotional ___: absorbing wins and losses without leaving the method (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 1,
+     "answer": "SHORT",
+     "clue": "Betting it falls",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 8,
+     "c": 6,
+     "answer": "EXIT",
+     "clue": "Way out of a trade",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "title": "No. 26: Options",
+   "theme": "Options",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "HOPE",
+     "clue": "No substitute for a stop",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 0,
+     "c": 5,
+     "answer": "PREMIUM",
+     "clue": "What an option buyer pays up front",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "CONTRACTS",
+     "clue": "What you scale out of",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "OUTOFTHEMONEY",
+     "clue": "Option with no intrinsic value (4 words)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "INTHEMONEY",
+     "clue": "Option with intrinsic value (3 words)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "ASSIGNMENT",
+     "clue": "What the seller gets when an option is exercised against them",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "SWING",
+     "clue": "Trade lasting days to weeks",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 6,
+     "answer": "MARKET",
+     "clue": "Where buyers meet sellers",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "answer": "PIN",
+     "clue": "A stock settling at a heavily traded strike at expiration",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "MARKETMAKER",
+     "clue": "Liquidity provider on an exchange (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 5,
+     "answer": "ATTHEMONEY",
+     "clue": "Where the strike and the stock price meet (3 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 6,
+     "c": 3,
+     "answer": "CHAIN",
+     "clue": "Option ___: where the strikes are listed",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 8,
+     "answer": "MEAN",
+     "clue": "Average",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "SKEW",
+     "clue": "Differences in implied volatility across strikes",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 9,
+     "answer": "TICK",
+     "clue": "Minimum price change",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "title": "No. 27: Charts",
+   "theme": "Charts",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "BREAKOUT",
+     "clue": "Price clearing resistance",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 8,
+     "answer": "WHALE",
+     "clue": "Huge trader",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "SEC",
+     "clue": "Wall Street's watchdog (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 5,
+     "answer": "OVERSOLD",
+     "clue": "Said of a stock that has fallen too far, too fast",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 3,
+     "answer": "LOW",
+     "clue": "Bottom price of a period",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "DOUBLEBOTTOM",
+     "clue": "Pattern that tests the same floor twice (2 words)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 11,
+     "c": 5,
+     "answer": "DROP",
+     "clue": "Decline",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 11,
+     "c": 10,
+     "answer": "EGO",
+     "clue": "It feels really good after a winning trade, says the HB (HB Ch 4)",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "RISK",
+     "clue": "What a stop limits",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "PRICEACTION",
+     "clue": "Trading off the chart itself (2 words)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "SHADOW",
+     "clue": "Another name for a candle's wick",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "TRENDLINE",
+     "clue": "Drawn diagonal joining two or more lows",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 5,
+     "answer": "DOWNTREND",
+     "clue": "Falling market",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 8,
+     "answer": "RETEST",
+     "clue": "Return to a broken level",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 3,
+     "answer": "LOOKBACK",
+     "clue": "Rule 5 caps it at 60 to 90 days (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 7,
+     "c": 10,
+     "answer": "CLOSE",
+     "clue": "Final print of the session",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "title": "No. 28: Trader Psychology",
+   "theme": "Trader Psychology",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 1,
+     "answer": "MINDSET",
+     "clue": "A new one, about money and markets, is needed, says the HB (HB front matter)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 4,
+     "answer": "SPECTATOR",
+     "clue": "Watcher, not player",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 1,
+     "answer": "SITONHANDS",
+     "clue": "Do nothing on purpose (3 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "DISCIPLINE",
+     "clue": "Rule-following under pressure",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "ROUTINE",
+     "clue": "Daily trading ritual",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 8,
+     "answer": "FOMO",
+     "clue": "Urge to buy because everyone else is (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 3,
+     "answer": "ANCHORING",
+     "clue": "Fixing on the first number you saw",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "EQUITY",
+     "clue": "Ownership, or account value",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 7,
+     "answer": "DENIAL",
+     "clue": "Refusing to see a loss",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "DISPOSITION",
+     "clue": "___ effect: selling winners early, holding losers",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "RATES",
+     "clue": "The Fed moves them",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 12,
+     "answer": "REGRET",
+     "clue": "Remorse over a trade",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 2,
+     "answer": "BIAS",
+     "clue": "Slant in judgment",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 1,
+     "answer": "IPO",
+     "clue": "A company's market debut (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 9,
+     "answer": "EMOTION",
+     "clue": "You will need to control it, says the HB (HB front matter)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 8,
+     "c": 0,
+     "answer": "ROUTE",
+     "clue": "Send an order to an exchange",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 7,
+     "answer": "BOND",
+     "clue": "Fixed-income security",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "title": "No. 29: Market History",
+   "theme": "Market History",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "answer": "FEE",
+     "clue": "Commission, for one",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 0,
+     "c": 8,
+     "answer": "DOUBT",
+     "clue": "Hesitation",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "BAILOUT",
+     "clue": "Government rescue of failing firms",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 9,
+     "answer": "NET",
+     "clue": "Bottom-line figure",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 4,
+     "answer": "RECESSION",
+     "clue": "Economic contraction",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "ETF",
+     "clue": "SPY is one (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 6,
+     "c": 8,
+     "answer": "QUANT",
+     "clue": "Numbers-driven analyst",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "BIGBOARD",
+     "clue": "NYSE nickname (2 words)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "GOLDSTANDARD",
+     "clue": "Money backed by metal (2 words)",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 2,
+     "answer": "DEPRESSION",
+     "clue": "Severe, long economic downturn",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "BUBBLE",
+     "clue": "Something that inflates, then pops, in markets",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "FLOOR",
+     "clue": "Trading ___: where the pits stood",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "BITCOIN",
+     "clue": "The first cryptocurrency",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 6,
+     "answer": "TICKERTAPE",
+     "clue": "Old paper price feed (2 words)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 4,
+     "answer": "LOSS",
+     "clue": "Red result",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 8,
+     "c": 9,
+     "answer": "MANIA",
+     "clue": "Speculative frenzy",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 9,
+     "c": 0,
+     "answer": "GAP",
+     "clue": "Space on a chart",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "title": "No. 30: The Market Calendar",
+   "theme": "The Market Calendar",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "answer": "PEAK",
+     "clue": "Summit of a move",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 1,
+     "c": 6,
+     "answer": "MINUTES",
+     "clue": "Fed meeting notes",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "FRIDAY",
+     "clue": "Weekly stock options usually expire on this day",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "answer": "DAILY",
+     "clue": "___ close: the only valid confirmation, per Rule 3 (HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "OPENINGBELL",
+     "clue": "Start of regular trading (2 words)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "BID",
+     "clue": "Buyer's price in a quote",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 5,
+     "answer": "CALENDAR",
+     "clue": "Economic ___: the dates of data releases",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 4,
+     "answer": "JANUARY",
+     "clue": "Month of the small-cap effect",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "EXDIVIDEND",
+     "clue": "Buy on or after this date and you miss the payout",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "WITCHING",
+     "clue": "Triple ___: a quarterly expiry day",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "PUT",
+     "clue": "Buying one is bearish (HB Ch 6)",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "answer": "NFP",
+     "clue": "The monthly jobs report, by its initials",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 1,
+     "c": 12,
+     "answer": "SPLIT",
+     "clue": "Divide shares, cut the price",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 10,
+     "answer": "HOLIDAY",
+     "clue": "Day the exchange is shut",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 8,
+     "c": 12,
+     "answer": "TREND",
+     "clue": "Price's general path",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "BAR",
+     "clue": "One period of price, drawn as a line with ticks",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "title": "No. 31: Trading Math",
+   "theme": "Trading Math",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "answer": "CAP",
+     "clue": "Market ___: what a company is worth on the exchange",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 7,
+     "answer": "REWARD",
+     "clue": "Upside of a trade",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "WINRATE",
+     "clue": "Percent of winning trades (2 words)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 6,
+     "c": 3,
+     "answer": "STATISTICS",
+     "clue": "Math of large samples",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "COMPOUND",
+     "clue": "Grow on prior gains",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 9,
+     "c": 8,
+     "answer": "HEDGE",
+     "clue": "Playing for a tie, in the HB's view (HB Ch 12)",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 11,
+     "c": 0,
+     "answer": "ALPHA",
+     "clue": "First Greek letter, or excess return",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 11,
+     "c": 8,
+     "answer": "RANGE",
+     "clue": "High minus low",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 5,
+     "answer": "MACD",
+     "clue": "Indicator with a histogram (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "answer": "CASINO",
+     "clue": "Its owner does not cry about losing a hand, says the HB (HB Ch 3)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "ANNUALIZED",
+     "clue": "Scaled to a one-year rate",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 6,
+     "answer": "EXPECTANCY",
+     "clue": "Average result per trade over many trades",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 4,
+     "answer": "FRACTION",
+     "clue": "How stock prices were quoted before 2001",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 8,
+     "answer": "HOUSE",
+     "clue": "___ edge: a small advantage played over many hands",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "ASK",
+     "clue": "The offer side of a quote",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "answer": "DECIMAL",
+     "clue": "Number with a point, like 0.05",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 9,
+     "c": 8,
+     "answer": "HERD",
+     "clue": "Group that buys together",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "title": "No. 32: Trader Slang",
+   "theme": "Trader Slang",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 1,
+     "c": 3,
+     "answer": "HALT",
+     "clue": "Stop in trading, by order",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 8,
+     "answer": "BULL",
+     "clue": "Market optimist",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "DIAMONDHANDS",
+     "clue": "Holder who will not sell, in slang (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "GREEN",
+     "clue": "Up, on the screen",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 6,
+     "c": 6,
+     "answer": "RETAIL",
+     "clue": "Small investors",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "answer": "BAGHOLDER",
+     "clue": "Investor left with a loser everyone else sold",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 9,
+     "answer": "ALGO",
+     "clue": "Program that trades by set rules, for short",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "RED",
+     "clue": "Losing color",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 9,
+     "answer": "LOT",
+     "clue": "Round ___: 100 shares",
+     "theme": false
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 12,
+     "c": 3,
+     "answer": "PUMP",
+     "clue": "Hype up a stock",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 1,
+     "c": 5,
+     "answer": "LONG",
+     "clue": "Holding for a rise",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 8,
+     "answer": "BEAR",
+     "clue": "Market pessimist",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 2,
+     "answer": "PAPERHANDS",
+     "clue": "Quick seller, in slang (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 5,
+     "c": 7,
+     "answer": "DEADCAT",
+     "clue": "___ bounce: a fake recovery (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 10,
+     "answer": "WIN",
+     "clue": "Success",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 7,
+     "c": 5,
+     "answer": "HOPIUM",
+     "clue": "Slang for wishful holding",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 7,
+     "c": 12,
+     "answer": "CHOP",
+     "clue": "Whipsaw action in a sideways market",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 8,
+     "c": 9,
+     "answer": "RALLY",
+     "clue": "Strong climb",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 10,
+     "c": 0,
+     "answer": "RSI",
+     "clue": "Overbought gauge (abbr.)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "title": "No. 33: The Method: Chapters 10 to 12",
+   "theme": "The Method: Chapters 10 to 12",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "answer": "CBOE",
+     "clue": "Chicago options exchange (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 0,
+     "c": 9,
+     "answer": "FUND",
+     "clue": "Pool of investors' money",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "answer": "ODDS",
+     "clue": "Probabilities, in betting talk",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 7,
+     "answer": "HCD",
+     "clue": "High Close Doji, for short: a bearish reversal (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 4,
+     "c": 4,
+     "answer": "JOBS",
+     "clue": "Nonfarm payrolls count them",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 4,
+     "c": 9,
+     "answer": "PIT",
+     "clue": "Open outcry arena",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "TRIGGERCANDLE",
+     "clue": "It establishes the price level being broken (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "GAIN",
+     "clue": "Absolute ___: the minimum theoretical profit (HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "FILL",
+     "clue": "Get a ___: have your order executed",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 10,
+     "c": 5,
+     "answer": "DIRTY",
+     "clue": "___ downtrend: meets most but not all of the requirements for an LCD (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "ENTRY",
+     "clue": "Point of getting in",
+     "theme": false
+    },
+    {
+     "n": 18,
+     "dir": "A",
+     "r": 12,
+     "c": 6,
+     "answer": "QUOTE",
+     "clue": "The current bid and ask",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "BODY",
+     "clue": "Use the full range of the candle, not just this (HB Ch 11)",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "FED",
+     "clue": "Central bank in Washington, for short",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "CONFIRMATION",
+     "clue": "___ candle: once it closes, the trade is authorized for the next day (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "answer": "PHYSICS",
+     "clue": "Financial ___: price in motion stays in motion (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 2,
+     "c": 11,
+     "answer": "BATTLEZONE",
+     "clue": "The area enclosed by two Battlelines (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 3,
+     "c": 5,
+     "answer": "CORETRADE",
+     "clue": "The standard type, maximum position size 4% (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 8,
+     "c": 8,
+     "answer": "LOTTO",
+     "clue": "___ trade: news or event driven, All-or-None, maximum 1% (HB glossary)",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "title": "No. 34: Options",
+   "theme": "Options",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 3,
+     "answer": "AMERICAN",
+     "clue": "___-style options can be exercised any time up to expiration",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 4,
+     "answer": "LEVERAGE",
+     "clue": "What options give you",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "OPENINTEREST",
+     "clue": "Contracts outstanding (2 words)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 4,
+     "answer": "INTRINSIC",
+     "clue": "Value an option has right now if exercised",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 10,
+     "answer": "RHO",
+     "clue": "Rate-sensitive Greek",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "ROLL",
+     "clue": "Extend an option trade",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 3,
+     "answer": "EXERCISE",
+     "clue": "Turn an option into stock",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "BUYTOOPEN",
+     "clue": "Order that starts a long option position (3 words)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "MULTIPLIER",
+     "clue": "100, for a standard US stock option contract",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "answer": "COVEREDCALL",
+     "clue": "Income trade on stock you own (2 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 11,
+     "answer": "DELTA",
+     "clue": "Greek that moves with the stock",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "answer": "APE",
+     "clue": "Meme-stock buyer who will not sell, in slang",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 7,
+     "answer": "EXTRINSIC",
+     "clue": "Option value beyond the in-the-money part",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 12,
+     "answer": "ACCOUNT",
+     "clue": "Where your capital sits",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 7,
+     "c": 10,
+     "answer": "STRIKE",
+     "clue": "An option's fixed price",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 10,
+     "c": 0,
+     "answer": "RUN",
+     "clue": "Upward move",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "title": "No. 35: Charts",
+   "theme": "Charts",
+   "difficulty": "Medium",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "TRIANGLE",
+     "clue": "Three-sided chart pattern",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 9,
+     "answer": "MOON",
+     "clue": "To the ___!",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 6,
+     "answer": "CHANNEL",
+     "clue": "Price moving between two parallel lines",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 1,
+     "answer": "CALL",
+     "clue": "Option a bull buys",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "CONSOLIDATION",
+     "clue": "Sideways pause before the next leg",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "MOVINGAVERAGE",
+     "clue": "The 50-day is one (2 words)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "WICK",
+     "clue": "Called a tail in Japanese charting (HB Ch 9)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 10,
+     "c": 5,
+     "answer": "SUPPORT",
+     "clue": "Floor on a chart",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 1,
+     "answer": "HIGH",
+     "clue": "Peak price",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 6,
+     "answer": "SETUP",
+     "clue": "Trade pattern that qualifies",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "CANDLESTICK",
+     "clue": "Chart style from Japanese rice trading",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "answer": "TAX",
+     "clue": "Capital gains ___",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 11,
+     "answer": "OVERBOUGHT",
+     "clue": "Said of a stock that has run up too far, too fast",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 8,
+     "answer": "MAY",
+     "clue": "Fifth month",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 5,
+     "answer": "FLAG",
+     "clue": "Continuation pattern after a sharp move",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 10,
+     "c": 2,
+     "answer": "CPI",
+     "clue": "Consumer Price Index, for short",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 10,
+     "c": 10,
+     "answer": "RIP",
+     "clue": "Tear higher",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "title": "No. 36: Trader Psychology",
+   "theme": "Trader Psychology",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "GDP",
+     "clue": "Gross domestic product (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 1,
+     "c": 4,
+     "answer": "FOCUS",
+     "clue": "Attention on one setup",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "BETA",
+     "clue": "Second Greek letter, or a market sensitivity",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 4,
+     "answer": "CASH",
+     "clue": "Money on the sidelines",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 4,
+     "c": 9,
+     "answer": "PLAN",
+     "clue": "Trade the ___, ___ the trade",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "OVERTRADING",
+     "clue": "Exuberance after a win can lead to it (HB Ch 4)",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "MEME",
+     "clue": "GameStop was one, in 2021",
+     "theme": false
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 10,
+     "c": 7,
+     "answer": "GREED",
+     "clue": "Emotion near the top",
+     "theme": true
+    },
+    {
+     "n": 18,
+     "dir": "A",
+     "r": 12,
+     "c": 7,
+     "answer": "TILT",
+     "clue": "Lean, or play badly after a loss",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "answer": "PATIENCE",
+     "clue": "What sitting on your hands takes",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "answer": "LOSSAVERSION",
+     "clue": "Bias that keeps losers open (2 words)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 0,
+     "c": 10,
+     "answer": "GAMBLING",
+     "clue": "Entering a trade without a defined stop, per the HB (HB Ch 14)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "REVENGE",
+     "clue": "Motive behind chasing a loss",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 2,
+     "c": 0,
+     "answer": "BOREDOM",
+     "clue": "A dangerous mood for a trader",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 7,
+     "answer": "HINDSIGHT",
+     "clue": "Perfect vision, after the fact",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 7,
+     "c": 3,
+     "answer": "RULES",
+     "clue": "PROTECT CAPITAL is the first of the five (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 7,
+     "c": 9,
+     "answer": "NYSE",
+     "clue": "Exchange that dates itself from the Buttonwood Agreement (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 8,
+     "c": 11,
+     "answer": "FADE",
+     "clue": "Sell into strength, say",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "NEWS",
+     "clue": "Its releases count as binary events (HB glossary)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "title": "No. 37: Market History",
+   "theme": "Market History",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "answer": "SUBPRIME",
+     "clue": "Type of mortgage behind the 2008 crisis",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "STAGFLATION",
+     "clue": "Inflation plus stagnation",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 5,
+     "c": 3,
+     "answer": "BUTTONWOOD",
+     "clue": "Tree the 1792 brokers' agreement is named for",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 2,
+     "answer": "WALLSTREET",
+     "clue": "Lower Manhattan address of the Big Board (2 words)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 10,
+     "c": 2,
+     "answer": "MEDIAN",
+     "clue": "Midpoint of a sorted list",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 11,
+     "c": 8,
+     "answer": "HABIT",
+     "clue": "What repetition builds",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "WRITER",
+     "clue": "The seller of an option",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 2,
+     "answer": "CRASH",
+     "clue": "What happened in 1929 and 1987",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "BLACKTUESDAY",
+     "clue": "Record-volume day of October 1929, by name (2 words)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 0,
+     "answer": "SOUTHSEA",
+     "clue": "1720 bubble company (2 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 12,
+     "answer": "NASDAQ",
+     "clue": "Exchange home to many big tech stocks",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 4,
+     "c": 4,
+     "answer": "FUD",
+     "clue": "Negative noise, in slang (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 7,
+     "c": 9,
+     "answer": "LEHMAN",
+     "clue": "Brothers whose 2008 bankruptcy shook markets",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 8,
+     "c": 3,
+     "answer": "ALERT",
+     "clue": "It tells you a level has been hit",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 8,
+     "c": 11,
+     "answer": "TULIP",
+     "clue": "Bulb at the center of the 1630s mania",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "title": "No. 38: The Market Calendar",
+   "theme": "The Market Calendar",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "GUIDANCE",
+     "clue": "Forecast that can move a stock more than the results",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 8,
+     "answer": "REKT",
+     "clue": "Destroyed by a trade, in slang",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 5,
+     "answer": "ZONE",
+     "clue": "Price moves from one to the next, says the HB (HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "answer": "SEASONALITY",
+     "clue": "A Tier 2 variable, per the HB (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "PCE",
+     "clue": "Personal consumption expenditures (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 10,
+     "c": 9,
+     "answer": "DUMP",
+     "clue": "What follows the pump",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 11,
+     "c": 0,
+     "answer": "YIELD",
+     "clue": "Bond return measure",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 5,
+     "answer": "TAXLOSS",
+     "clue": "___ harvesting: selling losers to offset gains",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "DIP",
+     "clue": "Pullback buyers wait for",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "CLOSINGBELL",
+     "clue": "Rung at 4:00 Eastern on the NYSE (2 words)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 8,
+     "answer": "REBALANCE",
+     "clue": "Reset a portfolio's mix",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 10,
+     "answer": "AFTERHOURS",
+     "clue": "When many companies release earnings (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 4,
+     "c": 2,
+     "answer": "SEPTEMBER",
+     "clue": "Ninth month",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 4,
+     "answer": "SANTA",
+     "clue": "Rally named for a December visitor",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 6,
+     "c": 0,
+     "answer": "EXPIRY",
+     "clue": "When an option's life ends",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 8,
+     "c": 12,
+     "answer": "TAPE",
+     "clue": "Old ticker strip",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "title": "No. 39: Trading Math",
+   "theme": "Trading Math",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 5,
+     "answer": "HOPE",
+     "clue": "What a losing trade runs on",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 2,
+     "c": 2,
+     "answer": "VARIANCE",
+     "clue": "Spread of results around the average",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "POSITIONSIZE",
+     "clue": "Core Trades cap it at 4% (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 7,
+     "c": 2,
+     "answer": "BASISPOINT",
+     "clue": "A rate move of 0.01% (2 words)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "BREAKEVEN",
+     "clue": "Point where a trade stops losing and starts making",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "DECAY",
+     "clue": "What theta measures",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 12,
+     "c": 7,
+     "answer": "MEAN",
+     "clue": "Price reverts to it, they say",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "PIN",
+     "clue": "Expiration ___: price stuck at a strike",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "CORRELATION",
+     "clue": "Statistic for whether two assets rise and fall together",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 0,
+     "answer": "SAMPLE",
+     "clue": "Subset of data",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 3,
+     "answer": "RATIO",
+     "clue": "Comparison of two numbers",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 1,
+     "c": 9,
+     "answer": "DEVIATION",
+     "clue": "Sigma measures the standard one",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 5,
+     "answer": "TICKER",
+     "clue": "Short code on the screen for a stock",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "BASE",
+     "clue": "Sideways stretch a stock launches from",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 9,
+     "c": 8,
+     "answer": "EDGE",
+     "clue": "In a Battlezone, trades are taken only at one, never the middle (HB glossary)",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "title": "No. 40: Trader Slang",
+   "theme": "Trader Slang",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 6,
+     "answer": "BEARISH",
+     "clue": "Like a put buyer's outlook (HB Ch 6)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 2,
+     "c": 6,
+     "answer": "LOW",
+     "clue": "An LCD's Trigger Candle marks the downtrend's ___ (HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "RUGPULL",
+     "clue": "Crypto scam where the builders vanish (2 words)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 5,
+     "c": 6,
+     "answer": "SELLOFF",
+     "clue": "Market-wide dump",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 2,
+     "answer": "TENDIES",
+     "clue": "Chicken-strip slang for profits",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 4,
+     "answer": "YOLO",
+     "clue": "Reckless all-in, in slang (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 9,
+     "answer": "EXIT",
+     "clue": "Stop or target, for one",
+     "theme": false
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 12,
+     "c": 2,
+     "answer": "SQUEEZE",
+     "clue": "Short covering rush",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "SMARTMONEY",
+     "clue": "Big funds, in retail talk (2 words)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "BULLISH",
+     "clue": "Like a call buyer's outlook (HB Ch 6)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 12,
+     "answer": "HODL",
+     "clue": "Crypto word for never selling",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 2,
+     "answer": "DEGEN",
+     "clue": "Short for degenerate, as traders say",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 4,
+     "answer": "DUMBMONEY",
+     "clue": "Small investors, in pro slang (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 2,
+     "c": 8,
+     "answer": "WHALE",
+     "clue": "Big fish, in market slang",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 4,
+     "c": 10,
+     "answer": "COPIUM",
+     "clue": "Slang for the excuses after a loss",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "FAKEOUT",
+     "clue": "False move that traps traders",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 7,
+     "c": 2,
+     "answer": "STONKS",
+     "clue": "Stocks, ironically",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 8,
+     "c": 7,
+     "answer": "EGO",
+     "clue": "Self-image a losing trade can bruise",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "title": "No. 41: The Method: Chapters 14 to 17",
+   "theme": "The Method: Chapters 14 to 17",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 3,
+     "answer": "VALUE",
+     "clue": "What it is worth",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 0,
+     "c": 9,
+     "answer": "SKEW",
+     "clue": "The volatility smile's tilt",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "MARKETMAKERS",
+     "clue": "Nesting exposes your intent to them (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 2,
+     "answer": "BLACKOUT",
+     "clue": "___ conditions: days with no new trades (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 8,
+     "c": 1,
+     "answer": "STICKSAVE",
+     "clue": "Stop triggered on a daily close, then price moves back beyond it next morning (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "OPEN",
+     "clue": "First print of the day",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 10,
+     "c": 5,
+     "answer": "SLIPPAGE",
+     "clue": "Allowable deviation from the target fill price (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "DRAWDOWN",
+     "clue": "The 50% ___ rule: after scaling, profit falls to half its high, close the rest (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 9,
+     "answer": "BIAS",
+     "clue": "Hindsight or confirmation, for one",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "EXTRAPOLATION",
+     "clue": "Straight line ___: projecting the current move on forever (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "SCALE",
+     "clue": "Sell part of your contracts to lock in profit and reduce risk (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 0,
+     "answer": "FOMC",
+     "clue": "No new trades on its announcement days (abbr., HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 4,
+     "answer": "VEGA",
+     "clue": "Implied volatility sensitivity measure",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 6,
+     "c": 12,
+     "answer": "RUNNERS",
+     "clue": "The final 1 to 4 contracts held after multiple scales (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 8,
+     "c": 2,
+     "answer": "THETA",
+     "clue": "Daily decay Greek",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 9,
+     "c": 0,
+     "answer": "BOND",
+     "clue": "It pays a coupon",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "title": "No. 42: Options",
+   "theme": "Options",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 0,
+     "answer": "STRADDLE",
+     "clue": "A call and a put with the same strike and expiration",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 1,
+     "c": 8,
+     "answer": "GAP",
+     "clue": "Pre-market ___ of 1% or more: a no-trade day (HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 2,
+     "c": 3,
+     "answer": "HOLDER",
+     "clue": "Long side of an option",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "TIMEVALUE",
+     "clue": "What theta erodes (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "CHAIN",
+     "clue": "Options ___: each line on it shows a bid and an ask (HB Ch 6)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 8,
+     "c": 0,
+     "answer": "OUTOFTHEMONEY",
+     "clue": "Put with a strike below the stock price (4 words)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "ETF",
+     "clue": "Basket that trades all day (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 10,
+     "c": 5,
+     "answer": "EUROPEAN",
+     "clue": "Style of most index options",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 12,
+     "c": 3,
+     "answer": "CONTRACTS",
+     "clue": "Runners are the last of these (HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "SELLTOCLOSE",
+     "clue": "How a long option is exited (3 words)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 1,
+     "c": 8,
+     "answer": "GREEKS",
+     "clue": "Option risk measures, as a group",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 12,
+     "answer": "UNDERLYING",
+     "clue": "Asset behind the option",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 3,
+     "c": 10,
+     "answer": "ASSIGNMENT",
+     "clue": "Risk that comes with writing an option",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 6,
+     "c": 3,
+     "answer": "IPO",
+     "clue": "Going public, for short",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 7,
+     "c": 7,
+     "answer": "FEAR",
+     "clue": "___ and greed index",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "title": "No. 43: Charts",
+   "theme": "Charts",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 3,
+     "answer": "DIVERGENCE",
+     "clue": "When an indicator and price disagree",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "VOLUME",
+     "clue": "Trading activity measure",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 6,
+     "answer": "UPTREND",
+     "clue": "Rising market",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 2,
+     "answer": "RESISTANCE",
+     "clue": "Ceiling on a chart",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 3,
+     "answer": "OVERSOLD",
+     "clue": "Due for a bounce, say the indicators",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "NET",
+     "clue": "___ profit",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 7,
+     "answer": "CANDLE",
+     "clue": "Open, high, low and close, drawn as one",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 0,
+     "answer": "CALM",
+     "clue": "Steady state of mind at the screen",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 4,
+     "answer": "REVERSAL",
+     "clue": "Turnaround in trend",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "DROP",
+     "clue": "Sharp move lower",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "DOUBLEBOTTOM",
+     "clue": "Bullish pattern shaped like a W (2 words)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "answer": "TRENDLINE",
+     "clue": "Sloped support you draw yourself",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 7,
+     "answer": "PUT",
+     "clue": "Protective option on shares",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 4,
+     "c": 5,
+     "answer": "TIMEFRAME",
+     "clue": "Part of every trade thesis, with entry, stop and target (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 12,
+     "answer": "RETEST",
+     "clue": "Second touch of a breakout level",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 7,
+     "c": 1,
+     "answer": "DENIAL",
+     "clue": "First stage of a bad trade's grief",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 7,
+     "c": 7,
+     "answer": "SEC",
+     "clue": "Regulator of US stock markets (abbr.)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "title": "No. 44: Trader Psychology",
+   "theme": "Trader Psychology",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 2,
+     "dir": "A",
+     "r": 0,
+     "c": 4,
+     "answer": "SPECTATOR",
+     "clue": "What you become once your capital is gone, says the HB (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "BID",
+     "clue": "The lower side of the spread",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 5,
+     "answer": "EUPHORIA",
+     "clue": "Top-of-the-market high",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "DISPOSITION",
+     "clue": "___ effect: named for selling winners too soon",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 6,
+     "c": 6,
+     "answer": "SLUMP",
+     "clue": "Extended decline",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "RISK",
+     "clue": "Potential loss",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 8,
+     "c": 4,
+     "answer": "ROUTINE",
+     "clue": "Pre-market checklist, say",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "HERD",
+     "clue": "___ mentality: following the crowd",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 3,
+     "answer": "SITONHANDS",
+     "clue": "It is PROTECTING CAPITAL, says the HB (3 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "DISCIPLINE",
+     "clue": "Self-control at the screen",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "CAPITULATION",
+     "clue": "Final surrender of the sellers",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 4,
+     "answer": "FOMO",
+     "clue": "What makes traders chase (abbr.)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 4,
+     "c": 10,
+     "answer": "NFP",
+     "clue": "Nonfarm payrolls, for short",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "SUNKCOST",
+     "clue": "Money already spent and gone, to an economist (2 words)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 7,
+     "c": 5,
+     "answer": "DOUBT",
+     "clue": "It creeps in after a string of losses",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 10,
+     "c": 9,
+     "answer": "BAR",
+     "clue": "Chart mark with ticks for the open and close",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "title": "No. 45: Market History",
+   "theme": "Market History",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "answer": "BIGBOARD",
+     "clue": "Nickname for the exchange on Wall Street (2 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 3,
+     "answer": "FLASHCRASH",
+     "clue": "Minutes-long market plunge of 2010 (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "LOT",
+     "clue": "Block of stock",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "BRETTONWOODS",
+     "clue": "New Hampshire meeting that created the IMF (2 words)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "OPENOUTCRY",
+     "clue": "Trading by shouting and hand signals in a pit (2 words)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 9,
+     "c": 2,
+     "answer": "BLACKMONDAY",
+     "clue": "Crash of October 19, 1987, by name (2 words)",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 11,
+     "c": 4,
+     "answer": "DOTCOM",
+     "clue": "Late-1990s internet boom and bust",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "HALT",
+     "clue": "What a circuit breaker causes",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "GOLDSTANDARD",
+     "clue": "System whose last tie to the dollar was cut in 1971 (2 words)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "FLOOR",
+     "clue": "Price level buyers defend",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 10,
+     "answer": "CAP",
+     "clue": "Upper limit, as on interest rates",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 4,
+     "c": 11,
+     "answer": "ASK",
+     "clue": "Seller's price, above the bid",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 8,
+     "c": 0,
+     "answer": "DUTCH",
+     "clue": "Nationality of an early stock company's founders",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 8,
+     "c": 11,
+     "answer": "MANIA",
+     "clue": "Crowd madness, in markets",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 9,
+     "c": 2,
+     "answer": "BELL",
+     "clue": "Opening or closing ___",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 7,
+     "answer": "MACD",
+     "clue": "Moving average convergence divergence (abbr.)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "title": "No. 46: The Market Calendar",
+   "theme": "The Market Calendar",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 2,
+     "answer": "JOBS",
+     "clue": "___ Friday: a monthly report day",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 1,
+     "c": 7,
+     "answer": "MONDAY",
+     "clue": "First trading day of the week",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 3,
+     "c": 10,
+     "answer": "FEE",
+     "clue": "Advisors gather assets because more assets means more of this, per the HB (HB Ch 2)",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 4,
+     "c": 0,
+     "answer": "EXDIVIDEND",
+     "clue": "Date a stock starts trading without its payout",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 6,
+     "c": 6,
+     "answer": "MINUTES",
+     "clue": "Record of the FOMC's talks",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "PREMARKET",
+     "clue": "Session before 9:30 Eastern",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 6,
+     "answer": "HALFDAY",
+     "clue": "Early close, as on the day after Thanksgiving (2 words)",
+     "theme": true
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 12,
+     "c": 0,
+     "answer": "ORDER",
+     "clue": "Instruction to buy or sell",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 0,
+     "answer": "WEEKEND",
+     "clue": "Saturday and Sunday",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "RATES",
+     "clue": "What the FOMC decides on",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 5,
+     "answer": "SPLIT",
+     "clue": "2-for-1 event",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 1,
+     "c": 8,
+     "answer": "OPENINGBELL",
+     "clue": "Rung at 9:30 Eastern (2 words)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 3,
+     "c": 3,
+     "answer": "WIN",
+     "clue": "Green trade",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "RSI",
+     "clue": "Wilder's oscillator (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 6,
+     "c": 2,
+     "answer": "YEAREND",
+     "clue": "Close of the books in December",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 7,
+     "c": 4,
+     "answer": "SUMMER",
+     "clue": "Season of slow trading",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 9,
+     "c": 11,
+     "answer": "BEAR",
+     "clue": "Animal that swipes down, in market lore",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "title": "No. 47: Trading Math",
+   "theme": "Trading Math",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 1,
+     "answer": "CHOP",
+     "clue": "Range-bound action that stops traders out both ways",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "A",
+     "r": 1,
+     "c": 5,
+     "answer": "COMPOUND",
+     "clue": "Like interest that earns interest",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "REWARD",
+     "clue": "Risk/___ ratio",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 7,
+     "answer": "HOUSE",
+     "clue": "___ money: winnings a gambler feels free to lose",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 1,
+     "answer": "RANDOMWALK",
+     "clue": "Theory that prices move unpredictably (2 words)",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "STATISTICS",
+     "clue": "Field that studies samples and spread",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "CASINO",
+     "clue": "Where roulette wheels spin",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 6,
+     "answer": "OUTLIER",
+     "clue": "Result well outside the usual range",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 1,
+     "answer": "ODDS",
+     "clue": "What a bookmaker sets",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "CBOE",
+     "clue": "Exchange behind the VIX (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "INDEX",
+     "clue": "The S&P 500, for one",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 8,
+     "answer": "PROBABILITY",
+     "clue": "Tilts the math in your favor over a large enough sample",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 3,
+     "c": 3,
+     "answer": "ANNUALIZED",
+     "clue": "Like a monthly gain restated for a full year",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 6,
+     "c": 12,
+     "answer": "RETURNS",
+     "clue": "Results, over time",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 7,
+     "c": 10,
+     "answer": "STRIKE",
+     "clue": "An option's set price",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "ALGO",
+     "clue": "Code that places orders without a human, for short",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "title": "No. 48: Trader Slang",
+   "theme": "Trader Slang",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 3,
+     "answer": "PUMP",
+     "clue": "First half of a scam",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 0,
+     "c": 10,
+     "answer": "CPI",
+     "clue": "Inflation print that can move the whole market (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "FALLINGKNIFE",
+     "clue": "Dangerous thing to catch in a sell-off (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "HOPIUM",
+     "clue": "What a stuck holder runs on, in slang",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 6,
+     "c": 10,
+     "answer": "MAY",
+     "clue": "Month after April",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 1,
+     "answer": "DEADCAT",
+     "clue": "___ bounce: relief that does not last (2 words)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 8,
+     "c": 9,
+     "answer": "RED",
+     "clue": "In the ___: losing money",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 0,
+     "answer": "LAMBO",
+     "clue": "When ___? A forum question",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 5,
+     "answer": "RALLY",
+     "clue": "Run-up",
+     "theme": true
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 5,
+     "answer": "PIT",
+     "clue": "Chicago trading ring",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 5,
+     "answer": "MOON",
+     "clue": "Go straight up, in slang",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 8,
+     "answer": "QUANT",
+     "clue": "Model builder on a trading desk",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 0,
+     "c": 11,
+     "answer": "PAPERHANDS",
+     "clue": "Seller who folds early, in slang (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "DIAMONDHANDS",
+     "clue": "Grip that never lets go, in meme talk (2 words)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 7,
+     "answer": "RETAIL",
+     "clue": "Everyday traders, collectively",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 9,
+     "c": 3,
+     "answer": "BULL",
+     "clue": "Charging statue near Wall Street",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "D",
+     "r": 10,
+     "c": 5,
+     "answer": "RIP",
+     "clue": "Violent move up, in trader talk",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "title": "No. 49: The Method: review",
+   "theme": "The Method: review",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 1,
+     "answer": "BUBBLE",
+     "clue": "Something that bursts, in markets",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 1,
+     "answer": "THETADECAY",
+     "clue": "Why no option is traded with less than thirty days left (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 4,
+     "c": 2,
+     "answer": "TILT",
+     "clue": "On ___: trading angry",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 6,
+     "answer": "CAPITAL",
+     "clue": "PROTECT it: first on every trade, every time (HB Ch 2)",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "NESTING",
+     "clue": "Never done: it exposes your intent to market makers (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "SPEEDBUMPS",
+     "clue": "Need at least 4% of open road clear of these before entry (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 11,
+     "c": 0,
+     "answer": "WICK",
+     "clue": "Thin line marking a candle's extreme",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 11,
+     "c": 9,
+     "answer": "DOJI",
+     "clue": "Small body, wicks above and below (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 17,
+     "dir": "A",
+     "r": 12,
+     "c": 4,
+     "answer": "FADE",
+     "clue": "Go against the crowd's move",
+     "theme": false
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "BETA",
+     "clue": "High-___ stock: one that swings harder than the market",
+     "theme": false
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 4,
+     "answer": "BATTLELINES",
+     "clue": "The entry and stop boundaries for every trade (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "PEAK",
+     "clue": "Where a double top forms",
+     "theme": false
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 7,
+     "answer": "DELTA",
+     "clue": "River mouth, or an option sensitivity",
+     "theme": false
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 12,
+     "answer": "RVALUE",
+     "clue": "Minimum 2.0, average closer to 2.5 (HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 0,
+     "answer": "RUN",
+     "clue": "Bank ___: everyone withdraws at once",
+     "theme": false
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 10,
+     "answer": "TIMESTOP",
+     "clue": "No first scale by day 3? Out on day 4 (2 words, HB glossary)",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 8,
+     "c": 7,
+     "answer": "QUOTE",
+     "clue": "Bid and ask, shown together",
+     "theme": false
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 9,
+     "c": 2,
+     "answer": "POC",
+     "clue": "Within 4% of entry? The trade is not taken (abbr., HB glossary)",
+     "theme": true
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "title": "No. 50: Options",
+   "theme": "Options",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 2,
+     "answer": "WORTHLESS",
+     "clue": "Out of the money at expiry",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "A",
+     "r": 2,
+     "c": 0,
+     "answer": "COVEREDCALL",
+     "clue": "Shares owned, with an option sold against them (2 words)",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 2,
+     "answer": "INTRINSIC",
+     "clue": "___ value: what remains at expiration",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "NYSE",
+     "clue": "Big Board, for short",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 8,
+     "c": 5,
+     "answer": "STRANGLE",
+     "clue": "An out-of-the-money call and put with the same expiration",
+     "theme": true
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "LOSS",
+     "clue": "Absolute ___: capped at 25% (HB glossary)",
+     "theme": false
+    },
+    {
+     "n": 16,
+     "dir": "A",
+     "r": 12,
+     "c": 4,
+     "answer": "AMERICAN",
+     "clue": "Style of most US stock options",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 3,
+     "answer": "OPENINTEREST",
+     "clue": "Count of live option positions (2 words)",
+     "theme": true
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "ROLL",
+     "clue": "Close and reopen further out",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 12,
+     "answer": "EXERCISE",
+     "clue": "What a holder does with a valuable option at expiration",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 5,
+     "answer": "EXTRINSIC",
+     "clue": "___ value: what theta eats",
+     "theme": true
+    },
+    {
+     "n": 7,
+     "dir": "D",
+     "r": 2,
+     "c": 9,
+     "answer": "LIMIT",
+     "clue": "Ceiling you set on what you pay",
+     "theme": false
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 5,
+     "c": 0,
+     "answer": "LONG",
+     "clue": "The opposite of short",
+     "theme": false
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 8,
+     "c": 7,
+     "answer": "RHO",
+     "clue": "Greek letter after pi",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 8,
+     "c": 10,
+     "answer": "GAMMA",
+     "clue": "The Greek for how fast delta changes as the stock moves",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "BODY",
+     "clue": "What a doji has very little of (HB glossary)",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "title": "No. 51: Charts",
+   "theme": "Charts",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 4,
+     "dir": "A",
+     "r": 1,
+     "c": 0,
+     "answer": "PRICEACTION",
+     "clue": "Chart reading without indicators (2 words)",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "TAX",
+     "clue": "IRS bill",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 7,
+     "answer": "DAILY",
+     "clue": "One-day chart setting",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 6,
+     "answer": "RANGE",
+     "clue": "Sideways band price trades in",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "A",
+     "r": 6,
+     "c": 0,
+     "answer": "FUD",
+     "clue": "What holders call bad news, in slang (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 8,
+     "c": 8,
+     "answer": "REKT",
+     "clue": "Gamer slang for a blown account",
+     "theme": false
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 9,
+     "c": 1,
+     "answer": "FLAG",
+     "clue": "Banner, or a brief pause after a surge",
+     "theme": true
+    },
+    {
+     "n": 14,
+     "dir": "A",
+     "r": 10,
+     "c": 8,
+     "answer": "TAPE",
+     "clue": "Read the ___",
+     "theme": false
+    },
+    {
+     "n": 15,
+     "dir": "A",
+     "r": 12,
+     "c": 3,
+     "answer": "DOWNTREND",
+     "clue": "Lower highs and lower lows, taken together",
+     "theme": true
+    },
+    {
+     "n": 1,
+     "dir": "D",
+     "r": 0,
+     "c": 1,
+     "answer": "BREAKOUT",
+     "clue": "Escape from consolidation",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 6,
+     "answer": "PCE",
+     "clue": "Core ___: the Fed's inflation focus (abbr.)",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 0,
+     "c": 9,
+     "answer": "MOVINGAVERAGE",
+     "clue": "Smoothed price line (2 words)",
+     "theme": true
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 1,
+     "c": 4,
+     "answer": "ENGULFING",
+     "clue": "Candle whose body covers the whole prior body",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "D",
+     "r": 4,
+     "c": 6,
+     "answer": "BREAKDOWN",
+     "clue": "A floor on the chart giving way",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "D",
+     "r": 8,
+     "c": 11,
+     "answer": "TREND",
+     "clue": "Up, down or sideways",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "D",
+     "r": 9,
+     "c": 1,
+     "answer": "FILL",
+     "clue": "Execution at your price",
+     "theme": false
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "title": "No. 52: Trader Psychology",
+   "theme": "Trader Psychology",
+   "difficulty": "Hard",
+   "size": 13,
+   "words": [
+    {
+     "n": 1,
+     "dir": "A",
+     "r": 0,
+     "c": 5,
+     "answer": "TICKER",
+     "clue": "___ symbol",
+     "theme": false
+    },
+    {
+     "n": 7,
+     "dir": "A",
+     "r": 3,
+     "c": 0,
+     "answer": "LOSSAVERSION",
+     "clue": "Kahneman and Tversky bias (2 words)",
+     "theme": true
+    },
+    {
+     "n": 8,
+     "dir": "A",
+     "r": 5,
+     "c": 0,
+     "answer": "PIN",
+     "clue": "Hold price at a strike into expiry",
+     "theme": false
+    },
+    {
+     "n": 9,
+     "dir": "A",
+     "r": 5,
+     "c": 8,
+     "answer": "RULES",
+     "clue": "Written limits for trading",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "A",
+     "r": 7,
+     "c": 0,
+     "answer": "ANCHORING",
+     "clue": "Bias toward the first price you saw",
+     "theme": true
+    },
+    {
+     "n": 12,
+     "dir": "A",
+     "r": 10,
+     "c": 0,
+     "answer": "HINDSIGHT",
+     "clue": "It makes every setup look obvious",
+     "theme": true
+    },
+    {
+     "n": 13,
+     "dir": "A",
+     "r": 12,
+     "c": 5,
+     "answer": "GAMBLING",
+     "clue": "Trading without an R-Value, says the HB (HB Ch 1)",
+     "theme": true
+    },
+    {
+     "n": 2,
+     "dir": "D",
+     "r": 0,
+     "c": 7,
+     "answer": "CHART",
+     "clue": "Map of price",
+     "theme": false
+    },
+    {
+     "n": 3,
+     "dir": "D",
+     "r": 1,
+     "c": 1,
+     "answer": "EMOTION",
+     "clue": "Fear or greed, for one",
+     "theme": true
+    },
+    {
+     "n": 4,
+     "dir": "D",
+     "r": 1,
+     "c": 3,
+     "answer": "CASH",
+     "clue": "King, in an old market saying",
+     "theme": false
+    },
+    {
+     "n": 5,
+     "dir": "D",
+     "r": 2,
+     "c": 5,
+     "answer": "OVERTRADING",
+     "clue": "Churning your own account",
+     "theme": true
+    },
+    {
+     "n": 6,
+     "dir": "D",
+     "r": 2,
+     "c": 10,
+     "answer": "COOLDOWN",
+     "clue": "Time away from the screen after a hit",
+     "theme": true
+    },
+    {
+     "n": 9,
+     "dir": "D",
+     "r": 5,
+     "c": 8,
+     "answer": "REGRET",
+     "clue": "Feeling that fuels chasing a loss",
+     "theme": true
+    },
+    {
+     "n": 10,
+     "dir": "D",
+     "r": 5,
+     "c": 12,
+     "answer": "STRESS",
+     "clue": "Smaller size reduces it",
+     "theme": true
+    },
+    {
+     "n": 11,
+     "dir": "D",
+     "r": 7,
+     "c": 0,
+     "answer": "ALPHA",
+     "clue": "What active managers claim to deliver",
+     "theme": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<title>PC The Drills: review</title>
+<link rel="icon" href="media/brand/icon-drills-192.png">
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<link rel="stylesheet" href="assets/app.css">
+<style>
+/* PC The Drills, reviewed from the desktop course app (Av, 3 Nov): the
+   iPhone app on the left in phone format, review fields on the right.
+   The frame runs the same app.html the iPhone opens, so both change
+   together. Notes save to course/dev/edits/drills-review.json. */
+body { margin: 0; background: #0e0e0e; }
+.rv { display: grid; grid-template-columns: 410px minmax(0, 1fr); gap: 44px; max-width: 1440px; margin: 0 auto; padding: 24px 32px 80px; }
+.rv-phone { position: sticky; top: 16px; align-self: start; }
+.rv-phone .frame { width: 390px; height: 844px; border: 2px solid var(--ink); background: #000; overflow: hidden; }
+.rv-date { flex-wrap: wrap; align-items: center; } .rv-date label { font-size: 14px; color: var(--dim); } .rv-date input { font: inherit; }
+.rv-phone iframe { width: 390px; height: 844px; border: 0; display: block; }
+.rv-bar { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.rv-bar .btn { font-size: 13px; padding: 7px 10px; }
+@media (max-height: 1000px) { .rv-phone .frame { zoom: .86; } .rv { grid-template-columns: 340px minmax(0, 1fr); } }
+.rv-main { min-width: 0; max-width: 860px; }
+.back { font-size: 14px; color: var(--dim); text-decoration: none; }
+.kick { font: 700 12px var(--display); letter-spacing: .2em; color: var(--red); margin-top: 14px; }
+.rv-main h1 { font-size: 32px; margin: 6px 0 6px; }
+.lede { font-size: 16px; color: var(--dim); margin: 0; }
+.panel { margin: 26px 0 0; border-top: 2px solid var(--ink); padding-top: 12px; }
+.panel h2 { font-size: 20px; margin: 0 0 4px; }
+.panel .sub { color: var(--dim); font-size: 14px; margin: 0 0 10px; }
+.where { font: 500 13px var(--mono); color: var(--ink); background: #000; border: 1px solid var(--line); padding: 8px 10px; margin: 0 0 8px; min-height: 18px; }
+textarea.rv-ta { width: 100%; box-sizing: border-box; background: #000; color: var(--ink); border: 1px solid var(--line); padding: 10px 12px; font: 15px/1.5 Inter, sans-serif; resize: vertical; }
+textarea.rv-ta:focus { outline: none; border-color: var(--red); }
+textarea.tall { min-height: 220px; }
+textarea.mid { min-height: 90px; }
+.row { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
+.saved { font-size: 12px; color: var(--dim); }
+.snotes { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.snotes li { border-left: 3px solid var(--red); padding: 2px 0 2px 12px; }
+.snotes .w { font: 500 12px var(--mono); color: var(--dim); }
+.snotes p { margin: 3px 0 0; white-space: pre-wrap; }
+.snotes button { all: unset; cursor: pointer; font-size: 12px; color: var(--dim); text-decoration: underline; margin-left: 10px; }
+.toc { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+.toc a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.sec { margin: 30px 0 0; border-top: 1px solid var(--line); padding-top: 14px; }
+.sec-head { display: grid; grid-template-columns: 1fr 64px; gap: 14px; align-items: start; }
+.sec-head h3 { font-size: 20px; margin: 0; }
+.sec-head p { color: var(--dim); margin: 4px 0 8px; font-size: 14px; }
+.sec-head .stamp-box { width: 64px; }
+details.drills { margin: 10px 0 0; }
+details.drills summary { cursor: pointer; font-size: 14px; color: var(--dim); }
+.dr { border-top: 1px solid var(--line); padding: 14px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; }
+.dr h4 { font-size: 17px; margin: 0; grid-column: 1 / -1; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.dr h4 small { font: 500 12px var(--mono); color: var(--dim); }
+.dr .meta { font-size: 14px; color: var(--dim); }
+.dr .meta b { color: var(--ink); font-weight: 600; }
+.dr .meta blockquote { margin: 8px 0 0; padding-left: 12px; border-left: 3px solid var(--red); color: var(--ink); font-size: 14px; }
+.dr .sample { font-size: 14px; }
+.dr .sample .q { font-weight: 600; margin: 0 0 6px; }
+.dr .sample ol { margin: 0; padding-left: 22px; }
+.dr .sample li.right { color: #7fbf8c; font-weight: 700; }
+.dr .sample li.right::after { content: "  ✓ answer"; font-weight: 500; font-size: 12px; }
+.dr .sample .ex, .dr .sample .fixed { color: var(--dim); font-size: 12px; margin: 6px 0 0; }
+.dr .sample .kitbox { pointer-events: none; }
+.dr .sample .kitbox .btn { font-size: 13px; padding: 7px 9px; }
+.dr .acts { grid-column: 1 / -1; display: flex; gap: 8px; }
+.dr .acts .btn, .sec-head .btn { font-size: 13px; padding: 6px 10px; }
+@media (max-width: 1050px) { .rv { grid-template-columns: 1fr; } .rv-phone { position: static; } .dr { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="rv">
+  <div class="rv-phone">
+    <div class="frame"><iframe id="phone" title="PC The Drills, the iPhone app"></iframe></div>
+    <div class="rv-bar">
+      <button class="btn" id="go-home">Drills</button>
+      <button class="btn" id="go-prog">Progress</button>
+      <button class="btn" id="go-welcome">Welcome</button>
+      <button class="btn" id="reload">Reload</button>
+      <button class="btn" id="go-review">Review</button>
+    </div>
+    <!-- Spaced review, drafts only: open the app as if it were another day. -->
+    <div class="rv-bar rv-date">
+      <label>Pretend today is <input type="date" id="rv-today"></label>
+      <button class="btn" id="rv-plus3">+3 days</button><button class="btn" id="rv-plus7">+7</button><button class="btn" id="rv-plus28">+28</button><button class="btn" id="rv-real">Real date</button>
+      <p class="sub" id="rv-note" hidden>The date only takes in preview: open the course home with ?preview first.</p>
+    </div>
+  </div>
+  <main class="rv-main">
+    <a class="back" href="index.html">‹ Course home</a>
+    <div class="kick">PC THE DRILLS · REVIEW</div>
+    <h1>The iPhone drill app</h1>
+    <p class="lede">Use the app on the left as on the phone. Take notes on the right as you go. Everything saves as you type.</p>
+
+    <section class="panel">
+      <h2>Note on this screen</h2>
+      <p class="sub">The note is stamped with what the phone shows when you add it.</p>
+      <div class="where" id="where"></div>
+      <textarea class="rv-ta mid" id="screen-note" placeholder="What is wrong, unclear or good on this screen?"></textarea>
+      <div class="row"><button class="btn primary" id="add-note">Add note</button><span class="saved" id="screen-saved"></span></div>
+      <ul class="snotes" id="snotes"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Notes</h2>
+      <p class="sub">Anything about the app as a whole.</p>
+      <textarea class="rv-ta tall" data-key="general" placeholder="General notes"></textarea>
+      <div class="saved"></div>
+    </section>
+
+    <section class="panel">
+      <h2>By section</h2>
+      <p class="sub">A notes box for each section. "The drills" opens each drill's source, rule and a sample question with the answer marked.</p>
+      <nav class="toc" id="toc"></nav>
+      <div id="secs"></div>
+    </section>
+  </main>
+</div>
+<script>
+(() => {
+  const phone = document.getElementById("phone");
+  const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+  // Same origin, same storage as the app, so this page must not mark the
+  // welcome as seen: the installed app would lose its title page. ?skip opens
+  // the frame on the drills; the Welcome button shows the welcome on demand.
+  phone.src = "app.html?skip";
+  const go = hash => { const w = phone.contentWindow; if (w.location.hash === hash) w.dispatchEvent(new w.HashChangeEvent("hashchange")); else w.location.hash = hash; };
+  document.getElementById("go-home").onclick = () => { phone.src = "app.html?skip"; };
+  document.getElementById("go-prog").onclick = () => go("#p");
+  document.getElementById("go-welcome").onclick = () => { phone.src = "app.html?welcome"; };
+  document.getElementById("reload").onclick = () => phone.contentWindow.location.reload();
+  // Spaced review dev date (drafts only): the phone opens on the Review tab as of that day.
+  const day = document.getElementById("rv-today"), iso = d => [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, "0")).join("-");
+  const asOf = v => { phone.src = "app.html" + (v ? "?today=" + v : "") + "#r"; document.getElementById("rv-note").hidden = !v || !!localStorage.getItem("pc:draft/locksOff"); };
+  const shift = n => { const d = day.value ? new Date(day.value + "T12:00") : new Date(); d.setDate(d.getDate() + n); day.value = iso(d); asOf(day.value); };
+  day.onchange = () => asOf(day.value);
+  document.getElementById("rv-plus3").onclick = () => shift(3);
+  document.getElementById("rv-plus7").onclick = () => shift(7);
+  document.getElementById("rv-plus28").onclick = () => shift(28);
+  document.getElementById("rv-real").onclick = () => { day.value = ""; asOf(""); };
+  document.getElementById("go-review").onclick = () => asOf(day.value);
+
+  // ------------------------------------------------------------ notes
+  let notes = { general: "", sections: {}, screens: [] }, timer;
+  const flash = (t) => document.querySelectorAll(".saved").forEach(s => { if (s.dataset.dirty) { s.textContent = t; if (t === "Saved") delete s.dataset.dirty; } });
+  const save = () => { clearTimeout(timer); timer = setTimeout(() => fetch("/dev-save/drills-review", { method: "POST", body: JSON.stringify(notes) }).then(r => flash(r.ok ? "Saved" : "Not saved: is the course server running?")).catch(() => flash("Not saved: is the course server running?")), 500); };
+  const field = (ta, get, set) => { ta.value = get() || ""; ta.addEventListener("input", () => { set(ta.value); const s = ta.nextElementSibling || ta.parentElement.querySelector(".saved"); if (s) { s.dataset.dirty = 1; s.textContent = "Saving"; } save(); }); };
+
+  // What the phone shows: the tab, the section, the drill and its question.
+  function where() {
+    try {
+      const d = phone.contentDocument; if (!d) return "";
+      const wl = d.querySelector(".wl"); if (wl) { const t = wl.querySelector("h1"); return "Welcome · " + (t ? t.textContent : "Title page"); }
+      const head = d.querySelector(".tr-head .label"), q = d.querySelector(".tr-prompt"), done = d.querySelector(".tr-done .label");
+      if (head) return head.textContent + (q ? " · " + q.textContent.slice(0, 90) : "");
+      if (done) return done.textContent + " · result";
+      const tab = d.querySelector(".app-tabs .on"), t = d.querySelector(".app-modtitle");
+      return [tab && tab.textContent, t && t.textContent !== (tab && tab.textContent) ? t.textContent : null].filter(Boolean).join(" · ");
+    } catch (e) { return ""; }
+  }
+  const whereBox = document.getElementById("where");
+  setInterval(() => { const w = where(); if (whereBox.textContent !== w) whereBox.textContent = w; }, 500);
+  const stamp = () => { const t = new Date(); return t.toLocaleDateString("en-GB", { day: "numeric", month: "short" }) + " " + t.toTimeString().slice(0, 5); };
+  function paintScreens() {
+    const ul = document.getElementById("snotes");
+    ul.replaceChildren(...notes.screens.map((n, i) => h("li", {}, h("span", { class: "w", text: `${n.at} · ${n.where}` }), h("button", { text: "Delete", onclick: () => { notes.screens.splice(i, 1); paintScreens(); save(); } }), h("p", { text: n.text }))).reverse());
+  }
+  document.getElementById("add-note").onclick = () => {
+    const ta = document.getElementById("screen-note"), text = ta.value.trim(); if (!text) return ta.focus();
+    notes.screens.push({ at: stamp(), where: where() || "App", text }); ta.value = "";
+    const s = document.getElementById("screen-saved"); s.dataset.dirty = 1; s.textContent = "Saving";
+    paintScreens(); save();
+  };
+
+  // ------------------------------------------------------------ drills, to read
+  function sample(d, host) {
+    host.replaceChildren();
+    let it = null;
+    if (d.kind === "bank") { const x = d.items[Math.floor(Math.random() * d.items.length)]; it = { prompt: x.prompt, options: x.options, answer: x.answer }; }
+    else for (let t = 0; t < 40 && !it; t++) { try { it = d.make({ keys: new Set(), windows: [] }); } catch (e) { it = null; } }
+    if (!it) { host.append(h("p", { class: "ex", text: "No sample this time. Press Another sample." })); return; }
+    host.append(h("p", { class: "q", text: it.prompt }));
+    if (it.options) {
+      const f = it.fmt || String, ans = [].concat(it.answer).map(f);
+      host.append(h("ol", {}, it.options.map(o => h("li", { class: ans.includes(f(o)) ? "right" : "", text: f(o) }))));
+      if (it.options.length < 4) host.append(h("p", { class: "fixed", text: `${it.options.length} options: a fixed choice by design.` }));
+      if (it.explain) host.append(h("p", { class: "ex", text: it.explain }));
+    } else if (it.render) {
+      const k = h("div", { class: "kitbox app" }); host.append(k);
+      it.render(k, () => {});
+      if (it.reveal) { k.querySelectorAll(".opts:not(.kit-sure) button").forEach(b => { if (b.textContent === it.reveal) b.classList.add("right"); }); host.append(h("p", { class: "fixed", text: "Answer: " + it.reveal + "." })); }
+      else host.append(h("p", { class: "fixed", text: "Drawn drill: play it in the phone to answer." }));
+    }
+  }
+
+  let built = false;
+  function build() {
+    if (built) return;
+    const W = phone.contentWindow; let App, St, T;
+    try { App = W.eval("App"); St = W.eval("Stamps"); T = W.eval("Trainer"); } catch (e) { return setTimeout(build, 200); }
+    if (!App || !App.all().length) return setTimeout(build, 200);
+    built = true;
+    const toc = document.getElementById("toc"), secs = document.getElementById("secs");
+    App.SECTIONS.forEach(sc => {
+      const ds = App.inSection(sc.id);
+      toc.append(h("a", { href: "#sec-" + sc.id, text: `${sc.title} (${ds.length})` }));
+      const sb = h("div", { class: "stamp-box" }); sb.append(St.make({ top: "PC THE DRILLS", bottom: sc.short + " · COMPLETE", small: "SECTION", center: sc.code, animate: false }));
+      const ta = h("textarea", { class: "rv-ta mid", placeholder: `Notes on ${sc.title}` });
+      const list = h("details", { class: "drills" }, h("summary", { text: `The drills (${ds.length})` }));
+      list.addEventListener("toggle", () => {
+        if (!list.open || list.dataset.done) return; list.dataset.done = 1;
+        ds.slice().sort((a, b) => String(a.module).localeCompare(String(b.module)) || String(a.chapter).localeCompare(String(b.chapter), undefined, { numeric: true })).forEach(d => {
+          const host = h("div", { class: "sample" });
+          list.append(h("div", { class: "dr" },
+            h("h4", {}, d.title, h("small", { text: `Module ${d.module} · Chapter ${d.chapter} · ${d.count} questions · pass at ${Math.ceil(d.count * T.GATE)}` })),
+            h("div", { class: "meta" }, h("div", {}, h("b", { text: "Source: " }), d.source || ""), d.blurb ? h("div", { text: d.blurb }) : null,
+              d.rule ? h("blockquote", { text: d.rule }) : null, d.hint ? h("div", { style: "margin-top:8px" }, h("b", { text: "Insider info: " }), d.hint) : null),
+            host,
+            h("div", { class: "acts" }, h("button", { class: "btn primary", text: "Play in phone", onclick: () => go("#d=" + d.id) }), h("button", { class: "btn", text: "Another sample", onclick: () => sample(d, host) }))));
+          sample(d, host);
+        });
+      });
+      secs.append(h("div", { class: "sec", id: "sec-" + sc.id },
+        h("div", { class: "sec-head" }, h("div", {}, h("h3", { text: sc.title }), h("p", { text: sc.blurb }),
+          h("button", { class: "btn", text: "Open in phone", onclick: () => go("#s=" + sc.id) })), sb),
+        h("div", { style: "margin-top:10px" }, ta, h("div", { class: "saved" })), list));
+      field(ta, () => notes.sections[sc.id], v => { notes.sections[sc.id] = v; });
+    });
+  }
+
+  fetch("dev/edits/drills-review.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(n => {
+    notes = Object.assign({ general: "", sections: {}, screens: [] }, n || {});
+    field(document.querySelector('[data-key="general"]'), () => notes.general, v => { notes.general = v; });
+    paintScreens();
+    build();
+  });
+})();
+</script>
+</body>
+</html>

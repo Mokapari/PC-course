@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 1 review: content, video, finish</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (31 Oct): the Module 1 content review, what top tier
+     video needs, and the professional finish list. Filter by who acts;
+     notes save to edits/review-m1.json. */
+  .wrap { max-width: 1280px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 8px; }
+  .filters button { font: 600 12px var(--display); letter-spacing: .1em; text-transform: uppercase; background: none; color: inherit;
+    border: 1px solid var(--line); padding: 8px 14px; cursor: pointer; }
+  .filters button.on { background: var(--ink); color: var(--black); border-color: var(--ink); }
+  .sec { border-top: 2px solid var(--ink); margin-top: 48px; padding-top: 12px; }
+  .sec > h2 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+  .sec > p { font-size: 17px; max-width: 70ch; color: var(--dim); }
+  .item { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; padding: 24px 0; border-top: 1px solid var(--line); }
+  .item h3 { font-size: 20px; font-weight: 700; margin: 0 0 8px; }
+  .item .n { font: 700 13px var(--mono); color: var(--dim); margin-right: 10px; }
+  .item p { font-size: 17px; line-height: 1.55; margin: 0 0 10px; max-width: 68ch; }
+  .item .rec { font-weight: 700; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tags span { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--line); padding: 3px 8px; }
+  .tags .decide { border-color: var(--red); color: var(--red); }
+  .tags .done { border-color: var(--ink); }
+  .notes textarea { min-height: 110px; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  .item.hide, .sec.hide { display: none; }
+  @media (max-width: 860px) { .item { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · for Av, 31 Oct</div><h1>Module 1 review</h1>
+    <p class="lede">Measured against your brief: the HB is the course, the course complements it without giving it all away, its value is practice, each module should feel worth at least $99, no WB exercise is repeated, and the app is drill training. Nothing has been changed yet. Each item says who acts. Notes save on their own to <code>course/dev/edits/review-m1.json</code>.</p></div>
+  <div class="filters" id="filters"></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+// Sections: [key, title, intro, items]; item: [title, who, text, recommendation, tags]
+// who: decide (Av decides), claude (I do it once you say go), av (you do it), later (noted for later), keep (works, keep it)
+const SECTIONS = [
+["content", "Module 1 content",
+ "Read: OUTLINE.md, the research reports (Course chapter value, Course teaching and structure), section 1 of learning.md, every part of Ch 1 to 4 and the module pieces as built, and the HB coverage report. The shape is right and the decision tools are strong. What holds it back from top tier is repetition, easy questions, and covering too much of the book.",
+[
+["The decision tools are the course's value: keep them and lead with them", "keep",
+ "Trade plan builder (grows each chapter), The road, Two traders, Draw the recovery, Chart replay, Spot the difference, One hundred trades, Decision then outcome, Which system ends higher, Find the feeling. Each makes the student decide something a book cannot ask them to decide. The research puts the value of a chapter exactly here: worked cases, finishable drills, specific feedback.",
+ "Recommended: name these on each module page with counts the buyer can check (for example, 4 trade plans, 3 chart replays, 120 drill answers). This is where the $99 feel comes from.",
+ ["value", "all chapters"]],
+["The course walks through most of each HB chapter", "decide",
+ "The word-for-word ceiling holds at 20%, but the course touches 66% of Module 1's HB paragraphs (Ch 1: 79%). In your words or his, it still covers nearly the whole chapter, so the book has little left to give. Pages also carry 30% verbatim HB once videos and exercises are counted (the 20% counts each HB word once).",
+ "Recommended: aim for about half of each chapter's paragraphs. Teach the rule and its use; leave his stories, examples and the second half of each argument to the book (the 'The book has more' list already points there). I would mark which cards to cut, chapter by chapter, for your OK.",
+ ["give-away", "coverage"]],
+["The same question appears up to four times", "claude",
+ "238 of 370 different questions appear more than once in Module 1. Ch 4's 'Three winners in a row' is in Before You Begin, Practice, the Chapter test and the Module test, word for word. Coming back to an idea is good (spaced retrieval), but the same wording tests whether the student remembers the item, not the idea, and it makes the module feel padded.",
+ "Recommended: keep the spacing, write a new situation each time the rule returns. Tests use only questions the student has not seen.",
+ ["repetition", "tests"]],
+["Tests lean on filling in his exact words", "claude",
+ "Each chapter test opens with fill-in-the-blank lines from the HB, and the same 14 Ch 1 lines come back in Ch 2's Before You Begin and the Module test. That tests memory of wording and puts more HB text on the page.",
+ "Recommended: one or two fill-ins per chapter, kept for the signature rules. The rest become Apply and Judge items: a situation, a decision.",
+ ["tests", "give-away"]],
+["Wrong answers that give the right one away", "claude",
+ "Many questions have a wrong option nobody would pick: 'To tell your friends', 'Regulators require them', 'Finding a calm market', 'Experienced traders have no feelings'. A student gets them right without learning anything, and top tier courses never do this.",
+ "Recommended: rebuild every wrong option from a real beginner belief the HB names: chasing, averaging down, sizing up after a win, trusting the story, loosening the rules. All three options should look reasonable to someone who has not read the chapter.",
+ ["question quality"]],
+["Some explanations quote the wrong line", "claude",
+ "Ch 1 P3: the question about who makes most of the daily volume explains itself with 'The story does not matter'. Ch 1 Practice: 'Run the numbers anyway' explains itself with 'How confident I am that I am going to make money', which reads backwards out of context.",
+ "Recommended: I check every explanation line in Module 1 against its question and fix the ones that do not answer it.",
+ ["accuracy"]],
+["$SOH is an answer before it is taught", "claude",
+ "Before You Begin's third question has 'Buy a whole lot of $SOH' as the right answer. A new student does not know $SOH yet; it is taught in P1, card 4.",
+ "Recommended: in Before You Begin the option reads 'Do nothing: sit on your hands'. $SOH appears once it has been taught.",
+ ["coherence"]],
+["Two lists of steps in Ch 1, not connected", "decide",
+ "P2 teaches the routine he runs for every single trade (five numbered steps, ending in the R-Value). P4 teaches the six logic steps (PROTECT CAPITAL, stop, target, timeframe, binary events, index). Both are in the HB. A student will ask which one is the process.",
+ "Recommended: one short card in P4 showing how the two fit: the five steps are how he works the chart, the six logic steps are the checks every trade must pass. Books win, so the card is marked as the course's reading; I would draft it for your OK.",
+ ["coherence", "books win"]],
+["Ch 1 plan builder uses a rule from Ch 18", "claude",
+ "The builder's earnings check quotes 'Must not have earnings in the next 8 days', which is from HB Ch 18 (the pre-screens). Ch 1's own rule is to find the binary events inside your timeframe. The student meets a rule 17 chapters early, and the two read as different rules.",
+ "Recommended: Ch 1 uses the Ch 1 wording. The 8-day pre-screen arrives at Ch 18.",
+ ["coherence"]],
+["Show the student their own gain", "claude",
+ "Before You Begin asks a gut-check question and a self-rating. Nothing shows them back. The research is clear that effortful practice feels like poorer learning, so the most valuable chapters risk being rated lowest unless the gain is visible.",
+ "Recommended: at the end of each chapter, 'Then and now': their Before You Begin answer beside their test answer on the same skill, plus the running count of correct reads. Their own record, never a trading result.",
+ ["value", "small build"]],
+["Chapter length does not match the plan", "decide",
+ "Before You Begin says 45 to 60 minutes. The outline you chose (option A, lean) set intro chapters at about 35 minutes and 30 to 35 graded answers. Ch 1 has 107 questions, Ch 2 151.",
+ "Recommended: cutting the repeats and the extra fill-ins brings each chapter close to 40 minutes. Then the page says what is true.",
+ ["length"]],
+["WB overlap still to clear", "claude",
+ "The overlap check finds 8-word runs shared with the WB only: Ch 1 14, Ch 3 11, module pieces 12, and 139 in the app's drills. Some will be HB lines the WB also quotes; any that come from a WB exercise break 'no WB exercises repeated'.",
+ "Recommended: I go through each run, list any that come from a WB exercise, and rewrite them.",
+ ["WB", "app"]],
+["Module 1 is free: still the plan?", "decide",
+ "The outline makes Orientation and Module 1 free, then $99 a module for Modules 2 to 6, or $395 for all. The research supports a free first module at exactly the paid standard, ending with something the student keeps (their pre-trade page, the drills passed) and a plain preview of Module 2.",
+ "Recommended: yes, keep Module 1 free and build it to the $99 standard, since it is the sample every buyer judges the rest by.",
+ ["pricing"]],
+["Framing lines tied to each chapter's theme", "claude",
+ "The module brief carries framing lines (\"On the calendar this is days 1 to 30: no trading\", \"About four hours of work\") written as general copy.",
+ "Decided (Av, 31 Oct): each chapter gets a framing line tied to its theme, and the brief's lines tie to its chapters. Rewritten in the Module 1 rework.",
+ ["copy"]],
+]],
+["video", "Video: what top tier needs",
+ "15 videos exist for Module 1 (Ch 1 p1 to p4, Ch 2 p1 to p5, Ch 3 p1 to p3, Ch 4 p1 to p3): animated scenes with a stand-in macOS voice. The scripts and scenes are done; the voice is not his.",
+[
+["Your voice on all 15", "av",
+ "The stand-in voice is the biggest gap between this and a top tier course. Review research: the instructor's presence is what raises satisfaction. The scripts are written in his voice already.",
+ "What it takes: a quiet room, a decent USB microphone, one take per video read from the script page. About 2 to 4 hours for Module 1. Then I mark the cue times and the scenes follow your timing.",
+ ["voice"]],
+["His voice over video, never his face", "keep",
+ "Decided (Av, 31 Oct): no clip of him on camera. Top tier here means strong video content (charts, diagrams, motion) carrying his recorded voice.",
+ "After content and scripts are set.",
+ ["presence"]],
+["A motion pass on the scenes", "claude",
+ "Scenes cut and hold. Top tier video moves between ideas: consistent transitions, title and end cards from one system, the new Night grid type.",
+ "Recommended: once your voice is in, one pass over all 15 so the movement follows your timing. Not before, or it is done twice.",
+ ["after voice"]],
+["Captions, off by default", "claude",
+ "The research supports captions available but off, and narration over the picture with no script on screen.",
+ "Recommended: build captions from the scripts once the real voice is timed.",
+ ["after voice"]],
+]],
+["finish", "Professional finish: course and app",
+ "What separates this from the best courses and apps, and what is done now.",
+[
+["Free web fonts so every device sees the same thing", "keep",
+ "Done today: Inter replaces Helvetica Neue (Windows and Android lacked it), D-DIN replaces the Mac's DIN. Both free to ship.", "", ["done"]],
+["Answer feedback that feels finished", "claude",
+ "Right and wrong answers appear at once with no movement. The best apps give a short, quiet response: the right answer settles, the wrong one is marked and the worked answer slides in.",
+ "Recommended: a small motion set for answers and part changes, the same in the course and the app. No sound, no confetti (research: decoration costs learning).",
+ ["course", "app"]],
+["Act on your prototype notes", "claude",
+ "Slower timer, Trading math as multiple choice, and two or three options each for Starting Line, the Zone diagram and the intro step. Agreed today; kept for the next session so this one stays short.",
+ "Recommended: next session.", ["app", "next"]],
+["Spaced review in the app", "claude",
+ "'Comes back tomorrow' is display only. The research plan: an item returns after 1 to 3 days, a week, then 3 to 4 weeks; three correct returns marks it secure.",
+ "Recommended: after the prototype notes.", ["app"]],
+["More measured book charts", "claude",
+ "Only two book charts are measured, so Battlelines repeats within a few rounds.",
+ "Recommended: measure the HB and WB charts for Modules 1 to 3 next.", ["app", "charts"]],
+["Remove the dev pieces at release", "later",
+ "The dev bar (stands in for the FC site) and the Draft locks button are for review only.", "", ["release"]],
+["Vibration on iPhone", "later",
+ "A web app on iPhone cannot vibrate. It needs the native wrapper, which comes only if the store earns it (decided 30 Oct).", "", ["native"]],
+["HTTPS hosting to test on your phone", "decide",
+ "Needed to install and test the drill app on the iPhone. Ask first, as agreed.",
+ "Recommended: a temporary tunnel from this Mac when you want to try it on the phone; hosting proper comes with launch.", ["phone"]],
+["Legal pass by counsel", "later", "Every page, the terms of sale and the program extras, before publication.", "", ["release"]],
+]],
+];
+const WHO = { decide: "Decide", claude: "Claude", av: "Av", later: "Later", keep: "Keep" };
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/review-m1", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/review-m1.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host"), rows = [];
+  SECTIONS.forEach(([sk, title, intro, items]) => {
+    const sec = el("section", "sec"); sec.append(el("h2", "", title), el("p", "", intro));
+    items.forEach(([h, who, text, rec, tags], k) => {
+      const key = sk + "-" + (k + 1), row = el("div", "item"), main = el("div"), h3 = el("h3");
+      row.dataset.who = who;
+      h3.append(el("span", "n", String(k + 1).padStart(2, "0")), h);
+      const tg = el("div", "tags");
+      tg.append(el("span", who === "decide" ? "decide" : "", WHO[who]));
+      tags.forEach(x => tg.append(el("span", x === "done" ? "done" : "", x)));
+      main.append(h3, el("p", "", text));
+      if (rec) main.append(el("p", "rec", rec));
+      main.append(tg);
+      const box = el("div", "notes"), ta = el("textarea");
+      ta.placeholder = "Notes, or 'go'"; ta.value = (DB.notes[key] || "").replace(h + ": ", "");
+      ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = h + ": " + ta.value; else delete DB.notes[key]; save(); };
+      box.append(el("div", "label", "Notes"), ta);
+      row.append(main, box); sec.append(row); rows.push(row);
+    });
+    host.append(sec);
+  });
+  const f = document.getElementById("filters");
+  const show = w => {
+    f.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.w === w));
+    rows.forEach(r => r.classList.toggle("hide", w !== "all" && r.dataset.who !== w));
+    document.querySelectorAll(".sec").forEach(s => s.classList.toggle("hide", !s.querySelector(".item:not(.hide)")));
+  };
+  [["all", "All"], ...Object.entries(WHO)].forEach(([w, label]) => {
+    const n = w === "all" ? rows.length : rows.filter(r => r.dataset.who === w).length;
+    const b = el("button", "", `${label} ${n}`); b.dataset.w = w; b.onclick = () => show(w); f.append(b);
+  });
+  show("all");
+});
+</script>
+</body>
+</html>

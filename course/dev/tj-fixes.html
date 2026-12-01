@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal corrections</title>
+<!-- Corrections from the review of Av's Affinity export, PROTECT CAPITAL-TJ-V1.0-Print.pdf of 10 Nov 22:09
+     (Av, 10 Nov): every page compared with its file in affinity/pages. Before is the export, after is the
+     corrected file or what to set. Filter by who fixes. Notes save to edits/tj-fixes.json. -->
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  .wrap { max-width: 1280px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 18px; }
+  .filters button { font: 600 14px var(--sans, Inter, sans-serif); padding: 7px 14px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
+  .filters button.on { background: var(--ink); color: var(--bg, #0e0e0e); }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 6px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p { font-size: 16px; line-height: 1.55; max-width: 72ch; }
+  .tag { display: inline-block; font: 700 11px var(--sans, Inter, sans-serif); letter-spacing: .12em; text-transform: uppercase; padding: 3px 8px; border: 1px solid currentColor; margin-right: 6px; }
+  .tag.done { color: #7f914a; } .tag.affinity { color: #e0a040; } .tag.decide { color: #C72026; }
+  .pages { font-size: 13px; color: var(--dim); letter-spacing: .04em; }
+  .ba { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 12px 0; }
+  .ba.two { grid-template-columns: 1fr 1fr; }
+  .ba figure { margin: 0; }
+  .ba figcaption { font: 700 11px var(--sans, Inter, sans-serif); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); margin-bottom: 4px; }
+  .ba img { display: block; width: 100%; background: #fff; border: 1px solid #333; }
+  .ba .todo { background: #f4f1ea; color: #111; padding: 12px 14px; font-size: 15px; line-height: 1.5; border: 1px solid #333; }
+  .notes textarea { min-height: 120px; resize: vertical; font-size: 15px; line-height: 1.45; width: 100%; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  .hide { display: none; }
+  @media (max-width: 860px) { .sec, .ba.two { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · trade journal, for Av, 10 Nov</div><h1>Trade journal corrections</h1>
+    <p class="lede">The review of your Affinity export, <code>PROTECT CAPITAL-TJ-V1.0-Print.pdf</code> (10 Nov, 22:09). Every one of its 268 pages was compared with its file in <code>pc-trade journal/affinity/pages/</code>. Before is your export; after is the corrected file, or what to set in Affinity. Pages not listed match their file. Notes save to <code>course/dev/edits/tj-fixes.json</code>.</p></div>
+  <div class="filters" id="filters"></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+// [who, title, pages, text, before/after figures]  who: done (Claude, re-exported) · affinity (Av, in Affinity) · decide (Av decides)
+const I = "tj-fixes/";
+const FIX = [
+["done", "Diary pages had no page number", "35, 51, 67, 83, 103, 119, 135, 151, 171, 187, 203, 219, 239",
+ `Each week's Diary page now prints its own page number, from the page map, and the footer reference reads "WB Preface" (it read "WB · Preface"). <b>In Affinity:</b> the linked Diary PDFs update; the Layers step (dragging the Diary below the master) is no longer needed. Leave Master F's right page with no page number field.`,
+ [["Before, page 35", "diary-before.png"], ["After, 08 Diary 01 Week 1.pdf", "diary-after.png"]]],
+["done", "Footer text started in a different place on masters and one-off pages", "every left and right page",
+ `On one-off pages the title followed the number closely; on masters it started 0.4 in in, after the space kept for Affinity's number. Every page now keeps the same 0.4 in slot for the number, so "PROTECT CAPITAL · Trade Journal" and the references start in the same place across the book.`,
+ [["Before, page 12 (one-off)", "slot-before-12.png"], ["Before, page 20 (master)", "slot-before-20.png"], ["After, page 12", "slot-after-12.png"], ["After, Master B left (Affinity's number goes in the slot)", "slot-after-20.png"]], true],
+["done", "Ruled right page carried the left page's footer", "259, 261, 263, 265, 267",
+ `The right ruled page had "PROTECT CAPITAL · Trade Journal" on its left, the left page's footer. It now follows the right page pattern: nothing to quote on a ruled page, so the footer is the rule and Affinity's page number at the outer corner.`,
+ [["Before, page 259", "ruled-before.png"], ["After, 15 Master Ruled page right.pdf", "ruled-after.png"]]],
+["affinity", "Page number field is smaller than the printed numbers", "every master page",
+ `Changed 11 Nov, book type: the journal now numbers its pages as the Workbook does, the number alone at the outer foot in Montserrat. Affinity's page numbers print at about 6 pt. <b>Set the field on every master side:</b> Montserrat Regular 9 pt, black; the same text frame, 0.4 in wide at the outer margin, left aligned on left pages and right aligned on right pages, nothing else on that line. The pages were rebuilt on 11 Nov (running head at the top, no footer text), so re-link or update the placed PDFs first. The images below are from before the change.`,
+ [["Before, page 20 (Affinity's field)", "size-before.png"], ["Target, page 12 (printed, 9 pt)", "size-after.png"]], true],
+["affinity", "Three front pages placed about 0.05 in to the left", "12, 14, 16",
+ `The PDF on these pages sits slightly left of the page, so its margins do not match the facing page. <b>Select the placed PDF and set X 0, Y 0</b> (8.5 × 11 in).`,
+ [["Before, page 12", "shift-before-12.png"], ["After, the file at X 0", "shift-after-12.png"], ["Before, page 14", "shift-before-14.png"], ["After", "shift-after-14.png"], ["Before, page 16", "shift-before-16.png"], ["After", "shift-after-16.png"]], true],
+["done", "Half-title set in Archivo and Montserrat", "1",
+ `Withdrawn (Av, 11 Nov): your half-title is right. The journal follows the HB and WB, and the WB half-title is Montserrat Bold capitals over an Archivo line. Nothing to change.`,
+ [["Before, page 1", "half-before.png"], ["After", null, "Inter, as on the title page. No file: the half-title is made in Affinity."]], true],
+["done", "Small type: nothing under 7 pt now", "every page",
+ `About 1,500 labels ran under 7 pt: the D1 D2 D3 and 1st 2nd 100 boxes at 5.1 pt, column labels at 5.7 to 6 pt, footers at 6.4 pt, section labels at 6.7 pt. Every one is now 7 pt (Av, 10 Nov); larger type is unchanged. Checked in print layout: nothing clipped, nothing past a margin, every footer in place. The dense pages lose a little writing room: the Alert Session has one fewer note line. Re-exported; linked PDFs update in Affinity. To see a page as it was, add <code>&floor=0</code> to its address.`,
+ [["Before, Morning", "t7-04-before.png"], ["After, Morning", "t7-04-after.png"], ["Before, Evening", "t7-02-before.png"], ["After, Evening", "t7-02-after.png"], ["Before, Alert Session", "t7-03-before.png"], ["After, Alert Session", "t7-03-after.png"], ["Before, Week Open", "t7-01-before.png"], ["After, Week Open", "t7-01-after.png"], ["Before, Open Positions 1", "t7-31-before.png"], ["After, Open Positions 1", "t7-31-after.png"]], true],
+["done", "Card faces: nothing under 7 pt now", "252 to 257",
+ `On the journal's card faces about 450 items printed under 7 pt: body text at 6.2 pt, section labels at 6.6 pt, the footer at 6.4 pt, chart axis prices at 5.5 to 6.5 pt. Every one now prints at 7 pt or more (Av, 10 Nov). Each chart draws at a scale where its axis prints at 7 pt and its words at about 7.5 pt, and word placement runs at that size: CHARTCHECK finds nothing touching, and all six faces fit. The standalone card (<code>refcard.html</code> without <code>?journal</code>) is unchanged.`,
+ [["Before, face 1", "card-41-before.png"], ["After, face 1", "card-41-after.png"], ["Before, face 3", "card-43-before.png"], ["After, face 3", "card-43-after.png"], ["Before, face 4", "card-44-before.png"], ["After, face 4", "card-44-after.png"]], true],
+];
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const st = document.getElementById("st"); let DB = { notes: {} }, tm;
+const save = () => { st.textContent = "Saving"; clearTimeout(tm); tm = setTimeout(() => { DB.saved = new Date().toISOString();
+  fetch("/dev-save/tj-fixes", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; }); }, 500); };
+const NAME = { all: "All", done: "Done by Claude", affinity: "Affinity", decide: "Decide" };
+fetch("edits/tj-fixes.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  FIX.forEach(([who, title, pages, text, figs, two], k) => {
+    const key = "f" + (k + 1), sec = el("section", "sec"); sec.dataset.who = who;
+    const main = el("div");
+    main.append(el("h2", null, `<span class="n">${k + 1}</span>${title}`), el("div", null, `<span class="tag ${who}">${NAME[who]}</span><span class="pages">Pages ${pages}</span>`), el("p", null, text));
+    const ba = el("div", "ba" + (two ? " two" : ""));
+    figs.forEach(([cap, src, txt]) => { const f = el("figure"); f.append(el("figcaption", null, cap)); f.append(src ? Object.assign(document.createElement("img"), { src: I + src, alt: cap, loading: "lazy" }) : el("div", "todo", txt)); ba.append(f); });
+    main.append(ba);
+    const box = el("div", "notes"), ta = document.createElement("textarea");
+    ta.placeholder = "Done, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta); sec.append(main, box); host.append(sec);
+  });
+  const fl = document.getElementById("filters");
+  Object.keys(NAME).forEach(w => { const n = w === "all" ? FIX.length : FIX.filter(f => f[0] === w).length;
+    const b = el("button", w === "all" ? "on" : "", `${NAME[w]} (${n})`);
+    b.onclick = () => { fl.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+      host.querySelectorAll(".sec").forEach(s => s.classList.toggle("hide", w !== "all" && s.dataset.who !== w)); };
+    fl.append(b); });
+});
+</script>
+</body>
+</html>

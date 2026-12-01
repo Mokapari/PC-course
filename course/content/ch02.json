@@ -1,0 +1,6929 @@
+{
+ "id": "ch02",
+ "number": 2,
+ "title": "Core Trading Rules & Reading Charts Backwards",
+ "module": "Module 1 · Foundations & Mindset",
+ "unlock": "Days 1 to 30 · no trading",
+ "epigraph": [
+  "The market rewards discipline.",
+  "Not opinions."
+ ],
+ "parts": [
+  {
+   "id": "begin",
+   "kind": "begin",
+   "group": "Learn",
+   "title": "Before You Begin",
+   "source": "New for the course",
+   "skills": [
+    "Filtering every decision through one question: does this action PROTECT CAPITAL?",
+    "Waiting for a daily close beyond the level before you risk capital.",
+    "Reading a chart backwards, newest candle first, to find where price discovery ended."
+   ],
+   "gut": {
+    "type": "mc",
+    "prompt": "Stock XYZ has been trending up for two years. Price is pushing on a level today but has not closed beyond it. What do you do?",
+    "options": [
+     "Buy now: the trend is up",
+     "Wait for a daily close beyond the level",
+     "Buy half now, half later"
+    ],
+    "answer": "Wait for a daily close beyond the level",
+    "why": "the only confirmation I accept",
+    "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+    "explain": "A level isn't broken until a day closes beyond it. The trend behind it doesn't change that."
+   },
+   "gutSource": "Handbook, Chapter 2, Key Takeaways",
+   "answers": [
+    "What do the five Core Trading Rules cover, and which comes first?",
+    "When is a break of a level confirmed?",
+    "Why read a chart backwards?"
+   ],
+   "terms": [
+    "rule1",
+    "rule2",
+    "rule3",
+    "levels",
+    "rule5",
+    "physics"
+   ],
+   "why": {
+    "line": "They are THE foundation upon which every single trade decision is made.",
+    "source": "Handbook, Chapter 2 · p. 46"
+   },
+   "open": [
+    "Handbook, Chapter 2: Core Trading Rules & Reading Charts Backwards, pages 43 to 64.",
+    "About 30 minutes, start to finish. Stop at any part: your place is saved."
+   ],
+   "frame": "Rules are not suggestions. This chapter gives you the five he does not break, and the way he reads a chart: newest candle first.",
+   "checkIn": "ch01",
+   "beforeAfter": {
+    "skill": "confirming a break",
+    "items": [
+     {
+      "type": "mc",
+      "prompt": "Stock XYZ trades through the level at 11 a.m. and closes back below it. Your move?",
+      "options": [
+       "Enter now",
+       "No entry: it was an intraday poke",
+       "Enter half"
+      ],
+      "answer": "No entry: it was an intraday poke",
+      "why": "the only confirmation I accept",
+      "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+      "explain": "Through it at 11 a.m., back below it at the close. That's a poke. No close beyond the level, no entry."
+     },
+     {
+      "type": "mc",
+      "prompt": "Stock XYZ closes above the level today. What has changed?",
+      "options": [
+       "The break is confirmed",
+       "Nothing: wait a week",
+       "The trade is guaranteed"
+      ],
+      "answer": "The break is confirmed",
+      "why": "the only confirmation I accept",
+      "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+      "explain": "That's the daily close beyond the level. It confirms the break. It guarantees nothing."
+     },
+     {
+      "type": "mc",
+      "prompt": "A daily candle opened at $40.20, closed at $41.10, with a high of $41.75. Where did price discovery end on the upside?",
+      "options": [
+       "$41.75",
+       "$41.10",
+       "$40.20"
+      ],
+      "answer": "$41.75",
+      "why": "price discovery ends where the wicks end",
+      "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+      "explain": "The high of the day is the tip of the upper wick. The open and the close don't set it."
+     }
+    ]
+   },
+   "warm": {
+    "from": "Chapter 1",
+    "count": 3,
+    "pool": [
+     {
+      "type": "cloze",
+      "prompt": "you are not _____, you are _____, and you deserve to lose money.",
+      "options": [
+       "trading",
+       "gambling",
+       "investing",
+       "learning"
+      ],
+      "answer": [
+       "trading",
+       "gambling"
+      ],
+      "why": "you are not trading, you are gambling, and you deserve to lose money.",
+      "src": "Handbook, Chapter 1 · p. 37"
+     },
+     {
+      "type": "cloze",
+      "prompt": "Whatever timeframe you come up with for your thesis, _____ IT.",
+      "options": [
+       "DOUBLE",
+       "HALVE",
+       "TRIPLE",
+       "KEEP"
+      ],
+      "answer": "DOUBLE",
+      "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+      "src": "Handbook, Chapter 1 · p. 40"
+     },
+     {
+      "type": "mc",
+      "prompt": "Before you enter any trade, which three must you know?",
+      "options": [
+       "The stop, the target and the timeframe",
+       "The story, the target and the volume",
+       "The entry, the news and the index"
+      ],
+      "answer": "The stop, the target and the timeframe",
+      "why": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+      "src": "Handbook, Chapter 1 · p. 37",
+      "wrong": {
+       "The story, the target and the volume": "You've got the target, but no stop and no timeframe. That isn't a trade.",
+       "The entry, the news and the index": "None of those says where you're wrong, where you're paid or how long you're in."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "What does $SOH stand for?",
+      "options": [
+       "Sit On Hands",
+       "Stop On High",
+       "Size On Hold",
+       "Sell On Highs"
+      ],
+      "answer": "Sit On Hands",
+      "why": "Trading is not about doing something every day. That’s your day job.",
+      "src": "Handbook, Chapter 1 · p. 30",
+      "explain": "Sit On Hands: when no setup meets the rules, do nothing and wait.",
+      "wrong": {
+       "Stop On High": "It isn't a stop rule. It's what you do when nothing qualifies.",
+       "Size On Hold": "Nothing to do with size. It means you do nothing at all.",
+       "Sell On Highs": "Nothing to do with selling. No setup, no trade."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Which data point does the Handbook trust because nobody can argue with it?",
+      "options": [
+       "Price",
+       "Earnings",
+       "Analyst ratings",
+       "The company's story"
+      ],
+      "answer": "Price",
+      "why": "The ability to read price pays you. Stories do not.",
+      "src": "Handbook, Chapter 1 · p. 36",
+      "explain": "Anyone can argue where price is going. Nobody can argue where it closed.",
+      "wrong": {
+       "Earnings": "People argue about earnings every quarter.",
+       "Analyst ratings": "A rating is somebody's opinion.",
+       "The company's story": "Every company has a great story. Stories don't pay you."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "What is your first goal on any trade idea, logic step 1?",
+      "options": [
+       "To not take the trade",
+       "To find the entry",
+       "To size up",
+       "To beat the index"
+      ],
+      "answer": "To not take the trade",
+      "why": "Your first goal should be to not take the trade",
+      "src": "Handbook, Chapter 1 · p. 38",
+      "explain": "Every step of the method is built to kick you out of the trade.",
+      "wrong": {
+       "To find the entry": "Looking for the entry means you've already decided. Start by trying to kick the trade out.",
+       "To size up": "Size comes later, if the trade survives the steps at all.",
+       "To beat the index": "The index is a check on the way through, not the goal."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Why double the timeframe when you use options?",
+      "options": [
+       "Options go down in value as time progresses",
+       "Options pay more the longer you hold",
+       "Brokers require it",
+       "Stocks move faster than options"
+      ],
+      "answer": "Options go down in value as time progresses",
+      "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+      "src": "Handbook, Chapter 1 · p. 40",
+      "explain": "Unlike stocks, options lose value as time passes, so overestimate the timeframe.",
+      "wrong": {
+       "Options pay more the longer you hold": "The opposite. Time works against an option.",
+       "Brokers require it": "Brokers have nothing to do with it. It's your rule, because of time.",
+       "Stocks move faster than options": "Speed isn't the reason. Time is."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Which of these is a binary event to check before entry?",
+      "options": [
+       "Earnings reports",
+       "Yesterday's close",
+       "A company's great story",
+       "A round-number price"
+      ],
+      "answer": "Earnings reports",
+      "why": "Earnings reports.",
+      "src": "Handbook, Chapter 1 · p. 40",
+      "wrong": {
+       "Yesterday's close": "That's data you already have. A binary event is one you can't know the result of.",
+       "A company's great story": "A story isn't an event. Nothing gets decided on a date.",
+       "A round-number price": "A price isn't an event. Nothing gets announced there."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Bots and algos make up the bulk of price action. What do they trigger off?",
+      "options": [
+       "Price",
+       "Stories",
+       "Analyst notes",
+       "Conference calls"
+      ],
+      "answer": "Price",
+      "why": "What market participants make up the bulk of every day’s price action? Bots and algos.",
+      "src": "Handbook, Chapter 1 · p. 37",
+      "explain": "The machines that make most of each day's volume trade price, not stories.",
+      "wrong": {
+       "Stories": "The machines trade price. A story isn't what sets them off.",
+       "Analyst notes": "Notes are opinions. The machines trigger off price.",
+       "Conference calls": "A call is the company talking. The machines trigger off price."
+      }
+     }
+    ]
+   },
+   "stand": {
+    "rates": [
+     "I wait for a daily close before I call a level broken.",
+     "I open a chart with a year or more of history.",
+     "I read a chart starting from the newest candle."
+    ],
+    "finish": "A level is broken when",
+    "scale": [
+     "Never",
+     "Rarely",
+     "Sometimes",
+     "Often",
+     "Always"
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Core Trading Rule #1: PROTECT CAPITAL",
+   "source": "Handbook, Chapter 2",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Five years, five phones",
+     "hb": "Chapter 2, “PROTECT CAPITAL”",
+     "try": {
+      "prompt": "For his first five years he tried everything the industry sells. What did he find?",
+      "options": [
+       "One method that always worked",
+       "Whatever he tried worked sometimes, but only for a while",
+       "Nothing worked at all"
+      ],
+      "correct": 1
+     },
+     "note": "What changed it was a mentor who made following the rules, and protecting the capital, absolute.",
+     "key": "Because, as he told me, if you do not have the coin, you do not get to play.",
+     "lines": [],
+     "page": 45,
+     "point": {
+      "head": "“PROTECT CAPITAL”",
+      "page": 45
+     }
+    },
+    {
+     "title": "Guardrails",
+     "hb": "Chapter 2, The Rules Were Born",
+     "try": {
+      "prompt": "How does he treat his five rules?",
+      "options": [
+       "As helpful tips",
+       "As guardrails he follows every time",
+       "As defaults he can override on a good day"
+      ],
+      "correct": 1
+     },
+     "note": "The rules are the foundation of every trade decision. They keep him in his lane, calm and under control, on the days the feeling says otherwise.",
+     "key": "I follow my rules. Period.",
+     "lines": [],
+     "page": 47,
+     "point": {
+      "head": "The Rules Were Born",
+      "page": 47
+     }
+    },
+    {
+     "title": "It begins before the trade",
+     "hb": "Chapter 2, Core Trading Rule #1",
+     "try": {
+      "prompt": "When does PROTECTING CAPITAL begin?",
+      "options": [
+       "When the trade goes against you",
+       "Before the trade: risk, loss, return and timeframe decided first",
+       "When you take profits"
+      ],
+      "correct": 1
+     },
+     "note": "Know the risk before entering, estimate the loss, make sure the return is sufficiently greater than the risk, know the holding timeframe, and stick to each.",
+     "key": "PROTECTING CAPITAL begins before the trade.",
+     "lines": [],
+     "page": 47,
+     "point": {
+      "head": "Core Trading Rule #1: PROTECT CAPITAL",
+      "page": 47
+     }
+    },
+    {
+     "title": "One question",
+     "hb": "Chapter 2, Core Trading Rule #1",
+     "try": {
+      "prompt": "Entry, scaling and stops: which one question is every part of his process filtered through?",
+      "options": [
+       "Will this make money?",
+       "Does this action PROTECT CAPITAL?",
+       "Is the story strong enough?"
+      ],
+      "correct": 1
+     },
+     "note": "Passing on a trade when risk is too high, respecting the stop, sticking to the plan: each answers the same question.",
+     "key": "Does this action PROTECT CAPITAL?",
+     "lines": [],
+     "page": 48,
+     "point": {
+      "head": "Core Trading Rule #1: PROTECT CAPITAL",
+      "page": 48
+     }
+    },
+    {
+     "title": "Your ticket to the game",
+     "hb": "Chapter 2, Capital Is Your Ticket to the Game",
+     "try": {
+      "prompt": "Why real capital, small, rather than a sim account?",
+      "options": [
+       "A sim is the safer way to learn the method first",
+       "The lessons do not stick without real capital",
+       "Real money makes you trade more often"
+      ],
+      "correct": 1
+     },
+     "note": "Without capital you cannot take part, and without real money at stake the lessons do not hold. Students start with two contracts.",
+     "key": "You can’t participate in the market without capital.",
+     "lines": [],
+     "page": 49,
+     "point": {
+      "head": "Capital Is Your Ticket to the Game",
+      "page": 49
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "fiveRules",
+    "at": 1,
+    "rules": [
+     {
+      "name": "PROTECT CAPITAL",
+      "line": "Trade with respect for your capital, or do not trade at all."
+     },
+     {
+      "name": "Statistical Probability",
+      "line": "put the odds in your favor or do not take the trade."
+     },
+     {
+      "name": "Catching Momentum",
+      "line": "I wait for the train to leave the station."
+     },
+     {
+      "name": "Price Discovery",
+      "line": "On a Daily Chart, it is the high and low of the day."
+     },
+     {
+      "name": "Reading Charts Backwards",
+      "line": "I read charts backwards, newest candle first, sixty to ninety days of lookback."
+     }
+    ],
+    "caption": "The five Core Trading Rules. Handbook, Chapter 2."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "A setup fails one of your rules, but you are sure it will work. What does Rule #1 say?",
+     "options": [
+      "Take it small, to test it",
+      "Do not take it",
+      "Take it with a wider stop"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 2, Bottom Line · p. 50",
+     "hint": 3,
+     "explain": "Every part of the process answers one question: does this action PROTECT CAPITAL? Breaking a rule does not.",
+     "why": "Trade with respect for your capital, or do not trade at all."
+    }
+   ],
+   "terms": [
+    "rule1"
+   ],
+   "boss": {
+    "line": "If you are not actively working to preserve it, you are not trading. You are gambling.",
+    "page": 50
+   },
+   "point": {
+    "head": "Chapter 2, “PROTECT CAPITAL” to Capital Is Your Ticket to the Game",
+    "pages": "pages 44 to 50"
+   },
+   "pre": [
+    {
+     "prompt": "He requires only two things to accept someone as a new student. What are they?",
+     "options": [
+      "Being humble and a teachable spirit",
+      "A funded account and a track record",
+      "Market experience and a written plan"
+     ],
+     "correct": 0,
+     "line": "I was not being humble and I was not exhibiting a teachable spirit, the only two things I require in order to accept someone as a new student, by the way.",
+     "page": 46
+    },
+    {
+     "prompt": "You followed every rule and the trade still lost money. What does he say?",
+     "options": [
+      "A rule must have been broken",
+      "It was the market makers",
+      "Sometimes you can do everything right and still lose"
+     ],
+     "correct": 2,
+     "line": "No, sometimes you can do everything right and still lose money.",
+     "page": 49
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Core Trading Rule #2: Statistical Probability",
+   "source": "Handbook, Chapter 2",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Odds in your favor",
+     "hb": "Chapter 2, Core Trading Rule #2",
+     "try": {
+      "prompt": "A trader says a setup has a high probability of success. What is it, most often?",
+      "options": [
+       "A measurement",
+       "Their own gut feeling",
+       "A Tier 1 number"
+      ],
+      "correct": 1
+     },
+     "note": "Probability is something measured, not felt. If the odds are not measurably in your favor, there is no trade.",
+     "key": "Or, in simpler terms: put the odds in your favor or do not take the trade.",
+     "lines": [],
+     "page": 50,
+     "point": {
+      "head": "Core Trading Rule #2: Statistical Probability",
+      "page": 50
+     }
+    },
+    {
+     "title": "Three questions",
+     "hb": "Chapter 2, Core Trading Rule #2",
+     "try": {
+      "prompt": "Someone tells him they are a trader. Which three questions does he ask?",
+      "options": [
+       "Target, stop, timeframe",
+       "Broker, platform, account size",
+       "Ticker, story, sector"
+      ],
+      "correct": 0
+     },
+     "note": "Without those three there is no statistical framework and no measurable probability behind the trade.",
+     "key": "There is no statistical framework, no measurable probability, behind the trade.",
+     "lines": [],
+     "page": 51,
+     "point": {
+      "head": "Core Trading Rule #2: Statistical Probability",
+      "page": 51
+     }
+    },
+    {
+     "title": "Probability, not opinion",
+     "hb": "Chapter 2, Core Trading Rule #2",
+     "try": {
+      "prompt": "What do professionals measure first?",
+      "options": [
+       "Absolute return",
+       "The probability of success over a given period, then return",
+       "How many trades they take"
+      ],
+      "correct": 1
+     },
+     "note": "Return comes second. The first question is how likely the trade is to work within its timeframe.",
+     "key": "Because they have not been taught what professionals on Wall Street already know: trading is about probability, not opinion.",
+     "lines": [],
+     "page": 51
+    },
+    {
+     "title": "The .300 hitter",
+     "hb": "Chapter 2, Core Trading Rule #2",
+     "try": {
+      "prompt": "A sound setup loses twice in a row. What does that tell you?",
+      "options": [
+       "The system is broken",
+       "Nothing yet: that is variance",
+       "Change the method"
+      ],
+      "correct": 1
+     },
+     "note": "A .300 hitter misses most at-bats and does not rebuild his swing after two. Results only mean something over many trades.",
+     "key": "Trust big sample sizes only.",
+     "lines": [],
+     "page": 53,
+     "point": {
+      "head": "Core Trading Rule #2: Statistical Probability",
+      "page": 53
+     }
+    },
+    {
+     "title": "Two layers",
+     "hb": "Chapter 2, Core Trading Rule #2",
+     "try": {
+      "prompt": "The Tier 1 numbers work, but there is a headwind in Tier 2. What do you do?",
+      "options": [
+       "Cancel the trade",
+       "Take it, and let Tier 2 inform how you size it",
+       "Wait for perfect weather"
+      ],
+      "correct": 1
+     },
+     "note": "Tier 1 is the foundation and decides. Tier 2 is the weather report: it never cancels the trip.",
+     "key": "You do not cancel the trip because of a headwind but you pack accordingly.",
+     "lines": [],
+     "page": 54,
+     "point": {
+      "head": "Core Trading Rule #2: Statistical Probability",
+      "page": 54
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "tiers",
+    "at": 4,
+    "caption": "Tier 1 decides; Tier 2 is the weather report. Handbook, Chapters 2 and 3."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "The Tier 1 numbers do not work, but Tier 2 looks great. Trade or no trade?",
+     "options": [
+      "Take it: the wind is at your back",
+      "No trade",
+      "Take it at half size"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 54",
+     "hint": 4,
+     "why": "If the Tier 1 numbers don’t work, I don’t take the trade, period."
+    }
+   ],
+   "terms": [
+    "rule2"
+   ],
+   "boss": {
+    "line": "Without it, you are guessing. With it, you are measuring.",
+    "page": 54
+   },
+   "point": {
+    "head": "Chapter 2, Core Trading Rule #2: Statistical Probability",
+    "pages": "pages 50 to 54"
+   },
+   "pre": [
+    {
+     "prompt": "Is probability analysis something you have to learn from nothing?",
+     "options": [
+      "No: we are actually wired to do it",
+      "Yes: it takes a maths background",
+      "Yes: only quants can do it"
+     ],
+     "correct": 0,
+     "line": "What is worse is that probability analysis is something we are actually wired to do.",
+     "page": 50
+    },
+    {
+     "prompt": "Why can nobody argue with a probability measurement?",
+     "options": [
+      "It comes from a professional",
+      "The input variables are all numbers",
+      "It is always right"
+     ],
+     "correct": 1,
+     "line": "When you arrive at a specific probability measurement, the input variables are all the same: numbers.",
+     "page": 53
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Core Trading Rule #3: Catching Momentum",
+   "source": "Handbook, Chapter 2",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Wait for the train",
+     "hb": "Chapter 2, Core Trading Rule #3",
+     "try": {
+      "prompt": "When does he enter a momentum trade?",
+      "options": [
+       "Before the move, to be early",
+       "After price confirms it is moving his way",
+       "When an indicator turns"
+      ],
+      "correct": 1
+     },
+     "note": "Catching momentum means entering after price has confirmed the direction, at a moment when volume and acceleration are likely to follow.",
+     "key": "wait for the train to actually leave the station in your direction",
+     "lines": [],
+     "page": 54,
+     "point": {
+      "head": "Core Trading Rule #3: Catching Momentum",
+      "page": 54
+     }
+    },
+    {
+     "title": "Price and volume",
+     "hb": "Chapter 2, Core Trading Rule #3",
+     "try": {
+      "prompt": "What makes price go up?",
+      "options": [
+       "Good news about the company",
+       "More buyers than sellers",
+       "A strong analyst upgrade"
+      ],
+      "correct": 1
+     },
+     "note": "Momentum is price movement with volume expansion. So wait for the buyers to show up before risking money.",
+     "key": "Ask yourself: what makes price go up? More buyers than sellers.",
+     "lines": [],
+     "page": 54
+    },
+    {
+     "title": "Derivatives",
+     "hb": "Chapter 2, Derivatives",
+     "try": {
+      "prompt": "What is an indicator, or a moving average, made of?",
+      "options": [
+       "Data points of price",
+       "Company earnings",
+       "Analyst ratings"
+      ],
+      "correct": 0
+     },
+     "note": "An indicator is a mathematical derivative of price: older than price, and not pure. By the time it shows momentum, the momentum is old.",
+     "key": "Price is the purest data point when reading any chart, no matter the timeframe or the asset.",
+     "lines": [],
+     "page": 55,
+     "point": {
+      "head": "Derivatives",
+      "page": 55
+     }
+    },
+    {
+     "title": "Where the volume comes from",
+     "hb": "Chapter 2, Price Discovery",
+     "try": {
+      "prompt": "Where does most of the daily volume come from?",
+      "options": [
+       "Retail traders",
+       "Bots and algos",
+       "Analysts"
+      ],
+      "correct": 1
+     },
+     "note": "If the machines bring most of the volume, the useful question is where they are likely to do business.",
+     "key": "Where does the majority of the daily volume come from? Retail? Nope. Bots and algos.",
+     "lines": [],
+     "page": 56,
+     "point": {
+      "head": "Price Discovery",
+      "page": 56
+     }
+    },
+    {
+     "title": "Price in motion",
+     "hb": "Chapter 2, The Professional Mindset",
+     "try": {
+      "prompt": "Price at rest, or price already moving: which is more likely to move?",
+      "options": [
+       "Price already moving",
+       "Price at rest",
+       "Neither"
+      ],
+      "correct": 0
+     },
+     "note": "Financial physics: price at rest tends to stay at rest, and price in motion tends to stay in motion, until something acts on it.",
+     "key": "Newton’s whatever law of financial motion",
+     "lines": [],
+     "page": 59,
+     "point": {
+      "head": "The Professional Mindset",
+      "page": 59
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "momentum",
+    "at": 0,
+    "caption": "Wait for a daily close beyond the level. Handbook, Chapter 2."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Stock XYZ has sat flat for weeks. Stock ABC is breaking out on rising volume. Which fits his momentum rule?",
+     "options": [
+      "XYZ: it has not moved yet, so you are early",
+      "ABC: price already moving, with the volume behind it",
+      "Neither, until an indicator confirms"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 2, Core Trading Rule #3: Catching Momentum · p. 54",
+     "hint": 4,
+     "explain": "He wants price already in motion, with volume, and he does not wait for an indicator built from past price.",
+     "why": "In simple terms, momentum is the combination of price movement and volume expansion."
+    }
+   ],
+   "terms": [
+    "rule3",
+    "physics"
+   ],
+   "boss": {
+    "line": "I do not understand why people are so passionate about being early when they call a bottom or a top before price has actually printed one.",
+    "page": 54
+   },
+   "point": {
+    "head": "Chapter 2, Core Trading Rule #3: Catching Momentum",
+    "pages": "pages 54 to 59"
+   },
+   "pre": [
+    {
+     "prompt": "What goes up the longer you hold a trade?",
+     "options": [
+      "The chance of outlier events",
+      "The accuracy of your thesis",
+      "The size of your edge"
+     ],
+     "correct": 0,
+     "line": "From the minute you enter a trade, there is new data occurring, and the chance of outlier events happening increases the longer you hold that trade.",
+     "page": 55
+    },
+    {
+     "prompt": "Predicting the exact price over longer timeframes is nearly impossible. What does he say you CAN predict?",
+     "options": [
+      "Next quarter’s earnings reaction",
+      "Where price might struggle",
+      "The close of the next session"
+     ],
+     "correct": 1,
+     "line": "but you CAN predict where price might struggle",
+     "page": 57
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Core Trading Rule #4: Price Discovery",
+   "source": "Handbook, Chapter 2",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Where the data ends",
+     "hb": "Chapter 2, Core Trading Rule #4",
+     "try": {
+      "prompt": "On a daily candle, where does price discovery end?",
+      "options": [
+       "At the open",
+       "At the close",
+       "Where the wicks end"
+      ],
+      "correct": 2
+     },
+     "note": "Price discovery ends at the line between where there is price data and where there is none: the high and the low of the day, the tips of the wicks.",
+     "key": "On a Daily Chart, it is the high and low of the day.",
+     "lines": [],
+     "page": 59,
+     "point": {
+      "head": "Core Trading Rule #4: Price Discovery",
+      "page": 59
+     }
+    },
+    {
+     "title": "1s and 0s",
+     "hb": "Chapter 2, A Note on Timing and Market Beliefs",
+     "try": {
+      "prompt": "Where are the bots more likely to pay attention?",
+      "options": [
+       "Where there is already price data",
+       "Where there is none yet",
+       "Wherever the news points"
+      ],
+      "correct": 0
+     },
+     "note": "Machines read data. Where price has traded there is data; beyond it there is none.",
+     "key": "Remember that their language is 1s and 0s.",
+     "lines": [],
+     "page": 58,
+     "point": {
+      "head": "A Note on Timing and Market Beliefs",
+      "page": 58
+     }
+    },
+    {
+     "title": "The final score",
+     "hb": "Chapter 2, Price Discovery",
+     "try": {
+      "prompt": "Where will market participants pay most attention?",
+      "options": [
+       "In the middle of the range",
+       "At the edges, where price discovery recently ended",
+       "At round numbers"
+      ],
+      "correct": 1
+     },
+     "note": "Think of each day's levels as the final score of that day's game. The edges are where the attention is.",
+     "key": "Think of price discovery levels as the final score of the game for that day (I use the Daily Chart almost exclusively).",
+     "lines": [],
+     "page": 57,
+     "point": {
+      "head": "Price Discovery",
+      "page": 57
+     }
+    },
+    {
+     "title": "Draw the line",
+     "hb": "Chapter 2, Core Trading Rule #4",
+     "try": {
+      "prompt": "On a daily chart, price tried to go higher and failed at the same price. What do you do?",
+      "options": [
+       "Ignore it",
+       "Draw a line at that level",
+       "Buy in the middle of the range"
+      ],
+      "correct": 1
+     },
+     "note": "That level is where you know as much about the other side as the bots and algos do.",
+     "key": "Take a look at a Daily Chart and find a price level where price tried to go higher or lower and failed. Draw a line at this level.",
+     "lines": [],
+     "page": 60,
+     "point": {
+      "head": "Core Trading Rule #4: Price Discovery",
+      "page": 60
+     }
+    },
+    {
+     "title": "Not a guarantee",
+     "hb": "Chapter 2, A Note on Timing and Market Beliefs",
+     "try": {
+      "prompt": "Does finding price discovery levels mean you will not lose money?",
+      "options": [
+       "Yes, if you trade right at the level",
+       "No: it adds one data point to a high-probability setup",
+       "Yes, once the level has held twice"
+      ],
+      "correct": 1
+     },
+     "note": "A level is a data point based on math, not opinion. It adds to the probability; it guarantees nothing.",
+     "key": "Does finding price discovery levels mean you will never lose money? Do not be stupid, of course not.",
+     "lines": [],
+     "page": 58,
+     "point": {
+      "head": "A Note on Timing and Market Beliefs",
+      "page": 58
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "discovery",
+    "at": 0,
+    "caption": "Data between the high and the low, none beyond. Handbook, Chapter 2."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Price pushes through the level during the day and closes back below it. Confirmed?",
+     "options": [
+      "Confirmed",
+      "Not confirmed"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 2, Key Takeaways · p. 64",
+     "hint": 3,
+     "why": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one."
+    }
+   ],
+   "terms": [
+    "levels"
+   ],
+   "boss": {
+    "line": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+    "page": 64
+   },
+   "point": {
+    "head": "Chapter 2, Core Trading Rule #4: Price Discovery",
+    "pages": "pages 59 to 61"
+   },
+   "pre": [
+    {
+     "prompt": "You have found where price discovery ended on the daily. What does he do next?",
+     "options": [
+      "Open the chart to five years",
+      "Take a broader timeline, say two weeks",
+      "Enter at the level"
+     ],
+     "correct": 1,
+     "line": "After identifying where price discovery has recently ended on the daily, take a broader timeline, say two weeks, and find where price discovery has ended.",
+     "page": 59
+    },
+    {
+     "prompt": "Why do the most recent levels matter most?",
+     "options": [
+      "They are the first to be tested for new price discovery",
+      "They are always the strongest",
+      "They are the only ones with volume"
+     ],
+     "correct": 0,
+     "line": "The most recent levels where price discovery has ended are also where the earliest test for new price discovery will occur.",
+     "page": 59
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Core Trading Rule #5: Reading Charts Backwards",
+   "source": "Handbook, Chapter 2",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Backwards",
+     "hb": "Chapter 2, Core Trading Rule #5",
+     "try": {
+      "prompt": "Why read a chart backwards, newest candle first?",
+      "options": [
+       "It shows the big trend first",
+       "It finds where price discovery recently ended, and removes bias",
+       "It finds the pattern that repeats"
+      ],
+      "correct": 1
+     },
+     "note": "Starting at the newest candle puts your eye on the data that matters now, before the brain starts telling a story.",
+     "key": "One of the most important techniques in my methodology is that I read charts backwards.",
+     "lines": [],
+     "page": 61,
+     "point": {
+      "head": "Core Trading Rule #5: Reading Charts Backwards",
+      "page": 61
+     }
+    },
+    {
+     "title": "The wrong timeframe",
+     "hb": "Chapter 2, Core Trading Rule #5",
+     "try": {
+      "prompt": "What does a long timeframe do to your read of a chart?",
+      "options": [
+       "Gives better context",
+       "Makes your brain look for a pattern, and the probability feel higher than it is",
+       "Shows you where the stock is headed"
+      ],
+      "correct": 1
+     },
+     "note": "A long lookback invites a story. The bias skews the read and inflates the probability.",
+     "key": "When you use long timeframes, your brain looks for a “pattern” of price movement.",
+     "lines": [],
+     "page": 62,
+     "point": {
+      "head": "Core Trading Rule #5: Reading Charts Backwards",
+      "page": 62
+     }
+    },
+    {
+     "title": "Sixty to ninety days",
+     "hb": "Chapter 2, Core Trading Rule #5",
+     "try": {
+      "prompt": "You open a Daily Chart. How much lookback do you start with?",
+      "options": [
+       "A year, for context",
+       "No more than 60 to 90 days",
+       "Five years"
+      ],
+      "correct": 1
+     },
+     "note": "The most recent data is the most useful for what price does next. Older levels count only if they line up with a recent daily level.",
+     "key": "The most recent data is the most useful for predicting price in the immediate future.",
+     "lines": [],
+     "page": 62
+    },
+    {
+     "title": "Newest candle first",
+     "hb": "Chapter 2, Core Trading Rule #5",
+     "try": {
+      "prompt": "When may you open the chart to a longer timeframe?",
+      "options": [
+       "First, for context",
+       "Only after the 1Up, 2Up, 1Down and 2Down are set, with alerts",
+       "Never"
+      ],
+      "correct": 1
+     },
+     "note": "Find the levels on the recent data first. Look back only as far as needed to find them.",
+     "key": "Also, when you open your chart, force your focus to go to the most current candle immediately.",
+     "lines": [],
+     "page": 62
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "backwards",
+    "at": 2,
+    "caption": "Start at the newest candle; 60 to 90 days. Handbook, Chapter 2."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "You open Stock XYZ's chart and it shows five years. What do you do first?",
+     "options": [
+      "Study the long-term trend for context",
+      "Reopen it at no more than 60 to 90 days and look at the newest candle",
+      "Look for the biggest pattern"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+     "hint": 2,
+     "explain": "A long chart sends your eye hunting for patterns. Short lookback, newest candle first.",
+     "why": "Also, when you open your chart, force your focus to go to the most current candle immediately."
+    }
+   ],
+   "terms": [
+    "rule5"
+   ],
+   "boss": {
+    "line": "Older data introduces bias and dresses it up as insight.",
+    "page": 64
+   },
+   "point": {
+    "head": "Chapter 2, Core Trading Rule #5: Reading Charts Backwards",
+    "pages": "pages 61 to 63"
+   },
+   "pre": [
+    {
+     "prompt": "You switch to a 5-minute chart or a weekly chart. What happens to the lookback rule?",
+     "options": [
+      "It no longer applies",
+      "Open it to 60-90 time periods, the same",
+      "Use a year on the weekly"
+     ],
+     "correct": 1,
+     "line": "It does not matter if you are looking at a 5-minute chart, a Daily Chart, or a weekly chart; only open it to 60-90 time periods to start.",
+     "page": 62
+    },
+    {
+     "prompt": "Sometimes the levels are many months back. Is looking that far OK?",
+     "options": [
+      "Never",
+      "Always, it gives context",
+      "Yes, as long as you start with the 60-90 day lookback"
+     ],
+     "correct": 2,
+     "line": "This is OK as long as you start with the initial 60-90 day lookback period.",
+     "page": 63
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "kind": "recap",
+   "group": "Learn",
+   "title": "Key Takeaways",
+   "source": "Handbook, Chapter 2",
+   "takeaways": [
+    "PROTECT CAPITAL comes first on every trade. Without capital you are not trading, only watching.",
+    "Put the odds in your favor or do not trade. Tier 1 numbers first, with no exceptions.",
+    "Wait for a daily close beyond the level. An intraday poke is not a confirmation.",
+    "Do business at price discovery levels, where the machines do theirs, not where you think price should go.",
+    "Read charts backwards, newest candle first, with 60 to 90 days of lookback. Older data breeds bias.",
+    "Price is the purest data point. Every indicator is derived from it, so read the source.",
+    "Sitting out for weeks costs less than buying your way back into the game.",
+    "Rules are guardrails: they keep you in your lane, they do not hold you back.",
+    "Two losses do not break a system and two wins do not prove one. Trust large samples.",
+    "He spent five years trying everything before learning the method. Take the shortcut."
+   ],
+   "takeawaysSource": "In our words. His full Key Takeaways: Handbook, Chapter 2, p. 63",
+   "deeper": {
+    "intro": "This chapter teaches the core of Handbook Chapter 2. The book has more:",
+    "items": [
+     "“PROTECT CAPITAL”: his mentor, and how the rules were born.",
+     "Rule #2: the baseball player who keeps changing his swing.",
+     "Rule #3: derivatives, and why indicators arrive late.",
+     "Rule #5: how he teaches students to open a chart.",
+     "His full Key Takeaways for the chapter.",
+     "Workbook, Chapter 2: the chapter’s exercises."
+    ]
+   },
+   "next": [
+    "Handbook, Chapter 3: A Word on Probability, pages 65 to 70.",
+    "Workbook, Chapter 3, when you have read it."
+   ]
+  },
+  {
+   "id": "drill",
+   "kind": "drill",
+   "group": "Drill",
+   "title": "Chapter drill",
+   "module": 1,
+   "source": "Handbook, Chapter 2, and Workbook, Appendix B",
+   "drills": [
+    "extreme",
+    "confirm",
+    "tiers",
+    "double"
+   ]
+  },
+  {
+   "id": "practice",
+   "kind": "practice",
+   "group": "Practice",
+   "title": "Practice",
+   "source": "New for the course · answers from Handbook, Chapter 2",
+   "exercises": [
+    {
+     "id": "contrast",
+     "kind": "contrast",
+     "title": "Spot the difference: close or poke?",
+     "level": 1,
+     "cat": "charting",
+     "intro": "Two charts. Spot the difference.",
+     "charts": [
+      {
+       "level": 42.0,
+       "long": false,
+       "ohlc": [
+        [
+         45.2,
+         45.23,
+         44.33,
+         44.41
+        ],
+        [
+         44.41,
+         44.49,
+         43.81,
+         43.89
+        ],
+        [
+         43.89,
+         43.93,
+         43.7,
+         43.77
+        ],
+        [
+         43.77,
+         43.8,
+         43.58,
+         43.64
+        ],
+        [
+         43.64,
+         43.75,
+         43.34,
+         43.46
+        ],
+        [
+         43.46,
+         43.56,
+         43.26,
+         43.34
+        ],
+        [
+         43.34,
+         43.37,
+         43.19,
+         43.3
+        ],
+        [
+         43.3,
+         43.38,
+         42.83,
+         42.91
+        ],
+        [
+         42.91,
+         43.02,
+         42.79,
+         42.85
+        ],
+        [
+         42.85,
+         42.99,
+         42.75,
+         42.89
+        ],
+        [
+         42.89,
+         42.91,
+         42.56,
+         42.63
+        ],
+        [
+         42.63,
+         42.8,
+         42.59,
+         42.73
+        ],
+        [
+         42.73,
+         42.83,
+         42.48,
+         42.59
+        ],
+        [
+         42.59,
+         42.71,
+         42.44,
+         42.57
+        ],
+        [
+         42.57,
+         42.68,
+         42.36,
+         42.45
+        ],
+        [
+         42.45,
+         42.52,
+         42.14,
+         42.23
+        ],
+        [
+         42.23,
+         42.36,
+         41.64,
+         42.14
+        ],
+        [
+         42.14,
+         42.27,
+         41.81,
+         42.12
+        ],
+        [
+         42.12,
+         42.29,
+         42.04,
+         42.17
+        ],
+        [
+         42.17,
+         42.28,
+         42.11,
+         42.17
+        ],
+        [
+         42.17,
+         42.45,
+         42.06,
+         42.41
+        ],
+        [
+         42.41,
+         42.53,
+         42.31,
+         42.35
+        ],
+        [
+         42.35,
+         42.49,
+         42.32,
+         42.39
+        ],
+        [
+         42.39,
+         42.44,
+         42.09,
+         42.2
+        ],
+        [
+         42.2,
+         42.28,
+         41.5,
+         41.66
+        ]
+       ],
+       "asks": [
+        {
+         "at": 16,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 17,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 24,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 12
+      },
+      {
+       "level": 39.0,
+       "long": true,
+       "ohlc": [
+        [
+         35.66,
+         36.1,
+         35.62,
+         36.02
+        ],
+        [
+         36.02,
+         36.59,
+         36.0,
+         36.49
+        ],
+        [
+         36.49,
+         36.86,
+         36.41,
+         36.81
+        ],
+        [
+         36.81,
+         37.12,
+         36.73,
+         37.09
+        ],
+        [
+         37.09,
+         37.31,
+         37.03,
+         37.26
+        ],
+        [
+         37.26,
+         37.49,
+         37.23,
+         37.43
+        ],
+        [
+         37.43,
+         37.63,
+         37.33,
+         37.52
+        ],
+        [
+         37.52,
+         37.57,
+         37.42,
+         37.48
+        ],
+        [
+         37.48,
+         37.87,
+         37.39,
+         37.82
+        ],
+        [
+         37.82,
+         37.88,
+         37.65,
+         37.77
+        ],
+        [
+         37.77,
+         38.1,
+         37.67,
+         38.08
+        ],
+        [
+         38.08,
+         38.39,
+         38.06,
+         38.31
+        ],
+        [
+         38.31,
+         38.39,
+         38.15,
+         38.25
+        ],
+        [
+         38.25,
+         38.42,
+         38.16,
+         38.36
+        ],
+        [
+         38.36,
+         38.42,
+         38.16,
+         38.21
+        ],
+        [
+         38.21,
+         38.28,
+         38.1,
+         38.25
+        ],
+        [
+         38.25,
+         38.46,
+         38.19,
+         38.38
+        ],
+        [
+         38.38,
+         38.7,
+         38.31,
+         38.61
+        ],
+        [
+         38.61,
+         38.64,
+         38.5,
+         38.59
+        ],
+        [
+         38.59,
+         38.67,
+         38.36,
+         38.43
+        ],
+        [
+         38.43,
+         39.35,
+         38.31,
+         38.89
+        ],
+        [
+         38.89,
+         38.94,
+         38.75,
+         38.84
+        ],
+        [
+         38.84,
+         39.21,
+         38.73,
+         38.89
+        ],
+        [
+         38.89,
+         38.96,
+         38.76,
+         38.84
+        ],
+        [
+         38.84,
+         38.87,
+         38.59,
+         38.62
+        ],
+        [
+         38.62,
+         39.32,
+         38.55,
+         39.28
+        ]
+       ],
+       "asks": [
+        {
+         "at": 20,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 22,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 25,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 16
+      },
+      {
+       "level": 79.25,
+       "long": false,
+       "ohlc": [
+        [
+         85.99,
+         86.15,
+         85.42,
+         85.61
+        ],
+        [
+         85.61,
+         85.83,
+         84.3,
+         84.38
+        ],
+        [
+         84.38,
+         84.58,
+         83.8,
+         83.92
+        ],
+        [
+         83.92,
+         84.07,
+         82.99,
+         83.09
+        ],
+        [
+         83.09,
+         83.27,
+         82.27,
+         82.34
+        ],
+        [
+         82.34,
+         82.41,
+         82.19,
+         82.34
+        ],
+        [
+         82.34,
+         82.43,
+         81.41,
+         81.54
+        ],
+        [
+         81.54,
+         81.61,
+         80.8,
+         80.94
+        ],
+        [
+         80.94,
+         80.99,
+         80.67,
+         80.79
+        ],
+        [
+         80.79,
+         81.09,
+         80.68,
+         80.9
+        ],
+        [
+         80.9,
+         81.08,
+         80.22,
+         80.39
+        ],
+        [
+         80.39,
+         80.49,
+         79.96,
+         80.1
+        ],
+        [
+         80.1,
+         80.33,
+         79.56,
+         79.79
+        ],
+        [
+         79.79,
+         80.28,
+         79.71,
+         80.07
+        ],
+        [
+         80.07,
+         80.34,
+         80.0,
+         80.24
+        ],
+        [
+         80.24,
+         80.42,
+         79.77,
+         79.85
+        ],
+        [
+         79.85,
+         79.9,
+         79.45,
+         79.57
+        ],
+        [
+         79.57,
+         79.67,
+         79.43,
+         79.57
+        ],
+        [
+         79.57,
+         79.65,
+         79.49,
+         79.57
+        ],
+        [
+         79.57,
+         79.89,
+         78.71,
+         79.65
+        ],
+        [
+         79.65,
+         79.88,
+         79.56,
+         79.63
+        ],
+        [
+         79.63,
+         80.08,
+         79.54,
+         79.85
+        ],
+        [
+         79.85,
+         80.08,
+         78.88,
+         79.45
+        ],
+        [
+         79.45,
+         79.78,
+         79.33,
+         79.6
+        ],
+        [
+         79.6,
+         80.07,
+         79.49,
+         80.0
+        ],
+        [
+         80.0,
+         80.16,
+         78.64,
+         78.79
+        ]
+       ],
+       "asks": [
+        {
+         "at": 19,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 22,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 25,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 15
+      },
+      {
+       "level": 33.25,
+       "long": true,
+       "ohlc": [
+        [
+         31.06,
+         31.59,
+         30.99,
+         31.56
+        ],
+        [
+         31.56,
+         31.9,
+         31.47,
+         31.83
+        ],
+        [
+         31.83,
+         32.06,
+         31.78,
+         32.03
+        ],
+        [
+         32.03,
+         32.29,
+         31.99,
+         32.24
+        ],
+        [
+         32.24,
+         32.6,
+         32.22,
+         32.51
+        ],
+        [
+         32.51,
+         32.59,
+         32.28,
+         32.38
+        ],
+        [
+         32.38,
+         32.56,
+         32.29,
+         32.5
+        ],
+        [
+         32.5,
+         32.54,
+         32.43,
+         32.5
+        ],
+        [
+         32.5,
+         32.79,
+         32.44,
+         32.72
+        ],
+        [
+         32.72,
+         32.75,
+         32.63,
+         32.73
+        ],
+        [
+         32.73,
+         32.79,
+         32.69,
+         32.76
+        ],
+        [
+         32.76,
+         32.84,
+         32.68,
+         32.72
+        ],
+        [
+         32.72,
+         32.75,
+         32.58,
+         32.62
+        ],
+        [
+         32.62,
+         32.98,
+         32.56,
+         32.88
+        ],
+        [
+         32.88,
+         32.93,
+         32.83,
+         32.87
+        ],
+        [
+         32.87,
+         33.01,
+         32.83,
+         32.97
+        ],
+        [
+         32.97,
+         33.02,
+         32.74,
+         32.78
+        ],
+        [
+         32.78,
+         32.81,
+         32.59,
+         32.62
+        ],
+        [
+         32.62,
+         32.72,
+         32.55,
+         32.64
+        ],
+        [
+         32.64,
+         33.46,
+         32.54,
+         33.06
+        ],
+        [
+         33.06,
+         33.2,
+         33.0,
+         33.12
+        ],
+        [
+         33.12,
+         33.21,
+         33.05,
+         33.1
+        ],
+        [
+         33.1,
+         33.7,
+         33.04,
+         33.58
+        ]
+       ],
+       "asks": [
+        {
+         "at": 19,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 22,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 15
+      },
+      {
+       "level": 83.0,
+       "long": true,
+       "ohlc": [
+        [
+         76.92,
+         78.72,
+         76.75,
+         78.48
+        ],
+        [
+         78.48,
+         79.56,
+         78.29,
+         79.44
+        ],
+        [
+         79.44,
+         80.37,
+         79.3,
+         80.2
+        ],
+        [
+         80.2,
+         80.44,
+         79.84,
+         80.02
+        ],
+        [
+         80.02,
+         80.38,
+         79.78,
+         80.25
+        ],
+        [
+         80.25,
+         80.95,
+         80.17,
+         80.73
+        ],
+        [
+         80.73,
+         80.9,
+         80.56,
+         80.84
+        ],
+        [
+         80.84,
+         81.09,
+         80.61,
+         80.95
+        ],
+        [
+         80.95,
+         81.3,
+         80.72,
+         81.18
+        ],
+        [
+         81.18,
+         81.39,
+         81.07,
+         81.26
+        ],
+        [
+         81.26,
+         81.91,
+         81.15,
+         81.7
+        ],
+        [
+         81.7,
+         82.14,
+         81.52,
+         81.95
+        ],
+        [
+         81.95,
+         82.03,
+         81.6,
+         81.77
+        ],
+        [
+         81.77,
+         82.01,
+         81.3,
+         81.45
+        ],
+        [
+         81.45,
+         81.6,
+         81.36,
+         81.49
+        ],
+        [
+         81.49,
+         82.03,
+         81.38,
+         81.91
+        ],
+        [
+         81.91,
+         82.05,
+         81.52,
+         81.6
+        ],
+        [
+         81.6,
+         81.78,
+         81.35,
+         81.63
+        ],
+        [
+         81.63,
+         82.32,
+         81.49,
+         82.2
+        ],
+        [
+         82.2,
+         82.38,
+         81.85,
+         82.08
+        ],
+        [
+         82.08,
+         82.69,
+         82.01,
+         82.45
+        ],
+        [
+         82.45,
+         82.56,
+         81.85,
+         82.09
+        ],
+        [
+         82.09,
+         82.3,
+         81.82,
+         82.02
+        ],
+        [
+         82.02,
+         83.56,
+         81.77,
+         82.52
+        ],
+        [
+         82.52,
+         82.78,
+         82.36,
+         82.67
+        ],
+        [
+         82.67,
+         84.19,
+         82.5,
+         83.95
+        ]
+       ],
+       "asks": [
+        {
+         "at": 23,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 25,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 19
+      }
+     ],
+     "rule": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one."
+    },
+    {
+     "id": "replay",
+     "kind": "replay",
+     "title": "Chart replay: close or poke?",
+     "level": 2,
+     "cat": "charting",
+     "intro": "A chart, one day at a time. When price reaches the level: trade or no trade? Wait for the train to leave the station.",
+     "charts": [
+      {
+       "level": 56.75,
+       "long": false,
+       "ohlc": [
+        [
+         61.72,
+         61.82,
+         60.75,
+         60.85
+        ],
+        [
+         60.85,
+         60.99,
+         59.83,
+         59.92
+        ],
+        [
+         59.92,
+         59.98,
+         59.28,
+         59.35
+        ],
+        [
+         59.35,
+         59.47,
+         58.97,
+         59.03
+        ],
+        [
+         59.03,
+         59.19,
+         58.71,
+         58.78
+        ],
+        [
+         58.78,
+         58.95,
+         58.32,
+         58.35
+        ],
+        [
+         58.35,
+         58.4,
+         58.2,
+         58.31
+        ],
+        [
+         58.31,
+         58.43,
+         57.79,
+         57.84
+        ],
+        [
+         57.84,
+         58.09,
+         57.71,
+         58.01
+        ],
+        [
+         58.01,
+         58.07,
+         57.62,
+         57.7
+        ],
+        [
+         57.7,
+         57.84,
+         57.28,
+         57.43
+        ],
+        [
+         57.43,
+         57.83,
+         57.34,
+         57.7
+        ],
+        [
+         57.7,
+         57.76,
+         57.38,
+         57.48
+        ],
+        [
+         57.48,
+         57.65,
+         57.16,
+         57.22
+        ],
+        [
+         57.22,
+         57.39,
+         56.3,
+         57.0
+        ],
+        [
+         57.0,
+         57.48,
+         56.83,
+         57.43
+        ],
+        [
+         57.43,
+         57.56,
+         57.16,
+         57.28
+        ],
+        [
+         57.28,
+         57.45,
+         56.38,
+         57.07
+        ],
+        [
+         57.07,
+         57.58,
+         56.91,
+         57.42
+        ],
+        [
+         57.42,
+         57.63,
+         57.27,
+         57.57
+        ],
+        [
+         57.57,
+         57.69,
+         57.14,
+         57.24
+        ],
+        [
+         57.24,
+         57.36,
+         55.99,
+         56.19
+        ]
+       ],
+       "asks": [
+        {
+         "at": 14,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 17,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 21,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 10
+      },
+      {
+       "level": 26.25,
+       "long": false,
+       "ohlc": [
+        [
+         28.12,
+         28.18,
+         27.91,
+         27.98
+        ],
+        [
+         27.98,
+         28.03,
+         27.77,
+         27.79
+        ],
+        [
+         27.79,
+         27.82,
+         27.43,
+         27.45
+        ],
+        [
+         27.45,
+         27.52,
+         27.42,
+         27.48
+        ],
+        [
+         27.48,
+         27.52,
+         27.25,
+         27.29
+        ],
+        [
+         27.29,
+         27.31,
+         27.11,
+         27.15
+        ],
+        [
+         27.15,
+         27.16,
+         26.94,
+         26.97
+        ],
+        [
+         26.97,
+         27.04,
+         26.9,
+         26.99
+        ],
+        [
+         26.99,
+         27.06,
+         26.93,
+         27.0
+        ],
+        [
+         27.0,
+         27.06,
+         26.81,
+         26.84
+        ],
+        [
+         26.84,
+         26.98,
+         26.8,
+         26.94
+        ],
+        [
+         26.94,
+         27.0,
+         26.92,
+         26.97
+        ],
+        [
+         26.97,
+         27.12,
+         26.91,
+         27.06
+        ],
+        [
+         27.06,
+         27.12,
+         26.89,
+         26.95
+        ],
+        [
+         26.95,
+         27.01,
+         26.74,
+         26.79
+        ],
+        [
+         26.79,
+         26.89,
+         26.75,
+         26.85
+        ],
+        [
+         26.85,
+         26.89,
+         26.72,
+         26.78
+        ],
+        [
+         26.78,
+         26.81,
+         26.6,
+         26.67
+        ],
+        [
+         26.67,
+         26.7,
+         26.48,
+         26.53
+        ],
+        [
+         26.53,
+         26.61,
+         26.01,
+         26.37
+        ],
+        [
+         26.37,
+         26.51,
+         26.32,
+         26.47
+        ],
+        [
+         26.47,
+         26.64,
+         26.45,
+         26.57
+        ],
+        [
+         26.57,
+         26.65,
+         26.01,
+         26.31
+        ],
+        [
+         26.31,
+         26.5,
+         26.28,
+         26.47
+        ],
+        [
+         26.47,
+         26.52,
+         25.85,
+         25.95
+        ]
+       ],
+       "asks": [
+        {
+         "at": 19,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 22,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 24,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 15
+      },
+      {
+       "level": 42.5,
+       "long": true,
+       "ohlc": [
+        [
+         39.49,
+         39.95,
+         39.43,
+         39.86
+        ],
+        [
+         39.86,
+         40.4,
+         39.81,
+         40.28
+        ],
+        [
+         40.28,
+         40.79,
+         40.22,
+         40.71
+        ],
+        [
+         40.71,
+         41.24,
+         40.69,
+         41.12
+        ],
+        [
+         41.12,
+         41.57,
+         41.02,
+         41.48
+        ],
+        [
+         41.48,
+         41.84,
+         41.4,
+         41.81
+        ],
+        [
+         41.81,
+         41.86,
+         41.69,
+         41.75
+        ],
+        [
+         41.75,
+         41.81,
+         41.7,
+         41.74
+        ],
+        [
+         41.74,
+         42.1,
+         41.64,
+         41.98
+        ],
+        [
+         41.98,
+         42.06,
+         41.82,
+         41.9
+        ],
+        [
+         41.9,
+         42.03,
+         41.85,
+         41.92
+        ],
+        [
+         41.92,
+         42.03,
+         41.77,
+         41.8
+        ],
+        [
+         41.8,
+         42.0,
+         41.71,
+         41.9
+        ],
+        [
+         41.9,
+         41.98,
+         41.86,
+         41.91
+        ],
+        [
+         41.91,
+         41.94,
+         41.74,
+         41.85
+        ],
+        [
+         41.85,
+         41.88,
+         41.55,
+         41.65
+        ],
+        [
+         41.65,
+         41.69,
+         41.52,
+         41.63
+        ],
+        [
+         41.63,
+         41.68,
+         41.49,
+         41.55
+        ],
+        [
+         41.55,
+         41.89,
+         41.46,
+         41.79
+        ],
+        [
+         41.79,
+         42.8,
+         41.67,
+         42.3
+        ],
+        [
+         42.3,
+         42.82,
+         42.17,
+         42.39
+        ],
+        [
+         42.39,
+         42.46,
+         42.11,
+         42.17
+        ],
+        [
+         42.17,
+         42.9,
+         42.09,
+         42.76
+        ]
+       ],
+       "asks": [
+        {
+         "at": 19,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 20,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 22,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 15
+      },
+      {
+       "level": 45.0,
+       "long": true,
+       "ohlc": [
+        [
+         42.24,
+         42.99,
+         42.14,
+         42.86
+        ],
+        [
+         42.86,
+         43.15,
+         42.75,
+         43.04
+        ],
+        [
+         43.04,
+         43.47,
+         43.01,
+         43.37
+        ],
+        [
+         43.37,
+         43.5,
+         43.32,
+         43.44
+        ],
+        [
+         43.44,
+         43.82,
+         43.38,
+         43.76
+        ],
+        [
+         43.76,
+         43.98,
+         43.72,
+         43.92
+        ],
+        [
+         43.92,
+         43.95,
+         43.8,
+         43.92
+        ],
+        [
+         43.92,
+         44.12,
+         43.85,
+         44.01
+        ],
+        [
+         44.01,
+         44.42,
+         43.96,
+         44.29
+        ],
+        [
+         44.29,
+         44.48,
+         44.24,
+         44.44
+        ],
+        [
+         44.44,
+         44.49,
+         44.12,
+         44.23
+        ],
+        [
+         44.23,
+         44.63,
+         44.19,
+         44.54
+        ],
+        [
+         44.54,
+         44.64,
+         44.35,
+         44.43
+        ],
+        [
+         44.43,
+         44.65,
+         44.3,
+         44.59
+        ],
+        [
+         44.59,
+         44.65,
+         44.4,
+         44.52
+        ],
+        [
+         44.52,
+         44.72,
+         44.4,
+         44.59
+        ],
+        [
+         44.59,
+         44.64,
+         44.51,
+         44.61
+        ],
+        [
+         44.61,
+         44.74,
+         44.31,
+         44.42
+        ],
+        [
+         44.42,
+         44.49,
+         44.37,
+         44.41
+        ],
+        [
+         44.41,
+         44.55,
+         44.35,
+         44.48
+        ],
+        [
+         44.48,
+         45.34,
+         44.34,
+         44.76
+        ],
+        [
+         44.76,
+         45.2,
+         44.62,
+         44.86
+        ],
+        [
+         44.86,
+         44.94,
+         44.77,
+         44.8
+        ],
+        [
+         44.8,
+         44.86,
+         44.69,
+         44.82
+        ],
+        [
+         44.82,
+         44.89,
+         44.76,
+         44.79
+        ],
+        [
+         44.79,
+         45.5,
+         44.7,
+         45.38
+        ]
+       ],
+       "asks": [
+        {
+         "at": 20,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 21,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 25,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 16
+      },
+      {
+       "level": 52.25,
+       "long": false,
+       "ohlc": [
+        [
+         55.71,
+         55.85,
+         54.84,
+         54.99
+        ],
+        [
+         54.99,
+         55.06,
+         54.49,
+         54.62
+        ],
+        [
+         54.62,
+         54.76,
+         54.37,
+         54.49
+        ],
+        [
+         54.49,
+         54.54,
+         54.11,
+         54.23
+        ],
+        [
+         54.23,
+         54.35,
+         53.8,
+         53.89
+        ],
+        [
+         53.89,
+         54.0,
+         53.43,
+         53.54
+        ],
+        [
+         53.54,
+         53.66,
+         53.05,
+         53.1
+        ],
+        [
+         53.1,
+         53.18,
+         52.61,
+         52.76
+        ],
+        [
+         52.76,
+         53.19,
+         52.69,
+         53.09
+        ],
+        [
+         53.09,
+         53.18,
+         52.7,
+         52.81
+        ],
+        [
+         52.81,
+         53.25,
+         52.72,
+         53.1
+        ],
+        [
+         53.1,
+         53.39,
+         52.97,
+         53.31
+        ],
+        [
+         53.31,
+         53.47,
+         53.06,
+         53.2
+        ],
+        [
+         53.2,
+         53.5,
+         53.07,
+         53.35
+        ],
+        [
+         53.35,
+         53.51,
+         52.02,
+         52.42
+        ],
+        [
+         52.42,
+         52.76,
+         52.3,
+         52.72
+        ],
+        [
+         52.72,
+         52.93,
+         52.63,
+         52.81
+        ],
+        [
+         52.81,
+         52.96,
+         51.98,
+         52.46
+        ],
+        [
+         52.46,
+         52.66,
+         52.38,
+         52.52
+        ],
+        [
+         52.52,
+         52.65,
+         52.34,
+         52.46
+        ],
+        [
+         52.46,
+         52.6,
+         52.32,
+         52.46
+        ],
+        [
+         52.46,
+         52.56,
+         51.58,
+         51.68
+        ]
+       ],
+       "asks": [
+        {
+         "at": 14,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 17,
+         "q": "Price went through the level today. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 1,
+         "why": "It poked through during the day and closed back on the near side. Not confirmed: the train has not left the station."
+        },
+        {
+         "at": 21,
+         "q": "Price is beyond the level at the close. Is the break confirmed?",
+         "opts": [
+          "Confirmed",
+          "Not confirmed"
+         ],
+         "answer": 0,
+         "why": "A daily close beyond the level. Confirmed: now the trade can be considered."
+        }
+       ],
+       "start": 10
+      }
+     ],
+     "rule": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one."
+    },
+    {
+     "id": "protect",
+     "kind": "sort",
+     "title": "Sort it: does this action PROTECT CAPITAL?",
+     "level": 2,
+     "cat": "risk",
+     "count": 8,
+     "intro": "Eight actions, against the clock. Tap the bin each one belongs in.",
+     "bins": [
+      "Protects capital",
+      "Puts it at risk"
+     ],
+     "pool": [
+      {
+       "text": "You pass on a trade because the risk is too high.",
+       "bin": 0,
+       "why": "When risk is too high, I do not trade: I am PROTECTING CAPITAL."
+      },
+      {
+       "text": "You size the position to the risk, not to how sure you feel.",
+       "bin": 0,
+       "why": "When I position size according to risk: I am PROTECTING CAPITAL."
+      },
+      {
+       "text": "Your stop is hit and you close the trade.",
+       "bin": 0,
+       "why": "When I respect my stop: I am PROTECTING CAPITAL."
+      },
+      {
+       "text": "You scale for profits, as planned.",
+       "bin": 0,
+       "why": "When I scale for profits: I am PROTECTING CAPITAL."
+      },
+      {
+       "text": "You follow your plan when it is boring.",
+       "bin": 0,
+       "why": "When I stick to my plan: I am PROTECTING CAPITAL."
+      },
+      {
+       "text": "You start real trading with two contracts.",
+       "bin": 0,
+       "why": "when you are just learning, start small."
+      },
+      {
+       "text": "You know your holding timeframe before you enter.",
+       "bin": 0,
+       "why": "PROTECTING CAPITAL begins before the trade."
+      },
+      {
+       "text": "You move your stop lower because it is a small loss.",
+       "bin": 1,
+       "why": "“It’s just a small loss.”"
+      },
+      {
+       "text": "You take a trade you read about on Twitter.",
+       "bin": 1,
+       "why": "That is not PROTECTING CAPITAL."
+      },
+      {
+       "text": "You keep pulling the handle, one more trade, for the rush.",
+       "bin": 1,
+       "why": "paying for entertainment to pass the time"
+      },
+      {
+       "text": "You buy more as it falls because you know you are right.",
+       "bin": 1,
+       "why": "FAILURE."
+      },
+      {
+       "text": "You trade on a sim account and call it practice.",
+       "bin": 1,
+       "why": "The lessons don’t stick"
+      },
+      {
+       "text": "You enter without a stop because you will never sell.",
+       "bin": 1,
+       "why": "I do not need a stop."
+      },
+      {
+       "text": "You hope this trade works out, with no target in mind.",
+       "bin": 1,
+       "why": "I refuse to settle for just hoping for a good outcome to the trade."
+      },
+      {
+       "text": "You blame the market makers for the loss.",
+       "bin": 1,
+       "why": "“It’s the market makers’ fault”"
+      },
+      {
+       "text": "You take profits when they are there.",
+       "bin": 0,
+       "why": "Taking profits when they are there."
+      },
+      {
+       "text": "You decide your maximum loss before you enter.",
+       "bin": 0,
+       "why": "PROTECTING CAPITAL begins before the trade."
+      },
+      {
+       "text": "You break a rule because this time is different.",
+       "bin": 1,
+       "why": "I follow my rules. Period."
+      }
+     ],
+     "source": "Handbook, Chapter 2"
+    },
+    {
+     "id": "planner",
+     "title": "Trade plan builder",
+     "level": 3,
+     "count": 3,
+     "cat": "filter",
+     "intro": "Chapter 2 adds the first step: is the level broken, a daily close or an intraday poke? Then the Chapter 1 steps, then trade or no trade.",
+     "layers": [
+      "r",
+      "time",
+      "events",
+      "index",
+      "level"
+     ],
+     "slots": [
+      [
+       {
+        "long": true,
+        "price": 57.5,
+        "stop": 56.49,
+        "target": 60.31,
+        "loss": 200,
+        "gain": 440,
+        "days": 4,
+        "window": 8,
+        "calendar": [
+         {
+          "day": 2,
+          "what": "Holiday",
+          "name": "a market holiday",
+          "measured": "acceptable"
+         },
+         {
+          "day": 38,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          56.69,
+          56.91,
+          56.6,
+          56.78
+         ],
+         [
+          56.78,
+          56.97,
+          56.66,
+          56.85
+         ],
+         [
+          56.85,
+          57.11,
+          56.72,
+          56.95
+         ],
+         [
+          56.95,
+          57.11,
+          56.73,
+          56.82
+         ],
+         [
+          56.82,
+          56.88,
+          56.5,
+          56.6
+         ],
+         [
+          56.6,
+          56.8,
+          56.46,
+          56.66
+         ],
+         [
+          56.66,
+          57.08,
+          56.54,
+          56.96
+         ],
+         [
+          56.96,
+          57.08,
+          56.64,
+          56.72
+         ],
+         [
+          56.72,
+          56.86,
+          56.51,
+          56.6
+         ],
+         [
+          56.6,
+          57.08,
+          56.54,
+          56.94
+         ],
+         [
+          56.94,
+          57.1,
+          56.76,
+          56.87
+         ],
+         [
+          56.87,
+          57.05,
+          56.73,
+          56.91
+         ],
+         [
+          56.91,
+          57.06,
+          56.52,
+          56.62
+         ],
+         [
+          56.62,
+          57.07,
+          56.54,
+          57.01
+         ],
+         [
+          57.01,
+          57.18,
+          56.71,
+          56.77
+         ],
+         [
+          56.77,
+          56.85,
+          56.53,
+          56.6
+         ],
+         [
+          56.6,
+          57.06,
+          56.44,
+          56.94
+         ],
+         [
+          56.94,
+          57.32,
+          56.84,
+          57.23
+         ],
+         [
+          57.23,
+          57.44,
+          57.08,
+          57.33
+         ],
+         [
+          57.33,
+          57.4,
+          57.1,
+          57.23
+         ],
+         [
+          57.23,
+          57.44,
+          57.06,
+          57.33
+         ],
+         [
+          57.33,
+          57.4,
+          57.27,
+          57.33
+         ],
+         [
+          57.33,
+          57.44,
+          57.17,
+          57.21
+         ],
+         [
+          57.21,
+          57.44,
+          57.12,
+          57.33
+         ],
+         [
+          57.33,
+          57.44,
+          57.17,
+          57.33
+         ],
+         [
+          57.33,
+          57.4,
+          56.98,
+          57.1
+         ],
+         [
+          57.1,
+          57.26,
+          56.94,
+          56.99
+         ],
+         [
+          56.99,
+          57.09,
+          56.85,
+          57.0
+         ],
+         [
+          57.0,
+          57.44,
+          56.86,
+          57.33
+         ],
+         [
+          57.33,
+          58.07,
+          57.21,
+          57.93
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": false,
+        "price": 29.0,
+        "stop": 29.51,
+        "target": 27.08,
+        "loss": 250,
+        "gain": 500,
+        "days": 8,
+        "window": 16,
+        "calendar": [
+         {
+          "day": 40,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "level": "poke",
+        "ohlc": [
+         [
+          29.41,
+          29.48,
+          29.25,
+          29.27
+         ],
+         [
+          29.27,
+          29.35,
+          29.22,
+          29.32
+         ],
+         [
+          29.32,
+          29.39,
+          29.27,
+          29.37
+         ],
+         [
+          29.37,
+          29.47,
+          29.29,
+          29.45
+         ],
+         [
+          29.45,
+          29.53,
+          29.34,
+          29.42
+         ],
+         [
+          29.42,
+          29.49,
+          29.33,
+          29.37
+         ],
+         [
+          29.37,
+          29.48,
+          29.29,
+          29.43
+         ],
+         [
+          29.43,
+          29.51,
+          29.38,
+          29.45
+         ],
+         [
+          29.45,
+          29.51,
+          29.38,
+          29.45
+         ],
+         [
+          29.45,
+          29.52,
+          29.41,
+          29.45
+         ],
+         [
+          29.45,
+          29.48,
+          29.37,
+          29.45
+         ],
+         [
+          29.45,
+          29.51,
+          29.29,
+          29.34
+         ],
+         [
+          29.34,
+          29.45,
+          29.26,
+          29.42
+         ],
+         [
+          29.42,
+          29.48,
+          29.22,
+          29.24
+         ],
+         [
+          29.24,
+          29.28,
+          29.12,
+          29.19
+         ],
+         [
+          29.19,
+          29.27,
+          29.12,
+          29.15
+         ],
+         [
+          29.15,
+          29.2,
+          29.07,
+          29.18
+         ],
+         [
+          29.18,
+          29.37,
+          29.14,
+          29.29
+         ],
+         [
+          29.29,
+          29.49,
+          29.24,
+          29.41
+         ],
+         [
+          29.41,
+          29.53,
+          29.37,
+          29.45
+         ],
+         [
+          29.45,
+          29.5,
+          29.37,
+          29.45
+         ],
+         [
+          29.45,
+          29.53,
+          29.42,
+          29.45
+         ],
+         [
+          29.45,
+          29.54,
+          29.42,
+          29.45
+         ],
+         [
+          29.45,
+          29.52,
+          29.24,
+          29.31
+         ],
+         [
+          29.31,
+          29.43,
+          29.28,
+          29.41
+         ],
+         [
+          29.41,
+          29.47,
+          29.31,
+          29.4
+         ],
+         [
+          29.4,
+          29.51,
+          29.37,
+          29.43
+         ],
+         [
+          29.43,
+          29.47,
+          29.36,
+          29.45
+         ],
+         [
+          29.45,
+          29.48,
+          29.27,
+          29.29
+         ],
+         [
+          29.29,
+          29.35,
+          28.77,
+          29.1
+         ]
+        ],
+        "kick": [
+         "poke"
+        ]
+       },
+       {
+        "long": true,
+        "price": 50.25,
+        "stop": 48.99,
+        "target": 53.44,
+        "loss": 100,
+        "gain": 300,
+        "days": 5,
+        "window": 10,
+        "calendar": [
+         {
+          "day": 7,
+          "what": "OPEX",
+          "name": "Options Expiration (OPEX)",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          49.24,
+          49.29,
+          49.0,
+          49.11
+         ],
+         [
+          49.11,
+          49.18,
+          49.02,
+          49.09
+         ],
+         [
+          49.09,
+          49.21,
+          49.04,
+          49.11
+         ],
+         [
+          49.11,
+          49.57,
+          48.99,
+          49.44
+         ],
+         [
+          49.44,
+          49.5,
+          49.12,
+          49.18
+         ],
+         [
+          49.18,
+          49.33,
+          49.01,
+          49.09
+         ],
+         [
+          49.09,
+          49.29,
+          49.06,
+          49.22
+         ],
+         [
+          49.22,
+          49.35,
+          49.01,
+          49.09
+         ],
+         [
+          49.09,
+          49.54,
+          48.94,
+          49.39
+         ],
+         [
+          49.39,
+          49.53,
+          49.36,
+          49.44
+         ],
+         [
+          49.44,
+          49.52,
+          49.37,
+          49.42
+         ],
+         [
+          49.42,
+          49.68,
+          49.36,
+          49.6
+         ],
+         [
+          49.6,
+          49.73,
+          49.39,
+          49.52
+         ],
+         [
+          49.52,
+          49.79,
+          49.48,
+          49.72
+         ],
+         [
+          49.72,
+          49.81,
+          49.48,
+          49.55
+         ],
+         [
+          49.55,
+          49.69,
+          49.34,
+          49.38
+         ],
+         [
+          49.38,
+          49.43,
+          49.3,
+          49.37
+         ],
+         [
+          49.37,
+          49.51,
+          49.23,
+          49.39
+         ],
+         [
+          49.39,
+          49.65,
+          49.33,
+          49.53
+         ],
+         [
+          49.53,
+          49.65,
+          49.3,
+          49.41
+         ],
+         [
+          49.41,
+          49.74,
+          49.33,
+          49.6
+         ],
+         [
+          49.6,
+          49.87,
+          49.49,
+          49.78
+         ],
+         [
+          49.78,
+          49.91,
+          49.63,
+          49.7
+         ],
+         [
+          49.7,
+          49.83,
+          49.39,
+          49.48
+         ],
+         [
+          49.48,
+          49.64,
+          49.44,
+          49.58
+         ],
+         [
+          49.58,
+          49.84,
+          49.49,
+          49.81
+         ],
+         [
+          49.81,
+          50.16,
+          49.77,
+          50.1
+         ],
+         [
+          50.1,
+          50.16,
+          49.97,
+          50.05
+         ],
+         [
+          50.05,
+          50.12,
+          49.7,
+          49.83
+         ],
+         [
+          49.83,
+          50.58,
+          49.73,
+          50.49
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 89.75,
+        "stop": 87.59,
+        "target": 94.32,
+        "loss": 200,
+        "gain": 560,
+        "days": 12,
+        "window": 24,
+        "calendar": [
+         {
+          "day": 41,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "level": "poke",
+        "ohlc": [
+         [
+          88.02,
+          88.25,
+          87.81,
+          88.12
+         ],
+         [
+          88.12,
+          88.34,
+          87.82,
+          88.0
+         ],
+         [
+          88.0,
+          88.19,
+          87.75,
+          87.92
+         ],
+         [
+          87.92,
+          88.09,
+          87.61,
+          87.85
+         ],
+         [
+          87.85,
+          88.53,
+          87.59,
+          88.37
+         ],
+         [
+          88.37,
+          88.47,
+          88.06,
+          88.16
+         ],
+         [
+          88.16,
+          88.77,
+          88.05,
+          88.57
+         ],
+         [
+          88.57,
+          89.1,
+          88.34,
+          88.98
+         ],
+         [
+          88.98,
+          89.47,
+          88.9,
+          89.39
+         ],
+         [
+          89.39,
+          89.53,
+          89.25,
+          89.48
+         ],
+         [
+          89.48,
+          89.61,
+          89.27,
+          89.48
+         ],
+         [
+          89.48,
+          89.66,
+          88.94,
+          89.2
+         ],
+         [
+          89.2,
+          89.45,
+          88.78,
+          88.99
+         ],
+         [
+          88.99,
+          89.17,
+          88.64,
+          88.86
+         ],
+         [
+          88.86,
+          89.44,
+          88.75,
+          89.32
+         ],
+         [
+          89.32,
+          89.66,
+          89.24,
+          89.48
+         ],
+         [
+          89.48,
+          89.66,
+          88.81,
+          88.97
+         ],
+         [
+          88.97,
+          89.66,
+          88.85,
+          89.48
+         ],
+         [
+          89.48,
+          89.64,
+          89.38,
+          89.48
+         ],
+         [
+          89.48,
+          89.66,
+          89.39,
+          89.48
+         ],
+         [
+          89.48,
+          89.64,
+          88.76,
+          89.02
+         ],
+         [
+          89.02,
+          89.66,
+          88.87,
+          89.48
+         ],
+         [
+          89.48,
+          89.66,
+          89.29,
+          89.48
+         ],
+         [
+          89.48,
+          89.58,
+          89.31,
+          89.48
+         ],
+         [
+          89.48,
+          89.66,
+          89.32,
+          89.48
+         ],
+         [
+          89.48,
+          89.66,
+          88.97,
+          89.14
+         ],
+         [
+          89.14,
+          89.34,
+          89.08,
+          89.24
+         ],
+         [
+          89.24,
+          89.51,
+          88.98,
+          89.27
+         ],
+         [
+          89.27,
+          89.53,
+          88.88,
+          89.06
+         ],
+         [
+          89.06,
+          90.77,
+          88.88,
+          89.26
+         ]
+        ],
+        "kick": [
+         "counter",
+         "poke"
+        ]
+       },
+       {
+        "long": false,
+        "price": 31.25,
+        "stop": 31.91,
+        "target": 29.24,
+        "loss": 230,
+        "gain": 510,
+        "days": 7,
+        "window": 14,
+        "calendar": [
+         {
+          "day": 10,
+          "what": "FOMC",
+          "name": "FOMC day",
+          "measured": "acceptable"
+         },
+         {
+          "day": 35,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "level": "poke",
+        "ohlc": [
+         [
+          31.78,
+          31.83,
+          31.67,
+          31.74
+         ],
+         [
+          31.74,
+          31.83,
+          31.55,
+          31.64
+         ],
+         [
+          31.64,
+          31.67,
+          31.59,
+          31.63
+         ],
+         [
+          31.63,
+          31.67,
+          31.42,
+          31.5
+         ],
+         [
+          31.5,
+          31.56,
+          31.44,
+          31.48
+         ],
+         [
+          31.48,
+          31.51,
+          31.4,
+          31.48
+         ],
+         [
+          31.48,
+          31.5,
+          31.39,
+          31.43
+         ],
+         [
+          31.43,
+          31.57,
+          31.4,
+          31.5
+         ],
+         [
+          31.5,
+          31.57,
+          31.46,
+          31.51
+         ],
+         [
+          31.51,
+          31.62,
+          31.49,
+          31.57
+         ],
+         [
+          31.57,
+          31.6,
+          31.49,
+          31.57
+         ],
+         [
+          31.57,
+          31.71,
+          31.48,
+          31.64
+         ],
+         [
+          31.64,
+          31.74,
+          31.6,
+          31.68
+         ],
+         [
+          31.68,
+          31.74,
+          31.59,
+          31.66
+         ],
+         [
+          31.66,
+          31.74,
+          31.51,
+          31.54
+         ],
+         [
+          31.54,
+          31.6,
+          31.48,
+          31.57
+         ],
+         [
+          31.57,
+          31.63,
+          31.37,
+          31.41
+         ],
+         [
+          31.41,
+          31.44,
+          31.33,
+          31.37
+         ],
+         [
+          31.37,
+          31.47,
+          31.28,
+          31.41
+         ],
+         [
+          31.41,
+          31.54,
+          31.31,
+          31.52
+         ],
+         [
+          31.52,
+          31.61,
+          31.28,
+          31.35
+         ],
+         [
+          31.35,
+          31.59,
+          31.28,
+          31.5
+         ],
+         [
+          31.5,
+          31.72,
+          31.45,
+          31.64
+         ],
+         [
+          31.64,
+          31.74,
+          31.57,
+          31.65
+         ],
+         [
+          31.65,
+          31.73,
+          31.45,
+          31.5
+         ],
+         [
+          31.5,
+          31.69,
+          31.43,
+          31.62
+         ],
+         [
+          31.62,
+          31.69,
+          31.6,
+          31.62
+         ],
+         [
+          31.62,
+          31.69,
+          31.53,
+          31.59
+         ],
+         [
+          31.59,
+          31.65,
+          31.35,
+          31.43
+         ],
+         [
+          31.43,
+          31.5,
+          30.99,
+          31.44
+         ]
+        ],
+        "kick": [
+         "poke"
+        ]
+       }
+      ],
+      [
+       {
+        "long": true,
+        "price": 62.75,
+        "stop": 61.19,
+        "target": 66.75,
+        "loss": 150,
+        "gain": 380,
+        "days": 9,
+        "window": 18,
+        "calendar": [
+         {
+          "day": 4,
+          "what": "OPEX",
+          "name": "Options Expiration (OPEX)",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          61.5,
+          61.77,
+          61.45,
+          61.63
+         ],
+         [
+          61.63,
+          61.96,
+          61.56,
+          61.9
+         ],
+         [
+          61.9,
+          62.14,
+          61.81,
+          62.03
+         ],
+         [
+          62.03,
+          62.2,
+          61.63,
+          61.7
+         ],
+         [
+          61.7,
+          61.88,
+          61.21,
+          61.39
+         ],
+         [
+          61.39,
+          61.47,
+          61.27,
+          61.31
+         ],
+         [
+          61.31,
+          61.49,
+          61.27,
+          61.45
+         ],
+         [
+          61.45,
+          61.49,
+          61.27,
+          61.31
+         ],
+         [
+          61.31,
+          61.62,
+          61.15,
+          61.48
+         ],
+         [
+          61.48,
+          61.89,
+          61.35,
+          61.83
+         ],
+         [
+          61.83,
+          61.98,
+          61.69,
+          61.87
+         ],
+         [
+          61.87,
+          62.45,
+          61.8,
+          62.29
+         ],
+         [
+          62.29,
+          62.64,
+          62.1,
+          62.55
+         ],
+         [
+          62.55,
+          62.69,
+          62.5,
+          62.56
+         ],
+         [
+          62.56,
+          62.6,
+          62.52,
+          62.56
+         ],
+         [
+          62.56,
+          62.69,
+          62.14,
+          62.3
+         ],
+         [
+          62.3,
+          62.5,
+          62.17,
+          62.43
+         ],
+         [
+          62.43,
+          62.62,
+          62.37,
+          62.51
+         ],
+         [
+          62.51,
+          62.61,
+          62.29,
+          62.43
+         ],
+         [
+          62.43,
+          62.62,
+          61.96,
+          62.1
+         ],
+         [
+          62.1,
+          62.61,
+          62.02,
+          62.48
+         ],
+         [
+          62.48,
+          62.67,
+          62.29,
+          62.56
+         ],
+         [
+          62.56,
+          62.69,
+          62.47,
+          62.56
+         ],
+         [
+          62.56,
+          62.63,
+          62.4,
+          62.56
+         ],
+         [
+          62.56,
+          62.68,
+          62.18,
+          62.29
+         ],
+         [
+          62.29,
+          62.37,
+          62.08,
+          62.15
+         ],
+         [
+          62.15,
+          62.48,
+          62.01,
+          62.34
+         ],
+         [
+          62.34,
+          62.69,
+          62.27,
+          62.54
+         ],
+         [
+          62.54,
+          62.68,
+          62.44,
+          62.56
+         ],
+         [
+          62.56,
+          63.23,
+          62.44,
+          63.02
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 23.75,
+        "stop": 23.29,
+        "target": 25.14,
+        "loss": 200,
+        "gain": 600,
+        "days": 11,
+        "window": 22,
+        "calendar": [
+         {
+          "day": 12,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          23.38,
+          23.42,
+          23.34,
+          23.36
+         ],
+         [
+          23.36,
+          23.49,
+          23.32,
+          23.43
+         ],
+         [
+          23.43,
+          23.47,
+          23.35,
+          23.42
+         ],
+         [
+          23.42,
+          23.5,
+          23.36,
+          23.44
+         ],
+         [
+          23.44,
+          23.47,
+          23.38,
+          23.4
+         ],
+         [
+          23.4,
+          23.43,
+          23.35,
+          23.37
+         ],
+         [
+          23.37,
+          23.42,
+          23.29,
+          23.34
+         ],
+         [
+          23.34,
+          23.46,
+          23.29,
+          23.43
+         ],
+         [
+          23.43,
+          23.45,
+          23.32,
+          23.37
+         ],
+         [
+          23.37,
+          23.46,
+          23.3,
+          23.39
+         ],
+         [
+          23.39,
+          23.4,
+          23.32,
+          23.34
+         ],
+         [
+          23.34,
+          23.54,
+          23.31,
+          23.48
+         ],
+         [
+          23.48,
+          23.57,
+          23.45,
+          23.51
+         ],
+         [
+          23.51,
+          23.56,
+          23.34,
+          23.4
+         ],
+         [
+          23.4,
+          23.47,
+          23.33,
+          23.43
+         ],
+         [
+          23.43,
+          23.5,
+          23.38,
+          23.45
+         ],
+         [
+          23.45,
+          23.48,
+          23.37,
+          23.4
+         ],
+         [
+          23.4,
+          23.5,
+          23.37,
+          23.45
+         ],
+         [
+          23.45,
+          23.51,
+          23.37,
+          23.4
+         ],
+         [
+          23.4,
+          23.58,
+          23.34,
+          23.52
+         ],
+         [
+          23.52,
+          23.6,
+          23.36,
+          23.43
+         ],
+         [
+          23.43,
+          23.6,
+          23.38,
+          23.56
+         ],
+         [
+          23.56,
+          23.68,
+          23.54,
+          23.63
+         ],
+         [
+          23.63,
+          23.71,
+          23.6,
+          23.67
+         ],
+         [
+          23.67,
+          23.7,
+          23.46,
+          23.53
+         ],
+         [
+          23.53,
+          23.7,
+          23.5,
+          23.65
+         ],
+         [
+          23.65,
+          23.69,
+          23.6,
+          23.68
+         ],
+         [
+          23.68,
+          23.7,
+          23.64,
+          23.66
+         ],
+         [
+          23.66,
+          23.71,
+          23.58,
+          23.65
+         ],
+         [
+          23.65,
+          23.98,
+          23.61,
+          23.92
+         ]
+        ],
+        "kick": [
+         "earnings"
+        ]
+       },
+       {
+        "long": true,
+        "price": 89.75,
+        "stop": 87.99,
+        "target": 94.55,
+        "loss": 190,
+        "gain": 420,
+        "days": 8,
+        "window": 16,
+        "calendar": [
+         {
+          "day": 9,
+          "what": "Holiday",
+          "name": "a market holiday",
+          "measured": "too much"
+         },
+         {
+          "day": 38,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          88.34,
+          88.65,
+          88.21,
+          88.39
+         ],
+         [
+          88.39,
+          89.12,
+          88.32,
+          88.96
+         ],
+         [
+          88.96,
+          89.14,
+          88.72,
+          88.92
+         ],
+         [
+          88.92,
+          89.11,
+          88.31,
+          88.49
+         ],
+         [
+          88.49,
+          88.75,
+          88.34,
+          88.5
+         ],
+         [
+          88.5,
+          88.97,
+          88.37,
+          88.87
+         ],
+         [
+          88.87,
+          89.31,
+          88.75,
+          89.2
+         ],
+         [
+          89.2,
+          89.6,
+          89.07,
+          89.48
+         ],
+         [
+          89.48,
+          89.56,
+          89.17,
+          89.39
+         ],
+         [
+          89.39,
+          89.61,
+          89.22,
+          89.32
+         ],
+         [
+          89.32,
+          89.47,
+          88.92,
+          89.05
+         ],
+         [
+          89.05,
+          89.26,
+          88.91,
+          89.11
+         ],
+         [
+          89.11,
+          89.34,
+          89.03,
+          89.2
+         ],
+         [
+          89.2,
+          89.38,
+          88.64,
+          88.85
+         ],
+         [
+          88.85,
+          88.92,
+          88.52,
+          88.69
+         ],
+         [
+          88.69,
+          89.38,
+          88.45,
+          89.14
+         ],
+         [
+          89.14,
+          89.46,
+          89.0,
+          89.27
+         ],
+         [
+          89.27,
+          89.34,
+          88.74,
+          89.0
+         ],
+         [
+          89.0,
+          89.12,
+          88.31,
+          88.54
+         ],
+         [
+          88.54,
+          88.83,
+          88.32,
+          88.67
+         ],
+         [
+          88.67,
+          88.87,
+          88.17,
+          88.23
+         ],
+         [
+          88.23,
+          88.36,
+          88.02,
+          88.2
+         ],
+         [
+          88.2,
+          88.33,
+          87.96,
+          88.27
+         ],
+         [
+          88.27,
+          88.47,
+          88.18,
+          88.33
+         ],
+         [
+          88.33,
+          88.9,
+          88.06,
+          88.82
+         ],
+         [
+          88.82,
+          89.42,
+          88.68,
+          89.22
+         ],
+         [
+          89.22,
+          89.66,
+          89.07,
+          89.48
+         ],
+         [
+          89.48,
+          89.66,
+          89.3,
+          89.48
+         ],
+         [
+          89.48,
+          89.63,
+          89.38,
+          89.48
+         ],
+         [
+          89.48,
+          90.75,
+          89.3,
+          90.48
+         ]
+        ],
+        "kick": [
+         "event"
+        ]
+       },
+       {
+        "long": true,
+        "price": 58.5,
+        "stop": 57.39,
+        "target": 61.17,
+        "loss": 170,
+        "gain": 480,
+        "days": 8,
+        "window": 16,
+        "calendar": [
+         {
+          "day": 4,
+          "what": "CPI",
+          "name": "a macro data drop (CPI)",
+          "measured": "acceptable"
+         },
+         {
+          "day": 40,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          57.61,
+          58.02,
+          57.56,
+          57.92
+         ],
+         [
+          57.92,
+          58.08,
+          57.82,
+          57.99
+         ],
+         [
+          57.99,
+          58.12,
+          57.84,
+          58.02
+         ],
+         [
+          58.02,
+          58.14,
+          57.67,
+          57.82
+         ],
+         [
+          57.82,
+          57.85,
+          57.41,
+          57.52
+         ],
+         [
+          57.52,
+          57.58,
+          57.38,
+          57.5
+         ],
+         [
+          57.5,
+          57.68,
+          57.34,
+          57.5
+         ],
+         [
+          57.5,
+          57.64,
+          57.45,
+          57.5
+         ],
+         [
+          57.5,
+          57.61,
+          57.4,
+          57.5
+         ],
+         [
+          57.5,
+          57.84,
+          57.35,
+          57.74
+         ],
+         [
+          57.74,
+          58.18,
+          57.6,
+          58.07
+         ],
+         [
+          58.07,
+          58.32,
+          57.9,
+          58.22
+         ],
+         [
+          58.22,
+          58.37,
+          57.99,
+          58.06
+         ],
+         [
+          58.06,
+          58.11,
+          57.81,
+          57.89
+         ],
+         [
+          57.89,
+          57.94,
+          57.68,
+          57.81
+         ],
+         [
+          57.81,
+          58.02,
+          57.69,
+          57.88
+         ],
+         [
+          57.88,
+          58.15,
+          57.72,
+          58.11
+         ],
+         [
+          58.11,
+          58.44,
+          57.98,
+          58.32
+         ],
+         [
+          58.32,
+          58.41,
+          58.0,
+          58.06
+         ],
+         [
+          58.06,
+          58.44,
+          57.98,
+          58.32
+         ],
+         [
+          58.32,
+          58.39,
+          57.94,
+          58.01
+         ],
+         [
+          58.01,
+          58.29,
+          57.95,
+          58.23
+         ],
+         [
+          58.23,
+          58.32,
+          57.94,
+          57.98
+         ],
+         [
+          57.98,
+          58.4,
+          57.92,
+          58.32
+         ],
+         [
+          58.32,
+          58.44,
+          58.18,
+          58.32
+         ],
+         [
+          58.32,
+          58.39,
+          58.11,
+          58.26
+         ],
+         [
+          58.26,
+          58.44,
+          58.1,
+          58.32
+         ],
+         [
+          58.32,
+          58.44,
+          58.1,
+          58.24
+         ],
+         [
+          58.24,
+          58.44,
+          58.19,
+          58.32
+         ],
+         [
+          58.32,
+          59.08,
+          58.2,
+          58.9
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 36.25,
+        "stop": 35.49,
+        "target": 37.48,
+        "loss": 210,
+        "gain": 290,
+        "days": 5,
+        "window": 10,
+        "calendar": [
+         {
+          "day": 5,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          35.64,
+          35.85,
+          35.55,
+          35.74
+         ],
+         [
+          35.74,
+          35.96,
+          35.64,
+          35.89
+         ],
+         [
+          35.89,
+          35.91,
+          35.69,
+          35.72
+         ],
+         [
+          35.72,
+          35.91,
+          35.68,
+          35.83
+         ],
+         [
+          35.83,
+          35.92,
+          35.65,
+          35.72
+         ],
+         [
+          35.72,
+          36.01,
+          35.69,
+          35.93
+         ],
+         [
+          35.93,
+          36.02,
+          35.9,
+          35.99
+         ],
+         [
+          35.99,
+          36.08,
+          35.73,
+          35.8
+         ],
+         [
+          35.8,
+          35.96,
+          35.77,
+          35.91
+         ],
+         [
+          35.91,
+          35.95,
+          35.77,
+          35.87
+         ],
+         [
+          35.87,
+          35.92,
+          35.7,
+          35.81
+         ],
+         [
+          35.81,
+          35.83,
+          35.55,
+          35.63
+         ],
+         [
+          35.63,
+          35.85,
+          35.59,
+          35.77
+         ],
+         [
+          35.77,
+          36.0,
+          35.75,
+          35.9
+         ],
+         [
+          35.9,
+          35.99,
+          35.84,
+          35.86
+         ],
+         [
+          35.86,
+          36.0,
+          35.8,
+          35.92
+         ],
+         [
+          35.92,
+          36.21,
+          35.88,
+          36.14
+         ],
+         [
+          36.14,
+          36.21,
+          35.98,
+          36.07
+         ],
+         [
+          36.07,
+          36.16,
+          36.02,
+          36.14
+         ],
+         [
+          36.14,
+          36.21,
+          35.97,
+          36.07
+         ],
+         [
+          36.07,
+          36.21,
+          35.96,
+          36.14
+         ],
+         [
+          36.14,
+          36.18,
+          36.04,
+          36.14
+         ],
+         [
+          36.14,
+          36.17,
+          36.11,
+          36.14
+         ],
+         [
+          36.14,
+          36.19,
+          36.07,
+          36.12
+         ],
+         [
+          36.12,
+          36.21,
+          35.91,
+          36.01
+         ],
+         [
+          36.01,
+          36.12,
+          35.96,
+          36.02
+         ],
+         [
+          36.02,
+          36.1,
+          35.83,
+          35.92
+         ],
+         [
+          35.92,
+          35.95,
+          35.81,
+          35.91
+         ],
+         [
+          35.91,
+          36.15,
+          35.87,
+          36.11
+         ],
+         [
+          36.11,
+          36.53,
+          36.04,
+          36.47
+         ]
+        ],
+        "kick": [
+         "earnings",
+         "r"
+        ]
+       }
+      ],
+      [
+       {
+        "long": false,
+        "price": 69.25,
+        "stop": 70.71,
+        "target": 65.86,
+        "loss": 160,
+        "gain": 480,
+        "days": 6,
+        "window": 12,
+        "calendar": [
+         {
+          "day": 33,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "level": "close",
+        "ohlc": [
+         [
+          70.42,
+          70.47,
+          70.22,
+          70.43
+         ],
+         [
+          70.43,
+          70.54,
+          70.26,
+          70.42
+         ],
+         [
+          70.42,
+          70.54,
+          70.24,
+          70.44
+         ],
+         [
+          70.44,
+          70.6,
+          69.94,
+          70.15
+         ],
+         [
+          70.15,
+          70.43,
+          70.03,
+          70.33
+         ],
+         [
+          70.33,
+          70.39,
+          70.23,
+          70.33
+         ],
+         [
+          70.33,
+          70.66,
+          70.26,
+          70.57
+         ],
+         [
+          70.57,
+          70.63,
+          70.23,
+          70.3
+         ],
+         [
+          70.3,
+          70.55,
+          70.12,
+          70.49
+         ],
+         [
+          70.49,
+          70.59,
+          70.03,
+          70.1
+         ],
+         [
+          70.1,
+          70.32,
+          69.98,
+          70.21
+         ],
+         [
+          70.21,
+          70.56,
+          70.01,
+          70.5
+         ],
+         [
+          70.5,
+          70.61,
+          70.32,
+          70.55
+         ],
+         [
+          70.55,
+          70.62,
+          69.96,
+          70.15
+         ],
+         [
+          70.15,
+          70.68,
+          70.05,
+          70.49
+         ],
+         [
+          70.49,
+          70.74,
+          70.43,
+          70.56
+         ],
+         [
+          70.56,
+          70.66,
+          70.33,
+          70.41
+         ],
+         [
+          70.41,
+          70.53,
+          69.9,
+          70.0
+         ],
+         [
+          70.0,
+          70.12,
+          69.41,
+          69.53
+         ],
+         [
+          69.53,
+          69.65,
+          69.32,
+          69.46
+         ],
+         [
+          69.46,
+          69.64,
+          69.38,
+          69.46
+         ],
+         [
+          69.46,
+          69.81,
+          69.32,
+          69.61
+         ],
+         [
+          69.61,
+          69.74,
+          69.5,
+          69.64
+         ],
+         [
+          69.64,
+          69.73,
+          69.49,
+          69.67
+         ],
+         [
+          69.67,
+          69.83,
+          69.52,
+          69.77
+         ],
+         [
+          69.77,
+          69.86,
+          69.4,
+          69.46
+         ],
+         [
+          69.46,
+          69.63,
+          69.33,
+          69.46
+         ],
+         [
+          69.46,
+          69.64,
+          69.39,
+          69.46
+         ],
+         [
+          69.46,
+          69.51,
+          69.37,
+          69.46
+         ],
+         [
+          69.46,
+          69.6,
+          68.68,
+          68.87
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 61.5,
+        "stop": 60.49,
+        "target": 64.47,
+        "loss": 140,
+        "gain": 390,
+        "days": 9,
+        "window": 18,
+        "calendar": [
+         {
+          "day": 4,
+          "what": "FOMC",
+          "name": "FOMC day",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "down",
+        "level": "close",
+        "ohlc": [
+         [
+          60.69,
+          60.85,
+          60.51,
+          60.61
+         ],
+         [
+          60.61,
+          60.7,
+          60.55,
+          60.61
+         ],
+         [
+          60.61,
+          60.8,
+          60.52,
+          60.69
+         ],
+         [
+          60.69,
+          60.9,
+          60.61,
+          60.78
+         ],
+         [
+          60.78,
+          61.2,
+          60.63,
+          61.12
+         ],
+         [
+          61.12,
+          61.24,
+          60.73,
+          60.86
+         ],
+         [
+          60.86,
+          61.15,
+          60.78,
+          60.99
+         ],
+         [
+          60.99,
+          61.25,
+          60.86,
+          61.18
+         ],
+         [
+          61.18,
+          61.36,
+          61.03,
+          61.09
+         ],
+         [
+          61.09,
+          61.27,
+          60.8,
+          60.93
+         ],
+         [
+          60.93,
+          61.37,
+          60.83,
+          61.25
+         ],
+         [
+          61.25,
+          61.38,
+          61.19,
+          61.32
+         ],
+         [
+          61.32,
+          61.38,
+          61.09,
+          61.19
+         ],
+         [
+          61.19,
+          61.27,
+          60.96,
+          61.11
+         ],
+         [
+          61.11,
+          61.44,
+          61.01,
+          61.32
+         ],
+         [
+          61.32,
+          61.44,
+          61.22,
+          61.32
+         ],
+         [
+          61.32,
+          61.44,
+          61.25,
+          61.32
+         ],
+         [
+          61.32,
+          61.42,
+          61.22,
+          61.32
+         ],
+         [
+          61.32,
+          61.36,
+          61.11,
+          61.24
+         ],
+         [
+          61.24,
+          61.37,
+          61.16,
+          61.27
+         ],
+         [
+          61.27,
+          61.31,
+          61.17,
+          61.27
+         ],
+         [
+          61.27,
+          61.41,
+          61.22,
+          61.32
+         ],
+         [
+          61.32,
+          61.44,
+          61.1,
+          61.27
+         ],
+         [
+          61.27,
+          61.4,
+          60.98,
+          61.15
+         ],
+         [
+          61.15,
+          61.44,
+          61.01,
+          61.32
+         ],
+         [
+          61.32,
+          61.44,
+          61.11,
+          61.26
+         ],
+         [
+          61.26,
+          61.39,
+          60.96,
+          61.05
+         ],
+         [
+          61.05,
+          61.22,
+          60.74,
+          60.91
+         ],
+         [
+          60.91,
+          61.18,
+          60.77,
+          61.02
+         ],
+         [
+          61.02,
+          61.99,
+          60.9,
+          61.8
+         ]
+        ],
+        "kick": [
+         "counter"
+        ]
+       },
+       {
+        "long": false,
+        "price": 82.25,
+        "stop": 83.71,
+        "target": 76.79,
+        "loss": 200,
+        "gain": 560,
+        "days": 6,
+        "window": 12,
+        "calendar": [
+         {
+          "day": 6,
+          "what": "Holiday",
+          "name": "a market holiday",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "down",
+        "level": "close",
+        "ohlc": [
+         [
+          83.42,
+          83.6,
+          83.34,
+          83.53
+         ],
+         [
+          83.53,
+          83.75,
+          83.34,
+          83.54
+         ],
+         [
+          83.54,
+          83.71,
+          83.4,
+          83.54
+         ],
+         [
+          83.54,
+          83.65,
+          83.4,
+          83.52
+         ],
+         [
+          83.52,
+          83.71,
+          82.97,
+          83.07
+         ],
+         [
+          83.07,
+          83.38,
+          82.96,
+          83.32
+         ],
+         [
+          83.32,
+          83.68,
+          83.22,
+          83.53
+         ],
+         [
+          83.53,
+          83.74,
+          83.33,
+          83.54
+         ],
+         [
+          83.54,
+          83.6,
+          83.37,
+          83.54
+         ],
+         [
+          83.54,
+          83.65,
+          83.37,
+          83.54
+         ],
+         [
+          83.54,
+          83.62,
+          83.3,
+          83.54
+         ],
+         [
+          83.54,
+          83.66,
+          83.26,
+          83.42
+         ],
+         [
+          83.42,
+          83.61,
+          83.0,
+          83.21
+         ],
+         [
+          83.21,
+          83.38,
+          82.88,
+          83.09
+         ],
+         [
+          83.09,
+          83.27,
+          82.54,
+          82.71
+         ],
+         [
+          82.71,
+          82.83,
+          82.33,
+          82.5
+         ],
+         [
+          82.5,
+          82.63,
+          82.35,
+          82.5
+         ],
+         [
+          82.5,
+          82.7,
+          82.33,
+          82.5
+         ],
+         [
+          82.5,
+          82.63,
+          82.39,
+          82.5
+         ],
+         [
+          82.5,
+          82.79,
+          82.41,
+          82.74
+         ],
+         [
+          82.74,
+          82.79,
+          82.58,
+          82.72
+         ],
+         [
+          82.72,
+          83.23,
+          82.59,
+          83.06
+         ],
+         [
+          83.06,
+          83.5,
+          82.87,
+          83.34
+         ],
+         [
+          83.34,
+          83.51,
+          83.11,
+          83.28
+         ],
+         [
+          83.28,
+          83.63,
+          83.21,
+          83.39
+         ],
+         [
+          83.39,
+          83.58,
+          82.51,
+          82.75
+         ],
+         [
+          82.75,
+          82.99,
+          82.43,
+          82.5
+         ],
+         [
+          82.5,
+          82.69,
+          82.34,
+          82.5
+         ],
+         [
+          82.5,
+          82.79,
+          82.34,
+          82.66
+         ],
+         [
+          82.66,
+          82.82,
+          81.42,
+          81.7
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 44.25,
+        "stop": 43.39,
+        "target": 46.59,
+        "loss": 160,
+        "gain": 450,
+        "days": 15,
+        "window": 30,
+        "calendar": [
+         {
+          "day": 8,
+          "what": "FOMC",
+          "name": "FOMC day",
+          "measured": "too much"
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          43.56,
+          43.73,
+          43.53,
+          43.67
+         ],
+         [
+          43.67,
+          43.7,
+          43.5,
+          43.55
+         ],
+         [
+          43.55,
+          43.62,
+          43.36,
+          43.48
+         ],
+         [
+          43.48,
+          43.58,
+          43.4,
+          43.48
+         ],
+         [
+          43.48,
+          43.71,
+          43.38,
+          43.67
+         ],
+         [
+          43.67,
+          43.85,
+          43.62,
+          43.72
+         ],
+         [
+          43.72,
+          43.82,
+          43.59,
+          43.72
+         ],
+         [
+          43.72,
+          43.78,
+          43.61,
+          43.67
+         ],
+         [
+          43.67,
+          43.71,
+          43.39,
+          43.48
+         ],
+         [
+          43.48,
+          43.8,
+          43.35,
+          43.74
+         ],
+         [
+          43.74,
+          43.77,
+          43.68,
+          43.73
+         ],
+         [
+          43.73,
+          43.87,
+          43.68,
+          43.81
+         ],
+         [
+          43.81,
+          43.9,
+          43.69,
+          43.72
+         ],
+         [
+          43.72,
+          43.8,
+          43.48,
+          43.52
+         ],
+         [
+          43.52,
+          43.6,
+          43.45,
+          43.5
+         ],
+         [
+          43.5,
+          43.71,
+          43.47,
+          43.59
+         ],
+         [
+          43.59,
+          43.69,
+          43.41,
+          43.48
+         ],
+         [
+          43.48,
+          43.63,
+          43.37,
+          43.51
+         ],
+         [
+          43.51,
+          43.63,
+          43.42,
+          43.48
+         ],
+         [
+          43.48,
+          43.6,
+          43.36,
+          43.48
+         ],
+         [
+          43.48,
+          43.6,
+          43.37,
+          43.48
+         ],
+         [
+          43.48,
+          43.58,
+          43.41,
+          43.53
+         ],
+         [
+          43.53,
+          43.57,
+          43.42,
+          43.48
+         ],
+         [
+          43.48,
+          43.79,
+          43.42,
+          43.67
+         ],
+         [
+          43.67,
+          43.87,
+          43.63,
+          43.82
+         ],
+         [
+          43.82,
+          44.02,
+          43.79,
+          43.95
+         ],
+         [
+          43.95,
+          44.1,
+          43.91,
+          44.03
+         ],
+         [
+          44.03,
+          44.2,
+          43.93,
+          44.12
+         ],
+         [
+          44.12,
+          44.21,
+          44.0,
+          44.12
+         ],
+         [
+          44.12,
+          44.81,
+          44.03,
+          44.64
+         ]
+        ],
+        "kick": [
+         "event"
+        ]
+       },
+       {
+        "long": false,
+        "price": 40.75,
+        "stop": 41.61,
+        "target": 38.07,
+        "loss": 180,
+        "gain": 500,
+        "days": 15,
+        "window": 30,
+        "calendar": [
+         {
+          "day": 33,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "level": "close",
+        "ohlc": [
+         [
+          41.44,
+          41.65,
+          41.37,
+          41.53
+         ],
+         [
+          41.53,
+          41.56,
+          41.41,
+          41.53
+         ],
+         [
+          41.53,
+          41.57,
+          41.42,
+          41.53
+         ],
+         [
+          41.53,
+          41.63,
+          41.5,
+          41.53
+         ],
+         [
+          41.53,
+          41.62,
+          41.32,
+          41.42
+         ],
+         [
+          41.42,
+          41.46,
+          41.27,
+          41.31
+         ],
+         [
+          41.31,
+          41.46,
+          41.22,
+          41.38
+         ],
+         [
+          41.38,
+          41.62,
+          41.3,
+          41.53
+         ],
+         [
+          41.53,
+          41.56,
+          41.41,
+          41.5
+         ],
+         [
+          41.5,
+          41.62,
+          41.4,
+          41.49
+         ],
+         [
+          41.49,
+          41.61,
+          41.19,
+          41.28
+         ],
+         [
+          41.28,
+          41.37,
+          41.0,
+          41.04
+         ],
+         [
+          41.04,
+          41.15,
+          40.93,
+          41.04
+         ],
+         [
+          41.04,
+          41.11,
+          40.79,
+          40.87
+         ],
+         [
+          40.87,
+          41.15,
+          40.83,
+          41.07
+         ],
+         [
+          41.07,
+          41.33,
+          41.01,
+          41.29
+         ],
+         [
+          41.29,
+          41.48,
+          41.18,
+          41.36
+         ],
+         [
+          41.36,
+          41.64,
+          41.28,
+          41.53
+         ],
+         [
+          41.53,
+          41.62,
+          41.41,
+          41.47
+         ],
+         [
+          41.47,
+          41.56,
+          41.23,
+          41.34
+         ],
+         [
+          41.34,
+          41.45,
+          41.21,
+          41.23
+         ],
+         [
+          41.23,
+          41.41,
+          41.2,
+          41.32
+         ],
+         [
+          41.32,
+          41.35,
+          41.2,
+          41.27
+         ],
+         [
+          41.27,
+          41.32,
+          41.0,
+          41.05
+         ],
+         [
+          41.05,
+          41.17,
+          40.79,
+          40.87
+         ],
+         [
+          40.87,
+          40.94,
+          40.8,
+          40.87
+         ],
+         [
+          40.87,
+          40.95,
+          40.79,
+          40.87
+         ],
+         [
+          40.87,
+          41.05,
+          40.8,
+          40.96
+         ],
+         [
+          40.96,
+          41.05,
+          40.85,
+          40.87
+         ],
+         [
+          40.87,
+          40.95,
+          40.44,
+          40.53
+         ]
+        ],
+        "kick": [
+         "counter"
+        ]
+       }
+      ]
+     ],
+     "rules": {
+      "r": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+      "time": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+      "events": "If they do, do not take the trade.",
+      "earnings": "Identify the binary events inside your trade timeframe before you enter. If they add risk you cannot measure, there is no trade.",
+      "index": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+      "gamble": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+      "level": "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one."
+     },
+     "pages": {
+      "r": 34,
+      "time": 40,
+      "events": 40,
+      "earnings": 42,
+      "index": 40,
+      "gamble": 37,
+      "level": 64
+     }
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "kind": "test",
+   "group": "Proof",
+   "title": "Chapter test",
+   "source": "New for the course · answers from Handbook, Chapter 2",
+   "levels": [
+    {
+     "level": 1,
+     "name": "Recall",
+     "count": 3,
+     "pool": [
+      {
+       "type": "cloze",
+       "prompt": "Or, in simpler terms: put the _____ in your favor or do not take the trade.",
+       "options": [
+        "odds",
+        "story",
+        "news",
+        "crowd"
+       ],
+       "answer": "odds",
+       "why": "Or, in simpler terms: put the odds in your favor or do not take the trade.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 50"
+      },
+      {
+       "type": "cloze",
+       "prompt": "One of the most important techniques in my methodology is that I read charts _____.",
+       "options": [
+        "backwards",
+        "forwards",
+        "weekly",
+        "slowly"
+       ],
+       "answer": "backwards",
+       "why": "One of the most important techniques in my methodology is that I read charts backwards.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 61"
+      },
+      {
+       "type": "mc",
+       "prompt": "When is a level broken?",
+       "options": [
+        "When a day closes beyond it",
+        "When price trades through it during the day",
+        "When it is touched twice in a week"
+       ],
+       "answer": "When a day closes beyond it",
+       "why": "the only confirmation I accept",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Price trading through it during the day proves nothing. The day has to close beyond it."
+      },
+      {
+       "type": "mc",
+       "prompt": "On a Daily Chart, where does price discovery end?",
+       "options": [
+        "At the high and low of the day",
+        "At the open and the close",
+        "At the moving average"
+       ],
+       "answer": "At the high and low of the day",
+       "why": "price discovery ends where the wicks end",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+       "explain": "The tips of the wicks. That is the line between data and no data."
+      },
+      {
+       "type": "mc",
+       "prompt": "How long a lookback does he open a chart with?",
+       "options": [
+        "No more than 60 to 90 days",
+        "One year",
+        "Five years",
+        "Since the IPO"
+       ],
+       "answer": "No more than 60 to 90 days",
+       "why": "no more than 60-90 days",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+       "explain": "Start short, newest candle first. Older data only feeds the bias."
+      },
+      {
+       "type": "mc",
+       "prompt": "What three questions does he ask anyone who says they are a trader?",
+       "options": [
+        "Target, stop, timeframe",
+        "Broker, platform, account size",
+        "Ticker, story, sector",
+        "Win rate, streak, best trade"
+       ],
+       "answer": "Target, stop, timeframe",
+       "why": "What is your target?",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 51",
+       "explain": "Then the stop, then the timeframe. Vague answers mean nothing is being measured."
+      },
+      {
+       "type": "mc",
+       "prompt": "What are indicators made up of?",
+       "options": [
+        "Data points of price",
+        "Company earnings",
+        "Analyst ratings",
+        "News sentiment"
+       ],
+       "answer": "Data points of price",
+       "why": "Data points of price.",
+       "src": "Handbook, Chapter 2, Derivatives · p. 55",
+       "explain": "Built from price, so they are older than price and not pure."
+      },
+      {
+       "type": "mc",
+       "prompt": "Where does the majority of the daily volume come from?",
+       "options": [
+        "Bots and algos",
+        "Retail traders",
+        "Financial advisors",
+        "Day traders"
+       ],
+       "answer": "Bots and algos",
+       "why": "Retail? Nope. Bots and algos.",
+       "src": "Handbook, Chapter 2, Price Discovery · p. 56",
+       "explain": "The machines bring the volume, so you want to know where they do business."
+      },
+      {
+       "type": "mc",
+       "prompt": "Which rule comes first?",
+       "options": [
+        "PROTECT CAPITAL",
+        "Catching Momentum",
+        "Reading Charts Backwards",
+        "Price Discovery"
+       ],
+       "answer": "PROTECT CAPITAL",
+       "why": "The first and most important rule",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 47",
+       "explain": "Every other rule works for this one."
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "name": "Apply",
+     "count": 7,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "You open a chart with five years of data. What do you do first?",
+       "options": [
+        "Close it and reopen with the correct lookback",
+        "Draw the long-term trendline",
+        "Look for the pattern"
+       ],
+       "answer": "Close it and reopen with the correct lookback",
+       "why": "close it and reopen",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+       "explain": "Don't study it first. Your brain is already hunting for a pattern."
+      },
+      {
+       "type": "mc",
+       "prompt": "A level from a year ago does not line up with any recent daily level. How much does it count?",
+       "options": [
+        "Little: it is not relevant",
+        "Most: it is the oldest",
+        "It replaces the recent levels"
+       ],
+       "answer": "Little: it is not relevant",
+       "why": "a year ago is not relevant",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+       "explain": "Old levels only count when they line up with a recent daily level."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your moving average just turned up. What has it told you?",
+       "options": [
+        "Old news: momentum has already been occurring",
+        "Buy now, early",
+        "The level is confirmed"
+       ],
+       "answer": "Old news: momentum has already been occurring",
+       "why": "that momentum has already been occurring",
+       "src": "Handbook, Chapter 2, What Do I Use to Catch Momentum? · p. 55",
+       "explain": "Built from past price, so it turns after the move has started."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two trades on a sound setup lose in a row. Your move?",
+       "options": [
+        "Keep following the plan",
+        "Change the system",
+        "Double the size to win it back"
+       ],
+       "answer": "Keep following the plan",
+       "why": "Trust big sample sizes only.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 53",
+       "explain": "Two results tell you nothing about the system. Stick to the plan and let the sample grow."
+      },
+      {
+       "type": "mc",
+       "prompt": "Tier 1 clears. Seasonality is against the sector this month. What does that do?",
+       "options": [
+        "Influences how you size it",
+        "Kills the trade",
+        "Nothing at all, ever"
+       ],
+       "answer": "Influences how you size it",
+       "why": "influence how I size it",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 54",
+       "explain": "Tier 2 never makes or breaks the trade. It changes the size. Tier 1 decides."
+      },
+      {
+       "type": "mc",
+       "prompt": "A friend says Stock XYZ has a high probability of working. What is it, most likely?",
+       "options": [
+        "Their gut feeling",
+        "A statistical measurement",
+        "A Tier 1 number"
+       ],
+       "answer": "Their gut feeling",
+       "why": "just their own gut feeling",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 50",
+       "explain": "Anyone can say high probability. If it hasn't been measured, it's a feeling."
+      },
+      {
+       "type": "mc",
+       "prompt": "A trader has no target, but knows the stock is going up. What is behind the trade?",
+       "options": [
+        "No statistical framework",
+        "A strong edge",
+        "A Tier 1 number"
+       ],
+       "answer": "No statistical framework",
+       "why": "no measurable probability",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 51",
+       "explain": "No target means nothing to measure. That's a guess."
+      },
+      {
+       "type": "mc",
+       "prompt": "You are new to real trading. How many contracts do you start with?",
+       "options": [
+        "Two",
+        "As many as you can afford",
+        "Ten, to learn faster"
+       ],
+       "answer": "Two",
+       "why": "students trade only two contracts",
+       "src": "Handbook, Chapter 2, Capital Is Your Ticket to the Game · p. 49",
+       "explain": "After the first thirty days, and it's the same for every student, whatever the size of the account."
+      },
+      {
+       "type": "mc",
+       "prompt": "You want to learn on a sim account first, for months. What does the chapter say?",
+       "options": [
+        "The lessons don't stick without real capital",
+        "Sim first is required",
+        "Paper trade until perfect"
+       ],
+       "answer": "The lessons don't stick without real capital",
+       "why": "paper trades or sim accounts",
+       "src": "Handbook, Chapter 2, Capital Is Your Ticket to the Game · p. 49",
+       "explain": "Without real wins and losses you don't build the muscle memory or the emotional control. Start small, with real money."
+      },
+      {
+       "type": "mc",
+       "prompt": "Price has been flat for weeks. Price on Stock ABC is already moving. Which has the higher probability of movement?",
+       "options": [
+        "The one already moving",
+        "The flat one",
+        "Neither"
+       ],
+       "answer": "The one already moving",
+       "why": "the one where price is already moving",
+       "src": "Handbook, Chapter 2, The Professional Mindset · p. 59",
+       "explain": "Price at rest stays at rest until something acts on it. Price in motion keeps going."
+      },
+      {
+       "type": "mc",
+       "prompt": "Where do the bots and algos see data?",
+       "options": [
+        "Where price discovery has already happened",
+        "Beyond the last high",
+        "Only in the news"
+       ],
+       "answer": "Where price discovery has already happened",
+       "why": "their language is 1s and 0s",
+       "src": "Handbook, Chapter 2, A Note on Timing and Market Beliefs · p. 58",
+       "explain": "Where price has traded, there's data. Past it, there's none."
+      },
+      {
+       "type": "mc",
+       "prompt": "You have found where price discovery ended on the daily. What timeline do you check next?",
+       "options": [
+        "A broader one, say two weeks",
+        "A full year",
+        "Five years"
+       ],
+       "answer": "A broader one, say two weeks",
+       "why": "take a broader timeline, say two weeks",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59",
+       "explain": "Longer than that is an error: the most recent levels are the first to be tested."
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ fell after you bought it. You buy more because the market will see what you see. What is this?",
+       "options": [
+        "FAILURE in the making",
+        "Probability",
+        "Protecting capital"
+       ],
+       "answer": "FAILURE in the making",
+       "why": "FAILURE.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 51",
+       "explain": "That's opinion defending itself. The rules get set beforehand, so you aren't deciding this on the way down."
+      },
+      {
+       "type": "mc",
+       "prompt": "After you find the 1Up, 2Up, 1Down and 2Down and set alerts, what may you do?",
+       "options": [
+        "Open the chart to a longer timeframe",
+        "Delete the levels",
+        "Enter at once"
+       ],
+       "answer": "Open the chart to a longer timeframe",
+       "why": "may you open up the chart",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 63",
+       "explain": "Levels and alerts first, on the recent data. Then widen it, only as far as you need."
+      },
+      {
+       "type": "mc",
+       "prompt": "What is the unit of measurement pros use first?",
+       "options": [
+        "The probability of success over a given period",
+        "Absolute return",
+        "Number of trades"
+       ],
+       "answer": "The probability of success over a given period",
+       "why": "NOT absolute return first",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 52",
+       "explain": "Probability of success over a period first, total return second."
+      },
+      {
+       "type": "mc",
+       "prompt": "Your stop is hit. What does closing the trade do?",
+       "options": [
+        "PROTECTS CAPITAL",
+        "Proves the system broken",
+        "Locks in a mistake"
+       ],
+       "answer": "PROTECTS CAPITAL",
+       "why": "When I respect my stop",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 48",
+       "explain": "Taking the stop is the rule working. It doesn't prove anything is broken."
+      },
+      {
+       "type": "mc",
+       "prompt": "Everything on your screen is derived from one thing. Which?",
+       "options": [
+        "Price",
+        "Volume",
+        "News"
+       ],
+       "answer": "Price",
+       "why": "the purest data point you have",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Every indicator on your screen comes from price. Go to the source."
+      },
+      {
+       "type": "mc",
+       "prompt": "A level holds where price tried to go higher and failed. What do you do?",
+       "options": [
+        "Draw a line at this level",
+        "Ignore it",
+        "Buy at the middle of the range"
+       ],
+       "answer": "Draw a line at this level",
+       "why": "Draw a line at this level.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 60",
+       "explain": "A price where it tried and failed is where price discovery ended. Mark it."
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "name": "Judge",
+     "count": 5,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ pokes through the level on huge volume and closes just under it. Your friend says it is obviously breaking out. Trade or no trade?",
+       "options": [
+        "Enter: the volume says so",
+        "Wait: no daily close beyond it",
+        "Enter half"
+       ],
+       "answer": "Wait: no daily close beyond it",
+       "why": "the only confirmation I accept",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Volume doesn't change the rule, and neither does your friend. It closed under the level. No confirmation."
+      },
+      {
+       "type": "mc",
+       "prompt": "A chart looks bullish over two years. On 60 days it sits under a level that has stopped price twice. What weighs most?",
+       "options": [
+        "The two-year trend",
+        "The recent level",
+        "Both equally"
+       ],
+       "answer": "The recent level",
+       "why": "The most recent data",
+       "src": "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 62",
+       "explain": "Two years of trend is a story your eye tells you. The level that stopped price twice is what's in front of you."
+      },
+      {
+       "type": "mc",
+       "prompt": "You love the chart, but the R does not clear and the Tier 1 numbers fail. Trade or no trade?",
+       "options": [
+        "No trade",
+        "Take it on conviction",
+        "Take it with a tight stop"
+       ],
+       "answer": "No trade",
+       "why": "Tier 1 numbers first",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Loving the chart isn't a number. If Tier 1 fails, you're finished with that trade."
+      },
+      {
+       "type": "mc",
+       "prompt": "You lost a week of trades and want to quit the method for a new indicator. What does the chapter say?",
+       "options": [
+        "Trust large samples, not two losses",
+        "Switch: the method failed",
+        "Use both at once"
+       ],
+       "answer": "Trust large samples, not two losses",
+       "why": "Trust large sample sizes only.",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "A week is a tiny sample. Switching now is the hitter changing his swing after a strikeout."
+      },
+      {
+       "type": "mc",
+       "prompt": "Nothing has met your rules for a month. You want to trade anyway, to stay in the game. Trade or no trade?",
+       "options": [
+        "Sit out",
+        "Trade small",
+        "Trade the news"
+       ],
+       "answer": "Sit out",
+       "why": "sit out a week, or five of them",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Capital is your ticket. Nothing meets the rules, so you sit. Trading to stay busy is paying to play."
+      },
+      {
+       "type": "mc",
+       "prompt": "A research report makes a great case for Stock XYZ. Price has not confirmed. Trade or no trade?",
+       "options": [
+        "Wait for price",
+        "Buy on the report",
+        "Buy half now"
+       ],
+       "answer": "Wait for price",
+       "why": "in a research report",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 48",
+       "explain": "A report is somebody's story. Price hasn't confirmed, so there's nothing to do yet."
+      },
+      {
+       "type": "mc",
+       "prompt": "You want to call the bottom on Stock XYZ before price prints one. Trade or no trade?",
+       "options": [
+        "Wait for price to confirm",
+        "Buy the bottom early",
+        "Short it"
+       ],
+       "answer": "Wait for price to confirm",
+       "why": "before price has actually printed one",
+       "src": "Handbook, Chapter 2, Core Trading Rule #3: Catching Momentum · p. 54",
+       "explain": "There's no contest and no prize for being early. Wait for the train to leave."
+      },
+      {
+       "type": "mc",
+       "prompt": "A rule feels like it is holding you back today. What are rules for?",
+       "options": [
+        "Guardrails that keep you in your lane",
+        "Suggestions for slow days",
+        "Beginners only"
+       ],
+       "answer": "Guardrails that keep you in your lane",
+       "why": "Rules are guardrails.",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "They keep you in your lane, most of all on the days it feels like they're holding you back."
+      },
+      {
+       "type": "mc",
+       "prompt": "You hold a position past your timeframe because it might come back. Is that PROTECTING CAPITAL?",
+       "options": [
+        "No",
+        "Yes",
+        "Only if it is green"
+       ],
+       "answer": "No",
+       "why": "Knowing what your holding timeframe is",
+       "src": "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 47",
+       "explain": "A timeframe you stretch isn't a timeframe. \"It might come back\" is hope, not a plan."
+      },
+      {
+       "type": "mc",
+       "prompt": "Someone calls the levels support and resistance and says they are the same thing. What does he say?",
+       "options": [
+        "He does not call them that; they are price discovery levels",
+        "Agree, same thing",
+        "Levels do not matter"
+       ],
+       "answer": "He does not call them that; they are price discovery levels",
+       "why": "support and resistance levels",
+       "src": "Handbook, Chapter 2, A Note on Timing and Market Beliefs · p. 58",
+       "explain": "He doesn't use that name. These are the levels where price discovery ended."
+      },
+      {
+       "type": "mc",
+       "prompt": "You think price ought to go to $60. The nearest level where price discovery ended is $54. Where do you do business?",
+       "options": [
+        "At the level",
+        "At $60",
+        "Halfway"
+       ],
+       "answer": "At the level",
+       "why": "where I think price ought to go",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "The level is a fact. $60 is your opinion."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two indicators on your screen both say buy. Price has not reached a level. Trade or no trade?",
+       "options": [
+        "Go to the source: price",
+        "Buy: two indicators agree",
+        "Add a third indicator"
+       ],
+       "answer": "Go to the source: price",
+       "why": "the purest data point you have",
+       "src": "Handbook, Chapter 2, Key Takeaways · p. 64",
+       "explain": "Two derivatives agreeing is still old data. Go to price."
+      },
+      {
+       "type": "mc",
+       "prompt": "A level has not been closed beyond. Has it been decided?",
+       "options": [
+        "No",
+        "Yes",
+        "Only if volume is high"
+       ],
+       "answer": "No",
+       "why": "has not been decided",
+       "src": "Handbook, Chapter 2, Summary · p. 63",
+       "explain": "It stays open until a daily close settles it."
+      },
+      {
+       "type": "mc",
+       "prompt": "You find the level you want to find on a five-year chart. What is likely at work?",
+       "options": [
+        "Bias from old data",
+        "A strong edge",
+        "Probability"
+       ],
+       "answer": "Bias from old data",
+       "why": "finding what I want to find",
+       "src": "Handbook, Chapter 2, Summary · p. 63",
+       "explain": "The longer the lookback, the easier it is to see what you hoped for. That's bias."
+      },
+      {
+       "type": "mc",
+       "prompt": "Two wins in a row and you feel like a genius. What is it?",
+       "options": [
+        "Variance",
+        "Skill, proven",
+        "A new system"
+       ],
+       "answer": "Variance",
+       "why": "That is variance.",
+       "src": "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 53",
+       "explain": "Two wins is a tiny sample. Nothing has been proven."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "kind": "rule",
+   "group": "Proof",
+   "title": "Commitment",
+   "source": "New for the course",
+   "intro": "One rule from this chapter to trade by, in his words or yours, and one if-then for the moment it will be tested. It goes on your Personal rules card at the end of the module. Not graded.",
+   "rules": [
+    "Does this action PROTECT CAPITAL?",
+    "put the odds in your favor or do not take the trade.",
+    "A daily close beyond the level is the only confirmation I accept, and an intraday poke through it is not one.",
+    "Also, when you open your chart, force your focus to go to the most current candle immediately.",
+    "Trust big sample sizes only.",
+    "Trade with respect for your capital, or do not trade at all."
+   ],
+   "ruleSource": "Handbook, Chapter 2"
+  }
+ ],
+ "glossary": {
+  "rule1": {
+   "term": "PROTECT CAPITAL",
+   "pattern": "PROTECT(ING)? CAPITAL",
+   "diagram": "protect",
+   "source": "Handbook, Appendix A",
+   "def": "Every micro-decision, every trade, every step of the process is filtered through one question: does this action PROTECT CAPITAL? If the answer is no, you do not proceed.",
+   "refs": [
+    "Handbook, Chapter 2, Core Trading Rule #1: PROTECT CAPITAL · p. 47"
+   ]
+  },
+  "rule2": {
+   "term": "Statistical Probability",
+   "pattern": "[Ss]tatistical [Pp]robability",
+   "diagram": "tiers",
+   "source": "Handbook, Appendix A",
+   "def": "Put the odds in your favor or do not take the trade. Every trade must pass a mathematical probability assessment before entry. Tier 1 numbers first, no exceptions, no feelings.",
+   "refs": [
+    "Handbook, Chapter 2, Core Trading Rule #2: Statistical Probability · p. 50",
+    "Handbook, Chapter 3, A Word on Probability · p. 65"
+   ]
+  },
+  "rule3": {
+   "term": "Catching Momentum",
+   "pattern": "[Cc]atching [Mm]omentum",
+   "diagram": "momentum",
+   "source": "Handbook, Appendix A",
+   "def": "Do not enter before price confirms. Wait for the train to leave the station. A daily close beyond the price discovery level is the only valid confirmation before you risk capital.",
+   "refs": [
+    "Handbook, Chapter 2, Core Trading Rule #3: Catching Momentum · p. 54"
+   ]
+  },
+  "levels": {
+   "term": "Price Discovery Levels",
+   "pattern": "[Pp]rice [Dd]iscovery [Ll]evels?",
+   "diagram": "levels",
+   "source": "Handbook, Appendix A",
+   "def": "Specific price levels defined by where previous price discovery has ended. These are the levels where bots and algos are most likely to act and where all trade entries and stops are set.",
+   "refs": [
+    "Handbook, Chapter 2, Core Trading Rule #4: Price Discovery · p. 59"
+   ]
+  },
+  "rule5": {
+   "term": "Reading Charts Backwards",
+   "pattern": "[Rr]ead(ing)? [Cc]harts [Bb]ackwards",
+   "diagram": "backwards",
+   "source": "Handbook, Appendix A",
+   "def": "Start at the most recent candle and work backwards, using no more than 60 to 90 days of lookback. The older the data, the more bias it introduces and the less it predicts what price will do next. The only price history that matters is the history closest to where price is right now.",
+   "refs": [
+    "Handbook, Chapter 2, Core Trading Rule #5: Reading Charts Backwards · p. 61"
+   ]
+  },
+  "physics": {
+   "term": "Financial Physics",
+   "pattern": "[Ff]inancial [Pp]hysics|[Ff]inancial motion",
+   "diagram": "physics",
+   "source": "Handbook, Appendix A",
+   "def": "Price at rest will stay at rest unless acted upon by an outside force, and price in motion will stay in motion unless acted upon by an outside force. When price has established at least a three-candle trend, it is statistically likely to continue or return to that trend.",
+   "refs": [
+    "Handbook, Chapter 2, The Professional Mindset · p. 58"
+   ]
+  }
+ }
+}

@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal front matter</title>
+<!-- The trade journal front matter, 17 pages, so week 1 opens on page 18, a left page
+     (Av, 9 Nov). Every number from the HB, as traced on the reference card. The book
+     plan (BOOK) gives the contents page its page numbers. Notes save to
+     edits/tj-front.json. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="pagesize">@page { size: 8.5in 11in; margin: 0; }</style>
+<link rel="stylesheet" href="tj.css">
+<style>
+.part { max-width: 1500px; margin: 8px auto 0; padding: 0 24px; font: 800 18px var(--ui); }
+.spread.single { justify-content: flex-start; padding-left: calc(50% - var(--w)); }
+.spread.right { justify-content: flex-start; padding-left: 50%; }
+@media print { .spread.single, .spread.right { padding: 0 !important; } }
+.folio { font: 700 1em var(--num); color: var(--ink); }
+.recto .ft { flex-direction: row; }
+/* title and copyright */
+/* title page set as the HB title page (Av, 11 Nov): Playfair title, Montserrat lines, Garamond small print */
+.ttl { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 2.1in; }
+.ttl h1 { font: 400 36pt/1 var(--disp); letter-spacing: .01em; margin: 0; }
+.ttl .bk { font: 400 15pt/1 var(--mont); letter-spacing: .02em; margin-top: 28pt; }
+.ttl .sub { font: 400 11pt/1.9 var(--mont); letter-spacing: .06em; font-variant-caps: all-small-caps; margin-top: 34pt; }
+.ttl .vol { margin-top: 40pt; display: grid; grid-template-columns: auto 3.2in; gap: 10pt 10pt; align-items: end; font: 400 11pt var(--text); text-align: left; }
+.ttl .vol .fl { width: 100%; }
+.ttl .by { margin-top: auto; font: 400 15pt/1 var(--mont); font-variant-caps: small-caps; letter-spacing: .03em; }
+.ttl .llc { font: 400 11pt/1.4 var(--text); margin-top: 18pt; }
+.copy { margin-top: auto; font-size: .86em; line-height: 1.45; color: #222; }
+.copy p { margin: 0 0 6pt; }
+.copy h3 { font: 400 .8em var(--sans); letter-spacing: .12em; text-transform: uppercase; margin: 10pt 0 3pt; }
+/* contents */
+.toc { width: 100%; border-collapse: collapse; }
+.toc td { border: 0; border-bottom: .5pt solid var(--rule); height: auto; padding: 3pt 0; color: var(--ink); font-size: .95em; vertical-align: baseline; }
+.toc tr.grp td { font: 400 .8em var(--sans); letter-spacing: .13em; text-transform: uppercase; padding-top: 9pt; border-bottom: .75pt solid var(--ink); }
+.toc td.pno { text-align: right; font: 700 1em var(--num); width: 1in; }
+.toc td.note { color: var(--dim); font-size: .82em; padding-left: 8pt; }
+/* how to use */
+.prose p { font-size: .98em; line-height: 1.45; margin: 0 0 6pt; max-width: 6.2in; }
+.big { font: 800 1.5em/1.2 var(--sans); margin: 8pt 0 4pt; letter-spacing: -.01em; }
+.flow { list-style: none; padding: 0; margin: 4pt 0 0; counter-reset: f; }
+.flow li { counter-increment: f; display: grid; grid-template-columns: 2em 1fr auto; gap: 0 6pt; align-items: baseline; border-bottom: 1px solid var(--rule); padding: 4pt 0; }
+.flow li::before { content: counter(f); font: 700 1.5em/1 var(--big); }
+.flow li b { font-weight: 700; }
+.flow li span { font: 600 .74em var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); white-space: nowrap; }
+.wkt td { color: var(--ink); font-size: .9em; height: auto; padding: 3pt 4pt 3pt 0; vertical-align: top; }
+.wkt td:first-child { font-weight: 700; white-space: nowrap; }
+.wkt td.p { font: 700 .9em var(--num); text-align: right; white-space: nowrap; }
+/* guardrails */
+.gr td { color: var(--ink); vertical-align: middle; font-size: .9em; height: calc(var(--wl) * 1.3); }
+.gr td.k { font: 700 1.5em/1 var(--big); width: 1.1in; }
+.gr td.k.red { color: var(--red); }
+.gr td.i { width: .7in; }
+.gr td.i span { display: block; border: .75pt solid var(--ink); height: calc(var(--wl) * .8); width: .55in; }
+.gr td .s { color: var(--dim); font-size: .9em; }
+.never { columns: 2; column-gap: .25in; padding: 0; margin: 4pt 0 0; list-style: none; }
+.never li { break-inside: avoid; padding: 2.5pt 0 2.5pt 10pt; position: relative; font-size: .92em; border-bottom: 1px solid var(--rule); }
+.never li::before { content: ""; position: absolute; left: 0; top: .75em; width: 5pt; height: 1.5px; background: var(--red); }
+.sign { display: grid; grid-template-columns: 2fr 1fr; gap: 6pt 14pt; margin-top: 8pt; }
+.sign div { border-bottom: .75pt solid var(--ink); height: calc(var(--wl) * 1.5); display: flex; align-items: flex-start; }
+.sign div span { font: 600 .7em var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+.quote { font: 700 1.15em/1.3 var(--sans); margin: 8pt 0 2pt; }
+.quote b { color: var(--red); }
+.tiles { display: grid; gap: 0 10pt; }
+.tiles.t2 { grid-template-columns: repeat(2, 1fr); } .tiles.t3 { grid-template-columns: repeat(3, 1fr); } .tiles.t4 { grid-template-columns: repeat(4, 1fr); }
+.tiles div { border-bottom: 1px solid var(--ink); height: calc(var(--wl) * 1.35); display: flex; align-items: flex-start; justify-content: space-between; }
+.tiles div span { font: 600 .68em/1.2 var(--sans); letter-spacing: .07em; text-transform: uppercase; color: var(--faint); }
+.tiles div b { font: 700 .8em var(--num); color: var(--faint); }
+/* 90 days */
+.steps90 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 8pt; margin-top: 4pt; }
+.steps90 > div { border-top: .75pt solid var(--ink); padding-top: 4pt; }
+.steps90 .n { font: 700 2.2em/1 var(--big); }
+.steps90 .l { font: 700 .74em var(--sans); letter-spacing: .1em; text-transform: uppercase; margin: 2pt 0 3pt; }
+.steps90 p { font-size: .86em; line-height: 1.35; margin: 0 0 4pt; }
+/* calendar */
+.cal td { height: calc(var(--wl) * 1.75); vertical-align: top; padding-top: 2pt; }
+.cal td.w { font: 700 1.3em/1 var(--big); color: var(--ink); width: .45in; vertical-align: middle; }
+.cal td.d { width: 1in; }
+.cal th { text-align: center; } .cal th:first-child, .cal th:nth-child(2) { text-align: left; }
+/* registers */
+.reg td.n { font: 700 .78em var(--num); color: var(--faint); width: 2.1em; border-right: 0; }
+.reg td.o { font: 600 .66em var(--sans); white-space: nowrap; }
+.reg th { font-size: .64em; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>Trade journal: front matter</h1>
+  <p>Draft for Av, 9 Nov. Seventeen pages, set up before week 1, so week 1's Week Open lands on page 18, a left page. Page numbers on the contents come from the book plan at the foot of this page. Every number on the Guardrails is the HB's, as traced on the reference card. Print: Cmd+P, margins none, background graphics on, at the size shown.</p>
+  <div class="btns"><a href="?size=8.5x11" id="b85">8.5 × 11</a><a href="?size=7x10" id="b7">7 × 10</a> <a href="tj-back.html">Back matter</a> <a href="tj-spec.html">Spec</a></div>
+</div>
+<div class="fit" id="fit"></div>
+
+<div class="part">1 · Title</div>
+<div class="spread right">
+<section class="pg recto" id="f1" data-folio="3">
+  <div class="ttl">
+    <h1>PROTECT CAPITAL</h1>
+    <div class="bk">The Trade Journal</div>
+    <div class="sub">The daily instrument for the methodology<br>in PROTECT CAPITAL: The Handbook<br>One quarter, week by week</div>
+    <div class="vol"><span>Volume</span><span class="fl"></span><span>Quarter</span><span class="fl"></span><span>From</span><span class="fl"></span><span>To</span><span class="fl"></span><span>Name</span><span class="fl"></span></div>
+    <div class="by">MrNotAdvice</div>
+    <div class="llc">PROTECT CAPITAL LLC<br>V1.0</div>
+  </div>
+  <div class="ft" style="border:0"></div>
+</section>
+</div>
+
+<div class="part">2 and 3 · Copyright, Contents</div>
+<div class="spread">
+<section class="pg verso" id="f2" data-folio="4">
+  <div class="copy">
+    <p><b>PROTECT CAPITAL: Trade Journal</b></p>
+    <p>Copyright © 2026 by MrNotAdvice. All rights reserved.<br>No part of this publication may be reproduced or transmitted in any form without prior written permission from the publisher, except brief quotations in reviews.</p>
+    <h3>Important Notice</h3>
+    <p>This book is educational only and reflects the author's personal methodology and experience. Nothing here is personalized financial, investment, or tax advice, a solicitation to buy or sell any security, or a guarantee of any outcome. The author is not currently a licensed investment advisor, broker, or financial planner. Consult a qualified financial professional before investing.</p>
+    <p>Trading options involves substantial risk of loss and is not suitable for all investors. Consider your financial situation and risk tolerance before trading. Past performance does not guarantee future results. Results vary with discipline, position sizing, market conditions, capital, and adherence to the methodology.</p>
+    <p>The examples in this journal use placeholders (Stock XYZ) and are illustrative, not market data or a recommendation.</p>
+    <p>Published by PROTECT CAPITAL LLC, 209 Mountain Road PL NE STE R, Albuquerque, NM 87110 · mrnotadvice.com<br>Companion to PROTECT CAPITAL: The Handbook and The Workbook.<br>ISBN <span class="fl" style="width:1.6in"></span><br>First Edition, 2026 · PROTECT CAPITAL™ and MrNotAdvice™ are trademarks of PROTECT CAPITAL LLC.</p>
+  </div>
+  <div class="ft"><span class="folio">4</span><span></span></div>
+</section>
+<section class="pg recto" id="f3" data-folio="5">
+  <div class="hd"><h1>Contents</h1><div class="meta">One quarter<br>Week by week</div></div>
+  <div class="sec grow"><table class="toc" id="toc"></table></div>
+  <div class="ft"><span>A week is 16 pages and always opens on a left page.</span><span class="folio">5</span></div>
+</section>
+</div>
+
+<div class="part">4 and 5 · How to use this journal</div>
+<div class="spread">
+<section class="pg verso" id="f4" data-folio="6">
+  <div class="hd"><h1>How to use it</h1><div class="meta">Read once<br>before week 1</div></div>
+  <div class="kick"><span>The Handbook explains · the journal is where you run it</span><span>HB Ch 15 · 17 · 19 · 20</span></div>
+  <div class="prose" style="margin-top:8pt">
+    <p class="big">Most pages in this journal will show no trade. That is correct.</p>
+    <p>Only 175 days a year are tradeable: 48% of the calendar, 69% of trading days (HB Ch 17). Of the trades planned the night before, about a third get filled the next morning (HB Ch 15). A page with the SOH box ticked is the methodology working. SOH, sit on hands, is PROTECTING CAPITAL.</p>
+    <p>The book runs in the order the HB does: <b>analysis in the evening, execution in the morning.</b> 90 minutes in the morning, up to 60 in the evening, 2.5 hours a day at most. Each time limit is printed as a field you fill in.</p>
+  </div>
+  <div class="sec"><div class="h"><h2>A week, 16 pages</h2><span class="src">HB Ch 18 · 19 · 20</span></div>
+    <table class="wkt">
+      <tr><td>Sunday</td><td>Week Open: the events this week, positions carried in, the money. Then Sunday evening: the evening list for Monday.</td><td class="p">2</td></tr>
+      <tr><td>Two evenings</td><td>Alert sessions: pre-screen, 5 to 10 charts, clean out dead alerts. 30 minutes each.</td><td class="p">2</td></tr>
+      <tr><td>Mon to Thu</td><td>A spread a day. Left, the morning: profits, then stops, then new risk. Right, the evening: the worksheets for tomorrow.</td><td class="p">8</td></tr>
+      <tr><td>Friday</td><td>Management only. No entry fields are printed on it.</td><td class="p">1</td></tr>
+      <tr><td>Weekend</td><td>Week Close: the rules first, then the days not traded, then the money. Then the diary page.</td><td class="p">3</td></tr>
+    </table>
+  </div>
+  <div class="sec"><div class="h"><h2>The quarter</h2><span class="src">HB Ch 21</span></div>
+    <table class="wkt">
+      <tr><td>Before week 1</td><td>Sign the Guardrails. Fill in the Baseline, the 90 days, the event calendar and the registers.</td></tr>
+      <tr><td>Weeks 4, 8, 12</td><td>A Month Review after each, four pages.</td></tr>
+      <tr><td>Final week</td><td>The Quarter Close: re-sign the Guardrails and carry them to the next volume.</td></tr>
+      <tr><td>At the back</td><td>The Trade Record, the Money Ledger, and the reference pages from the HB.</td></tr>
+    </table>
+  </div>
+  <div style="flex:1"></div>
+  <div class="ft"><span class="folio">6</span><span>HB Ch 15 · 17 · 18 · 19 · 20 · 21</span></div>
+</section>
+<section class="pg recto" id="f5" data-folio="7">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">How to use it<br>Where a trade travels</div></div>
+  <div class="kick"><span>One trade, through the book</span><span>Most stop at step 4, and that is right</span></div>
+  <ol class="flow" style="margin-top:8pt">
+    <li><div><b>An alert goes on.</b> Alert Session: 2Up and 2Down on a chart that passed the pre-screen, with a clean level.</div><span>Alert Session</span></li>
+    <li><div><b>It goes in the register.</b> Every live alert, the date set, and later the date cleaned and why.</div><span>Alert Register</span></li>
+    <li><div><b>It triggers on a daily close.</b> A wick through the level is not a trigger. Chart it that evening.</div><span>Evening, step 1</span></li>
+    <li><div><b>The worksheet.</b> Close beyond the level, then gain 40% or more, loss 25% or less, R 2.0 or more. One miss and you stop.</div><span>Evening worksheet</span></li>
+    <li><div><b>It is sized and listed.</b> Start at 4%, step down. The contract code and the maximum price go on tomorrow's list.</div><span>Evening, step 4</span></li>
+    <li><div><b>The morning.</b> Index gap under 1%, nothing in the first 5 minutes, then the room check. No fill in the first hour: it is dead.</div><span>Morning, part 3</span></li>
+    <li><div><b>Filled: it gets a Trade ID.</b> The quarter and a number, Q1-001, Q1-002. From here the ID stands for the trade.</div><span>Morning, part 4</span></li>
+    <li><div><b>It is tracked.</b> Day 1 to 3, scales, the stop after every close, the highest profit reached.</div><span>Open Position Tracker</span></li>
+    <li><div><b>It closes:</b> scales complete, the stop, the Time Stop on day 4, or the Profit Drawdown Rule.</div><span>Morning, parts 1 and 2</span></li>
+    <li><div><b>It is recorded.</b> One line: the plan, what happened, and whether every rule was kept.</div><span>Trade Record</span></li>
+    <li><div><b>It is counted.</b> Rules first, then the money, every week and every quarter.</div><span>Week Close · Money Ledger</span></li>
+  </ol>
+  <div class="sec"><div class="h"><h2>Three habits</h2></div>
+    <table class="wkt">
+      <tr><td>Write the ID</td><td>A diary line can say "see Q1-014" instead of telling the trade again.</td></tr>
+      <tr><td>Fill the time fields</td><td>The time ceiling is a rule in the HB, so it is a field here, not advice.</td></tr>
+      <tr><td>Keep the HB open</td><td>Every section names its HB chapter. The book explains; the journal records.</td></tr>
+    </table>
+  </div>
+  <div style="flex:1"></div>
+  <div class="ft"><span>HB Ch 11 · 14 · 15 · 16 · 17 · 18 · 19</span><span class="folio">7</span></div>
+</section>
+</div>
+
+<div class="part">6 and 7 · My Guardrails</div>
+<div class="spread">
+<section class="pg verso" id="f6" data-folio="8">
+  <div class="hd"><h1>My Guardrails</h1><div class="meta">Fill in and sign<br>before week 1</div></div>
+  <p class="quote">Does this action <b>PROTECT CAPITAL?</b> If the answer is no, you do not proceed.</p>
+  <div class="sec"><div class="h"><h2>My allocation</h2><span class="src">HB Ch 4 · 15</span></div>
+    <div class="tiles t2"><div><span>Allocation committed to this methodology</span><b>$</b></div><div><span>4% of it: my largest position</span><b>$</b></div></div>
+    <p class="rule">The allocation is the money you trade the method with, not your whole account. The HB starts students at $20,000 and two contracts.</p>
+  </div>
+  <div class="sec grow"><div class="h"><h2>The numbers I will not move</h2><span class="src">HB Ch 6 · 8 · 15 · 16 · initial each</span></div>
+    <table class="gr">
+      <tr><td class="k">40%</td><td><b>Minimum Absolute Gain</b> <span class="s">projected, at the 1SD target</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k red">25%</td><td><b>Maximum Absolute Loss</b> <span class="s">average below 20%</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">2.0</td><td><b>Minimum R</b> <span class="s">average closer to 2.5</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k red">3%</td><td><b>Maximum stop</b> <span class="s">inverse move in the underlying; 2.5% average</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">4%</td><td><b>Open road</b> <span class="s">entry to target, clear of Speedbumps</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">4%</td><td><b>Maximum position</b> <span class="s">of the allocation; rounding never past 5%</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">3 days</td><td><b>Time Stop</b> <span class="s">no first scale by day 3: close the morning of day 4</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">30–40%</td><td><b>First scale</b> <span class="s">sell 50% of the contracts</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k red">50%</td><td><b>Profit Drawdown</b> <span class="s">profit falls to 50% of its high after a scale: close all</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">30 days</td><td><b>Minimum to expiration</b> <span class="s">the structure sits two months out</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">4</td><td><b>Contracts</b> <span class="s">the designed structure; prefer even; never one by accident</span></td><td class="i"><span></span></td></tr>
+      <tr><td class="k">5</td><td><b>Trades in a day</b> <span class="s">usually no more</span></td><td class="i"><span></span></td></tr>
+    </table>
+    <p class="rule"><b>These are not a menu. Pull one out and the math underneath the whole structure falls apart.</b></p>
+  </div>
+  <div class="ft"><span class="folio">8</span><span>HB Ch 6 · 8 · 15 · 16 · 19</span></div>
+</section>
+<section class="pg recto" id="f7" data-folio="9">
+  <div class="hd"><h1>&nbsp;</h1><div class="meta">My Guardrails<br>continued</div></div>
+  <div class="sec"><div class="h"><h2 class="stop">Never</h2><span class="src">HB Ch 6 · 8 · 14 · 15 · 17 · 19</span></div>
+    <ul class="never">
+      <li>Dollar cost average into a loser</li><li>Add to a winner without a full new analysis</li><li>Nest an order before the open</li><li>Chase above my computed maximum price</li><li>Enter with a single contract by accident</li><li>Use a market order on an option</li><li>Widen a stop; it moves my way only</li><li>Let intraday price trigger a stop</li><li>Enter, exit or scale in the first 5 minutes</li><li>Buy an option with under 30 days left</li><li>Hold a trade through earnings inside its window</li><li>Take a trade when no Stop Choice fits inside 3%</li>
+    </ul>
+  </div>
+  <div class="sec"><div class="h"><h2 class="stop">No new trades</h2><span class="src">HB Ch 17 · 19 · App A</span></div>
+    <ul class="never">
+      <li>FOMC announcement day and the 2 days before</li><li>A pre-market index gap of 1% or more, either way</li><li>Fridays, as a rule</li><li>Earnings within the next 8 days</li><li>A binary event in the window that adds too much risk</li><li>No qualifying setup: SOH</li>
+    </ul>
+  </div>
+  <div class="sec"><div class="h"><h2>My kryptonite</h2><span class="src">WB, My Kryptonite page</span></div>
+    <div class="label-line" style="display:flex;align-items:flex-end;gap:6pt;height:var(--wl)"><span class="fl" style="flex:1"></span></div>
+    <p class="rule">Copy it from the Workbook. If it shows up this quarter, the Week Close is where it gets written down.</p>
+  </div>
+  <div class="sec"><div class="h"><h2>Signed</h2><span class="src">Re-signed at the Quarter Close</span></div>
+    <div class="sign"><div><span>Signed</span></div><div><span>Date</span></div><div><span>Re-signed at the Quarter Close</span></div><div><span>Date</span></div></div>
+  </div>
+  <div class="sec grow"><div class="h"><h2>What changed at the re-signing, and why</h2></div><div class="lines"></div></div>
+  <div class="ft"><span>Either the math works or it does not. My opinion does not matter.</span><span class="folio">9</span></div>
+</section>
+</div>
+
+<div class="part">8 and 9 · Baseline, the 90 days</div>
+<div class="spread">
+<section class="pg verso" id="f8" data-folio="10">
+  <div class="hd"><h1>Baseline</h1><div class="meta">Where the quarter starts<br>Date <span class="fl" style="width:1in"></span></div></div>
+  <div class="sec"><div class="h"><h2>The money</h2><span class="src">HB Ch 15 · to the Money Ledger, week 1</span></div>
+    <div class="tiles t3"><div><span>Allocation</span><b>$</b></div><div><span>4% of it</span><b>$</b></div><div><span>At risk in positions carried in</span><b>$</b></div></div>
+  </div>
+  <div class="sec"><div class="h"><h2>Positions carried in from last quarter</h2><span class="src">To the Open Position Tracker</span></div>
+    <table class="reg"><tr><th style="width:12%">Trade ID</th><th style="width:22%">Contract</th><th style="width:12%">Entered</th><th style="width:8%">Qty</th><th style="width:16%">Scales</th><th style="width:10%">Stop</th><th style="width:10%">High %</th><th>Expires</th></tr>
+      <tr><td></td><td></td><td></td><td></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>
+      <tr><td></td><td></td><td></td><td></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr></table>
+  </div>
+  <div class="sec"><div class="h"><h2>Alerts carried in</h2><span class="src">To the Alert Register</span></div>
+    <div class="tiles t3"><div><span>Live alerts carried in</span></div><div><span>Cleaned before week 1</span></div><div><span>Live at the start</span></div></div>
+  </div>
+  <div class="sec"><div class="h"><h2>Carried from last quarter's close</h2><span class="src">Quarter Close, previous volume</span></div>
+    <div class="tiles t2"><div><span>The rule I broke most</span></div><div><span>The one change for this quarter</span></div></div>
+  </div>
+  <div class="sec grow"><div class="h"><h2>Notes</h2></div><div class="lines"></div></div>
+  <div class="ft"><span class="folio">10</span><span>HB Ch 15 · 18</span></div>
+</section>
+<section class="pg recto" id="f9" data-folio="11">
+  <div class="hd"><h1>The 90 days</h1><div class="meta">Where I am<br>HB Ch 21</div></div>
+  <div class="kick"><span>Everyone learns at a different pace</span><span>HB Ch 21</span></div>
+  <div class="steps90" style="margin-top:8pt">
+    <div><div class="n">1–30</div><div class="l"><span class="cb"></span>No trading</div><p>Practise the method over and over until it is muscle memory.</p></div>
+    <div><div class="n">31–60</div><div class="l"><span class="cb"></span>2 contracts only</div><p>Practise scaling, honoring stops, and the emotions that go with them.</p></div>
+    <div><div class="n">61–90</div><div class="l"><span class="cb"></span>Keep practising</div><p>The HB sets no new step here.</p></div>
+    <div><div class="n">90+</div><div class="l"><span class="cb"></span>Decide</div><p>Whether to increase the amount of the portfolio allocated to the method.</p></div>
+  </div>
+  <p class="rule">Four contracts is the designed structure (HB Ch 15); the second 30 days use 2 (HB Ch 21). Starting small ensures that no mistake will blow the account up, and it is PROTECTING CAPITAL.</p>
+  <div class="sec"><div class="h"><h2>My dates</h2></div>
+    <div class="tiles t4"><div><span>Day 1</span></div><div><span>Day 31</span></div><div><span>Day 61</span></div><div><span>Day 91</span></div></div>
+  </div>
+  <div class="sec"><div class="h"><h2>At each checkpoint</h2><span class="src">The Month Reviews</span></div>
+    <table class="reg"><tr><th style="width:12%">Day</th><th style="width:44%">Am I following the method without thinking about it?</th><th>What I still get wrong</th></tr>
+      <tr><td class="o">30</td><td></td><td></td></tr><tr><td class="o">60</td><td></td><td></td></tr><tr><td class="o">90</td><td></td><td></td></tr></table>
+  </div>
+  <div class="sec grow"><div class="h"><h2>Notes</h2></div><div class="lines"></div></div>
+  <div class="ft"><span>Starting small ensures that no mistake will blow their account up · HB Ch 2</span><span class="folio">11</span></div>
+</section>
+</div>
+
+<div class="part">10 and 11 · The quarter's events</div>
+<div class="spread" id="calspread"></div>
+
+<div class="part">12 to 15 · Alert Register</div>
+<div class="spread" id="reg1"></div>
+<div class="spread" id="reg2"></div>
+
+<div class="part">16 and 17 · Open Position Tracker</div>
+<div class="spread" id="opt"></div>
+
+<div class="notes"><h2>Notes on the front matter</h2><textarea id="note" placeholder="Title, Guardrails, how to use, registers: what to change"></textarea><div class="saved" id="saved"></div></div>
+<div class="notes"><h2>The book plan</h2><div id="plan" style="font-size:14px;line-height:1.5"></div></div>
+
+<script src="tj.js"></script>
+<script>
+// ------------------------------------------------------------ the book plan: [title, pages, group, note]
+// the weeks: 1 to 12, then the Final week (Av, 9 Nov: the number 13 is not used)
+const WEEKS = [...Array(12)].map((_, i) => "Week " + (i + 1)).concat("Final week");
+const BOOK = [
+  ["Half-title", 1, "front"], ["Blank", 1, "front"], ["Title", 1, "front"], ["Copyright", 1, "front"], ["Contents", 1, "front"],
+  ["How to use this journal", 2, "front"], ["My Guardrails", 2, "front"], ["Baseline", 1, "front"], ["The 90 days", 1, "front"],
+  ["The quarter's events", 2, "front"], ["Alert Register", 4, "front"], ["Open Position Tracker", 2, "front"],
+  ...WEEKS.flatMap((label, i) => [[label, 16, "weeks"], ...((i + 1) % 4 === 0 && i < 12 ? [["Month Review " + ((i + 1) / 4), 4, "weeks"]] : [])]),
+  ["Quarter Close", 6, "back"], ["Trade Record", 4, "back", "two spreads, 60 trades"], ["Money Ledger", 1, "back"], ["Notes on the quarter", 1, "back"],
+  ["The Handbook at a glance", 6, "back", "the six reference card faces"], ["Ruled pages", 9, "back"],
+];
+let at = 1; const PAGES = BOOK.map(([t, n, g, note]) => { const r = { t, n, g, note, p: at }; at += n; return r; });
+const TOTAL = at - 1;
+const toc = document.getElementById("toc"), G = { front: "Before week 1", weeks: "The weeks", back: "After the final week" };
+let last = "";
+PAGES.forEach(r => {
+  if (r.g !== last) { toc.insertAdjacentHTML("beforeend", `<tr class="grp"><td colspan="3">${G[r.g]}</td></tr>`); last = r.g; }
+  if (["Half-title", "Blank", "Title", "Copyright", "Contents"].includes(r.t)) return;
+  toc.insertAdjacentHTML("beforeend", `<tr><td>${r.t}</td><td class="note">${r.note || ""}</td><td class="pno">${r.p}</td></tr>`);
+});
+document.getElementById("plan").innerHTML = `<p>${TOTAL} pages in all. Week 1 opens on page ${PAGES.find(r => r.t === "Week 1").p}, ${PAGES.find(r => r.t === "Week 1").p % 2 ? "a right page: check the front matter count" : "a left page, as every week must"}.</p>`;
+
+// ------------------------------------------------------------ the quarter's events, two pages
+const key = `<p class="rule"><b>Key:</b> F FOMC day · F2 the 2 days before · M macro data · E earnings (write the symbol) · O OPEX · H market holiday. <b class="red">F and F2: no new trades.</b></p>`;
+const calPage = (id, side, folio, from, to, extra) => {
+  let rows = ""; const wks = []; for (let w = from; w <= to; w++) wks.push(w); if (to === 12) wks.push("Final");
+  wks.forEach(w => rows += `<tr><td class="w">${w}</td><td class="d"></td><td></td><td></td><td></td><td></td><td></td></tr>`);
+  return `<section class="pg ${side}" id="${id}" data-folio="${folio}">
+  <div class="hd"><h1>${from === 1 ? "The quarter's events" : "&nbsp;"}</h1><div class="meta">${to === 12 ? "Week " + from + " to the final week" : "Weeks " + from + " to " + to}<br>Fill in before week 1</div></div>
+  <div class="kick"><span>Mark every known event · the Week Open checks it each Sunday</span><span>HB Ch 17 · 18 · App A</span></div>
+  <div class="sec"><table class="cal"><tr><th>Week</th><th>Monday's date</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th></tr>${rows}</table>${key}</div>
+  ${extra}
+  <div class="ft">${side === "verso" ? `<span class="folio">${folio}</span><span>HB Ch 17 · 18</span>` : `<span>HB Ch 17 · 18</span><span class="folio">${folio}</span>`}</div></section>`;
+};
+const earn = `<div class="sec grow"><div class="h"><h2>Earnings dates on my alert list</h2><span class="src">No earnings within the next 8 days</span></div>
+  <table class="reg"><tr><th style="width:25%">Symbol</th><th style="width:25%">Earnings</th><th style="width:25%">Symbol</th><th>Earnings</th></tr>${"<tr><td></td><td></td><td></td><td></td></tr>".repeat(6)}</table><div class="lines"></div></div>`;
+document.getElementById("calspread").innerHTML = calPage("f10", "verso", 12, 1, 7, `<div class="sec grow"><div class="h"><h2>Notes</h2></div><div class="lines"></div></div>`) + calPage("f11", "recto", 13, 8, 12, earn);
+
+// ------------------------------------------------------------ alert register, four pages
+const regPage = (k, side, folio) => `<section class="pg ${side}" id="r${k}" data-folio="${folio}">
+  <div class="hd"><h1>${k === 1 ? "Alert Register" : "&nbsp;"}</h1><div class="meta">Every live alert, the quarter long<br>Page ${k} of 4</div></div>
+  <div class="kick"><span>Clean it every session · dead alerts out</span><span>HB Ch 18</span></div>
+  <div class="sec grow" style="margin-top:6pt"><table class="reg"><tr><th></th><th style="width:12%">Symbol</th><th style="width:9%">2Up</th><th style="width:9%">2Down</th><th style="width:9%">Set</th><th style="width:10%">Triggered</th><th style="width:18%">It became</th><th style="width:9%">Cleaned</th><th>Why it is dead</th></tr></table></div>
+  <div class="ft">${side === "verso" ? `<span class="folio">${folio}</span><span>An alert is not a trade signal · HB Ch 18</span>` : `<span>An alert is not a trade signal · HB Ch 18</span><span class="folio">${folio}</span>`}</div></section>`;
+document.getElementById("reg1").innerHTML = regPage(1, "verso", 14) + regPage(2, "recto", 15);
+document.getElementById("reg2").innerHTML = regPage(3, "verso", 16) + regPage(4, "recto", 17);
+TJ.before.push(() => { let at = 1; [1, 2, 3, 4].forEach(k => { at += TJ.fill(document.querySelector(`#r${k} table`),
+  i => `<tr><td class="n">${i}</td><td></td><td></td><td></td><td></td><td></td><td class="o">nothing · sheet · ID</td><td></td><td class="o">blew through · changed</td></tr>`, at); }); });
+
+// ------------------------------------------------------------ open position tracker, two pages
+const optPage = (k, side, folio) => {
+  return `<section class="pg ${side}" id="o${k}" data-folio="${folio}">
+  <div class="hd"><h1>${k === 1 ? "Open Positions" : "&nbsp;"}</h1><div class="meta">Every trade from fill to close<br>Page ${k} of 2</div></div>
+  <div class="kick"><span>Update after every close</span><span>HB Ch 14 · 16</span></div>
+  <div class="sec grow" style="margin-top:6pt"><table class="reg"><tr><th style="width:10%">Trade ID</th><th style="width:18%">Contract</th><th style="width:9%">Entered</th><th style="width:6%">Qty</th><th style="width:8%">Fill</th><th style="width:14%">Day held</th><th style="width:14%">Scales</th><th style="width:8%">High %</th><th style="width:7%">Closed</th><th>By</th></tr></table><div style="flex:1"></div>
+  <p class="rule">No first scale by day 3: close the morning of day 4. After a scale, profit back to 50% of its high: close everything. <b>By:</b> SC scales complete · ST stop · SS Stick Save failed · TS Time Stop · PD Profit Drawdown. Then one line on the Trade Record.</p></div>
+  <div class="ft">${side === "verso" ? `<span class="folio">${folio}</span><span>HB Ch 14 · 16</span>` : `<span>HB Ch 14 · 16</span><span class="folio">${folio}</span>`}</div></section>`;
+};
+document.getElementById("opt").innerHTML = optPage(1, "verso", 18) + optPage(2, "recto", 19);
+TJ.before.push(() => [1, 2].forEach(k => TJ.fill(document.querySelector(`#o${k} table`),
+  () => `<tr><td></td><td></td><td></td><td></td><td></td><td><span class="ds"><i>D1</i><i>D2</i><i>D3</i></span></td><td><span class="ds"><i>1st</i><i>2nd</i><i>100</i></span></td><td></td><td></td><td></td></tr>`)));
+TJ.init("tj-front");
+</script>
+</body>
+</html>

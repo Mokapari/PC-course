@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade journal for Affinity</title>
+<!-- The trade journal Affinity pack (Av, 9 Nov): how to use it, the masters, the text styles
+     and rules read live from the built pages (so they never drift), and the page map from
+     tools/tj_pagemap.py. Notes save to edits/tj-pack.json. -->
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  .wrap { max-width: 1280px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 16px; line-height: 1.55; max-width: 72ch; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 14px; }
+  th, td { text-align: left; padding: 6px 10px 6px 0; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num { font-family: var(--mono); white-space: nowrap; }
+  .ev { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+  .notes textarea { min-height: 120px; resize: vertical; font-size: 15px; line-height: 1.45; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  .sw { display: inline-block; width: 12px; height: 12px; border: 1px solid #555; vertical-align: -1px; margin-right: 6px; }
+  .map { max-height: 520px; overflow: auto; }
+  @media (max-width: 860px) { .sec { grid-template-columns: 1fr; } }
+  #map td:nth-child(4), #host ol table td:first-child { white-space: nowrap; }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · trade journal, for Av, 9 Nov</div><h1>Trade journal for Affinity</h1>
+    <p class="lede">Everything to build the journal in Affinity on master pages, at 8.5 × 11. Files are in <code>pc-trade journal/affinity/</code>. The text styles and rules below are read from the built pages as this page loads, so they always match them. Notes save to <code>course/dev/edits/tj-pack.json</code>.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const SECS = [
+["The files",
+ `<table><tr><th>File</th><th>What it is</th></tr>
+ <tr><td><code>TJ-affinity-pack-8.5x11.pdf</code></td><td>For reference; build from <code>pages/</code>. 40 pages: the 15 masters first, then the 25 one-off pages (front matter, Quarter Close, Money Ledger, notes). Live text in Inter and D-DIN. A small grey label in the bottom margin of each names it; delete that label after import.</td></tr>
+ <tr><td><code>pages/</code></td><td><b>What you place in Affinity (Av, 10 Nov).</b> One PDF per page, 8.5 × 11, live text, no label. Masters are exported with no page number and 0.4 in clear at the outer end of the footer for Affinity's; the ruled master comes as a left and a right; the Diary comes as 13 pages, one per week with its prompt (<code>08 Diary 01 Week 1</code> to <code>08 Diary 13 Final week</code>). One-off pages carry their printed page number and are named by it (<code>16 Page 3 Title</code>). The <code>file</code> column of the page map names the file for every page.</td></tr>
+ <tr><td><code>TJ-pack-contents.csv</code></td><td>The 40 pack pages and their labels, in order.</td></tr>
+ <tr><td><code>TJ-page-map.csv</code></td><td>All 268 pages in order: page, left or right, master or page, the master (Master A to Master J) with its left and right PDF, the file in <code>pages/</code> for that page, name, section, and what to fill in on that page (the day, the session, the week). Also in section 5 below.</td></tr>
+ <tr><td>The reference card PDF</td><td>Pages 252 to 257 are its six faces, placed as they are: <code>pc-reference card/PC-Reference-Card-draft-2026-11-09.pdf</code> (the final version once you have read it).</td></tr></table>
+ <p><span class="ev">To rebuild the pack after a change: open <code>/course/dev/tj-pack-print.html</code> and print it, or run Chrome headless on it; then <code>python3 tools/tj_pagemap.py</code>.</span></p>`],
+["How to build it",
+ `<p><b>The route (Av, 10 Nov): placed PDFs on spread masters.</b> Each page is a PDF from <code>pages/</code>, placed, not redrawn.</p>
+ <ol>
+ <li><b>New document:</b> 8.5 × 11 in, facing pages, page 1 on the right, 268 pages. Margins: top 0.5, bottom 0.45, inside 0.75, outside 0.5 in. No bleed until the month tabs.</li>
+ <li><b>Master A:</b> a single page for the half-title (page 1). Page 2 is blank.</li>
+ <li><b>Spread masters B to J</b>, each with its left and right PDF placed at X 0, Y 0, 8.5 × 11 in:
+  <table><tr><th>Master</th><th>Left</th><th>Right</th><th>Spreads</th></tr>
+  <tr><td>Master B</td><td>01 Master Week Open.pdf</td><td>02b Master Sunday evening.pdf</td><td class="num">13</td></tr>
+  <tr><td>Master C</td><td>03 Master Alert Session.pdf</td><td>03b Master Alert Session 2 of 2.pdf</td><td class="num">13</td></tr>
+  <tr><td>Master D</td><td>04 Master Morning.pdf</td><td>02 Master Evening.pdf</td><td class="num">52</td></tr>
+  <tr><td>Master E</td><td>05 Master Friday.pdf</td><td>06 Master Week Close 1.pdf</td><td class="num">13</td></tr>
+  <tr><td>Master F</td><td>07 Master Week Close 2.pdf</td><td>(empty: each week places its own Diary page)</td><td class="num">13</td></tr>
+  <tr><td>Master G</td><td>09 Master Month Review 1.pdf</td><td>10 Master Month Review 2.pdf</td><td class="num">3</td></tr>
+  <tr><td>Master H</td><td>11 Master Month Review 3.pdf</td><td>12 Master Month Review 4.pdf</td><td class="num">3</td></tr>
+  <tr><td>Master I</td><td>13 Master Trade Record the plan.pdf</td><td>14 Master Trade Record the result.pdf</td><td class="num">2</td></tr>
+  <tr><td>Master J</td><td>15 Master Ruled page left.pdf</td><td>15 Master Ruled page right.pdf</td><td class="num">5, the last a single left page</td></tr></table></li>
+ <li><b>Page numbers:</b> on each master side (not Master F's right page), a text frame 0.4 in wide at the outer margin, in the footer's clear slot, with Text › Insert › Fields › Page Number: Montserrat Regular 9 pt, black, left aligned on left pages and right aligned on right pages, nothing else on that line, as the Workbook (book type, Av, 11 Nov). The one-off pages, the Diary pages and the card faces print their own the same way.</li>
+ <li><b>A week is B C D D D D E F</b>, 16 pages; G and H after weeks 4, 8 and 12. Type the weekday on D pages; place the week's Diary PDF on each F right page; it prints its own page number (no Layers step).</li>
+ <li><b>One-off pages</b> (front matter, Quarter Close, Money Ledger, notes) and <b>the six card faces</b> (<code>41 Page 252</code> to <code>46 Page 257</code>, no master, no page number): place each file on its page. <code>tools/tj_pages_extra.mjs</code> re-exports page 250 and the card faces. The contents (page 5) is already numbered from the same plan.</li>
+ <li><b>Linked, Passthrough:</b> Preferences › General › prefer linked, so a re-exported PDF updates. Passthrough prints the PDF untouched; on screen it previews soft when zoomed. Interpret redraws it sharp with the installed fonts: check the type has not moved before printing that way.</li>
+ <li><b>Check:</b> every Week Open on a left page (20, 36, 52 and on), Month Reviews on 84, 152, 220, the Quarter Close on 240.</li></ol>`],
+["The book, page by page",
+ `<p class="big" id="bookcount" style="font-size:20px;font-weight:700;margin:0 0 8px">268 pages at 8.5 × 11.</p>
+ <table id="parts"><tr><th>Part</th><th>Pages</th><th>Count</th></tr></table>
+ <p><b>A week is 16 pages and always opens on a left page</b> (20, 36, 52 and on), so the reader finds the week by feel:</p>
+ <table><tr><th>In order</th><th>Pages</th><th>Side</th><th>Master</th></tr>
+ <tr><td>Sunday</td><td class="num">2</td><td>left, right</td><td>Week Open, then Sunday evening</td></tr>
+ <tr><td>Two evenings</td><td class="num">2</td><td>left, right</td><td>Alert Session 1 and 2, facing each other</td></tr>
+ <tr><td>Monday to Thursday</td><td class="num">8</td><td>left, right</td><td>Morning on the left, Evening on the right: the same day across the spread</td></tr>
+ <tr><td>Friday</td><td class="num">1</td><td>left</td><td>Friday, management only</td></tr>
+ <tr><td>Weekend</td><td class="num">2</td><td>right, left</td><td>Week Close 1 and 2</td></tr>
+ <tr><td>Weekend</td><td class="num">1</td><td>right</td><td>Diary, the week's prompt</td></tr></table>
+ <p>The weeks are numbered 1 to 12, then the <b>Final week</b> (you, 9 Nov). Month Reviews follow weeks 4, 8 and 12; the Quarter Close follows the Final week. Spine at 268 pages on white paper: about 0.60 in by KDP's figure; confirm in the KDP cover calculator. To shorten it, trim the ruled pages in fours.</p>`],
+["The diary prompts",
+ `<p>One on each week's diary page: his line from the HB Key Takeaways, word for word, then one question. Drafted for the boss's edit; notes on each are on the <a href="tj-prompts.html">diary prompts page</a>. Every prompt is also in the page map, on its Diary row.</p>
+ <table id="prompts"><tr><th>Week</th><th>His line</th><th>The question</th></tr></table>`],
+["Text styles",
+ `<p>Read from the built pages at 8.5 × 11. Tracking is Affinity's (thousandths of an em). Colours: ink <span class="sw" style="background:#111"></span>#111111, grey <span class="sw" style="background:#5d5a55"></span>#5D5A55, light grey <span class="sw" style="background:#8c8881"></span>#8C8881, rule <span class="sw" style="background:#c9c6c0"></span>#C9C6C0, red <span class="sw" style="background:#C72026"></span>#C72026 (stop conditions only).</p>
+ <table id="styles"><tr><th>Style</th><th>Font</th><th>Size</th><th>Weight</th><th>Tracking</th><th>Leading</th><th>Case</th><th>Colour</th></tr></table>`],
+["Masters, rules and lines",
+ `<table id="masters"><tr><th>Master</th><th>Used</th><th>Pages</th></tr></table>
+ <table id="rules"><tr><th>Line</th><th>Weight</th><th>Colour</th></tr></table>`],
+["Outstanding",
+ `<table><tr><th>Item</th><th>Who</th><th>Recommended</th></tr>
+ <tr><td>Friday entries: the HB says "largely do not", "do not" and "rarely" (Ch 19)</td><td>Boss</td><td>Friday stays management only, no entry fields, until he rules</td></tr>
+ <tr><td>Contracts: 2 in days 31 to 60 (Ch 21) against four as the design (Ch 15)</td><td>Boss</td><td>Print both in place, as now</td></tr>
+ <tr><td>The 1SD window: 3 trading days (HB Ch 8) or days to expiration (WB App B)</td><td>Boss</td><td>The WB formula until he rules</td></tr>
+ <tr><td>Edit the diary questions</td><td>Boss</td><td>Keep his HB lines; edit only the questions</td></tr>
+ <tr><td>A real worked trade for "How to use it": the only way to show a filled-in day</td><td>Boss</td><td>One closed trade with its numbers; never an invented one</td></tr>
+ <tr><td>ISBN for the copyright page</td><td>Av</td><td></td></tr>
+ <tr><td>The spec page decisions: no "capital preserved" line, the card faces as the appendix, the WB panic page as a pointer (all built that way)</td><td>Av</td><td>Agree them on the <a href="tj-spec.html">spec page</a></td></tr>
+ <tr><td>Volume numbering and price</td><td>Av</td><td>Number the volumes; price from quotes</td></tr>
+ <tr><td>KDP and Lulu quotes at 268 pages, 8.5 × 11, black ink</td><td>Av</td><td>Before any price</td></tr>
+ <tr><td>The reference card bundled with the coil edition</td><td>Av</td><td>Settle the bundle before a card price</td></tr>
+ <tr><td>Print a trading day spread and fill it in by hand for a week</td><td>Av</td><td>Before the masters are final</td></tr>
+ <tr><td>The final reference card faces for pages 252 to 257</td><td>Av</td><td>After your read of the card</td></tr>
+ <tr><td>Month tabs on the outer edge</td><td>Av, in Affinity</td><td>Needs bleed; add once the masters are set</td></tr>
+ <tr><td>Look at the pages rebuilt in book type (11 Nov): page 3, page 6, a Morning, a Diary page, face 252</td><td>Av</td><td>Notes here or on the <a href="tj-fixes.html">corrections page</a></td></tr>
+ <tr><td>Then in Affinity: update the linked PDFs, page number field Montserrat Regular 9 pt alone at the outer foot, pages 12, 14, 16 at X 0, export</td><td>Av, in Affinity</td><td>On the <a href="tj-fixes.html">corrections page</a>; the half-title stays as it is</td></tr>
+ <tr><td>Page number 13, and row 13 in the Alert Register and Trade Record</td><td>Av</td><td>Keep: they are counts, not the week</td></tr>
+ </table>`],
+["The page map",
+ `<div class="map"><table id="map"><tr><th>Page</th><th>Side</th><th>Kind</th><th>Master</th><th>Master left PDF</th><th>Master right PDF</th><th>File on this page</th><th>Name</th><th>Section</th><th>Note</th></tr></table></div>`],
+];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/tj-pack", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/tj-pack.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html; main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta); sec.append(main, box); host.append(sec);
+  });
+  fillMap(); fillStyles(); fillBook();
+});
+
+function fillBook() {
+  fetch("tj-pagemap.json").then(r => r.json()).then(rows => {
+    document.getElementById("bookcount").textContent = rows.length + " pages at 8.5 × 11.";
+    const part = r => r.kind === "placed" ? "The Handbook at a glance (the card faces)"
+      : r.section === "Before week 1" ? "Front matter" : /^Month Review/.test(r.section) ? "Month Reviews"
+      : /^Week|^Final week/.test(r.section) ? "The weeks" : /^Quarter Close/.test(r.name) ? "Quarter Close"
+      : /^Trade Record/.test(r.name) ? "Trade Record (two spreads, 60 trades)" : r.name === "Ruled page" ? "Ruled pages" : "Money Ledger and notes";
+    const P = []; rows.forEach(r => { const k = part(r), last = P[P.length - 1];
+      if (last && last.k === k && last.to === r.page - 1) last.to = r.page; else P.push({ k, from: r.page, to: r.page }); });
+    const sum = {}; P.forEach(p => { (sum[p.k] = sum[p.k] || { ranges: [], n: 0 }); sum[p.k].ranges.push(p.from + "–" + p.to); sum[p.k].n += p.to - p.from + 1; });
+    const t = document.getElementById("parts");
+    Object.entries(sum).forEach(([k, v]) => t.insertAdjacentHTML("beforeend", `<tr><td>${k}</td><td class="num">${v.ranges.join(", ")}</td><td class="num">${v.n}</td></tr>`));
+    t.insertAdjacentHTML("beforeend", `<tr><td><b>Total</b></td><td></td><td class="num"><b>${rows.length}</b></td></tr>`);
+  });
+  fetch("tj-prompts.json").then(r => r.json()).then(P => {
+    const t = document.getElementById("prompts");
+    P.forEach(p => t.insertAdjacentHTML("beforeend", `<tr><td>${p.label || "Week " + p.week}<br><span class="ev">${p.theme}</span></td><td>\u201C${p.quote}\u201D<br><span class="ev">${p.ch}</span></td><td>${p.prompt}</td></tr>`));
+  });
+}
+function fillMap() {
+  fetch("tj-pagemap.json").then(r => r.json()).then(rows => {
+    const t = document.getElementById("map");
+    rows.forEach(r => t.insertAdjacentHTML("beforeend", `<tr><td class="num">${r.page}</td><td>${r.side}</td><td>${r.kind}</td><td>${r.master || ""}</td><td>${r.master_left || ""}</td><td>${r.master_right || ""}</td><td>${r.file || ""}</td><td>${r.name}</td><td>${r.section}</td><td>${r.note}</td></tr>`));
+    const m = {}; rows.filter(r => r.kind === "master").forEach(r => { (m[r.name] = m[r.name] || []).push(r.page); });
+    const mt = document.getElementById("masters");
+    Object.entries(m).forEach(([n, ps]) => mt.insertAdjacentHTML("beforeend", `<tr><td>${n}</td><td class="num">${{13: "every week", 26: "twice a week", 52: "4 a week", 65: "5 a week"}[ps.length] || ps.length + "×"}</td><td class="num">${ps.length > 8 ? ps.slice(0, 6).join(", ") + " …" : ps.join(", ")}</td></tr>`));
+  });
+}
+
+// [style name, selector in tj-spread.html]
+const STYLES = [
+  ["Page title", ".hd h1"], ["Header meta", ".hd .meta"], ["Kicker line", ".kick"], ["Body and checkbox labels", ".checks span"],
+  ["Section heading", ".h h2"], ["Section numeral", ".h h2 .n"], ["Source tag", ".h .src"], ["Rule text", ".rule"],
+  ["Rule text, stop condition", ".rule .red"], ["Table heading", "th"], ["Table hint", "td.opt"], ["Field label", ".lbl"],
+  ["Banner (white on ink)", ".banner"], ["SOH line", ".soh b"], ["Worksheet title", ".ws .wh .t"], ["Gate numeral", ".gt td.g"],
+  ["Stop if", ".gt td.s"], ["Formula line", ".fx .line"], ["Footer", ".ft"], ["Footer, bold", ".ft b"],
+];
+const RULES = [
+  ["Page header rule", ".hd", "borderBottom"], ["Section rule", ".h", "borderTop"], ["Table heading rule", "th", "borderBottom"],
+  ["Table cell lines", "td", "borderBottom"], ["Worksheet box", ".ws", "borderTop"], ["SOH box", ".soh", "borderTop"],
+  ["Checkbox", ".cb", "borderTop"], ["Fill-in line", ".fl", "borderBottom"], ["Footer rule", ".ft", "borderTop"],
+];
+function fillStyles() {
+  const f = document.createElement("iframe");
+  f.style.cssText = "position:absolute;left:-10000px;top:0;width:1700px;height:1400px";
+  const go = async () => {
+    const d = f.contentDocument; await d.fonts.ready; await new Promise(r => setTimeout(r, 600));
+    const pt = px => Math.round(parseFloat(px) * 0.75 * 10) / 10;
+    const hex = c => { const m = c.match(/\d+/g); return m ? "#" + m.slice(0, 3).map(x => (+x).toString(16).padStart(2, "0")).join("").toUpperCase() : c; };
+    const t = document.getElementById("styles");
+    STYLES.forEach(([name, sel]) => {
+      const e = d.querySelector(".pg " + sel) || d.querySelector(sel); if (!e) return;
+      const c = f.contentWindow.getComputedStyle(e), fs = parseFloat(c.fontSize);
+      const ls = c.letterSpacing === "normal" ? 0 : Math.round(parseFloat(c.letterSpacing) / fs * 1000);
+      const lh = c.lineHeight === "normal" ? "auto" : pt(c.lineHeight) + " pt";
+      const fam = c.fontFamily.split(",")[0].replace(/"/g, "");
+      t.insertAdjacentHTML("beforeend", `<tr><td>${name}</td><td>${fam}</td><td class="num">${pt(c.fontSize)} pt</td><td class="num">${c.fontWeight}</td><td class="num">${ls}</td><td class="num">${lh}</td><td>${c.textTransform === "uppercase" ? "caps" : ""}</td><td class="num">${hex(c.color)}</td></tr>`);
+    });
+    const rt = document.getElementById("rules");
+    RULES.forEach(([name, sel, side]) => {
+      const e = d.querySelector(".pg " + sel) || d.querySelector(sel); if (!e) return;
+      const c = f.contentWindow.getComputedStyle(e);
+      rt.insertAdjacentHTML("beforeend", `<tr><td>${name}</td><td class="num">${pt(c[side + "Width"])} pt</td><td class="num">${hex(c[side + "Color"])}</td></tr>`);
+    });
+    const wl = parseFloat(f.contentWindow.getComputedStyle(d.body).getPropertyValue("--wl")) || 0.28;
+    rt.insertAdjacentHTML("beforeend", `<tr><td>Writing lines (ruled areas and table rows)</td><td class="num">0.28 in apart (7.1 mm), 0.75 pt</td><td class="num">#C9C6C0</td></tr>`);
+  };
+  f.onload = go; f.src = "tj-spread.html?size=8.5x11"; document.body.append(f);
+}
+</script>
+</body>
+</html>

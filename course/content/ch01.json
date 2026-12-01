@@ -1,0 +1,5227 @@
+{
+ "id": "ch01",
+ "number": 1,
+ "title": "Base Trading Principles",
+ "module": "Module 1 · Foundations & Mindset",
+ "unlock": "Days 1 to 30 · no trading",
+ "epigraph": [
+  "Price pays.",
+  "Stories do not."
+ ],
+ "parts": [
+  {
+   "id": "begin",
+   "kind": "begin",
+   "group": "Learn",
+   "title": "Before You Begin",
+   "source": "New for the course",
+   "skills": [
+    "Making the switch: naming the feeling in the moment and picking the process move.",
+    "Sitting on your hands: doing nothing when nothing fits the rules.",
+    "Judging a trade on price, not the story.",
+    "Working the R-Value: estimated gain over estimated loss, and skipping anything under 2.0.",
+    "Framing the trade before entry: the stop, the target, the timeframe doubled, binary events and the index."
+   ],
+   "gut": {
+    "type": "mc",
+    "prompt": "Stock XYZ jumps 9% at the open on news you like. You are not in it. What do you do?",
+    "options": [
+     "Buy now, before it runs further",
+     "Check whether it meets your trade criteria",
+     "Wait for it to dip a little, then buy"
+    ],
+    "answer": "Check whether it meets your trade criteria",
+    "why": "you check whether it meets your trade criteria",
+    "src": "Handbook, Chapter 1 · p. 30",
+    "explain": "Chasing a move you are not in is FOMO. The process move is to check it against your criteria, like any other trade.",
+    "wrong": {
+     "Buy now, before it runs further": "You're chasing. Nothing has been checked.",
+     "Wait for it to dip a little, then buy": "You've already decided to buy. Nothing has been checked."
+    }
+   },
+   "gutSource": "Handbook, Chapter 1, What It Means in Real Time",
+   "answers": [
+    "Why is a feeling a poor reason to trade?",
+    "What decides a trade: the story, or the price?",
+    "What must you know before you enter any trade?"
+   ],
+   "terms": [
+    "soh",
+    "rvalue",
+    "bias",
+    "protect",
+    "binary"
+   ],
+   "why": {
+    "line": "One of the most critical and difficult transitions a trader must make is learning to replace emotion with methodology.",
+    "source": "Handbook, Chapter 1 · p. 28"
+   },
+   "open": [
+    "Handbook, Chapter 1: Base Trading Principles, pages 27 to 42.",
+    "About 60 minutes, start to finish. Stop at any part: your place is saved."
+   ],
+   "frame": "Every trade in this course starts here: four principles that put the process ahead of the feeling and the risk ahead of the reward.",
+   "beforeAfter": {
+    "skill": "the process move",
+    "items": [
+     {
+      "type": "mc",
+      "prompt": "A trade goes against you right after entry. Your stomach drops.",
+      "options": [
+       "Review your stop and position size, then wait",
+       "Close it now before it gets worse",
+       "Buy more to lower the average"
+      ],
+      "answer": "Review your stop and position size, then wait",
+      "why": "you review your stop and position size",
+      "src": "Handbook, Chapter 1 · p. 30",
+      "explain": "Fear asks you to act. The process has already decided: the stop is set, the size is set, so you wait.",
+      "wrong": {
+       "Close it now before it gets worse": "That's fear making the call. The stop already says when you're out.",
+       "Buy more to lower the average": "Adding money to a trade going against you isn't in any plan."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "Stock XYZ spikes and you are not in it.",
+      "options": [
+       "Chase it before it runs",
+       "Check whether it meets your trade criteria",
+       "Short it, it went too far"
+      ],
+      "answer": "Check whether it meets your trade criteria",
+      "why": "you check whether it meets your trade criteria",
+      "src": "Handbook, Chapter 1 · p. 30",
+      "explain": "Chasing a move you are not in is FOMO. The process move is to check it against your criteria, like any other trade.",
+      "wrong": {
+       "Chase it before it runs": "A spike isn't a setup. You don't know yet if it qualifies.",
+       "Short it, it went too far": "Too far is an opinion. There's no stop, no target and no reason yet."
+      }
+     },
+     {
+      "type": "mc",
+      "prompt": "No setup has met your rules for three weeks. You are restless.",
+      "options": [
+       "Loosen the rules a little",
+       "Do nothing: sit on your hands",
+       "Take a small trade to stay sharp"
+      ],
+      "answer": "Do nothing: sit on your hands",
+      "why": "Trading is not about doing something every day. That’s your day job.",
+      "src": "Handbook, Chapter 1 · p. 30",
+      "explain": "When nothing meets the rules, the process move is to do nothing and wait.",
+      "wrong": {
+       "Loosen the rules a little": "Loose rules are how you end up in trades that never qualified.",
+       "Take a small trade to stay sharp": "A trade that fails your rules fails at any size."
+      }
+     }
+    ]
+   },
+   "stand": {
+    "rates": [
+     "I enter a trade because it feels right.",
+     "I know my stop and my target before I enter.",
+     "I read the news about a stock before I look at its chart."
+    ],
+    "finish": "Before I enter a trade, I need to know",
+    "scale": [
+     "Never",
+     "Rarely",
+     "Sometimes",
+     "Often",
+     "Always"
+    ]
+   }
+  },
+  {
+   "id": "p1",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Principle #1: Replace Emotion With Methodology",
+   "source": "Handbook, Chapter 1",
+   "voice": true,
+   "cards": [
+    {
+     "title": "A sample size of one",
+     "hb": "Chapter 1, Principle #1",
+     "try": {
+      "prompt": "Why is trading on your feelings illogical?",
+      "options": [
+       "Feelings are right more often than not",
+       "The sample size is one: you",
+       "Only beginners trade on feelings"
+      ],
+      "correct": 1
+     },
+     "note": "Emotions never go completely, however experienced you are, and no other market participant knows or cares about yours.",
+     "key": "Relying upon one’s feelings is completely illogical because the sample size is one: you.",
+     "lines": [],
+     "page": 29
+    },
+    {
+     "title": "Stimulus, or data?",
+     "hb": "Chapter 1, Why You Need a Methodology",
+     "try": {
+      "prompt": "The market turns volatile. What is your anchor?",
+      "options": [
+       "Your instinct",
+       "A predefined methodology, your mental checklist",
+       "What others are doing"
+      ],
+      "correct": 1
+     },
+     "note": "The question to ask in the moment is whether you are reacting to something new you feel, or to new data.",
+     "key": "Am I reacting to new stimulus or to new data?",
+     "lines": [],
+     "page": 29,
+     "point": {
+      "head": "Why You Need a Methodology",
+      "page": 29
+     }
+    },
+    {
+     "title": "What it means in real time",
+     "hb": "Chapter 1, What It Means in Real Time",
+     "try": {
+      "prompt": "A trade goes against you and you feel fear. What do you do?",
+      "options": [
+       "Close it before it gets worse",
+       "Review your stop and position size, and wait",
+       "Add to it"
+      ],
+      "correct": 1
+     },
+     "note": "Each switch from the feeling to the process trains the brain to rely less on instinct and more on structure.",
+     "key": "Each time you make that switch, from emotion to your process, you train your brain to rely less on instinct and more on structure.",
+     "lines": [],
+     "page": 30,
+     "point": {
+      "head": "What It Means in Real Time",
+      "page": 30
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "switch",
+    "at": 2,
+    "caption": "Each switch, from emotion to your process. Handbook, Chapter 1.",
+    "rows": [
+     {
+      "feel": "Fear",
+      "instead": "you review your stop and position size"
+     },
+     {
+      "feel": "Euphoria",
+      "instead": "you return to your capital risk allocation rules"
+     },
+     {
+      "feel": "FOMO",
+      "instead": "you check whether it meets your trade criteria"
+     }
+    ]
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "A friend says: “I have a good feeling about this one, and I am usually right.” What is the flaw?",
+     "options": [
+      "Nothing, if he has years of experience",
+      "His feeling is one data point, and the market cannot see it",
+      "He should still trade it, just smaller"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 1 · p. 29",
+     "hint": 0,
+     "explain": "A feeling is a sample of one. Experience does not change that, and the size does not fix it.",
+     "why": "Relying upon one’s feelings is completely illogical because the sample size is one: you.",
+     "wrong": {
+      "Nothing, if he has years of experience": "Years of experience don't turn a feeling into data.",
+      "He should still trade it, just smaller": "Smaller doesn't fix the reason. A feeling isn't a reason at any size."
+     }
+    }
+   ],
+   "terms": [],
+   "boss": {
+    "line": "When it comes to trading, emotions are THE #1 killer of successful, repeatable trading.",
+    "page": 28
+   },
+   "point": {
+    "head": "Chapter 1, Principle #1: Replace Emotion With Methodology",
+    "pages": "pages 28 to 30"
+   },
+   "pre": [
+    {
+     "prompt": "What does he say traders confuse “gut feel” with?",
+     "options": [
+      "Years of market experience",
+      "A normal emotional response to wanting to be right",
+      "A pattern the mind has spotted"
+     ],
+     "correct": 1,
+     "line": "Even more dangerous is confusing “gut feel” with a normal emotional response to wanting to be right, also known as bias.",
+     "page": 28
+    }
+   ]
+  },
+  {
+   "id": "p1b",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Methodology Builds Repetition",
+   "source": "Handbook, Chapter 1",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Wait for your pitch: $SOH",
+     "hb": "Chapter 1, Methodology Builds Repetition",
+     "try": {
+      "prompt": "No setup meets your rules this week. What does the methodology-driven trader do?",
+      "options": [
+       "Loosens the rules a little to stay active",
+       "Trades smaller size anyway",
+       "Sits on hands and waits"
+      ],
+      "correct": 2
+     },
+     "note": "Acting only when the setup fits the rules means long stretches of doing nothing. That is the job.",
+     "key": "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success.",
+     "lines": [],
+     "page": 30,
+     "point": {
+      "head": "Methodology Builds Repetition",
+      "page": 29
+     }
+    },
+    {
+     "title": "Micro-decisions",
+     "hb": "Chapter 1, What It Means in Real Time",
+     "try": {
+      "prompt": "What does each small switch from the feeling to the process add up to?",
+      "options": [
+       "Nothing, until the trade is closed",
+       "A habit: the mind relies on math and numbers, not feelings and hope",
+       "A slower trader"
+      ],
+      "correct": 1
+     },
+     "note": "Each switch is one of the small calls inside a trade. Made the same way every time, they become the habit the method runs on.",
+     "key": "And each time you do that, at each of these micro-decisions as I call them, you are forcing your mind to rely upon math and numbers instead of feelings and hope.",
+     "lines": [],
+     "page": 30,
+     "point": {
+      "head": "What It Means in Real Time",
+      "page": 30
+     }
+    }
+   ],
+   "visual": null,
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Two weeks, and nothing has fit your rules. A friend posts a big win. Which move is the job?",
+     "options": [
+      "Find the closest setup and take it",
+      "Sit on your hands: no setup, no trade",
+      "Copy the friend's trade"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 1 · p. 29",
+     "hint": 0,
+     "explain": "Doing nothing when nothing fits is the plan followed. The friend's win is his trade, not a setup of yours.",
+     "why": "They act only when the setup aligns with their predefined rules and metrics; otherwise, they buy a whole lot of $SOH (Sit On Hands): they do nothing and wait.",
+     "wrong": {
+      "Find the closest setup and take it": "Close to a setup isn't a setup. Nothing fits, so nothing trades.",
+      "Copy the friend's trade": "His win was his trade. It isn't a setup on your rules."
+     }
+    }
+   ],
+   "terms": [
+    "soh"
+   ],
+   "boss": {
+    "line": "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success.",
+    "page": 30
+   },
+   "extras": [
+    {
+     "kind": "twoTraders",
+     "title": "Two traders, same trades",
+     "intro": "Twenty trades, the same wins and losses for both. Trader one goes with the feeling. You make trader two's calls.",
+     "seq": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false
+     ],
+     "start": 100,
+     "risk": 2,
+     "r": 2,
+     "sizeUp": 3,
+     "past": 3,
+     "decisions": [
+      {
+       "at": 3,
+       "kind": "size",
+       "q": "Three wins in a row. Trader two's next trade?",
+       "opts": [
+        "Standard size, as always",
+        "Size up: on a roll"
+       ],
+       "why": "A run of wins changes nothing about the next trade.",
+       "line": "And you maintain your standard sizing."
+      },
+      {
+       "at": 6,
+       "kind": "stop",
+       "q": "Price hits trader two's stop. What now?",
+       "opts": [
+        "Close it at the stop",
+        "Give it room to come back"
+       ],
+       "why": "The stop was set before the trade, for this moment.",
+       "line": "A stop sets the maximum loss I find acceptable."
+      },
+      {
+       "at": 9,
+       "kind": "revenge",
+       "q": "Three losses in a row. Trader two's next trade?",
+       "opts": [
+        "Standard size, next setup only",
+        "Size up to win it back"
+       ],
+       "why": "Sizing up to win it back is the feeling trading.",
+       "line": "If you start feeling it, stop."
+      }
+     ],
+     "label": "Illustrative, not a result and not a promise of one."
+    }
+   ],
+   "point": {
+    "head": "Chapter 1, Principle #1, Methodology Builds Repetition",
+    "pages": "pages 29 to 31"
+   },
+   "pre": [
+    {
+     "prompt": "By his rule, how is success in trading measured?",
+     "options": [
+      "By following your plan",
+      "By the dollars you made",
+      "By your share of winning trades"
+     ],
+     "correct": 0,
+     "line": "Success is achieved by following your plan, every trade, every moment.",
+     "page": 29
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Principle #2: Methodology Based on Probability",
+   "source": "Handbook, Chapter 1",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Confirmation bias",
+     "hb": "Chapter 1, Principle #2",
+     "try": {
+      "prompt": "You think a stock will go up and a trader you respect agrees. What does that do to the probability it will?",
+      "options": [
+       "Raises it",
+       "Nothing",
+       "Lowers it"
+      ],
+      "correct": 1
+     },
+     "note": "Filtering information through what you want it to mean is confirmation bias. Agreement is not data.",
+     "key": "Trading inside an echo chamber always leads to failure.",
+     "lines": [],
+     "page": 32
+    },
+    {
+     "title": "A road map",
+     "hb": "Chapter 1, Principle #2",
+     "try": {
+      "prompt": "Which are your trade decisions based on, by his litmus test?",
+      "options": [
+       "A strong opinion, well researched",
+       "Many micro-decisions that add up to a probability model",
+       "Whatever worked on the last trade"
+      ],
+      "correct": 1
+     },
+     "note": "A defined process is a road map. His rules are not optional.",
+     "key": "These are not suggestions. They are requirements. They are rules.",
+     "lines": [],
+     "page": 33
+    },
+    {
+     "title": "Every single trade",
+     "hb": "Chapter 1, Principle #2",
+     "try": {
+      "prompt": "In his five steps, what does he decide after finding the levels, the stop and the estimated loss?",
+      "options": [
+       "Whether the possible gain is sufficient for the possible loss",
+       "How much he likes the chart",
+       "Whether the news is good"
+      ],
+      "correct": 0
+     },
+     "note": "Find where price discovery ended, check the gain on a calculator, set the stop on the stock, compute the loss, then decide if the R-Value clears.",
+     "key": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+     "lines": [],
+     "page": 34,
+     "point": {
+      "head": "Every trade. Every day.",
+      "page": 33
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "rvalue",
+    "at": 2,
+    "caption": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk). Handbook, Chapter 1."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Stock XYZ: estimated gain on the option $450, estimated loss at the stop $250. By his five steps, what is the call?",
+     "options": [
+      "Take it: it makes more than it risks",
+      "Move on: 1.8 is under the 2.0 minimum",
+      "Take it at half size"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 1 · p. 34",
+     "hint": 2,
+     "explain": "$450 / $250 = 1.8. Making more than it risks is not enough; the gain has to be at least twice the loss.",
+     "why": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+     "wrong": {
+      "Take it: it makes more than it risks": "Close isn't good enough. 1.8 doesn't clear the 2.0 minimum.",
+      "Take it at half size": "Size doesn't change the ratio. Half of each is still 1.8."
+     }
+    }
+   ],
+   "terms": [
+    "rvalue",
+    "bias"
+   ],
+   "boss": {
+    "line": "These are not suggestions. They are requirements. They are rules.",
+    "page": 33
+   },
+   "point": {
+    "head": "Chapter 1, Principle #2: Methodology Based on Probability",
+    "pages": "pages 31 to 34"
+   },
+   "pre": [
+    {
+     "prompt": "He gives several reasons confirmation bias is dangerous. What is the first?",
+     "options": [
+      "It takes too long",
+      "It makes you trade too small",
+      "It is intellectually dishonest"
+     ],
+     "correct": 2,
+     "line": "First, because it is intellectually dishonest, which means it is completely flawed from an analytical standpoint.",
+     "page": 32
+    },
+    {
+     "prompt": "The most successful traders have a methodology they can follow and measure against. What does he say it effectively is?",
+     "options": [
+      "A probability matrix",
+      "A trading journal",
+      "A stack of indicators"
+     ],
+     "correct": 0,
+     "line": "It is effectively a probability matrix.",
+     "page": 33
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Principle #3: Story vs. Price",
+   "source": "Handbook, Chapter 1",
+   "voice": true,
+   "cards": [
+    {
+     "title": "The story does not matter",
+     "hb": "Chapter 1, Principle #3",
+     "try": {
+      "prompt": "The industry loves selling you stories. Why?",
+      "options": [
+       "Good stories predict where price goes",
+       "They tap your feelings and emotions",
+       "Stories are what professionals research"
+      ],
+      "correct": 1
+     },
+     "note": "A story reaches the part of you that reacts, not the part that measures.",
+     "key": "The story does not matter.",
+     "lines": [],
+     "page": 34
+    },
+    {
+     "title": "The battery company",
+     "hb": "Chapter 1, Principle #3",
+     "try": {
+      "prompt": "A company with a great story keeps falling. You want to buy more. What does he say?",
+      "options": [
+       "Buy more: it is on sale",
+       "If it is going down, there is probably a good reason",
+       "Wait for the product launch"
+      ],
+      "correct": 1
+     },
+     "note": "Three years later the stock can be where you bought it, and the product still not shipped. Price told you first.",
+     "key": "If the stock is going down, there is probably a good reason for it.",
+     "lines": [],
+     "page": 35
+    },
+    {
+     "title": "The one data point nobody can argue with",
+     "hb": "Chapter 1, Principle #3",
+     "try": {
+      "prompt": "What can nobody argue with?",
+      "options": [
+       "Where price is headed",
+       "Where price closed",
+       "What the company will do next"
+      ],
+      "correct": 1
+     },
+     "note": "Anyone can debate where price is going. Nobody can debate where it closed on a given day.",
+     "key": "It is THE universal data point.",
+     "lines": [],
+     "page": 36
+    }
+   ],
+   "visual": {
+    "type": "chart",
+    "at": 2,
+    "data": "data/hb-img1.json",
+    "range": [
+     5,
+     12.6
+    ],
+    "book": "hb/img1.png",
+    "alt": "EOSE daily chart, two months to 29 September 2025, redrawn from the Handbook chart",
+    "label": "$EOSE closed at $11.17, Sept. 29, 2025",
+    "caption": "Redrawn from the Handbook chart, Chapter 1. Prices measured from the book image, not market data."
+   },
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Stock XYZ's CEO gives a great interview, but the stock has closed lower five days running. What do you weigh?",
+     "options": [
+      "The interview: management knows the business best",
+      "The closes: where price closed cannot be argued",
+      "Both equally, then decide"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 1 · p. 36",
+     "hint": 2,
+     "explain": "The interview is a story, and every company has a great one. The closes are data anyone can check.",
+     "why": "It is THE universal data point.",
+     "wrong": {
+      "The interview: management knows the business best": "That's a story, and a good interview doesn't outrank five closes.",
+      "Both equally, then decide": "They aren't equals. One can be argued and one can't."
+     }
+    }
+   ],
+   "terms": [],
+   "boss": {
+    "line": "If the stock is going down, there is probably a good reason for it.",
+    "page": 35
+   },
+   "extras": [
+    {
+     "kind": "planned",
+     "title": "The $EOSE case study",
+     "intro": "The Handbook's $EOSE chart, walked through close by close: what can be argued, and what cannot.",
+     "plan": "A separate case study outside this chapter, linked from here (Av, 20 Nov). Not built yet."
+    }
+   ],
+   "point": {
+    "head": "Chapter 1, Principle #3: Story vs. Price",
+    "pages": "pages 34 to 37"
+   },
+   "pre": [
+    {
+     "prompt": "He knows some company stories inside and out. What does he say is far more important than the story?",
+     "options": [
+      "What management says on the next call",
+      "Where the stock is trading and how the market has reacted",
+      "What the analysts expect next quarter"
+     ],
+     "correct": 1,
+     "line": "Where the stock is trading, how long it has been trading there, how the market has reacted to the company’s story, and whether the company is doing what it said it would do are all far more important than the story itself.",
+     "page": 35
+    },
+    {
+     "prompt": "Who are the industry’s stories meant to benefit?",
+     "options": [
+      "You, if you act on them early",
+      "Long-term holders of the stock",
+      "Whoever created the story, at your expense"
+     ],
+     "correct": 2,
+     "line": "Sorry, but they are meant to benefit whoever created the story, at your expense.",
+     "page": 36
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "Principle #4: Stops, Targets, and Timeframes",
+   "source": "Handbook, Chapter 1",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Planning the trip",
+     "hb": "Chapter 1, Principle #4",
+     "try": {
+      "prompt": "What is your first goal with any trade?",
+      "options": [
+       "To take it",
+       "To not take it, unless enough data points pass",
+       "To make it big"
+      ],
+      "correct": 1
+     },
+     "note": "Every step of the method is built to kick you out of the trade. Only when enough pass are you forced to take it.",
+     "key": "Only when enough of the data points pass am I forced to take the trade.",
+     "lines": [],
+     "page": 38,
+     "point": {
+      "head": "1. PROTECT CAPITAL",
+      "page": 38
+     }
+    },
+    {
+     "title": "The six logic steps",
+     "hb": "Chapter 1, Principle #4",
+     "try": {
+      "prompt": "Which comes first of the six logic steps?",
+      "options": [
+       "Estimate the possible gain",
+       "PROTECT CAPITAL",
+       "Review related index trends"
+      ],
+      "correct": 1
+     },
+     "note": "PROTECT CAPITAL, then the stop, the target, the timeframe, binary events and index trends.",
+     "key": "Know How Much You Could Lose: the Stop",
+     "lines": [],
+     "page": 38
+    },
+    {
+     "title": "Know how much you could lose",
+     "hb": "Chapter 1, Principle #4, step 2",
+     "try": {
+      "prompt": "You lose 50% on a trade. What gain do you need on the next one to get back to even?",
+      "options": [
+       "25%",
+       "50%",
+       "100%"
+      ],
+      "correct": 2
+     },
+     "note": "The loss is measured on what you started with; the recovery on what is left. The gap widens fast.",
+     "key": "You do not need to be a statistician to see which recovery gain is more probable.",
+     "lines": [],
+     "page": 38,
+     "point": {
+      "head": "2. Know How Much You Could Lose: the Stop",
+      "page": 38
+     }
+    },
+    {
+     "title": "Estimate the possible gain",
+     "hb": "Chapter 1, Principle #4, step 3",
+     "try": {
+      "prompt": "Why do you need a target price?",
+      "options": [
+       "To know when to add to the trade",
+       "To compute the R-Value, gain over loss",
+       "So you can hold until it gets there, whatever happens"
+      ],
+      "correct": 1
+     },
+     "note": "Every trade needs a clear, measurable upside. Without it there is no R-Value to check.",
+     "key": "If the potential gain does not justify the risk, skip the trade.",
+     "lines": [],
+     "page": 39,
+     "point": {
+      "head": "3. Estimate the Possible Gain: the Target",
+      "page": 39
+     }
+    }
+   ],
+   "visual": {
+    "type": "diagram",
+    "name": "recovery",
+    "at": 2,
+    "caption": "Loss taken and the gain needed to get back. Workbook, Appendix B, Loss Recovery.",
+    "intro": "A loss and the gain required to erase it are not the same number, and the gap widens fast.",
+    "table": [
+     [
+      20,
+      25
+     ],
+     [
+      25,
+      33
+     ],
+     [
+      30,
+      43
+     ],
+     [
+      40,
+      67
+     ],
+     [
+      50,
+      100
+     ],
+     [
+      60,
+      150
+     ],
+     [
+      75,
+      300
+     ]
+    ]
+   },
+   "checks": [
+    {
+     "type": "order",
+     "prompt": "Put the six logic steps in the Handbook's order.",
+     "items": [
+      "PROTECT CAPITAL",
+      "Know How Much You Could Lose: the Stop",
+      "Estimate the Possible Gain: the Target",
+      "Establish the Timeframe",
+      "Identify All Known Possible Binary Events Within Your Trade Thesis Timeframe",
+      "Review Related Index Trends"
+     ],
+     "why": "I cannot argue this point with you because it is unyielding.",
+     "whySource": "Handbook, Chapter 1",
+     "hint": 1
+    }
+   ],
+   "terms": [
+    "protect"
+   ],
+   "boss": {
+    "line": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+    "page": 37
+   },
+   "extras": [
+    {
+     "kind": "recovery",
+     "title": "Draw the recovery",
+     "intro": "Before you look: draw the gain you need to get back to even after each loss, from 0% to 75%. Then the real curve draws over yours.",
+     "points": [
+      [
+       20,
+       25
+      ],
+      [
+       25,
+       33
+      ],
+      [
+       30,
+       43
+      ],
+      [
+       40,
+       67
+      ],
+      [
+       50,
+       100
+      ],
+      [
+       60,
+       150
+      ],
+      [
+       75,
+       300
+      ]
+     ],
+     "after": "Keeping losses small is not caution, it is arithmetic.",
+     "source": "Workbook, Appendix B, Loss Recovery"
+    }
+   ],
+   "point": {
+    "head": "Chapter 1, Principle #4: Stops, Targets, and Timeframes",
+    "pages": "pages 37 to 39"
+   },
+   "pre": [
+    {
+     "prompt": "How does he estimate how much a stock can go up?",
+     "options": [
+      "A one standard deviation calculation",
+      "The latest analyst price target",
+      "The stock’s all-time high"
+     ],
+     "correct": 0,
+     "line": "I use a one standard deviation calculation to estimate how much the stock can go up because, again, statistics and probability are universal and my feelings are not.",
+     "page": 39
+    }
+   ]
+  },
+  {
+   "id": "p4b",
+   "kind": "segment",
+   "group": "Learn",
+   "title": "The Timeframe, Binary Events and the Index",
+   "source": "Handbook, Chapter 1",
+   "voice": true,
+   "cards": [
+    {
+     "title": "Establish the timeframe",
+     "hb": "Chapter 1, Principle #4, step 4",
+     "try": {
+      "prompt": "Your thesis needs about ten trading days. What timeframe do you plan for?",
+      "options": [
+       "Ten days",
+       "Twenty days: double it",
+       "Five days"
+      ],
+      "correct": 1
+     },
+     "note": "Options lose value as time passes, so overestimate the timeframe. The window is when your capital is at risk.",
+     "key": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+     "lines": [],
+     "page": 40,
+     "point": {
+      "head": "4. Establish the Timeframe",
+      "page": 39
+     }
+    },
+    {
+     "title": "Two lists, one process",
+     "hb": "Chapter 1, Principle #4",
+     "try": {
+      "prompt": "Principle #2 gave you five steps. Principle #4 gives you six logic steps. How do they fit?",
+      "options": [
+       "Two methods: pick one",
+       "The five steps are the numbers inside the six",
+       "The six logic steps replace the five"
+      ],
+      "correct": 1
+     },
+     "note": "The five steps are the numbers: the levels, the gain at the target, the stop, the loss at the stop, then the R-Value. They sit inside logic steps 2 and 3. The six logic steps put PROTECT CAPITAL first and add what the numbers alone do not: the timeframe, binary events and the index.",
+     "key": "If you are struggling with understanding why this is so important, the following logic steps are what I use for every trade, and following them FORCES me to establish a stop, a target, and a timeframe:",
+     "lines": [],
+     "page": 38,
+     "draft": "The course's reading of how the two lists fit. Check it against HB Ch 1, Principles #2 and #4, before it goes live."
+    }
+   ],
+   "visual": null,
+   "checks": [
+    {
+     "type": "mc",
+     "prompt": "Your thesis needs 4 days, so you plan for 8. An FOMC day falls on day 6. What is the call?",
+     "options": [
+      "Take it: the move should be done by day 4",
+      "No trade: a binary event sits inside your window",
+      "Take it and close before the FOMC day"
+     ],
+     "correct": 1,
+     "whySource": "Handbook, Chapter 1 · p. 40",
+     "hint": 0,
+     "explain": "Day 6 is inside the 8 days you planned for, and nobody can know how the FOMC day lands.",
+     "why": "Unrelated events that will occur during your trade thesis timeframe are datapoints that, while you cannot know the outcome, you can measure if they add too much risk to your trade thesis.",
+     "wrong": {
+      "Take it: the move should be done by day 4": "You planned for 8 days because 4 is a guess. Day 6 is inside it.",
+      "Take it and close before the FOMC day": "Closing on day 5 cuts the window you doubled on purpose."
+     }
+    }
+   ],
+   "terms": [
+    "binary"
+   ],
+   "boss": {
+    "line": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+    "page": 40
+   },
+   "extras": [
+    {
+     "kind": "road",
+     "title": "The road: six logic steps",
+     "intro": "Three trades, placeholders, not real ones. Drive each down the road. Any step that fails is a bridge out, and the trade is out.",
+     "steps": [
+      "PROTECT CAPITAL",
+      "The stop",
+      "The target",
+      "The timeframe",
+      "Binary events",
+      "Index trends"
+     ],
+     "out": "Your first goal should be to not take the trade",
+     "through": "Only when enough of the data points pass am I forced to take the trade.",
+     "trades": [
+      {
+       "title": "Long Stock XYZ at $50.00",
+       "facts": [
+        "Stop: $47.50 on the stock.",
+        "Estimated option gain at the target: $480. Estimated option loss at the stop: $200.",
+        "Thesis: the move should take 6 days.",
+        "Calendar: earnings on day 40.",
+        "SPY: trending up."
+       ],
+       "steps": [
+        {
+         "q": "PROTECT CAPITAL. Your first goal is to not take this trade. Every step after this one tries to kick it out.",
+         "drive": true
+        },
+        {
+         "q": "Do you know your stop price?",
+         "pass": true,
+         "why": "The stop is $47.50. You know how much you could lose."
+        },
+        {
+         "q": "Gain $480, loss $200. Does the R-Value clear 2.0?",
+         "pass": true,
+         "why": "$480 / $200 = 2.4. It clears 2.0."
+        },
+        {
+         "q": "The thesis says 6 days. You plan for 12. Does the timeframe pass?",
+         "pass": true,
+         "why": "6 days, doubled: 12."
+        },
+        {
+         "q": "Is there a binary event inside your 12 days?",
+         "pass": true,
+         "why": "Earnings on day 40: well after your 12-day window."
+        },
+        {
+         "q": "You are long and SPY is trending up. Does the index pass?",
+         "pass": true,
+         "why": "Long with the index: in trend."
+        }
+       ]
+      },
+      {
+       "title": "Long Stock ABC at $32.00",
+       "facts": [
+        "Stop: $30.40 on the stock.",
+        "Estimated option gain at the target: $300. Estimated option loss at the stop: $200.",
+        "Thesis: the move should take 5 days.",
+        "Calendar: nothing in the next month.",
+        "SPY: trending up."
+       ],
+       "steps": [
+        {
+         "q": "PROTECT CAPITAL. Your first goal is to not take this trade. Every step after this one tries to kick it out.",
+         "drive": true
+        },
+        {
+         "q": "Do you know your stop price?",
+         "pass": true,
+         "why": "The stop is $30.40. You know how much you could lose."
+        },
+        {
+         "q": "Gain $300, loss $200. Does the R-Value clear 2.0?",
+         "pass": false,
+         "why": "$300 / $200 = 1.5. Below 2.0: the gain does not justify the risk."
+        },
+        {
+         "q": "",
+         "pass": true,
+         "why": ""
+        },
+        {
+         "q": "",
+         "pass": true,
+         "why": ""
+        },
+        {
+         "q": "",
+         "pass": true,
+         "why": ""
+        }
+       ]
+      },
+      {
+       "title": "Short Stock XYZ at $75.00",
+       "facts": [
+        "Stop: $78.75 on the stock.",
+        "Estimated option gain at the target: $520. Estimated option loss at the stop: $200.",
+        "Thesis: the move should take 5 days.",
+        "Calendar: earnings on day 6.",
+        "SPY: trending down."
+       ],
+       "steps": [
+        {
+         "q": "PROTECT CAPITAL. Your first goal is to not take this trade. Every step after this one tries to kick it out.",
+         "drive": true
+        },
+        {
+         "q": "Do you know your stop price?",
+         "pass": true,
+         "why": "The stop is $78.75. You know how much you could lose."
+        },
+        {
+         "q": "Gain $520, loss $200. Does the R-Value clear 2.0?",
+         "pass": true,
+         "why": "$520 / $200 = 2.6. It clears 2.0."
+        },
+        {
+         "q": "The thesis says 5 days. You plan for 10. Does the timeframe pass?",
+         "pass": true,
+         "why": "5 days, doubled: 10."
+        },
+        {
+         "q": "Is there a binary event inside your 10 days?",
+         "pass": false,
+         "why": "Earnings on day 6, inside your window: a binary event, probability unknown. Out."
+        },
+        {
+         "q": "",
+         "pass": true,
+         "why": ""
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "point": {
+    "head": "Chapter 1, Principle #4, steps 4 to 6",
+    "pages": "pages 39 to 41"
+   },
+   "pre": [
+    {
+     "prompt": "The estimated timeframe is one of his input values. What range does he use?",
+     "options": [
+      "1 to 3 days",
+      "5 to 14 days",
+      "30 to 60 days"
+     ],
+     "correct": 1,
+     "line": "I use 5 to 14 days, depending on the trade structure.",
+     "page": 39
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "kind": "recap",
+   "group": "Learn",
+   "title": "Key Takeaways",
+   "source": "Handbook, Chapter 1",
+   "takeaways": [
+    "Emotion is the number one killer of repeatable trading. It does not go away, so let a faster process decide.",
+    "Your feelings are a sample of one. Nobody else in the market sees them, and the machines have none.",
+    "Success is following the plan, not the week's balance. On the days nothing fits, sit on your hands.",
+    "Reading price pays. Every company tells a great story.",
+    "Trading is not something to do every day.",
+    "Know the stop, the target and the timeframe before you enter. Missing any one of them is gambling.",
+    "Double whatever timeframe you estimate; options lose value as time passes.",
+    "Find the binary events inside your timeframe first. Risk you cannot measure means no trade.",
+    "Check the broader market. Trading against a strong index needs a reason you can name."
+   ],
+   "takeawaysSource": "In our words. His full Key Takeaways: Handbook, Chapter 1, p. 41",
+   "deeper": {
+    "intro": "The same chapter in the book, for the full text in his words:",
+    "items": [
+     "Handbook, Chapter 1: Base Trading Principles, pages 27 to 42. Each part of this chapter names its pages.",
+     "Workbook, Chapter 1: the chapter’s exercises, on paper. None of them repeats here."
+    ]
+   },
+   "next": [
+    "Handbook, Chapter 2: Core Trading Rules & Reading Charts Backwards, pages 43 to 64.",
+    "Workbook, Chapter 2, when you have read it."
+   ]
+  },
+  {
+   "id": "drill",
+   "kind": "drill",
+   "group": "Drill",
+   "title": "Chapter drill",
+   "module": 1,
+   "source": "Handbook, Chapter 1, and Workbook, Appendix B",
+   "drills": [
+    "story",
+    "gamble",
+    "double",
+    "recovery"
+   ]
+  },
+  {
+   "id": "practice",
+   "kind": "practice",
+   "group": "Practice",
+   "title": "Practice",
+   "source": "New for the course · answers from Handbook, Chapter 1",
+   "exercises": [
+    {
+     "id": "switch",
+     "title": "The switch",
+     "level": 2,
+     "count": 5,
+     "cat": "risk",
+     "intro": "A moment in the market. Pick the process move.",
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "You just had your best trade of the year.",
+       "options": [
+        "Size up while you are hot",
+        "Return to your sizing rules",
+        "Take the rest of the month off"
+       ],
+       "answer": "Return to your sizing rules",
+       "why": "you return to your capital risk allocation rules",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "explain": "A big win changes the feeling, not the rules. The size stays what the rules say.",
+       "wrong": {
+        "Size up while you are hot": "There's no such thing as hot. One big win tells you nothing about the next trade.",
+        "Take the rest of the month off": "A win isn't a reason to stop either. Back to the process, at the usual size."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You took a loss and keep replaying the entry in your head.",
+       "options": [
+        "Eyes forward",
+        "Win it back on the next trade",
+        "Stop trading for good"
+       ],
+       "answer": "Eyes forward",
+       "why": "Cursing yourself out for taking the trade is crying over spilled milk. EYES FORWARD.",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "wrong": {
+        "Win it back on the next trade": "That's the loss choosing your next trade. The next one stands on its own numbers.",
+        "Stop trading for good": "A loss is part of trading. It isn't a reason to quit."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Your stop is set. You have watched the price for two hours.",
+       "options": [
+        "Keep watching in case it turns",
+        "Stop staring at the price",
+        "Tighten the stop by feel"
+       ],
+       "answer": "Stop staring at the price",
+       "why": "Staring at the price is not going to help, so do not do it.",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "wrong": {
+        "Keep watching in case it turns": "The stop is already doing the watching. Staring only adds emotion.",
+        "Tighten the stop by feel": "The stop came from your process. A feeling doesn't get to move it."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "A post says Stock XYZ is going to the moon. You want in.",
+       "options": [
+        "Buy before everyone else does",
+        "Ask: math and probability, or what I feel?",
+        "Buy a small amount to be safe"
+       ],
+       "answer": "Ask: math and probability, or what I feel?",
+       "why": "Am I reacting to new stimulus or to new data?",
+       "src": "Handbook, Chapter 1 · p. 29",
+       "explain": "A post is a stimulus. The decision rests on math and probability, not on what you feel.",
+       "wrong": {
+        "Buy before everyone else does": "A post isn't data, and being early to it isn't an edge.",
+        "Buy a small amount to be safe": "A small trade with no reason is still a trade with no reason."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "The market is wild and you want to go all in to make back last week.",
+       "options": [
+        "Go all in once",
+        "Go back to your process",
+        "Trade twice as often"
+       ],
+       "answer": "Go back to your process",
+       "why": "During high-volatility periods, traders without a structured process default to reactive behaviors.",
+       "src": "Handbook, Chapter 1 · p. 29",
+       "wrong": {
+        "Go all in once": "That's gambling, on the worst day for it. Wild markets are when you need the process most.",
+        "Trade twice as often": "More trades in a wild market is more reacting, not more process."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "A stock you passed on, because it failed your criteria, runs hard without you.",
+       "options": [
+        "Move on, there are always other trades",
+        "Buy it now",
+        "Change your criteria"
+       ],
+       "answer": "Move on, there are always other trades",
+       "why": "If it doesn’t, you move on and do not give it a second thought. There are always other trades.",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "wrong": {
+        "Buy it now": "It failed your criteria. Running without you didn't change that.",
+        "Change your criteria": "Bending the rules for one trade you missed means you have no rules."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Your gut says this trade is different.",
+       "options": [
+        "Trust the gut",
+        "Treat it as wanting to be right",
+        "Take it at full size"
+       ],
+       "answer": "Treat it as wanting to be right",
+       "src": "Handbook, Chapter 1",
+       "explain": "A gut feeling that this one is different is most often the wish to be right. That is bias, not data.",
+       "wrong": {
+        "Trust the gut": "That's the feeling you're here to question. This trade gets the same process as every other.",
+        "Take it at full size": "Full size on a feeling is the worst of both. The numbers haven't been run."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You hit a home run last trade and want to swing for the fence.",
+       "options": [
+        "Swing for the fence",
+        "Stick to what brought you here",
+        "Double the size, half the stop"
+       ],
+       "answer": "Stick to what brought you here",
+       "why": "No swinging for the fence just because you just hit a home run on your last trade.",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "wrong": {
+        "Swing for the fence": "Your last trade has nothing to do with this one.",
+        "Double the size, half the stop": "That's two rule changes because of one good trade. Neither came from your process."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "A red week. You judge yourself by the account balance.",
+       "options": [
+        "The balance is the score",
+        "Did you follow your plan?",
+        "Trade more to fix it"
+       ],
+       "answer": "Did you follow your plan?",
+       "why": "Success is achieved by following your plan, every trade, every moment.",
+       "src": "Handbook, Chapter 1 · p. 29",
+       "wrong": {
+        "The balance is the score": "You can do everything right in a red week. The score is whether you followed the plan.",
+        "Trade more to fix it": "More trades to fix a number is the feeling in charge. That isn't the plan."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "A headline breaks while you hold Stock XYZ.",
+       "options": [
+        "React before others do",
+        "Ask: new stimulus, or new data?",
+        "Close everything"
+       ],
+       "answer": "Ask: new stimulus, or new data?",
+       "why": "Am I reacting to new stimulus or to new data?",
+       "src": "Handbook, Chapter 1 · p. 29",
+       "wrong": {
+        "React before others do": "Speed isn't the question. First ask whether it's data at all.",
+        "Close everything": "That's a reaction too. Your stops and your plan already say what to do."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You feel certain about a trade, so you want to skip the numbers.",
+       "options": [
+        "Certainty is enough",
+        "Run the numbers anyway",
+        "Size up to match the certainty"
+       ],
+       "answer": "Run the numbers anyway",
+       "why": "If the above is acceptable, I proceed to enter the trade. If it is not, I move on.",
+       "src": "Handbook, Chapter 1 · p. 34",
+       "explain": "How confident he is sits on his list of what is not in the decision. The numbers decide.",
+       "wrong": {
+        "Certainty is enough": "Certainty isn't a number. It stays out of the decision.",
+        "Size up to match the certainty": "Size comes from the rules, never from how sure you feel."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Five weeks without a trade. You feel you should be doing something.",
+       "options": [
+        "Find something to trade",
+        "Trading is not about doing something every day",
+        "Trade smaller to stay active"
+       ],
+       "answer": "Trading is not about doing something every day",
+       "why": "Trading is not about doing something every day. That’s your day job. Trading is when I know conditions are suitable for success.",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "wrong": {
+        "Find something to trade": "If nothing meets the rules, there's no trade. Looking harder doesn't change that.",
+        "Trade smaller to stay active": "Smaller doesn't make a bad trade good. Staying active isn't the goal."
+       }
+      }
+     ]
+    },
+    {
+     "id": "feed",
+     "kind": "feed",
+     "title": "The feed",
+     "level": 2,
+     "cat": "filter",
+     "intro": "You like Stock XYZ. You think it goes up. Your feed fills with reasons. Keep what belongs in the decision, and drop the rest.",
+     "view": "Your view: Stock XYZ goes up.",
+     "lesson": "Just because you believe something will go up, and someone else agrees, means nothing about the probability that it will.",
+     "lessonPage": 32,
+     "source": "Handbook, Chapter 1",
+     "groups": [
+      {
+       "kind": "agree",
+       "keep": false,
+       "count": 3,
+       "pool": [
+        {
+         "prompt": "A trader you respect posts that he is buying Stock XYZ too.",
+         "explain": "Agreement. It feels like support, and it says nothing about probability.",
+         "why": "Just because you believe something will go up, and someone else agrees, means nothing about the probability that it will.",
+         "page": 32
+        },
+        {
+         "prompt": "Your internet group agrees: Stock XYZ is the next big thing.",
+         "explain": "You found the people who already think what you think.",
+         "why": "What is more likely is that you have either consciously or subconsciously only sought out other people who share your investment thesis.",
+         "page": 32
+        },
+        {
+         "prompt": "You search for a research report on Stock XYZ. The first one you open rates it a buy.",
+         "explain": "You went looking for support and you found it. That is the bias at work.",
+         "why": "What is more likely is that you have either consciously or subconsciously only sought out other people who share your investment thesis.",
+         "page": 32
+        },
+        {
+         "prompt": "A YouTube video says Stock XYZ is about to take off.",
+         "explain": "An opinion that agrees with you. Nothing here can be measured.",
+         "why": "Just because you believe something will go up, and someone else agrees, means nothing about the probability that it will.",
+         "page": 32
+        },
+        {
+         "prompt": "A self-proclaimed expert on Twitter calls Stock XYZ a sure thing.",
+         "explain": "An opinion that agrees with you is still an opinion.",
+         "why": "Just because you believe something will go up, and someone else agrees, means nothing about the probability that it will.",
+         "page": 32
+        },
+        {
+         "prompt": "You add one more indicator to the chart. This one agrees with you.",
+         "explain": "You kept the line that said yes. Adding lines until one agrees is the same bias.",
+         "why": "In my experience, most traders only use those indicators that support their trade thesis or the trade style they feel “good” about.",
+         "page": 32
+        },
+        {
+         "prompt": "On the conference call, the CEO says this is the year it all turns around.",
+         "explain": "A story from someone with a stake in it.",
+         "why": "Every single one of them had a great story.",
+         "page": 36
+        }
+       ]
+      },
+      {
+       "kind": "doubt",
+       "keep": false,
+       "count": 1,
+       "pool": [
+        {
+         "prompt": "A post says Stock XYZ is overpriced and heading lower.",
+         "explain": "Opinion cuts both ways. Against you, it is still not data.",
+         "why": "Instead of relying upon stories, which lead to and are reinforced by emotions, I rely on data that cannot be argued or debated: price data.",
+         "page": 36
+        },
+        {
+         "prompt": "A friend tells you he would never own Stock XYZ.",
+         "explain": "A feeling about the stock, from someone else. Drop it, as you would one that agreed.",
+         "why": "Instead of relying upon stories, which lead to and are reinforced by emotions, I rely on data that cannot be argued or debated: price data.",
+         "page": 36
+        },
+        {
+         "prompt": "A newsletter says the whole sector is finished.",
+         "explain": "A story that goes against you is still a story.",
+         "why": "Instead of relying upon stories, which lead to and are reinforced by emotions, I rely on data that cannot be argued or debated: price data.",
+         "page": 36
+        }
+       ]
+      },
+      {
+       "kind": "against",
+       "keep": true,
+       "count": 2,
+       "pool": [
+        {
+         "prompt": "Stock XYZ has closed lower three days running.",
+         "explain": "Where it closed cannot be argued, and you did not want to see it. Keep it.",
+         "why": "It is THE universal data point.",
+         "page": 36
+        },
+        {
+         "prompt": "Stock XYZ closed below the level you were watching.",
+         "explain": "Price, going against you. This is the one the bias filters out.",
+         "why": "It is THE universal data point.",
+         "page": 36
+        },
+        {
+         "prompt": "SPY has been falling all week.",
+         "explain": "The index trend is step six of the logic steps, whichever way it points.",
+         "why": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+         "page": 40
+        },
+        {
+         "prompt": "Earnings land inside your trade timeframe.",
+         "explain": "A known binary event. You can measure whether it adds too much risk.",
+         "why": "Unrelated events that will occur during your trade thesis timeframe are datapoints that, while you cannot know the outcome, you can measure if they add too much risk to your trade thesis.",
+         "page": 40
+        },
+        {
+         "prompt": "Your calculator shows an R-Value under 2.0.",
+         "explain": "The number you did not want. It decides the trade.",
+         "why": "If the potential gain does not justify the risk, skip the trade.",
+         "page": 39
+        }
+       ]
+      },
+      {
+       "kind": "for",
+       "keep": true,
+       "count": 1,
+       "pool": [
+        {
+         "prompt": "Stock XYZ closed above the level you were watching.",
+         "explain": "Price, and it happens to agree. Data stays whichever way it points.",
+         "why": "It is THE universal data point.",
+         "page": 36
+        },
+        {
+         "prompt": "SPY closed higher again today.",
+         "explain": "The index trend, going your way. It belongs in the decision.",
+         "why": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+         "page": 40
+        },
+        {
+         "prompt": "Your calculator shows an R-Value above 2.0.",
+         "explain": "Measured, not hoped for. It belongs in the decision.",
+         "why": "If the potential gain does not justify the risk, skip the trade.",
+         "page": 39
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rdesk",
+     "kind": "planned",
+     "title": "R desk",
+     "level": 2,
+     "cat": "filter",
+     "intro": "Compute the R-Value and call it at 2.0; then set the smallest target gain that clears; then one with no help.",
+     "plan": "New for full depth, built from the interactive R-Value card. Numbers generated fresh each time. Not built yet."
+    },
+    {
+     "id": "window",
+     "kind": "planned",
+     "title": "The window",
+     "level": 2,
+     "cat": "filter",
+     "intro": "On a Stock XYZ calendar: double the thesis timeframe, mark the 3-day stop, then judge each binary event inside the window.",
+     "plan": "New for full depth. Placeholder dates, generated. Not built yet."
+    },
+    {
+     "id": "planner",
+     "title": "Trade plan builder",
+     "level": 3,
+     "count": 3,
+     "cat": "filter",
+     "intro": "Three plans on Stock XYZ. The stop and target are on the chart. Plan 1 checks the R-Value, plan 2 adds the timeframe, plan 3 adds the calendar and the index. Work the steps in order, then decide: trade or no trade. Each plan has four more versions when you want more practice.",
+     "layers": [
+      "r",
+      "time",
+      "events",
+      "index"
+     ],
+     "slots": [
+      [
+       {
+        "long": true,
+        "price": 31.0,
+        "stop": 30.19,
+        "target": 32.79,
+        "loss": 180,
+        "gain": 540,
+        "days": 7,
+        "window": 14,
+        "calendar": [
+         {
+          "day": 7,
+          "what": "Holiday",
+          "name": "a market holiday",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          30.35,
+          30.38,
+          30.27,
+          30.36
+         ],
+         [
+          30.36,
+          30.47,
+          30.32,
+          30.4
+         ],
+         [
+          30.4,
+          30.52,
+          30.36,
+          30.47
+         ],
+         [
+          30.47,
+          30.52,
+          30.39,
+          30.47
+         ],
+         [
+          30.47,
+          30.58,
+          30.42,
+          30.49
+         ],
+         [
+          30.49,
+          30.51,
+          30.31,
+          30.37
+         ],
+         [
+          30.37,
+          30.59,
+          30.31,
+          30.57
+         ],
+         [
+          30.57,
+          30.69,
+          30.49,
+          30.62
+         ],
+         [
+          30.62,
+          30.71,
+          30.46,
+          30.54
+         ],
+         [
+          30.54,
+          30.56,
+          30.33,
+          30.42
+         ],
+         [
+          30.42,
+          30.45,
+          30.21,
+          30.25
+         ],
+         [
+          30.25,
+          30.33,
+          30.21,
+          30.25
+         ],
+         [
+          30.25,
+          30.55,
+          30.2,
+          30.46
+         ],
+         [
+          30.46,
+          30.53,
+          30.43,
+          30.51
+         ],
+         [
+          30.51,
+          30.62,
+          30.42,
+          30.54
+         ],
+         [
+          30.54,
+          30.63,
+          30.39,
+          30.41
+         ],
+         [
+          30.41,
+          30.58,
+          30.38,
+          30.54
+         ],
+         [
+          30.54,
+          30.64,
+          30.52,
+          30.6
+         ],
+         [
+          30.6,
+          30.72,
+          30.55,
+          30.69
+         ],
+         [
+          30.69,
+          30.78,
+          30.5,
+          30.59
+         ],
+         [
+          30.59,
+          30.85,
+          30.54,
+          30.76
+         ],
+         [
+          30.76,
+          30.8,
+          30.54,
+          30.62
+         ],
+         [
+          30.62,
+          30.86,
+          30.56,
+          30.8
+         ],
+         [
+          30.8,
+          30.84,
+          30.64,
+          30.72
+         ],
+         [
+          30.72,
+          30.86,
+          30.67,
+          30.83
+         ],
+         [
+          30.83,
+          30.97,
+          30.76,
+          30.91
+         ],
+         [
+          30.91,
+          30.97,
+          30.78,
+          30.82
+         ],
+         [
+          30.82,
+          30.97,
+          30.78,
+          30.91
+         ],
+         [
+          30.91,
+          30.96,
+          30.85,
+          30.91
+         ],
+         [
+          30.91,
+          31.24,
+          30.84,
+          31.21
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 82.75,
+        "stop": 81.19,
+        "target": 85.8,
+        "loss": 240,
+        "gain": 340,
+        "days": 7,
+        "window": 14,
+        "calendar": [
+         {
+          "day": 11,
+          "what": "Holiday",
+          "name": "a market holiday",
+          "measured": "acceptable"
+         },
+         {
+          "day": 37,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          81.5,
+          81.68,
+          81.15,
+          81.35
+         ],
+         [
+          81.35,
+          81.41,
+          81.21,
+          81.35
+         ],
+         [
+          81.35,
+          81.61,
+          81.24,
+          81.47
+         ],
+         [
+          81.47,
+          82.14,
+          81.31,
+          81.92
+         ],
+         [
+          81.92,
+          82.15,
+          81.78,
+          82.02
+         ],
+         [
+          82.02,
+          82.15,
+          81.87,
+          81.93
+         ],
+         [
+          81.93,
+          82.38,
+          81.68,
+          82.27
+         ],
+         [
+          82.27,
+          82.33,
+          81.65,
+          81.87
+         ],
+         [
+          81.87,
+          82.41,
+          81.68,
+          82.23
+         ],
+         [
+          82.23,
+          82.34,
+          81.69,
+          81.82
+         ],
+         [
+          81.82,
+          82.09,
+          81.64,
+          82.0
+         ],
+         [
+          82.0,
+          82.07,
+          81.64,
+          81.87
+         ],
+         [
+          81.87,
+          82.48,
+          81.75,
+          82.27
+         ],
+         [
+          82.27,
+          82.43,
+          81.68,
+          81.82
+         ],
+         [
+          81.82,
+          82.29,
+          81.73,
+          82.2
+         ],
+         [
+          82.2,
+          82.44,
+          82.05,
+          82.12
+         ],
+         [
+          82.12,
+          82.32,
+          81.89,
+          82.15
+         ],
+         [
+          82.15,
+          82.47,
+          81.99,
+          82.22
+         ],
+         [
+          82.22,
+          82.46,
+          82.03,
+          82.27
+         ],
+         [
+          82.27,
+          82.36,
+          81.92,
+          81.99
+         ],
+         [
+          81.99,
+          82.34,
+          81.78,
+          82.24
+         ],
+         [
+          82.24,
+          82.31,
+          81.66,
+          81.82
+         ],
+         [
+          81.82,
+          81.89,
+          81.5,
+          81.65
+         ],
+         [
+          81.65,
+          82.19,
+          81.5,
+          82.14
+         ],
+         [
+          82.14,
+          82.34,
+          81.72,
+          81.96
+         ],
+         [
+          81.96,
+          82.67,
+          81.87,
+          82.5
+         ],
+         [
+          82.5,
+          82.61,
+          82.26,
+          82.5
+         ],
+         [
+          82.5,
+          82.67,
+          82.34,
+          82.5
+         ],
+         [
+          82.5,
+          82.57,
+          82.28,
+          82.5
+         ],
+         [
+          82.5,
+          83.4,
+          82.34,
+          83.31
+         ]
+        ],
+        "kick": [
+         "r"
+        ]
+       },
+       {
+        "long": true,
+        "price": 24.5,
+        "stop": 23.89,
+        "target": 25.67,
+        "loss": 110,
+        "gain": 280,
+        "days": 11,
+        "window": 22,
+        "calendar": [
+         {
+          "day": 3,
+          "what": "OPEX",
+          "name": "Options Expiration (OPEX)",
+          "measured": "acceptable"
+         },
+         {
+          "day": 38,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          24.01,
+          24.04,
+          23.9,
+          23.94
+         ],
+         [
+          23.94,
+          24.04,
+          23.89,
+          23.98
+         ],
+         [
+          23.98,
+          24.17,
+          23.95,
+          24.1
+         ],
+         [
+          24.1,
+          24.26,
+          24.06,
+          24.23
+         ],
+         [
+          24.23,
+          24.25,
+          24.18,
+          24.22
+         ],
+         [
+          24.22,
+          24.41,
+          24.19,
+          24.38
+         ],
+         [
+          24.38,
+          24.48,
+          24.36,
+          24.43
+         ],
+         [
+          24.43,
+          24.48,
+          24.28,
+          24.33
+         ],
+         [
+          24.33,
+          24.45,
+          24.26,
+          24.43
+         ],
+         [
+          24.43,
+          24.45,
+          24.39,
+          24.43
+         ],
+         [
+          24.43,
+          24.48,
+          24.39,
+          24.43
+         ],
+         [
+          24.43,
+          24.45,
+          24.27,
+          24.32
+         ],
+         [
+          24.32,
+          24.35,
+          24.18,
+          24.25
+         ],
+         [
+          24.25,
+          24.34,
+          24.21,
+          24.32
+         ],
+         [
+          24.32,
+          24.48,
+          24.27,
+          24.43
+         ],
+         [
+          24.43,
+          24.48,
+          24.24,
+          24.29
+         ],
+         [
+          24.29,
+          24.34,
+          24.26,
+          24.32
+         ],
+         [
+          24.32,
+          24.45,
+          24.26,
+          24.42
+         ],
+         [
+          24.42,
+          24.46,
+          24.36,
+          24.43
+         ],
+         [
+          24.43,
+          24.46,
+          24.33,
+          24.38
+         ],
+         [
+          24.38,
+          24.46,
+          24.34,
+          24.42
+         ],
+         [
+          24.42,
+          24.47,
+          24.32,
+          24.38
+         ],
+         [
+          24.38,
+          24.48,
+          24.32,
+          24.43
+         ],
+         [
+          24.43,
+          24.48,
+          24.29,
+          24.35
+         ],
+         [
+          24.35,
+          24.37,
+          24.3,
+          24.34
+         ],
+         [
+          24.34,
+          24.48,
+          24.26,
+          24.43
+         ],
+         [
+          24.43,
+          24.48,
+          24.27,
+          24.32
+         ],
+         [
+          24.32,
+          24.39,
+          24.27,
+          24.37
+         ],
+         [
+          24.37,
+          24.43,
+          24.28,
+          24.33
+         ],
+         [
+          24.33,
+          24.67,
+          24.28,
+          24.63
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 88.75,
+        "stop": 87.19,
+        "target": 92.92,
+        "loss": 100,
+        "gain": 120,
+        "days": 15,
+        "window": 30,
+        "calendar": [
+         {
+          "day": 41,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          87.5,
+          87.66,
+          87.23,
+          87.36
+         ],
+         [
+          87.36,
+          87.95,
+          87.23,
+          87.76
+         ],
+         [
+          87.76,
+          87.94,
+          87.53,
+          87.59
+         ],
+         [
+          87.59,
+          87.83,
+          87.33,
+          87.77
+         ],
+         [
+          87.77,
+          88.0,
+          87.59,
+          87.87
+         ],
+         [
+          87.87,
+          88.54,
+          87.63,
+          88.37
+         ],
+         [
+          88.37,
+          88.56,
+          88.12,
+          88.48
+         ],
+         [
+          88.48,
+          88.64,
+          88.1,
+          88.23
+         ],
+         [
+          88.23,
+          88.65,
+          88.09,
+          88.48
+         ],
+         [
+          88.48,
+          88.66,
+          88.3,
+          88.48
+         ],
+         [
+          88.48,
+          88.66,
+          87.99,
+          88.09
+         ],
+         [
+          88.09,
+          88.43,
+          87.86,
+          88.33
+         ],
+         [
+          88.33,
+          88.59,
+          88.18,
+          88.48
+         ],
+         [
+          88.48,
+          88.58,
+          88.01,
+          88.07
+         ],
+         [
+          88.07,
+          88.57,
+          87.89,
+          88.31
+         ],
+         [
+          88.31,
+          88.56,
+          88.03,
+          88.23
+         ],
+         [
+          88.23,
+          88.31,
+          87.67,
+          87.75
+         ],
+         [
+          87.75,
+          87.86,
+          87.21,
+          87.44
+         ],
+         [
+          87.44,
+          87.7,
+          87.16,
+          87.36
+         ],
+         [
+          87.36,
+          87.55,
+          87.18,
+          87.36
+         ],
+         [
+          87.36,
+          87.98,
+          87.1,
+          87.72
+         ],
+         [
+          87.72,
+          87.79,
+          87.18,
+          87.36
+         ],
+         [
+          87.36,
+          87.49,
+          87.27,
+          87.36
+         ],
+         [
+          87.36,
+          87.86,
+          87.14,
+          87.8
+         ],
+         [
+          87.8,
+          88.15,
+          87.73,
+          87.97
+         ],
+         [
+          87.97,
+          88.55,
+          87.89,
+          88.33
+         ],
+         [
+          88.33,
+          88.55,
+          88.1,
+          88.34
+         ],
+         [
+          88.34,
+          88.61,
+          88.25,
+          88.48
+         ],
+         [
+          88.48,
+          88.55,
+          88.33,
+          88.48
+         ],
+         [
+          88.48,
+          89.65,
+          88.31,
+          89.5
+         ]
+        ],
+        "kick": [
+         "r"
+        ]
+       },
+       {
+        "long": true,
+        "price": 87.25,
+        "stop": 85.59,
+        "target": 93.1,
+        "loss": 210,
+        "gain": 590,
+        "days": 10,
+        "window": 20,
+        "calendar": [
+         {
+          "day": 14,
+          "what": "FOMC",
+          "name": "FOMC day",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          85.92,
+          86.03,
+          85.66,
+          85.81
+         ],
+         [
+          85.81,
+          86.23,
+          85.7,
+          86.14
+         ],
+         [
+          86.14,
+          86.28,
+          85.82,
+          85.93
+         ],
+         [
+          85.93,
+          86.01,
+          85.52,
+          85.76
+         ],
+         [
+          85.76,
+          85.84,
+          85.53,
+          85.76
+         ],
+         [
+          85.76,
+          85.86,
+          85.67,
+          85.76
+         ],
+         [
+          85.76,
+          85.91,
+          85.65,
+          85.76
+         ],
+         [
+          85.76,
+          86.41,
+          85.59,
+          86.25
+         ],
+         [
+          86.25,
+          86.51,
+          86.03,
+          86.37
+         ],
+         [
+          86.37,
+          86.91,
+          86.32,
+          86.69
+         ],
+         [
+          86.69,
+          87.16,
+          86.53,
+          86.99
+         ],
+         [
+          86.99,
+          87.11,
+          86.87,
+          86.99
+         ],
+         [
+          86.99,
+          87.16,
+          86.38,
+          86.53
+         ],
+         [
+          86.53,
+          86.58,
+          85.87,
+          86.04
+         ],
+         [
+          86.04,
+          86.33,
+          85.82,
+          86.22
+         ],
+         [
+          86.22,
+          86.82,
+          86.11,
+          86.58
+         ],
+         [
+          86.58,
+          86.82,
+          86.17,
+          86.42
+         ],
+         [
+          86.42,
+          86.75,
+          86.26,
+          86.59
+         ],
+         [
+          86.59,
+          86.97,
+          86.33,
+          86.81
+         ],
+         [
+          86.81,
+          86.98,
+          86.16,
+          86.41
+         ],
+         [
+          86.41,
+          86.99,
+          86.25,
+          86.85
+         ],
+         [
+          86.85,
+          87.16,
+          86.64,
+          86.99
+         ],
+         [
+          86.99,
+          87.06,
+          86.85,
+          86.99
+         ],
+         [
+          86.99,
+          87.16,
+          86.7,
+          86.78
+         ],
+         [
+          86.78,
+          86.97,
+          86.31,
+          86.55
+         ],
+         [
+          86.55,
+          86.81,
+          86.06,
+          86.21
+         ],
+         [
+          86.21,
+          87.16,
+          85.97,
+          86.98
+         ],
+         [
+          86.98,
+          87.16,
+          86.74,
+          86.95
+         ],
+         [
+          86.95,
+          87.01,
+          86.51,
+          86.65
+         ],
+         [
+          86.65,
+          88.05,
+          86.47,
+          87.96
+         ]
+        ],
+        "kick": []
+       }
+      ],
+      [
+       {
+        "long": false,
+        "price": 70.5,
+        "stop": 72.21,
+        "target": 66.59,
+        "loss": 200,
+        "gain": 560,
+        "days": 9,
+        "window": 18,
+        "calendar": [
+         {
+          "day": 8,
+          "what": "CPI",
+          "name": "a macro data drop (CPI)",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "down",
+        "ohlc": [
+         [
+          71.87,
+          72.18,
+          71.81,
+          72.07
+         ],
+         [
+          72.07,
+          72.25,
+          71.92,
+          72.07
+         ],
+         [
+          72.07,
+          72.23,
+          71.95,
+          72.07
+         ],
+         [
+          72.07,
+          72.14,
+          71.59,
+          71.71
+         ],
+         [
+          71.71,
+          71.79,
+          71.25,
+          71.39
+         ],
+         [
+          71.39,
+          71.81,
+          71.27,
+          71.68
+         ],
+         [
+          71.68,
+          72.07,
+          71.5,
+          71.87
+         ],
+         [
+          71.87,
+          71.94,
+          71.52,
+          71.67
+         ],
+         [
+          71.67,
+          71.85,
+          71.18,
+          71.26
+         ],
+         [
+          71.26,
+          71.44,
+          71.21,
+          71.34
+         ],
+         [
+          71.34,
+          71.78,
+          71.16,
+          71.58
+         ],
+         [
+          71.58,
+          71.77,
+          71.52,
+          71.64
+         ],
+         [
+          71.64,
+          71.83,
+          71.22,
+          71.35
+         ],
+         [
+          71.35,
+          71.51,
+          71.1,
+          71.27
+         ],
+         [
+          71.27,
+          71.74,
+          71.09,
+          71.6
+         ],
+         [
+          71.6,
+          71.72,
+          71.01,
+          71.17
+         ],
+         [
+          71.17,
+          71.33,
+          70.76,
+          70.82
+         ],
+         [
+          70.82,
+          70.9,
+          70.57,
+          70.71
+         ],
+         [
+          70.71,
+          70.88,
+          70.6,
+          70.71
+         ],
+         [
+          70.71,
+          70.86,
+          70.57,
+          70.71
+         ],
+         [
+          70.71,
+          71.04,
+          70.64,
+          70.89
+         ],
+         [
+          70.89,
+          71.32,
+          70.76,
+          71.15
+         ],
+         [
+          71.15,
+          71.21,
+          70.99,
+          71.11
+         ],
+         [
+          71.11,
+          71.29,
+          70.61,
+          70.71
+         ],
+         [
+          70.71,
+          70.83,
+          70.57,
+          70.71
+         ],
+         [
+          70.71,
+          71.12,
+          70.57,
+          71.01
+         ],
+         [
+          71.01,
+          71.16,
+          70.59,
+          70.71
+         ],
+         [
+          70.71,
+          71.06,
+          70.57,
+          70.99
+         ],
+         [
+          70.99,
+          71.14,
+          70.74,
+          70.85
+         ],
+         [
+          70.85,
+          70.99,
+          69.62,
+          69.89
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 20.75,
+        "stop": 20.19,
+        "target": 21.56,
+        "loss": 160,
+        "gain": 240,
+        "days": 5,
+        "window": 10,
+        "calendar": [],
+        "spy": "up",
+        "ohlc": [
+         [
+          20.3,
+          20.38,
+          20.27,
+          20.34
+         ],
+         [
+          20.34,
+          20.4,
+          20.3,
+          20.38
+         ],
+         [
+          20.38,
+          20.45,
+          20.32,
+          20.42
+         ],
+         [
+          20.42,
+          20.44,
+          20.3,
+          20.33
+         ],
+         [
+          20.33,
+          20.39,
+          20.28,
+          20.36
+         ],
+         [
+          20.36,
+          20.42,
+          20.32,
+          20.36
+         ],
+         [
+          20.36,
+          20.5,
+          20.32,
+          20.46
+         ],
+         [
+          20.46,
+          20.51,
+          20.33,
+          20.38
+         ],
+         [
+          20.38,
+          20.54,
+          20.34,
+          20.51
+         ],
+         [
+          20.51,
+          20.66,
+          20.48,
+          20.6
+         ],
+         [
+          20.6,
+          20.62,
+          20.49,
+          20.51
+         ],
+         [
+          20.51,
+          20.6,
+          20.46,
+          20.58
+         ],
+         [
+          20.58,
+          20.7,
+          20.56,
+          20.65
+         ],
+         [
+          20.65,
+          20.7,
+          20.52,
+          20.58
+         ],
+         [
+          20.58,
+          20.63,
+          20.48,
+          20.54
+         ],
+         [
+          20.54,
+          20.56,
+          20.44,
+          20.47
+         ],
+         [
+          20.47,
+          20.56,
+          20.44,
+          20.52
+         ],
+         [
+          20.52,
+          20.54,
+          20.43,
+          20.47
+         ],
+         [
+          20.47,
+          20.51,
+          20.32,
+          20.38
+         ],
+         [
+          20.38,
+          20.55,
+          20.35,
+          20.49
+         ],
+         [
+          20.49,
+          20.51,
+          20.36,
+          20.42
+         ],
+         [
+          20.42,
+          20.46,
+          20.36,
+          20.4
+         ],
+         [
+          20.4,
+          20.49,
+          20.37,
+          20.43
+         ],
+         [
+          20.43,
+          20.61,
+          20.37,
+          20.55
+         ],
+         [
+          20.55,
+          20.68,
+          20.53,
+          20.63
+         ],
+         [
+          20.63,
+          20.7,
+          20.6,
+          20.69
+         ],
+         [
+          20.69,
+          20.73,
+          20.57,
+          20.62
+         ],
+         [
+          20.62,
+          20.65,
+          20.55,
+          20.58
+         ],
+         [
+          20.58,
+          20.69,
+          20.53,
+          20.64
+         ],
+         [
+          20.64,
+          20.99,
+          20.6,
+          20.92
+         ]
+        ],
+        "kick": [
+         "r"
+        ]
+       },
+       {
+        "long": false,
+        "price": 77.5,
+        "stop": 79.31,
+        "target": 73.02,
+        "loss": 200,
+        "gain": 560,
+        "days": 4,
+        "window": 8,
+        "calendar": [],
+        "spy": "down",
+        "ohlc": [
+         [
+          78.95,
+          79.21,
+          78.72,
+          79.15
+         ],
+         [
+          79.15,
+          79.28,
+          78.5,
+          78.73
+         ],
+         [
+          78.73,
+          78.77,
+          78.48,
+          78.61
+         ],
+         [
+          78.61,
+          78.69,
+          78.54,
+          78.63
+         ],
+         [
+          78.63,
+          78.7,
+          77.98,
+          78.15
+         ],
+         [
+          78.15,
+          78.64,
+          78.11,
+          78.55
+         ],
+         [
+          78.55,
+          78.68,
+          78.06,
+          78.15
+         ],
+         [
+          78.15,
+          78.42,
+          78.03,
+          78.21
+         ],
+         [
+          78.21,
+          78.33,
+          78.04,
+          78.22
+         ],
+         [
+          78.22,
+          78.32,
+          77.96,
+          78.03
+         ],
+         [
+          78.03,
+          78.37,
+          77.81,
+          78.24
+         ],
+         [
+          78.24,
+          78.4,
+          78.1,
+          78.3
+         ],
+         [
+          78.3,
+          78.79,
+          78.23,
+          78.64
+         ],
+         [
+          78.64,
+          79.16,
+          78.45,
+          78.99
+         ],
+         [
+          78.99,
+          79.04,
+          78.41,
+          78.62
+         ],
+         [
+          78.62,
+          78.71,
+          78.24,
+          78.31
+         ],
+         [
+          78.31,
+          78.67,
+          78.09,
+          78.52
+         ],
+         [
+          78.52,
+          78.7,
+          78.24,
+          78.38
+         ],
+         [
+          78.38,
+          78.57,
+          77.76,
+          77.87
+         ],
+         [
+          77.87,
+          78.2,
+          77.64,
+          78.07
+         ],
+         [
+          78.07,
+          78.25,
+          77.88,
+          78.18
+         ],
+         [
+          78.18,
+          78.28,
+          77.68,
+          77.81
+         ],
+         [
+          77.81,
+          77.93,
+          77.58,
+          77.73
+         ],
+         [
+          77.73,
+          77.91,
+          77.67,
+          77.73
+         ],
+         [
+          77.73,
+          78.14,
+          77.62,
+          78.06
+         ],
+         [
+          78.06,
+          78.18,
+          77.58,
+          77.73
+         ],
+         [
+          77.73,
+          77.91,
+          77.58,
+          77.73
+         ],
+         [
+          77.73,
+          77.87,
+          77.58,
+          77.73
+         ],
+         [
+          77.73,
+          77.9,
+          77.59,
+          77.85
+         ],
+         [
+          77.85,
+          78.01,
+          76.91,
+          77.04
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": true,
+        "price": 31.0,
+        "stop": 30.39,
+        "target": 32.3,
+        "loss": 150,
+        "gain": 220,
+        "days": 12,
+        "window": 24,
+        "calendar": [
+         {
+          "day": 20,
+          "what": "Holiday",
+          "name": "a market holiday",
+          "measured": "acceptable"
+         },
+         {
+          "day": 38,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          30.51,
+          30.6,
+          30.46,
+          30.54
+         ],
+         [
+          30.54,
+          30.58,
+          30.44,
+          30.49
+         ],
+         [
+          30.49,
+          30.7,
+          30.46,
+          30.63
+         ],
+         [
+          30.63,
+          30.68,
+          30.47,
+          30.52
+         ],
+         [
+          30.52,
+          30.6,
+          30.46,
+          30.51
+         ],
+         [
+          30.51,
+          30.62,
+          30.47,
+          30.58
+         ],
+         [
+          30.58,
+          30.66,
+          30.44,
+          30.47
+         ],
+         [
+          30.47,
+          30.55,
+          30.41,
+          30.45
+         ],
+         [
+          30.45,
+          30.51,
+          30.38,
+          30.45
+         ],
+         [
+          30.45,
+          30.53,
+          30.38,
+          30.47
+         ],
+         [
+          30.47,
+          30.63,
+          30.41,
+          30.61
+         ],
+         [
+          30.61,
+          30.82,
+          30.53,
+          30.79
+         ],
+         [
+          30.79,
+          30.95,
+          30.7,
+          30.89
+         ],
+         [
+          30.89,
+          30.94,
+          30.73,
+          30.82
+         ],
+         [
+          30.82,
+          30.86,
+          30.74,
+          30.79
+         ],
+         [
+          30.79,
+          30.88,
+          30.62,
+          30.66
+         ],
+         [
+          30.66,
+          30.7,
+          30.5,
+          30.55
+         ],
+         [
+          30.55,
+          30.64,
+          30.49,
+          30.56
+         ],
+         [
+          30.56,
+          30.84,
+          30.53,
+          30.8
+         ],
+         [
+          30.8,
+          30.9,
+          30.76,
+          30.88
+         ],
+         [
+          30.88,
+          30.93,
+          30.8,
+          30.91
+         ],
+         [
+          30.91,
+          30.97,
+          30.84,
+          30.91
+         ],
+         [
+          30.91,
+          30.95,
+          30.83,
+          30.85
+         ],
+         [
+          30.85,
+          30.96,
+          30.81,
+          30.87
+         ],
+         [
+          30.87,
+          30.97,
+          30.79,
+          30.91
+         ],
+         [
+          30.91,
+          30.97,
+          30.86,
+          30.91
+         ],
+         [
+          30.91,
+          30.97,
+          30.79,
+          30.81
+         ],
+         [
+          30.81,
+          30.97,
+          30.74,
+          30.91
+         ],
+         [
+          30.91,
+          30.97,
+          30.89,
+          30.91
+         ],
+         [
+          30.91,
+          31.33,
+          30.84,
+          31.26
+         ]
+        ],
+        "kick": [
+         "r"
+        ]
+       },
+       {
+        "long": true,
+        "price": 32.5,
+        "stop": 31.79,
+        "target": 33.89,
+        "loss": 100,
+        "gain": 180,
+        "days": 12,
+        "window": 24,
+        "calendar": [
+         {
+          "day": 6,
+          "what": "CPI",
+          "name": "a macro data drop (CPI)",
+          "measured": "acceptable"
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          31.93,
+          32.02,
+          31.79,
+          31.87
+         ],
+         [
+          31.87,
+          31.91,
+          31.8,
+          31.85
+         ],
+         [
+          31.85,
+          32.14,
+          31.82,
+          32.04
+         ],
+         [
+          32.04,
+          32.07,
+          31.89,
+          31.93
+         ],
+         [
+          31.93,
+          32.17,
+          31.9,
+          32.08
+         ],
+         [
+          32.08,
+          32.11,
+          31.97,
+          32.03
+         ],
+         [
+          32.03,
+          32.18,
+          31.96,
+          32.15
+         ],
+         [
+          32.15,
+          32.22,
+          31.95,
+          32.03
+         ],
+         [
+          32.03,
+          32.12,
+          32.0,
+          32.08
+         ],
+         [
+          32.08,
+          32.17,
+          32.01,
+          32.11
+         ],
+         [
+          32.11,
+          32.32,
+          32.03,
+          32.23
+         ],
+         [
+          32.23,
+          32.46,
+          32.14,
+          32.39
+         ],
+         [
+          32.39,
+          32.47,
+          32.18,
+          32.24
+         ],
+         [
+          32.24,
+          32.41,
+          32.17,
+          32.36
+         ],
+         [
+          32.36,
+          32.47,
+          32.28,
+          32.4
+         ],
+         [
+          32.4,
+          32.47,
+          32.24,
+          32.33
+         ],
+         [
+          32.33,
+          32.38,
+          32.25,
+          32.29
+         ],
+         [
+          32.29,
+          32.46,
+          32.25,
+          32.38
+         ],
+         [
+          32.38,
+          32.47,
+          32.3,
+          32.4
+         ],
+         [
+          32.4,
+          32.47,
+          32.33,
+          32.4
+         ],
+         [
+          32.4,
+          32.47,
+          32.34,
+          32.4
+         ],
+         [
+          32.4,
+          32.43,
+          32.36,
+          32.4
+         ],
+         [
+          32.4,
+          32.45,
+          32.2,
+          32.24
+         ],
+         [
+          32.24,
+          32.47,
+          32.14,
+          32.4
+         ],
+         [
+          32.4,
+          32.47,
+          32.38,
+          32.4
+         ],
+         [
+          32.4,
+          32.45,
+          32.17,
+          32.25
+         ],
+         [
+          32.25,
+          32.33,
+          32.2,
+          32.31
+         ],
+         [
+          32.31,
+          32.46,
+          32.25,
+          32.4
+         ],
+         [
+          32.4,
+          32.47,
+          32.35,
+          32.4
+         ],
+         [
+          32.4,
+          32.84,
+          32.34,
+          32.71
+         ]
+        ],
+        "kick": [
+         "r"
+        ]
+       }
+      ],
+      [
+       {
+        "long": false,
+        "price": 86.75,
+        "stop": 88.81,
+        "target": 81.26,
+        "loss": 100,
+        "gain": 200,
+        "days": 15,
+        "window": 30,
+        "calendar": [
+         {
+          "day": 8,
+          "what": "CPI",
+          "name": "a macro data drop (CPI)",
+          "measured": "acceptable"
+         },
+         {
+          "day": 33,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "ohlc": [
+         [
+          88.4,
+          88.61,
+          87.72,
+          87.84
+         ],
+         [
+          87.84,
+          87.96,
+          87.33,
+          87.39
+         ],
+         [
+          87.39,
+          87.65,
+          87.01,
+          87.09
+         ],
+         [
+          87.09,
+          87.14,
+          86.84,
+          87.01
+         ],
+         [
+          87.01,
+          87.2,
+          86.87,
+          87.01
+         ],
+         [
+          87.01,
+          87.57,
+          86.88,
+          87.45
+         ],
+         [
+          87.45,
+          87.67,
+          87.21,
+          87.53
+         ],
+         [
+          87.53,
+          87.83,
+          87.29,
+          87.58
+         ],
+         [
+          87.58,
+          87.79,
+          86.84,
+          87.06
+         ],
+         [
+          87.06,
+          87.33,
+          86.89,
+          87.27
+         ],
+         [
+          87.27,
+          87.52,
+          86.84,
+          87.01
+         ],
+         [
+          87.01,
+          87.14,
+          86.84,
+          87.01
+         ],
+         [
+          87.01,
+          87.21,
+          86.84,
+          87.01
+         ],
+         [
+          87.01,
+          87.2,
+          86.95,
+          87.01
+         ],
+         [
+          87.01,
+          87.12,
+          86.84,
+          87.01
+         ],
+         [
+          87.01,
+          87.1,
+          86.91,
+          87.01
+         ],
+         [
+          87.01,
+          87.58,
+          86.87,
+          87.48
+         ],
+         [
+          87.48,
+          87.62,
+          87.06,
+          87.18
+         ],
+         [
+          87.18,
+          87.46,
+          86.92,
+          87.35
+         ],
+         [
+          87.35,
+          87.91,
+          87.09,
+          87.73
+         ],
+         [
+          87.73,
+          87.97,
+          87.52,
+          87.85
+         ],
+         [
+          87.85,
+          88.35,
+          87.64,
+          88.15
+         ],
+         [
+          88.15,
+          88.44,
+          87.9,
+          88.23
+         ],
+         [
+          88.23,
+          88.43,
+          87.86,
+          87.94
+         ],
+         [
+          87.94,
+          88.01,
+          87.74,
+          87.86
+         ],
+         [
+          87.86,
+          87.92,
+          87.31,
+          87.57
+         ],
+         [
+          87.57,
+          87.72,
+          86.88,
+          87.04
+         ],
+         [
+          87.04,
+          87.22,
+          86.89,
+          87.01
+         ],
+         [
+          87.01,
+          87.15,
+          86.84,
+          87.05
+         ],
+         [
+          87.05,
+          87.22,
+          85.95,
+          86.08
+         ]
+        ],
+        "kick": []
+       },
+       {
+        "long": false,
+        "price": 27.25,
+        "stop": 27.81,
+        "target": 25.58,
+        "loss": 140,
+        "gain": 310,
+        "days": 6,
+        "window": 12,
+        "calendar": [
+         {
+          "day": 7,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "ohlc": [
+         [
+          27.7,
+          27.78,
+          27.52,
+          27.54
+         ],
+         [
+          27.54,
+          27.66,
+          27.49,
+          27.61
+         ],
+         [
+          27.61,
+          27.68,
+          27.39,
+          27.43
+         ],
+         [
+          27.43,
+          27.52,
+          27.39,
+          27.46
+         ],
+         [
+          27.46,
+          27.58,
+          27.41,
+          27.53
+         ],
+         [
+          27.53,
+          27.68,
+          27.48,
+          27.65
+         ],
+         [
+          27.65,
+          27.71,
+          27.55,
+          27.61
+         ],
+         [
+          27.61,
+          27.69,
+          27.55,
+          27.63
+         ],
+         [
+          27.63,
+          27.71,
+          27.56,
+          27.65
+         ],
+         [
+          27.65,
+          27.71,
+          27.45,
+          27.53
+         ],
+         [
+          27.53,
+          27.58,
+          27.44,
+          27.48
+         ],
+         [
+          27.48,
+          27.55,
+          27.31,
+          27.37
+         ],
+         [
+          27.37,
+          27.41,
+          27.34,
+          27.39
+         ],
+         [
+          27.39,
+          27.46,
+          27.28,
+          27.33
+         ],
+         [
+          27.33,
+          27.4,
+          27.31,
+          27.33
+         ],
+         [
+          27.33,
+          27.46,
+          27.28,
+          27.44
+         ],
+         [
+          27.44,
+          27.49,
+          27.38,
+          27.43
+         ],
+         [
+          27.43,
+          27.45,
+          27.32,
+          27.4
+         ],
+         [
+          27.4,
+          27.44,
+          27.29,
+          27.33
+         ],
+         [
+          27.33,
+          27.4,
+          27.3,
+          27.33
+         ],
+         [
+          27.33,
+          27.37,
+          27.28,
+          27.33
+         ],
+         [
+          27.33,
+          27.43,
+          27.31,
+          27.4
+         ],
+         [
+          27.4,
+          27.48,
+          27.3,
+          27.33
+         ],
+         [
+          27.33,
+          27.35,
+          27.3,
+          27.33
+         ],
+         [
+          27.33,
+          27.36,
+          27.28,
+          27.33
+         ],
+         [
+          27.33,
+          27.37,
+          27.28,
+          27.33
+         ],
+         [
+          27.33,
+          27.46,
+          27.31,
+          27.44
+         ],
+         [
+          27.44,
+          27.47,
+          27.29,
+          27.36
+         ],
+         [
+          27.36,
+          27.41,
+          27.29,
+          27.37
+         ],
+         [
+          27.37,
+          27.42,
+          27.02,
+          27.07
+         ]
+        ],
+        "kick": [
+         "earnings"
+        ]
+       },
+       {
+        "long": true,
+        "price": 81.75,
+        "stop": 80.09,
+        "target": 86.33,
+        "loss": 210,
+        "gain": 520,
+        "days": 7,
+        "window": 14,
+        "calendar": [
+         {
+          "day": 12,
+          "what": "OPEX",
+          "name": "Options Expiration (OPEX)",
+          "measured": "too much"
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          80.42,
+          80.88,
+          80.31,
+          80.68
+         ],
+         [
+          80.68,
+          80.98,
+          80.44,
+          80.75
+         ],
+         [
+          80.75,
+          81.02,
+          80.65,
+          80.93
+         ],
+         [
+          80.93,
+          81.5,
+          80.77,
+          81.26
+         ],
+         [
+          81.26,
+          81.6,
+          81.12,
+          81.5
+         ],
+         [
+          81.5,
+          81.59,
+          81.34,
+          81.5
+         ],
+         [
+          81.5,
+          81.56,
+          80.87,
+          81.08
+         ],
+         [
+          81.08,
+          81.56,
+          80.98,
+          81.34
+         ],
+         [
+          81.34,
+          81.54,
+          80.67,
+          80.89
+         ],
+         [
+          80.89,
+          80.97,
+          80.56,
+          80.76
+         ],
+         [
+          80.76,
+          81.39,
+          80.61,
+          81.22
+         ],
+         [
+          81.22,
+          81.67,
+          80.99,
+          81.5
+         ],
+         [
+          81.5,
+          81.62,
+          81.21,
+          81.36
+         ],
+         [
+          81.36,
+          81.59,
+          80.82,
+          80.94
+         ],
+         [
+          80.94,
+          81.17,
+          80.64,
+          80.87
+         ],
+         [
+          80.87,
+          80.96,
+          80.66,
+          80.72
+         ],
+         [
+          80.72,
+          80.89,
+          80.54,
+          80.62
+         ],
+         [
+          80.62,
+          81.19,
+          80.48,
+          81.01
+         ],
+         [
+          81.01,
+          81.62,
+          80.77,
+          81.48
+         ],
+         [
+          81.48,
+          81.58,
+          81.31,
+          81.5
+         ],
+         [
+          81.5,
+          81.65,
+          81.42,
+          81.5
+         ],
+         [
+          81.5,
+          81.66,
+          81.27,
+          81.33
+         ],
+         [
+          81.33,
+          81.46,
+          81.08,
+          81.21
+         ],
+         [
+          81.21,
+          81.67,
+          80.98,
+          81.5
+         ],
+         [
+          81.5,
+          81.67,
+          80.95,
+          81.1
+         ],
+         [
+          81.1,
+          81.34,
+          81.0,
+          81.07
+         ],
+         [
+          81.07,
+          81.61,
+          80.94,
+          81.5
+         ],
+         [
+          81.5,
+          81.65,
+          81.37,
+          81.5
+         ],
+         [
+          81.5,
+          81.57,
+          81.23,
+          81.28
+         ],
+         [
+          81.28,
+          82.75,
+          81.11,
+          82.51
+         ]
+        ],
+        "kick": [
+         "event"
+        ]
+       },
+       {
+        "long": true,
+        "price": 80.0,
+        "stop": 78.39,
+        "target": 83.85,
+        "loss": 230,
+        "gain": 460,
+        "days": 6,
+        "window": 12,
+        "calendar": [
+         {
+          "day": 40,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "down",
+        "ohlc": [
+         [
+          78.71,
+          79.26,
+          78.49,
+          79.21
+         ],
+         [
+          79.21,
+          79.73,
+          79.04,
+          79.66
+         ],
+         [
+          79.66,
+          79.92,
+          79.48,
+          79.76
+         ],
+         [
+          79.76,
+          79.92,
+          79.34,
+          79.45
+         ],
+         [
+          79.45,
+          79.92,
+          79.36,
+          79.76
+         ],
+         [
+          79.76,
+          79.92,
+          79.32,
+          79.43
+         ],
+         [
+          79.43,
+          79.51,
+          79.01,
+          79.16
+         ],
+         [
+          79.16,
+          79.28,
+          79.02,
+          79.12
+         ],
+         [
+          79.12,
+          79.63,
+          78.93,
+          79.54
+         ],
+         [
+          79.54,
+          79.87,
+          79.48,
+          79.76
+         ],
+         [
+          79.76,
+          79.92,
+          79.55,
+          79.62
+         ],
+         [
+          79.62,
+          79.92,
+          79.5,
+          79.76
+         ],
+         [
+          79.76,
+          79.92,
+          79.58,
+          79.71
+         ],
+         [
+          79.71,
+          79.78,
+          79.12,
+          79.35
+         ],
+         [
+          79.35,
+          79.59,
+          79.04,
+          79.09
+         ],
+         [
+          79.09,
+          79.15,
+          78.88,
+          79.07
+         ],
+         [
+          79.07,
+          79.72,
+          78.97,
+          79.5
+         ],
+         [
+          79.5,
+          79.92,
+          79.27,
+          79.76
+         ],
+         [
+          79.76,
+          79.86,
+          79.66,
+          79.76
+         ],
+         [
+          79.76,
+          79.92,
+          79.69,
+          79.76
+         ],
+         [
+          79.76,
+          79.92,
+          79.25,
+          79.46
+         ],
+         [
+          79.46,
+          79.58,
+          79.23,
+          79.29
+         ],
+         [
+          79.29,
+          79.66,
+          79.22,
+          79.5
+         ],
+         [
+          79.5,
+          79.75,
+          79.33,
+          79.57
+         ],
+         [
+          79.57,
+          79.66,
+          79.06,
+          79.18
+         ],
+         [
+          79.18,
+          79.7,
+          79.07,
+          79.47
+         ],
+         [
+          79.47,
+          79.6,
+          79.28,
+          79.36
+         ],
+         [
+          79.36,
+          79.74,
+          79.3,
+          79.63
+         ],
+         [
+          79.63,
+          79.86,
+          79.45,
+          79.76
+         ],
+         [
+          79.76,
+          80.65,
+          79.6,
+          80.48
+         ]
+        ],
+        "kick": [
+         "counter"
+        ]
+       },
+       {
+        "long": true,
+        "price": 66.5,
+        "stop": 65.09,
+        "target": 69.07,
+        "loss": 120,
+        "gain": 220,
+        "days": 15,
+        "window": 30,
+        "calendar": [
+         {
+          "day": 25,
+          "what": "Earnings",
+          "measured": null
+         }
+        ],
+        "spy": "up",
+        "ohlc": [
+         [
+          65.37,
+          65.44,
+          65.18,
+          65.22
+         ],
+         [
+          65.22,
+          65.61,
+          65.04,
+          65.42
+         ],
+         [
+          65.42,
+          65.58,
+          65.21,
+          65.38
+         ],
+         [
+          65.38,
+          65.85,
+          65.31,
+          65.75
+         ],
+         [
+          65.75,
+          65.91,
+          65.46,
+          65.64
+         ],
+         [
+          65.64,
+          65.94,
+          65.6,
+          65.77
+         ],
+         [
+          65.77,
+          66.12,
+          65.68,
+          65.97
+         ],
+         [
+          65.97,
+          66.17,
+          65.79,
+          65.86
+         ],
+         [
+          65.86,
+          66.07,
+          65.69,
+          65.88
+         ],
+         [
+          65.88,
+          66.03,
+          65.59,
+          65.77
+         ],
+         [
+          65.77,
+          65.89,
+          65.64,
+          65.71
+         ],
+         [
+          65.71,
+          65.92,
+          65.65,
+          65.77
+         ],
+         [
+          65.77,
+          65.83,
+          65.58,
+          65.72
+         ],
+         [
+          65.72,
+          66.03,
+          65.56,
+          65.87
+         ],
+         [
+          65.87,
+          66.08,
+          65.71,
+          65.91
+         ],
+         [
+          65.91,
+          66.12,
+          65.85,
+          65.95
+         ],
+         [
+          65.95,
+          66.43,
+          65.78,
+          66.27
+         ],
+         [
+          66.27,
+          66.42,
+          66.19,
+          66.3
+         ],
+         [
+          66.3,
+          66.34,
+          65.85,
+          66.0
+         ],
+         [
+          66.0,
+          66.19,
+          65.72,
+          65.79
+         ],
+         [
+          65.79,
+          65.94,
+          65.71,
+          65.89
+         ],
+         [
+          65.89,
+          65.93,
+          65.46,
+          65.61
+         ],
+         [
+          65.61,
+          65.72,
+          65.21,
+          65.4
+         ],
+         [
+          65.4,
+          66.11,
+          65.23,
+          65.93
+         ],
+         [
+          65.93,
+          66.09,
+          65.75,
+          65.86
+         ],
+         [
+          65.86,
+          66.1,
+          65.66,
+          65.9
+         ],
+         [
+          65.9,
+          66.42,
+          65.83,
+          66.3
+         ],
+         [
+          66.3,
+          66.4,
+          66.18,
+          66.3
+         ],
+         [
+          66.3,
+          66.43,
+          66.2,
+          66.3
+         ],
+         [
+          66.3,
+          66.9,
+          66.17,
+          66.8
+         ]
+        ],
+        "kick": [
+         "earnings",
+         "r"
+        ]
+       }
+      ]
+     ],
+     "rules": {
+      "r": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+      "time": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+      "events": "If they do, do not take the trade.",
+      "earnings": "Identify the binary events inside your trade timeframe before you enter. If they add risk you cannot measure, there is no trade.",
+      "index": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+      "gamble": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money."
+     },
+     "pages": {
+      "r": 34,
+      "time": 40,
+      "events": 40,
+      "earnings": 42,
+      "index": 40,
+      "gamble": 37
+     },
+     "stages": [
+      [
+       "r"
+      ],
+      [
+       "r",
+       "time"
+      ],
+      [
+       "r",
+       "time",
+       "events",
+       "index"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scenarios",
+   "kind": "planned",
+   "group": "Practice",
+   "title": "Judgement scenarios",
+   "source": "Planned for the course",
+   "intro": "Six moments graded on the process, decided before any outcome shows, with a why for every wrong option: a slow market and a friend's win; the day after your best trade; a good R found on a forum; an FOMC day inside the window; a short against a rallying SPY; day three with nothing happening.",
+   "plan": "New for full depth; none repeats the Workbook's Judgment Calls. Not built yet."
+  },
+  {
+   "id": "test",
+   "kind": "test",
+   "group": "Proof",
+   "title": "Chapter test",
+   "source": "New for the course · answers from Handbook, Chapter 1",
+   "levels": [
+    {
+     "level": 1,
+     "name": "Recall",
+     "count": 3,
+     "pool": [
+      {
+       "type": "cloze",
+       "prompt": "you are not _____, you are _____, and you deserve to lose money.",
+       "options": [
+        "trading",
+        "gambling",
+        "investing",
+        "learning"
+       ],
+       "answer": [
+        "trading",
+        "gambling"
+       ],
+       "why": "you are not trading, you are gambling, and you deserve to lose money.",
+       "src": "Handbook, Chapter 1 · p. 37"
+      },
+      {
+       "type": "cloze",
+       "prompt": "Whatever timeframe you come up with for your thesis, _____ IT.",
+       "options": [
+        "DOUBLE",
+        "HALVE",
+        "TRIPLE",
+        "KEEP"
+       ],
+       "answer": "DOUBLE",
+       "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+       "src": "Handbook, Chapter 1 · p. 40"
+      },
+      {
+       "type": "mc",
+       "prompt": "Before you enter any trade, which three must you know?",
+       "options": [
+        "The stop, the target and the timeframe",
+        "The story, the target and the volume",
+        "The entry, the news and the index"
+       ],
+       "answer": "The stop, the target and the timeframe",
+       "why": "If you enter a trade and do not know your stop price, your target price, and an estimated timeframe for which your money will be at risk, you are not trading, you are gambling, and you deserve to lose money.",
+       "src": "Handbook, Chapter 1 · p. 37",
+       "wrong": {
+        "The story, the target and the volume": "You've got the target, but no stop and no timeframe. That isn't a trade.",
+        "The entry, the news and the index": "None of those says where you're wrong, where you're paid or how long you're in."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "What does $SOH stand for?",
+       "options": [
+        "Sit On Hands",
+        "Stop On High",
+        "Size On Hold",
+        "Sell On Highs"
+       ],
+       "answer": "Sit On Hands",
+       "why": "Trading is not about doing something every day. That’s your day job.",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "explain": "Sit On Hands: when no setup meets the rules, do nothing and wait.",
+       "wrong": {
+        "Stop On High": "It isn't a stop rule. It's what you do when nothing qualifies.",
+        "Size On Hold": "Nothing to do with size. It means you do nothing at all.",
+        "Sell On Highs": "Nothing to do with selling. No setup, no trade."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Which data point does the Handbook trust because nobody can argue with it?",
+       "options": [
+        "Price",
+        "Earnings",
+        "Analyst ratings",
+        "The company's story"
+       ],
+       "answer": "Price",
+       "why": "The ability to read price pays you. Stories do not.",
+       "src": "Handbook, Chapter 1 · p. 36",
+       "explain": "Anyone can argue where price is going. Nobody can argue where it closed.",
+       "wrong": {
+        "Earnings": "People argue about earnings every quarter.",
+        "Analyst ratings": "A rating is somebody's opinion.",
+        "The company's story": "Every company has a great story. Stories don't pay you."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "What is your first goal on any trade idea, logic step 1?",
+       "options": [
+        "To not take the trade",
+        "To find the entry",
+        "To size up",
+        "To beat the index"
+       ],
+       "answer": "To not take the trade",
+       "why": "Your first goal should be to not take the trade",
+       "src": "Handbook, Chapter 1 · p. 38",
+       "explain": "Every step of the method is built to kick you out of the trade.",
+       "wrong": {
+        "To find the entry": "Looking for the entry means you've already decided. Start by trying to kick the trade out.",
+        "To size up": "Size comes later, if the trade survives the steps at all.",
+        "To beat the index": "The index is a check on the way through, not the goal."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Why double the timeframe when you use options?",
+       "options": [
+        "Options go down in value as time progresses",
+        "Options pay more the longer you hold",
+        "Brokers require it",
+        "Stocks move faster than options"
+       ],
+       "answer": "Options go down in value as time progresses",
+       "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "explain": "Unlike stocks, options lose value as time passes, so overestimate the timeframe.",
+       "wrong": {
+        "Options pay more the longer you hold": "The opposite. Time works against an option.",
+        "Brokers require it": "Brokers have nothing to do with it. It's your rule, because of time.",
+        "Stocks move faster than options": "Speed isn't the reason. Time is."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Which of these is a binary event to check before entry?",
+       "options": [
+        "Earnings reports",
+        "Yesterday's close",
+        "A company's great story",
+        "A round-number price"
+       ],
+       "answer": "Earnings reports",
+       "why": "Earnings reports.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Yesterday's close": "That's data you already have. A binary event is one you can't know the result of.",
+        "A company's great story": "A story isn't an event. Nothing gets decided on a date.",
+        "A round-number price": "A price isn't an event. Nothing gets announced there."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Bots and algos make up the bulk of price action. What do they trigger off?",
+       "options": [
+        "Price",
+        "Stories",
+        "Analyst notes",
+        "Conference calls"
+       ],
+       "answer": "Price",
+       "why": "What market participants make up the bulk of every day’s price action? Bots and algos.",
+       "src": "Handbook, Chapter 1 · p. 37",
+       "explain": "The machines that make most of each day's volume trade price, not stories.",
+       "wrong": {
+        "Stories": "The machines trade price. A story isn't what sets them off.",
+        "Analyst notes": "Notes are opinions. The machines trigger off price.",
+        "Conference calls": "A call is the company talking. The machines trigger off price."
+       }
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "name": "Apply",
+     "count": 7,
+     "gen": [
+      "recovery",
+      "double",
+      "gamble",
+      "rvalue",
+      "qualify"
+     ]
+    },
+    {
+     "level": 3,
+     "name": "Judge",
+     "count": 5,
+     "pool": [
+      {
+       "type": "mc",
+       "prompt": "Long Stock XYZ. Your doubled timeframe is 20 days and earnings land on day 6. You cannot measure how much risk the report adds. Trade or no trade?",
+       "options": [
+        "Take it: earnings are a catalyst",
+        "No trade",
+        "Take it with a wider stop"
+       ],
+       "answer": "No trade",
+       "why": "If they do, do not take the trade.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "explain": "You cannot know how a binary event inside your window turns out. If you cannot measure the risk it adds, there is no trade.",
+       "wrong": {
+        "Take it: earnings are a catalyst": "A catalyst that can go either way is a coin flip. You can't measure it, so it's out.",
+        "Take it with a wider stop": "A wider stop doesn't measure the risk. It only adds to it."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Long Stock XYZ. SPY is strong and trending up. Every other step passes. What does the index check say?",
+       "options": [
+        "Fine: you are trading in trend",
+        "Stop: never trade when SPY is strong",
+        "Skip the check, the setup is clean"
+       ],
+       "answer": "Fine: you are trading in trend",
+       "why": "It is always better to trade in trend with the overall indexes than to counter-trend trade.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Stop: never trade when SPY is strong": "You're long. A strong index is the trend on your side.",
+        "Skip the check, the setup is clean": "Clean setups still get every step. The check is how you know it's fine."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Short Stock XYZ while SPY rallies hard. You cannot name a reason your stock will move against the index. Trade or no trade?",
+       "options": [
+        "Take it: shorts work in any market",
+        "No trade",
+        "Take it at half size"
+       ],
+       "answer": "No trade",
+       "why": "If you are going short and SPY is rallying, you better have a good reason why you think your stock will be able to move counter-trend.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Take it: shorts work in any market": "Against a rallying index you need a reason your stock goes the other way. You don't have one.",
+        "Take it at half size": "Half size doesn't give you the reason you're missing."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $300, estimated loss $200. Trade or no trade?",
+       "options": [
+        "Take it: it makes more than it risks",
+        "Move on: R is 1.5",
+        "Take it if the story is strong"
+       ],
+       "answer": "Move on: R is 1.5",
+       "why": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+       "src": "Handbook, Chapter 1 · p. 34",
+       "wrong": {
+        "Take it: it makes more than it risks": "More than it risks isn't the bar. $300 / $200 is 1.5, and the minimum is 2.0.",
+        "Take it if the story is strong": "The story doesn't change the math. 1.5 is under 2.0."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Option XYZ: estimated gain $540, estimated loss $240. What does step 5 of the process say?",
+       "options": [
+        "R is 2.25: it clears the minimum",
+        "R is 1.8: move on",
+        "R does not matter if you feel confident"
+       ],
+       "answer": "R is 2.25: it clears the minimum",
+       "why": "I use a minimum ratio of 2.0, and I call it my “R-Value” (reward-to-risk).",
+       "src": "Handbook, Chapter 1 · p. 34",
+       "explain": "$540 / $240 = 2.25, above the 2.0 minimum.",
+       "wrong": {
+        "R is 1.8: move on": "Check the division. $540 / $240 is 2.25, not 1.8.",
+        "R does not matter if you feel confident": "How you feel isn't in the decision. The R always is."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "A friend says Stock XYZ's new CEO will turn it around. The price has fallen for months. What weighs most?",
+       "options": [
+        "The CEO's track record",
+        "The price action",
+        "How many people agree"
+       ],
+       "answer": "The price action",
+       "why": "If the stock is going down, there is probably a good reason for it.",
+       "src": "Handbook, Chapter 1 · p. 35",
+       "wrong": {
+        "The CEO's track record": "That's the story again. The price has been telling you something for months.",
+        "How many people agree": "Agreement isn't data. Price is."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You hold Stock XYZ for its story. It keeps falling, and you want to buy more because it is on sale. What is the price telling you?",
+       "options": [
+        "It is a bargain: lower your average",
+        "There is probably a good reason it is falling",
+        "Nothing: the story has not changed"
+       ],
+       "answer": "There is probably a good reason it is falling",
+       "why": "If the stock is going down, there is probably a good reason for it.",
+       "src": "Handbook, Chapter 1 · p. 35",
+       "wrong": {
+        "It is a bargain: lower your average": "Cheaper isn't a bargain. You'd be adding money to what's already going wrong.",
+        "Nothing: the story has not changed": "The story can stay the same while the price falls. Read the price."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You just closed a big winner. You want to double the size of the next trade. The process move?",
+       "options": [
+        "Double it while you are hot",
+        "Keep your standard sizing",
+        "Skip the stop this time"
+       ],
+       "answer": "Keep your standard sizing",
+       "why": "you return to your capital risk allocation rules",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "explain": "A big win changes the feeling, not the rules. The size stays what the rules say.",
+       "wrong": {
+        "Double it while you are hot": "One big win doesn't earn a bigger next trade. The rules set the size.",
+        "Skip the stop this time": "Never. The next trade gets a stop like every other trade."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ is moving against you and nearing your stop. The process move?",
+       "options": [
+        "Move the stop further away",
+        "Review your stop and position size and wait",
+        "Buy more to lower the average"
+       ],
+       "answer": "Review your stop and position size and wait",
+       "why": "you review your stop and position size",
+       "src": "Handbook, Chapter 1 · p. 30",
+       "explain": "Fear asks you to act. The process has already decided: the stop is set, the size is set, so you wait.",
+       "wrong": {
+        "Move the stop further away": "That's fear rewriting the plan. The stop was set for a reason.",
+        "Buy more to lower the average": "That adds money to a trade going against you. The plan didn't say that."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "For weeks the market has moved on every headline out of Washington. No setup looks like anything in your trade history. What do you do?",
+       "options": [
+        "Trade smaller",
+        "Sit on your hands",
+        "Trade the headlines"
+       ],
+       "answer": "Sit on your hands",
+       "src": "Handbook, Chapter 1",
+       "explain": "Conditions outside anything your trade history can measure are a reason to sit on your hands, however long it lasts.",
+       "wrong": {
+        "Trade smaller": "Small size doesn't make the conditions measurable.",
+        "Trade the headlines": "Headlines are stimulus. You have nothing in your history to measure them against."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Your thesis says the move takes 10 days. You find an option with 14 days left. Is it long enough?",
+       "options": [
+        "Fine: 14 is more than 10",
+        "Too short: double the timeframe",
+        "Fine if the R is high"
+       ],
+       "answer": "Too short: double the timeframe",
+       "why": "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+       "src": "Handbook, Chapter 1 · p. 40",
+       "wrong": {
+        "Fine: 14 is more than 10": "The number to beat is 20, not 10. Double it first.",
+        "Fine if the R is high": "A high R doesn't buy you time. You still plan for 20 days."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Three days in, Stock XYZ has gone nowhere and the trade is not working. What do you do?",
+       "options": [
+        "Close it",
+        "Give it another week",
+        "Add to it"
+       ],
+       "answer": "Close it",
+       "why": "This means that if the trade is not working in my favor within three days, I close it.",
+       "src": "Handbook, Chapter 1 · p. 39",
+       "wrong": {
+        "Give it another week": "That's hope. Your rule says three days.",
+        "Add to it": "You'd be adding money to something that isn't working."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You found five videos that all agree with your trade on Stock XYZ. What is this most likely?",
+       "options": [
+        "Confirmation bias",
+        "Price discovery",
+        "Due diligence",
+        "Probability"
+       ],
+       "answer": "Confirmation bias",
+       "why": "Trading inside an echo chamber always leads to failure.",
+       "src": "Handbook, Chapter 1 · p. 32",
+       "explain": "Collecting what agrees with you is confirmation bias. Agreement is not data.",
+       "wrong": {
+        "Price discovery": "That's about where price has traded. Videos aren't price.",
+        "Due diligence": "You only went looking for what agrees. That isn't checking anything.",
+        "Probability": "Five opinions don't add up to a probability. Nothing was measured."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "Stock XYZ has great technology and a great story. The price has not moved in a year. Which decides the trade?",
+       "options": [
+        "The story",
+        "The price",
+        "Both equally"
+       ],
+       "answer": "The price",
+       "why": "Allow me to make this very simple for you: the ability to read price pays you. Stories do not.",
+       "src": "Handbook, Chapter 1 · p. 36",
+       "wrong": {
+        "The story": "A year of nothing says the market isn't paying for the story.",
+        "Both equally": "They aren't equal. Price pays you. A story doesn't."
+       }
+      },
+      {
+       "type": "mc",
+       "prompt": "You are sure Stock XYZ will make money, so you skip the R-Value. Is your confidence part of the decision?",
+       "options": [
+        "Yes, conviction matters",
+        "No",
+        "Only on large trades"
+       ],
+       "answer": "No",
+       "why": "If the above is acceptable, I proceed to enter the trade. If it is not, I move on.",
+       "src": "Handbook, Chapter 1 · p. 34",
+       "explain": "How confident he is sits on his list of what is not in the decision. The numbers decide.",
+       "wrong": {
+        "Yes, conviction matters": "Conviction isn't a number. Run the R-Value.",
+        "Only on large trades": "Trade size doesn't change it. Confidence stays out on every trade."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selfcheck",
+   "kind": "planned",
+   "group": "Proof",
+   "title": "Self-check",
+   "source": "Planned for the course",
+   "intro": "Your own record from this chapter: the answers you marked Sure and got wrong, and where to look again.",
+   "plan": "New for full depth; not the Workbook's Self-Audit. Not built yet."
+  },
+  {
+   "id": "card",
+   "kind": "planned",
+   "group": "Proof",
+   "title": "Playbook card",
+   "source": "Planned for the course",
+   "intro": "The six logic steps and the 2.0 gate on one card, kept on your deck and the pre-trade page.",
+   "plan": "New for full depth. Not built yet."
+  },
+  {
+   "id": "rule",
+   "kind": "rule",
+   "group": "Proof",
+   "title": "Commitment",
+   "source": "New for the course",
+   "intro": "One rule from this chapter to trade by, in his words or yours, and one if-then for the moment it will be tested. It goes on your Personal rules card at the end of the module. Not graded.",
+   "rules": [
+    "Your first goal should be to not take the trade",
+    "Every trade must have a clear, measurable upside target.",
+    "Whatever timeframe you come up with for your thesis, DOUBLE IT.",
+    "The ability to read price pays you. Stories do not.",
+    "Am I reacting to new stimulus or to new data?",
+    "Staring at the price is not going to help, so do not do it."
+   ],
+   "ruleSource": "Handbook, Chapter 1"
+  }
+ ],
+ "glossary": {
+  "soh": {
+   "term": "$SOH",
+   "pattern": "\\$SOH",
+   "diagram": "soh",
+   "source": "Handbook, Appendix A",
+   "def": "Sit On Hands. Deliberate inaction when no qualifying setup exists. Not a failure. It is PROTECTING CAPITAL.",
+   "refs": [
+    "Handbook, Chapter 1, Principle #1, Methodology Builds Repetition · p. 29",
+    "Handbook, Chapter 4, Impatience · p. 79",
+    "Workbook, Chapter 1, Vocabulary"
+   ]
+  },
+  "rvalue": {
+   "term": "R-Value",
+   "pattern": "R-Value",
+   "diagram": "rvalue",
+   "source": "Handbook, Chapter 1, Principle #2",
+   "def": "And ultimately, my R-Value: the reward-to-risk ratio of the trade.",
+   "refs": [
+    "Handbook, Chapter 1, Principle #2, step 5 · p. 34",
+    "Handbook, Chapter 1, Principle #4, 3. Estimate the Possible Gain: the Target · p. 39",
+    "Handbook, Chapter 3 · p. 70",
+    "Workbook, Appendix B, R-Value"
+   ]
+  },
+  "binary": {
+   "term": "Binary Events",
+   "pattern": "[Bb]inary [Ee]vents?",
+   "diagram": "binary",
+   "source": "Handbook, Appendix A",
+   "def": "Known scheduled or possible events within the trade thesis timeframe whose outcomes cannot be predicted. Includes earnings reports, news releases and social media posts, macro data drops, and overall market events such as FOMC days or upcoming holidays. Step 5 of the trade evaluation process. If a binary event adds too much risk to a trade thesis, the trade is not taken.",
+   "refs": [
+    "Handbook, Chapter 1, Principle #4, 5. Identify All Known Possible Binary Events · p. 40",
+    "Workbook, Chapter 1, Vocabulary"
+   ]
+  },
+  "discovery": {
+   "term": "Price Discovery",
+   "pattern": "[Pp]rice [Dd]iscovery",
+   "diagram": null,
+   "source": "Handbook, Chapter 1, Principle #2, step 1",
+   "def": "Define where price discovery has recently ended, measuring above and below the current price.",
+   "refs": [
+    "Handbook, Chapter 1, Principle #2: Methodology Based on Probability · p. 31",
+    "Handbook, Chapter 2, Core Trading Rule #4 · p. 59",
+    "Workbook, Chapter 1, Vocabulary"
+   ]
+  },
+  "bias": {
+   "term": "Confirmation Bias",
+   "pattern": "[Cc]onfirmation [Bb]ias",
+   "diagram": "bias",
+   "source": "Handbook, Chapter 1, Principle #2",
+   "def": "The danger of new traders filtering incoming information through the lens of what they want it to mean is called “confirmation bias,” and it is extremely dangerous and destructive. Why? For a multitude of reasons. First, because it is intellectually dishonest, which means it is completely flawed from an analytical standpoint. Just because you believe something will go up, and someone else agrees, means nothing about the probability that it will. What is more likely is that you have either consciously or subconsciously only sought out other people who share your investment thesis. Trading inside an echo chamber always leads to failure. Plus, even if you ARE right and price goes in your direction, how are you going to repeat it for the next trade, and the next trade? All of these reasons are why my methodology is rooted in statistical significance, which leads to increasing probabilities.",
+   "refs": [
+    "Handbook, Chapter 1, Principle #2: Methodology Based on Probability · p. 31",
+    "Workbook, Chapter 1, Vocabulary"
+   ]
+  },
+  "protect": {
+   "term": "PROTECT CAPITAL",
+   "pattern": "PROTECT(ING)? CAPITAL",
+   "diagram": "protect",
+   "source": "Handbook, Chapter 1, Principle #4",
+   "def": "Your first goal should be to not take the trade, and every step of my methodology is meant to “kick me out of a trade.” Only when enough of the data points pass am I forced to take the trade. The trade I am considering must be so compelling, so well-aligned with my methodology, and have such a high level of probability of success that ignoring it would be a mistake. If you find it hard to make PROTECTING CAPITAL your first step, then do this: take the amount you are considering for the trade and compute how many hours at your job it took you to make that money in the first place. It will probably be eye-opening.",
+   "refs": [
+    "Handbook, #1 Rule of Trading: A Preface · p. 25",
+    "Workbook, Chapter 1, Vocabulary"
+   ]
+  }
+ }
+}

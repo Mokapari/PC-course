@@ -1,0 +1,439 @@
+[
+ {
+  "ch": "ch01",
+  "prompt": "Stock XYZ jumps 9% at the open on news you like. You are not in it. What do you do?",
+  "answer": "Check whether it meets your trade criteria",
+  "wrong": {
+   "Buy now, before it runs further": "You're chasing. Nothing has been checked.",
+   "Wait for it to dip a little, then buy": "You've already decided to buy. Nothing has been checked."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "A trade goes against you right after entry. Your stomach drops.",
+  "answer": "Review your stop and position size, then wait",
+  "wrong": {
+   "Close it now before it gets worse": "That's fear making the call. The stop already says when you're out.",
+   "Buy more to lower the average": "Adding money to a trade going against you isn't in any plan."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Stock XYZ spikes and you are not in it.",
+  "answer": "Check whether it meets your trade criteria",
+  "wrong": {
+   "Chase it before it runs": "A spike isn't a setup. You don't know yet if it qualifies.",
+   "Short it, it went too far": "Too far is an opinion. There's no stop, no target and no reason yet."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "No setup has met your rules for three weeks. You are restless.",
+  "answer": "Do nothing: sit on your hands",
+  "wrong": {
+   "Loosen the rules a little": "Loose rules are how you end up in trades that never qualified.",
+   "Take a small trade to stay sharp": "A trade that fails your rules fails at any size."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "A friend says: “I have a good feeling about this one, and I am usually right.” What is the flaw?",
+  "answer": "His feeling is one data point, and the market cannot see it",
+  "wrong": {
+   "Nothing, if he has years of experience": "Years of experience don't turn a feeling into data.",
+   "He should still trade it, just smaller": "Smaller doesn't fix the reason. A feeling isn't a reason at any size."
+  },
+  "src": "Handbook, Chapter 1 · p. 29"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Two weeks, and nothing has fit your rules. A friend posts a big win. Which move is the job?",
+  "answer": "Sit on your hands: no setup, no trade",
+  "wrong": {
+   "Find the closest setup and take it": "Close to a setup isn't a setup. Nothing fits, so nothing trades.",
+   "Copy the friend's trade": "His win was his trade. It isn't a setup on your rules."
+  },
+  "src": "Handbook, Chapter 1 · p. 29"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Stock XYZ: estimated gain on the option $450, estimated loss at the stop $250. By his five steps, what is the call?",
+  "answer": "Move on: 1.8 is under the 2.0 minimum",
+  "wrong": {
+   "Take it: it makes more than it risks": "Close isn't good enough. 1.8 doesn't clear the 2.0 minimum.",
+   "Take it at half size": "Size doesn't change the ratio. Half of each is still 1.8."
+  },
+  "src": "Handbook, Chapter 1 · p. 34"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Stock XYZ's CEO gives a great interview, but the stock has closed lower five days running. What do you weigh?",
+  "answer": "The closes: where price closed cannot be argued",
+  "wrong": {
+   "The interview: management knows the business best": "That's a story, and a good interview doesn't outrank five closes.",
+   "Both equally, then decide": "They aren't equals. One can be argued and one can't."
+  },
+  "src": "Handbook, Chapter 1 · p. 36"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Your thesis needs 4 days, so you plan for 8. An FOMC day falls on day 6. What is the call?",
+  "answer": "No trade: a binary event sits inside your window",
+  "wrong": {
+   "Take it: the move should be done by day 4": "You planned for 8 days because 4 is a guess. Day 6 is inside it.",
+   "Take it and close before the FOMC day": "Closing on day 5 cuts the window you doubled on purpose."
+  },
+  "src": "Handbook, Chapter 1 · p. 40"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You just had your best trade of the year.",
+  "answer": "Return to your sizing rules",
+  "wrong": {
+   "Size up while you are hot": "There's no such thing as hot. One big win tells you nothing about the next trade.",
+   "Take the rest of the month off": "A win isn't a reason to stop either. Back to the process, at the usual size."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You took a loss and keep replaying the entry in your head.",
+  "answer": "Eyes forward",
+  "wrong": {
+   "Win it back on the next trade": "That's the loss choosing your next trade. The next one stands on its own numbers.",
+   "Stop trading for good": "A loss is part of trading. It isn't a reason to quit."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Your stop is set. You have watched the price for two hours.",
+  "answer": "Stop staring at the price",
+  "wrong": {
+   "Keep watching in case it turns": "The stop is already doing the watching. Staring only adds emotion.",
+   "Tighten the stop by feel": "The stop came from your process. A feeling doesn't get to move it."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "A post says Stock XYZ is going to the moon. You want in.",
+  "answer": "Ask: math and probability, or what I feel?",
+  "wrong": {
+   "Buy before everyone else does": "A post isn't data, and being early to it isn't an edge.",
+   "Buy a small amount to be safe": "A small trade with no reason is still a trade with no reason."
+  },
+  "src": "Handbook, Chapter 1 · p. 29"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "The market is wild and you want to go all in to make back last week.",
+  "answer": "Go back to your process",
+  "wrong": {
+   "Go all in once": "That's gambling, on the worst day for it. Wild markets are when you need the process most.",
+   "Trade twice as often": "More trades in a wild market is more reacting, not more process."
+  },
+  "src": "Handbook, Chapter 1 · p. 29"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "A stock you passed on, because it failed your criteria, runs hard without you.",
+  "answer": "Move on, there are always other trades",
+  "wrong": {
+   "Buy it now": "It failed your criteria. Running without you didn't change that.",
+   "Change your criteria": "Bending the rules for one trade you missed means you have no rules."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Your gut says this trade is different.",
+  "answer": "Treat it as wanting to be right",
+  "wrong": {
+   "Trust the gut": "That's the feeling you're here to question. This trade gets the same process as every other.",
+   "Take it at full size": "Full size on a feeling is the worst of both. The numbers haven't been run."
+  },
+  "src": "Handbook, Chapter 1"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You hit a home run last trade and want to swing for the fence.",
+  "answer": "Stick to what brought you here",
+  "wrong": {
+   "Swing for the fence": "Your last trade has nothing to do with this one.",
+   "Double the size, half the stop": "That's two rule changes because of one good trade. Neither came from your process."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "A red week. You judge yourself by the account balance.",
+  "answer": "Did you follow your plan?",
+  "wrong": {
+   "The balance is the score": "You can do everything right in a red week. The score is whether you followed the plan.",
+   "Trade more to fix it": "More trades to fix a number is the feeling in charge. That isn't the plan."
+  },
+  "src": "Handbook, Chapter 1 · p. 29"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "A headline breaks while you hold Stock XYZ.",
+  "answer": "Ask: new stimulus, or new data?",
+  "wrong": {
+   "React before others do": "Speed isn't the question. First ask whether it's data at all.",
+   "Close everything": "That's a reaction too. Your stops and your plan already say what to do."
+  },
+  "src": "Handbook, Chapter 1 · p. 29"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You feel certain about a trade, so you want to skip the numbers.",
+  "answer": "Run the numbers anyway",
+  "wrong": {
+   "Certainty is enough": "Certainty isn't a number. It stays out of the decision.",
+   "Size up to match the certainty": "Size comes from the rules, never from how sure you feel."
+  },
+  "src": "Handbook, Chapter 1 · p. 34"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Five weeks without a trade. You feel you should be doing something.",
+  "answer": "Trading is not about doing something every day",
+  "wrong": {
+   "Find something to trade": "If nothing meets the rules, there's no trade. Looking harder doesn't change that.",
+   "Trade smaller to stay active": "Smaller doesn't make a bad trade good. Staying active isn't the goal."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Before you enter any trade, which three must you know?",
+  "answer": "The stop, the target and the timeframe",
+  "wrong": {
+   "The story, the target and the volume": "You've got the target, but no stop and no timeframe. That isn't a trade.",
+   "The entry, the news and the index": "None of those says where you're wrong, where you're paid or how long you're in."
+  },
+  "src": "Handbook, Chapter 1 · p. 37"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "What does $SOH stand for?",
+  "answer": "Sit On Hands",
+  "wrong": {
+   "Stop On High": "It isn't a stop rule. It's what you do when nothing qualifies.",
+   "Size On Hold": "Nothing to do with size. It means you do nothing at all.",
+   "Sell On Highs": "Nothing to do with selling. No setup, no trade."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Which data point does the Handbook trust because nobody can argue with it?",
+  "answer": "Price",
+  "wrong": {
+   "Earnings": "People argue about earnings every quarter.",
+   "Analyst ratings": "A rating is somebody's opinion.",
+   "The company's story": "Every company has a great story. Stories don't pay you."
+  },
+  "src": "Handbook, Chapter 1 · p. 36"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "What is your first goal on any trade idea, logic step 1?",
+  "answer": "To not take the trade",
+  "wrong": {
+   "To find the entry": "Looking for the entry means you've already decided. Start by trying to kick the trade out.",
+   "To size up": "Size comes later, if the trade survives the steps at all.",
+   "To beat the index": "The index is a check on the way through, not the goal."
+  },
+  "src": "Handbook, Chapter 1 · p. 38"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Why double the timeframe when you use options?",
+  "answer": "Options go down in value as time progresses",
+  "wrong": {
+   "Options pay more the longer you hold": "The opposite. Time works against an option.",
+   "Brokers require it": "Brokers have nothing to do with it. It's your rule, because of time.",
+   "Stocks move faster than options": "Speed isn't the reason. Time is."
+  },
+  "src": "Handbook, Chapter 1 · p. 40"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Which of these is a binary event to check before entry?",
+  "answer": "Earnings reports",
+  "wrong": {
+   "Yesterday's close": "That's data you already have. A binary event is one you can't know the result of.",
+   "A company's great story": "A story isn't an event. Nothing gets decided on a date.",
+   "A round-number price": "A price isn't an event. Nothing gets announced there."
+  },
+  "src": "Handbook, Chapter 1 · p. 40"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Bots and algos make up the bulk of price action. What do they trigger off?",
+  "answer": "Price",
+  "wrong": {
+   "Stories": "The machines trade price. A story isn't what sets them off.",
+   "Analyst notes": "Notes are opinions. The machines trigger off price.",
+   "Conference calls": "A call is the company talking. The machines trigger off price."
+  },
+  "src": "Handbook, Chapter 1 · p. 37"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Long Stock XYZ. Your doubled timeframe is 20 days and earnings land on day 6. You cannot measure how much risk the report adds. Trade or no trade?",
+  "answer": "No trade",
+  "wrong": {
+   "Take it: earnings are a catalyst": "A catalyst that can go either way is a coin flip. You can't measure it, so it's out.",
+   "Take it with a wider stop": "A wider stop doesn't measure the risk. It only adds to it."
+  },
+  "src": "Handbook, Chapter 1 · p. 40"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Long Stock XYZ. SPY is strong and trending up. Every other step passes. What does the index check say?",
+  "answer": "Fine: you are trading in trend",
+  "wrong": {
+   "Stop: never trade when SPY is strong": "You're long. A strong index is the trend on your side.",
+   "Skip the check, the setup is clean": "Clean setups still get every step. The check is how you know it's fine."
+  },
+  "src": "Handbook, Chapter 1 · p. 40"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Short Stock XYZ while SPY rallies hard. You cannot name a reason your stock will move against the index. Trade or no trade?",
+  "answer": "No trade",
+  "wrong": {
+   "Take it: shorts work in any market": "Against a rallying index you need a reason your stock goes the other way. You don't have one.",
+   "Take it at half size": "Half size doesn't give you the reason you're missing."
+  },
+  "src": "Handbook, Chapter 1 · p. 40"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Option XYZ: estimated gain $300, estimated loss $200. Trade or no trade?",
+  "answer": "Move on: R is 1.5",
+  "wrong": {
+   "Take it: it makes more than it risks": "More than it risks isn't the bar. $300 / $200 is 1.5, and the minimum is 2.0.",
+   "Take it if the story is strong": "The story doesn't change the math. 1.5 is under 2.0."
+  },
+  "src": "Handbook, Chapter 1 · p. 34"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Option XYZ: estimated gain $540, estimated loss $240. What does step 5 of the process say?",
+  "answer": "R is 2.25: it clears the minimum",
+  "wrong": {
+   "R is 1.8: move on": "Check the division. $540 / $240 is 2.25, not 1.8.",
+   "R does not matter if you feel confident": "How you feel isn't in the decision. The R always is."
+  },
+  "src": "Handbook, Chapter 1 · p. 34"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "A friend says Stock XYZ's new CEO will turn it around. The price has fallen for months. What weighs most?",
+  "answer": "The price action",
+  "wrong": {
+   "The CEO's track record": "That's the story again. The price has been telling you something for months.",
+   "How many people agree": "Agreement isn't data. Price is."
+  },
+  "src": "Handbook, Chapter 1 · p. 35"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You hold Stock XYZ for its story. It keeps falling, and you want to buy more because it is on sale. What is the price telling you?",
+  "answer": "There is probably a good reason it is falling",
+  "wrong": {
+   "It is a bargain: lower your average": "Cheaper isn't a bargain. You'd be adding money to what's already going wrong.",
+   "Nothing: the story has not changed": "The story can stay the same while the price falls. Read the price."
+  },
+  "src": "Handbook, Chapter 1 · p. 35"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You just closed a big winner. You want to double the size of the next trade. The process move?",
+  "answer": "Keep your standard sizing",
+  "wrong": {
+   "Double it while you are hot": "One big win doesn't earn a bigger next trade. The rules set the size.",
+   "Skip the stop this time": "Never. The next trade gets a stop like every other trade."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Stock XYZ is moving against you and nearing your stop. The process move?",
+  "answer": "Review your stop and position size and wait",
+  "wrong": {
+   "Move the stop further away": "That's fear rewriting the plan. The stop was set for a reason.",
+   "Buy more to lower the average": "That adds money to a trade going against you. The plan didn't say that."
+  },
+  "src": "Handbook, Chapter 1 · p. 30"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "For weeks the market has moved on every headline out of Washington. No setup looks like anything in your trade history. What do you do?",
+  "answer": "Sit on your hands",
+  "wrong": {
+   "Trade smaller": "Small size doesn't make the conditions measurable.",
+   "Trade the headlines": "Headlines are stimulus. You have nothing in your history to measure them against."
+  },
+  "src": "Handbook, Chapter 1"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Your thesis says the move takes 10 days. You find an option with 14 days left. Is it long enough?",
+  "answer": "Too short: double the timeframe",
+  "wrong": {
+   "Fine: 14 is more than 10": "The number to beat is 20, not 10. Double it first.",
+   "Fine if the R is high": "A high R doesn't buy you time. You still plan for 20 days."
+  },
+  "src": "Handbook, Chapter 1 · p. 40"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Three days in, Stock XYZ has gone nowhere and the trade is not working. What do you do?",
+  "answer": "Close it",
+  "wrong": {
+   "Give it another week": "That's hope. Your rule says three days.",
+   "Add to it": "You'd be adding money to something that isn't working."
+  },
+  "src": "Handbook, Chapter 1 · p. 39"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You found five videos that all agree with your trade on Stock XYZ. What is this most likely?",
+  "answer": "Confirmation bias",
+  "wrong": {
+   "Price discovery": "That's about where price has traded. Videos aren't price.",
+   "Due diligence": "You only went looking for what agrees. That isn't checking anything.",
+   "Probability": "Five opinions don't add up to a probability. Nothing was measured."
+  },
+  "src": "Handbook, Chapter 1 · p. 32"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "Stock XYZ has great technology and a great story. The price has not moved in a year. Which decides the trade?",
+  "answer": "The price",
+  "wrong": {
+   "The story": "A year of nothing says the market isn't paying for the story.",
+   "Both equally": "They aren't equal. Price pays you. A story doesn't."
+  },
+  "src": "Handbook, Chapter 1 · p. 36"
+ },
+ {
+  "ch": "ch01",
+  "prompt": "You are sure Stock XYZ will make money, so you skip the R-Value. Is your confidence part of the decision?",
+  "answer": "No",
+  "wrong": {
+   "Yes, conviction matters": "Conviction isn't a number. Run the R-Value.",
+   "Only on large trades": "Trade size doesn't change it. Confidence stays out on every trade."
+  },
+  "src": "Handbook, Chapter 1 · p. 34"
+ }
+]

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossword audit · Protect Capital</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+/* Crossword clue audit (Av, 1 Nov): every clue in the 52, its source, a flag and a note.
+   Notes save to course/dev/edits/crosswords.json. */
+.au-sum { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid var(--ink); margin: 18px 0 8px; }
+.au-sum div { padding: 12px 12px 12px 0; }
+.au-sum b { display: block; font: 700 34px/1 var(--big, "D-DIN Condensed"); }
+.au-sum span { color: var(--dim); font-size: 13px; }
+.au-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.au-filters button { background: none; color: var(--ink); border: 2px solid var(--line); padding: 6px 11px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+.au-filters button.on { border-color: var(--ink); }
+h2.au-h { border-top: 2px solid var(--ink); padding-top: 10px; margin: 28px 0 6px; font-size: 18px; }
+table.au { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+table.au th { text-align: left; font: 700 11px Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); padding: 6px 10px 6px 0; border-bottom: 2px solid var(--ink); }
+table.au td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.au td.a { font-weight: 700; letter-spacing: .04em; white-space: nowrap; }
+table.au td.n { font-family: var(--mono); color: var(--dim); font-size: 13px; }
+.src { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.src.hbch { color: var(--red); } .src.hbg { color: var(--ink); } .src.gen { color: var(--dim); }
+table.au input[type=text] { width: 100%; background: transparent; color: var(--ink); border: 0; border-bottom: 1px solid var(--line); font: 14px Inter, sans-serif; padding: 3px 0; }
+tr.flag td { background: var(--red-ink, #3a1c1d); }
+.saved { color: var(--dim); font-size: 13px; min-height: 1.3em; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p><a class="sub" href="../crossword.html">&larr; The crosswords</a></p>
+  <div class="kicker">PROTECT CAPITAL · DEV</div>
+  <h1>Crossword audit</h1>
+  <p class="lede">Every clue in the 52 puzzles, with its source. <b>HB chapter</b>: the phrase was found in that chapter of <code>hb.txt</code>. <b>HB glossary</b>: the wording is from the Handbook's Appendix A. <b>General</b>: a standard trading or market definition; every clue with a date, number, institution or origin story was checked against a web source (the <b>source</b> link). Tick <b>Flag</b> on anything you want changed and add a note; notes save to <code>course/dev/edits/crosswords.json</code>.</p>
+  <div class="au-sum" id="sum"></div>
+  <div class="au-filters" id="filters"></div>
+  <p class="saved" id="saved"></p>
+  <div id="out"></div>
+</main>
+<script>
+const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null && v !== false) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+const source = c => /\(.*HB Ch \d+/.test(c) ? ["hbch", "HB chapter"] : /HB glossary|HB front matter|\(HB\)|says the HB|\bHB\b/.test(c) ? ["hbg", "HB glossary or quote"] : ["gen", "General"];
+Promise.all([fetch("../content/crosswords.json").then(r => r.json()), fetch("edits/crosswords.json").then(r => r.ok ? r.json() : {}).catch(() => ({})), fetch("crossword-sources.json").then(r => r.json())]).then(([S, DB, SRC]) => {
+  // one row per distinct answer and clue, with the puzzles it appears in
+  const rows = new Map();
+  S.puzzles.forEach(p => p.words.forEach(w => {
+    const k = w.answer + "|" + w.clue;
+    if (!rows.has(k)) rows.set(k, { answer: w.answer, clue: w.clue, theme: p.theme.replace(/:.*/, ""), used: [] });
+    rows.get(k).used.push(p.n);
+  }));
+  const all = [...rows.values()].sort((a, b) => a.theme.localeCompare(b.theme) || a.answer.localeCompare(b.answer));
+  const count = t => all.filter(r => source(r.clue)[0] === t).length;
+  document.getElementById("sum").append(
+    h("div", {}, h("b", { text: S.puzzles.length }), h("span", { text: "puzzles, all pass the grid check" })),
+    h("div", {}, h("b", { text: all.length }), h("span", { text: "distinct clues" })),
+    h("div", {}, h("b", { text: count("hbch") + count("hbg") }), h("span", { text: "from the Handbook" })),
+    h("div", {}, h("b", { text: count("gen") }), h("span", { text: "general definitions" })));
+  let filter = "all";
+  const save = () => { fetch("/dev-save/crosswords", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) }).then(() => { document.getElementById("saved").textContent = "Saved " + new Date().toLocaleTimeString(); }); };
+  const render = () => {
+    const out = document.getElementById("out"); out.innerHTML = "";
+    const show = all.filter(r => filter === "all" || (filter === "flag" ? DB[r.answer + "|" + r.clue]?.flag : source(r.clue)[0] === filter));
+    [...new Set(show.map(r => r.theme))].forEach(t => {
+      out.append(h("h2", { class: "au-h", text: t }));
+      const tb = h("table", { class: "au" }, h("tr", {}, ["Answer", "Clue", "Source", "Checked", "Puzzles", "Flag", "Note"].map(x => h("th", { text: x }))));
+      show.filter(r => r.theme === t).forEach(r => {
+        const k = r.answer + "|" + r.clue, d = DB[k] || {}, [cls, lab] = source(r.clue);
+        const tr = h("tr", { class: d.flag ? "flag" : "" });
+        const cb = h("input", { type: "checkbox" }); cb.checked = !!d.flag;
+        cb.onchange = () => { DB[k] = { ...(DB[k] || {}), flag: cb.checked }; tr.className = cb.checked ? "flag" : ""; save(); };
+        const note = h("input", { type: "text", placeholder: "Note" }); note.value = d.note || "";
+        note.onchange = () => { DB[k] = { ...(DB[k] || {}), note: note.value }; save(); };
+        tr.append(h("td", { class: "a", text: r.answer }), h("td", { text: r.clue }), h("td", {}, h("span", { class: "src " + cls, text: lab })), h("td", {}, SRC[r.answer] && cls === "gen" ? h("a", { href: SRC[r.answer], target: "_blank", text: "source" }) : cls === "gen" ? "" : "hb.txt"),
+          h("td", { class: "n", text: r.used.join(", ") }), h("td", {}, cb), h("td", {}, note));
+        tb.append(tr);
+      });
+      out.append(tb);
+    });
+  };
+  const f = document.getElementById("filters");
+  [["all", "All"], ["hbch", "HB chapter"], ["hbg", "HB glossary or quote"], ["gen", "General"], ["flag", "Flagged"]].forEach(([k, l]) => {
+    const b = h("button", { text: l, class: k === filter ? "on" : "" });
+    b.onclick = () => { filter = k; [...f.children].forEach(x => x.classList.toggle("on", x === b)); render(); };
+    f.append(b);
+  });
+  render();
+});
+</script>
+</body>
+</html>

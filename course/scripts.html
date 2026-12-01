@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-course.json">
+<title>Video scripts · Protect Capital</title>
+<link rel="icon" href="media/brand/icon-course-192.png">
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/course.css">
+<link rel="stylesheet" href="assets/theme-ng.css">
+<script src="assets/theme.js"></script>
+<style>
+/* Video scripts, internal (Av, 3 Nov): pick a script, read it on the left,
+   edit it and take notes on the right. Saves to
+   course/dev/edits/scripts-review.json as Av types. Read-only on the
+   sources: the scripts themselves change only when Claude folds the notes. */
+body { margin: 0; background: #0e0e0e; }
+.sc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 44px; max-width: 1500px; margin: 0 auto; padding: 24px 32px 80px; }
+.back { font-size: 14px; color: var(--dim); text-decoration: none; }
+.kick { font: 700 12px var(--display); letter-spacing: .2em; color: var(--red); margin-top: 14px; }
+h1 { font-size: 32px; margin: 6px 0 8px; }
+.lede { color: var(--dim); font-size: 15px; margin: 0; }
+.list { margin: 20px 0 0; border-top: 2px solid var(--ink); }
+.list .mod { margin: 18px 0 2px; color: var(--ink); }
+.ch { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.ch > b { font: 700 12px var(--display); letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.ch .items { display: flex; flex-wrap: wrap; gap: 6px; }
+.ch button { all: unset; cursor: pointer; font-size: 14px; padding: 5px 9px; border: 1px solid var(--line); }
+.ch button.on { border-color: var(--red); color: var(--ink); background: #000; }
+.ch button i { font-style: normal; color: var(--red); margin-left: 4px; }
+.doc { margin: 28px 0 0; }
+.doc .label { color: var(--dim); }
+.doc h2 { font-size: 26px; margin: 4px 0 6px; }
+.status { font-size: 13px; color: var(--dim); margin: 0 0 18px; max-width: 72ch; }
+.status b { color: var(--ink); font-weight: 600; }
+.cue { display: grid; grid-template-columns: 34px 1fr; gap: 10px; padding: 14px 0; border-top: 1px solid var(--line); }
+.cue .n { font: 500 14px var(--mono); color: var(--dim); }
+.cue p { margin: 0; font-size: 17px; line-height: 1.55; }
+.cue p mark { background: none; color: var(--ink); font-weight: 700; border-bottom: 2px solid var(--red); }
+.cue .meta { font: 500 12px var(--mono); color: var(--dim); margin-top: 6px; }
+.side { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); display: flex; flex-direction: column; gap: 14px; }
+.side h3 { font-size: 16px; margin: 0; }
+.side .sub { color: var(--dim); font-size: 13px; margin: 2px 0 6px; }
+.side textarea { width: 100%; box-sizing: border-box; background: #000; color: var(--ink); border: 1px solid var(--line); padding: 10px 12px; font: 15px/1.55 Inter, sans-serif; resize: vertical; }
+.side textarea:focus { outline: none; border-color: var(--red); }
+#edit { min-height: 46vh; }
+#notes { min-height: 18vh; }
+.row { display: flex; gap: 10px; align-items: center; }
+.row .btn { font-size: 13px; padding: 6px 10px; }
+.saved { font-size: 12px; color: var(--dim); }
+@media (max-width: 1000px) { .sc { grid-template-columns: 1fr; } .side { position: static; max-height: none; } }
+  .take { margin: 6px 0 18px; } .take audio { width: 100%; max-width: 560px; display: block; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="sc">
+  <main>
+    <a class="back" href="index.html">‹ Course home</a>
+    <div class="kick">INTERNAL · VIDEO SCRIPTS</div>
+    <h1>Chapter scripts</h1>
+    <p class="lede">Every script, in full words, ready for text to audio. Captions keep the symbols, so $EOSE, $SOH and #1 on screen: switch to Captions to see what the student reads. Pick a script. Read it here; edit it and take notes on the right. Lines kept word for word from the Handbook are underlined in red. A red dot marks a script with your notes or edits.</p>
+    <div class="list" id="list"></div>
+    <article class="doc" id="doc"></article>
+  </main>
+  <aside class="side">
+    <div>
+      <h3>Your edit of the script</h3>
+      <p class="sub">The script, one paragraph per cue. Change the words here; I fold your edits into the video.</p>
+      <textarea id="edit"></textarea>
+      <div class="row"><button class="btn" id="restore">Back to the script</button><span class="saved" id="s-edit"></span></div>
+    </div>
+    <div>
+      <h3>Notes</h3>
+      <p class="sub">Anything on this script: timing, picture, what to cut or add.</p>
+      <textarea id="notes" placeholder="Notes on this script"></textarea>
+      <div class="row"><span class="saved" id="s-notes"></span></div>
+    </div>
+  </aside>
+</div>
+<script>
+(() => {
+  const h = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null) e.setAttribute(k, v); } kids.flat().forEach(c => c != null && e.append(c.nodeType ? c : document.createTextNode(c))); return e; };
+  const MODULES = [["Module 1 · Foundations", ["ch01", "ch02", "ch03", "ch04"]], ["Module 2 · The Tools", ["ch05", "ch06", "ch07"]], ["Module 3 · Reading the Chart", ["ch08", "ch09", "ch10", "ch11"]],
+    ["Module 4 · Building the Trade", ["ch12", "ch14", "ch15"]], ["Module 5 · Executing and Managing", ["ch16", "ch17", "ch18", "ch19"]], ["Module 6 · The Trader’s Routine", ["ch20", "ch21", "ch23"]], ["Short clips, outside the videos", ["clips"]]];
+  let S = [], notes = {}, cur = null, timer;
+
+  // Every script in full words (Av, 5 Nov): one source, tools/scripts_course,
+  // checked so text to audio can read it as it stands.
+  const load = Promise.all([
+    fetch("dev/scripts-all.json", { cache: "no-store" }).then(r => r.json()),
+    fetch("dev/edits/scripts-review.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  ]).then(([A, N]) => {
+    notes = N || {};
+    S = A.map(x => ({ key: x.ch + "-" + x.part, ch: x.ch, p: x.part, title: x.title, label: x.clips ? "Short clips" : "Chapter " + +x.ch.slice(2) + " · " + x.part.toUpperCase(), words: x.words, clips: x.clips,
+      status: x.clips ? x.note : x.ch === "ch01" ? "Companion script, in full words." : +x.ch.slice(2) <= 4 ? "Rewritten as a Handbook companion (5 Nov), draft." : "New script (5 Nov), draft.",
+      cues: x.text.split("\n\n").map(say => ({ say, keep: x.marks })), caption: x.caption, hb: x.hb, text: x.text }));
+  });
+
+  const scriptText = s => s.cues.map(c => c.say).join("\n\n");
+  const mark = (text, keep) => {
+    const p = h("p"); let parts = [text];
+    (keep || []).forEach(k => { parts = parts.flatMap(x => { if (typeof x !== "string") return [x]; const i = x.indexOf(k); return i < 0 ? [x] : [x.slice(0, i), h("mark", { text: k }), x.slice(i + k.length)]; }); });
+    p.append(...parts); return p;
+  };
+  const has = k => notes[k] && ((notes[k].notes || "").trim() || notes[k].edit != null);
+
+  function list() {
+    const L = document.getElementById("list"); L.replaceChildren();
+    MODULES.forEach(([name, chs]) => {
+      L.append(h("div", { class: "label mod", text: name }));
+      chs.forEach(ch => {
+        const ss = S.filter(s => s.ch === ch); if (!ss.length) return;
+        L.append(h("div", { class: "ch" }, h("b", { text: ch === "clips" ? "Clips" : "Chapter " + +ch.slice(2) }), h("div", { class: "items" }, ss.map(s =>
+          h("button", { class: s.key === (cur && cur.key) ? "on" : "", onclick: () => { location.hash = s.key; } }, (s.clips ? "" : s.p.toUpperCase() + " · ") + s.title, has(s.key) ? h("i", { text: "●" }) : null)))));
+      });
+    });
+  }
+
+  function show(key) {
+    cur = S.find(s => s.key === key) || S[0]; list();
+    const d = document.getElementById("doc"); d.replaceChildren();
+    const words = cur.cues.reduce((a, c) => a + c.say.split(/\s+/).length, 0);
+    d.append(h("div", { class: "label", text: cur.label }), h("h2", { text: cur.title }),
+      h("p", { class: "status" }, h("b", { text: cur.status }), ` ${cur.cues.length} cues, ${words} words, about ${Math.round(words / 150 * 10) / 10} minutes at 150 words a minute.`));
+    // Ava Premium take of this script, voice only (Av, 20 Nov), played only
+    // while it was read from the text as it stands (tools/render_script_voice.py).
+    if (!cur.clips) {
+      const box = h("div", { class: "take" }); d.append(box); const k = cur.key, text = cur.text;
+      fetch("media/script-voice/" + k + ".json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null).then(m => {
+        if (!cur || cur.key !== k) return;
+        if (m && m.text === text) box.append(h("div", { class: "label", text: "Listen · Ava Premium, stand-in voice" }), h("audio", { controls: "", preload: "metadata", src: "media/script-voice/" + k + ".m4a?" + Math.round(m.length * 100) }));
+        else if (m) box.append(h("p", { class: "meta", text: "The voice take is from an older version of this script." }));
+      });
+    }
+    cur.cues.forEach((c, i) => d.append(h("div", { class: "cue" }, h("div", { class: "n", text: String(i + 1) }),
+      h("div", {}, mark(c.say, c.keep), cur.clips ? h("div", { class: "meta", text: cur.clips[i].id + " · " + cur.clips[i].where }) : null))));
+    const copy = h("button", { class: "btn", text: "Copy the script for text to audio", onclick: () => navigator.clipboard.writeText(scriptText(cur)).then(() => { copy.textContent = "Copied"; }) });
+    const capBox = h("div", { hidden: true }, h("div", { class: "label", text: "Captions: what the student reads" }), cur.caption.split("\n\n").map(t => h("p", { text: t })));
+    const tog = h("button", { class: "btn", text: "Show the captions", onclick: () => { capBox.hidden = !capBox.hidden; [...d.querySelectorAll(".cue")].forEach(c => { c.hidden = !capBox.hidden; }); tog.textContent = capBox.hidden ? "Show the captions" : "Show the voice script"; } });
+    d.append(capBox, h("p", { class: "meta", text: cur.clips ? "Each line is its own clip, with a stable id." : "Handbook sections: " + cur.hb.join(", ") }), copy, " ", tog);
+    const n = notes[cur.key] || {};
+    document.getElementById("edit").value = n.edit != null ? n.edit : scriptText(cur);
+    document.getElementById("notes").value = n.notes || "";
+    document.getElementById("s-edit").textContent = n.edit != null ? "Edited" : "";
+    document.getElementById("s-notes").textContent = "";
+  }
+
+  const save = (el) => { el.textContent = "Saving"; clearTimeout(timer); timer = setTimeout(() => fetch("/dev-save/scripts-review", { method: "POST", body: JSON.stringify(notes) }).then(r => { el.textContent = r.ok ? "Saved" : "Not saved: is the course server running?"; list(); }).catch(() => { el.textContent = "Not saved: is the course server running?"; }), 500); };
+  document.getElementById("edit").addEventListener("input", e => {
+    const n = notes[cur.key] = notes[cur.key] || {};
+    n.edit = e.target.value === scriptText(cur) ? null : e.target.value;
+    if (n.edit == null) delete n.edit;
+    save(document.getElementById("s-edit"));
+  });
+  document.getElementById("notes").addEventListener("input", e => { (notes[cur.key] = notes[cur.key] || {}).notes = e.target.value; save(document.getElementById("s-notes")); });
+  document.getElementById("restore").onclick = () => { if (!notes[cur.key] || notes[cur.key].edit == null) return; if (!confirm("Drop your edit and go back to the script?")) return; delete notes[cur.key].edit; document.getElementById("edit").value = scriptText(cur); save(document.getElementById("s-edit")); };
+
+  load.then(() => { show(location.hash.slice(1)); addEventListener("hashchange", () => show(location.hash.slice(1))); });
+})();
+</script>
+</body>
+</html>

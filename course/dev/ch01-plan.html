@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow"><script src="/review-notes.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ch 1 full depth plan</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/theme-ng.css">
+<script src="../assets/theme.js"></script>
+<style>
+  /* Dev page for Av (20 Nov): the plan for Ch 1 at full depth under the
+     20 Nov direction (full self-contained course). A plan, nothing built.
+     Notes save to edits/ch01-plan.json. Same pattern as standard.html. */
+  .wrap { max-width: 1320px; }
+  .sec { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 3fr); gap: 28px; border-top: 2px solid var(--ink); padding: 12px 0 28px; margin-top: 8px; }
+  .sec h2 { font-size: 22px; font-weight: 700; margin: 6px 0 12px; }
+  .sec h2 .n { font: 700 40px/0.85 var(--big); display: block; margin-bottom: 10px; }
+  .sec p, .sec li { font-size: 16px; line-height: 1.55; max-width: 78ch; }
+  .sec ul, .sec ol { padding-left: 1.2em; margin: 0 0 12px; }
+  .sec li { margin-bottom: 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 10px 7px 0; border-top: 1px solid var(--line); vertical-align: top; line-height: 1.45; }
+  th { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); font-weight: 600; }
+  td.num, .num { font-family: var(--mono); white-space: nowrap; }
+  .tag { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; white-space: nowrap; }
+  .tag.ok { color: var(--dim); }
+  .tag.hb { color: #C72026; }
+  .tag.out { color: var(--dim); text-decoration: line-through; }
+  .tag.nc { color: #C72026; }
+  .ev { font-size: 12px; letter-spacing: .06em; color: var(--dim); }
+  .ask { border-left: 2px solid #C72026; padding-left: 12px; margin: 10px 0; }
+  .notes textarea { min-height: 140px; resize: vertical; font-size: 15px; line-height: 1.45; width: 100%; }
+  .notes .label { margin-bottom: 6px; }
+  .st { position: fixed; right: 16px; bottom: 16px; background: #000; color: #fff; border: 1px solid #333; padding: 8px 12px; font-size: 13px; opacity: .85; }
+  @media (max-width: 900px) { .sec { grid-template-columns: 1fr; } table { font-size: 13px; } }
+</style>
+</head>
+<body>
+<main class="wrap" style="padding-bottom:96px">
+  <div class="page-head"><div class="label">Dev · plan for Av, 20 Nov · nothing built</div><h1>Chapter 1 at full depth: the plan</h1>
+    <p class="lede">How Ch 1 goes from today's intro depth (about 35 minutes, four Learn parts) to the full self-contained chapter (20 Nov direction). Every HB Ch 1 section is set against the current page and scripts, the Learn parts are tied to the scripts, and the skills, exercises, scenarios, pointers and minutes are listed. Sources: <code>hb.txt</code> (Ch 1, pp. 28 to 41), <code>scripts-all.json</code>, <code>content/ch01.json</code>, the WB Ch 1 exercises (so nothing repeats), OUTLINE.md (full column) and <code>research/reports/Full self study course.md</code>. Your decisions are in section 10. Notes save to <code>course/dev/edits/ch01-plan.json</code>.</p></div>
+  <div id="host"></div>
+</main>
+<div class="st" id="st">Notes save as you type</div>
+<script>
+const SECS = [
+["Where Ch 1 stands now",
+ `<table><tr><th>Measure</th><th>Now</th><th>Full depth</th></tr>
+ <tr><td>Time</td><td class="num">about 35 min</td><td class="num">about 55 to 60 min (OUTLINE full: 45 to 60; Ch 1 is a heavy chapter, about 5,500 HB words)</td></tr>
+ <tr><td>Learn parts</td><td>4, one per principle</td><td>7, one per script (section 4)</td></tr>
+ <tr><td>Videos</td><td>5 scripts (P1, P2, P3, P4, P4b); P1 and P3 built in the new player, the rest stand-in</td><td>7 scripts, all five reworked, one new (the $EOSE walk-through)</td></tr>
+ <tr><td>Skills</td><td>3</td><td>5 (section 3)</td></tr>
+ <tr><td>Practice</td><td>3 exercises (The switch, The feed, Trade plan builder)</td><td>5 exercises plus 6 judgement scenarios (section 6)</td></tr>
+ <tr><td>Test</td><td class="num">15 items (3 Recall, 7 Apply, 5 Judge)</td><td class="num">20 items (5, 8, 7)</td></tr>
+ <tr><td>HB word for word</td><td class="num">23% (built videos 33%)</td><td class="num">aim 5 to 10%, ceiling 20%</td></tr></table>
+ <p><b>The main finding.</b> All five scripts send the student to the book for content: "read about the five weeks" (P1), "I'm not going to retell the car keys" and "open your Handbook to the five steps" (P2), "read the battery company" (P3), "the trip and speedbumps are in your Handbook" (P4), "read steps four to six" (P4b). The recap's "The book has more" list does the same. Under the 20 Nov direction the course teaches each of these itself, and the pointer turns into "the same idea in the book, p. n" plus a task. That rework is most of the job.</p>`],
+
+["Every HB Ch 1 section against the course",
+ `<p><span class="tag ok">Taught</span> the course carries it now · <span class="tag hb">To HB</span> the course sends the student to the book for it (must change) · <span class="tag">Thin</span> touched in a card line only · <span class="tag nc">Not covered</span> missing from the course now · <span class="tag out">Left out</span> on purpose. "Part" is the Learn part in section 4.</p>
+ <table><tr><th>HB section or passage</th><th>p.</th><th>Now</th><th>Full depth</th><th>Part</th></tr>
+ <tr><td colspan="5"><b>Principle #1: Replace Emotion With Methodology</b></td></tr>
+ <tr><td>Knowing vs doing; emotions form before logic (fear, love)</td><td class="num">28</td><td><span class="tag">Thin</span></td><td>One fresh line in the video; the "before logic" point becomes the opening card</td><td>1a</td></tr>
+ <tr><td>Emotions are THE #1 killer; gut feel confused with bias</td><td class="num">28</td><td><span class="tag ok">Taught</span></td><td>Keep. Add gut feel vs bias (not covered now)</td><td>1a</td></tr>
+ <tr><td>Never eliminated; redirect it; rewired after 30 years</td><td class="num">28 to 29</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>1a</td></tr>
+ <tr><td>Why You Need a Methodology: checklist as anchor; stimulus or data</td><td class="num">29</td><td><span class="tag ok">Taught</span></td><td>Keep. Add the high-volatility defaults he names (revenge trading, going "all in")</td><td>1a</td></tr>
+ <tr><td>Sample size of one; bots and algos have no feelings</td><td class="num">29</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>1a</td></tr>
+ <tr><td>Methodology Builds Repetition: success is the plan followed, not dollars; filter the data</td><td class="num">29</td><td><span class="tag">Thin</span></td><td>Taught in full: the emotion-driven trader against the methodology-driven trader (Two traders already shows it)</td><td>1b</td></tr>
+ <tr><td>$SOH; "Trading is not about doing something every day"</td><td class="num">29 to 30</td><td><span class="tag ok">Taught</span></td><td>Keep, signature line verbatim</td><td>1b</td></tr>
+ <tr><td>Week #5 without a trade; an input he cannot measure</td><td class="num">30</td><td><span class="tag hb">To HB</span></td><td>Told in the course, fresh words, his line "Truth be told, I hate it." kept. The one story for Principle #1</td><td>1b</td></tr>
+ <tr><td>What It Means in Real Time: fear, euphoria, FOMO</td><td class="num">30</td><td><span class="tag ok">Taught</span></td><td>Keep. "EYES FORWARD" and "Stick to what brought you to the party" as his lines</td><td>1a</td></tr>
+ <tr><td>Micro-decisions: each switch trains the brain</td><td class="num">30</td><td><span class="tag ok">Taught</span></td><td>Keep, and name the term (it returns in the litmus test, p. 33)</td><td>1b</td></tr>
+ <tr><td>Summary: a habit built by repetition; his first five years</td><td class="num">31</td><td><span class="tag hb">To HB</span></td><td>One card line, not a second story (standard: one story per principle)</td><td>1b</td></tr>
+ <tr><td colspan="5"><b>Principle #2: Methodology Based on Probability</b></td></tr>
+ <tr><td>The loose approach; blame; odds up, anxiety down</td><td class="num">31 to 32</td><td><span class="tag ok">Taught</span></td><td>Keep. Add "Put the odds in your favor and your anxiety drops" as his line</td><td>2</td></tr>
+ <tr><td>Looking for support; indicators that agree; what feels good</td><td class="num">32</td><td><span class="tag">Thin</span></td><td>Taught: the indicator half is new (only the "anyone who agrees" half is in now)</td><td>2</td></tr>
+ <tr><td>Confirmation bias; echo chamber; can you repeat it?</td><td class="num">32</td><td><span class="tag ok">Taught</span></td><td>Keep. Add the repeat question ("the next trade, and the next")</td><td>2</td></tr>
+ <tr><td>How I think about probability: five questions, four results</td><td class="num">32</td><td><span class="tag">Thin</span></td><td>All five questions and all four results. The P2 script merges two and asks four (the conflict logged 5 Nov); fixed here</td><td>2</td></tr>
+ <tr><td>The road map: keys, weather, gas</td><td class="num">33</td><td><span class="tag hb">To HB</span></td><td>Taught, as the one story for Principle #2</td><td>2</td></tr>
+ <tr><td>A probability matrix; the litmus test (micro-decisions sum to a probability model)</td><td class="num">33</td><td><span class="tag">Thin</span></td><td>Taught; the litmus test becomes the part's check</td><td>2</td></tr>
+ <tr><td>"Every trade. Every day." Not suggestions, requirements, rules</td><td class="num">33</td><td><span class="tag ok">Taught</span></td><td>Keep, verbatim</td><td>2</td></tr>
+ <tr><td>"If I only make a 50% return..."; "blessed to be a professional"</td><td class="num">33</td><td><span class="tag out">Left out</span></td><td>Stays out (performance line, CLAUDE.md)</td><td></td></tr>
+ <tr><td>The five steps for every trade; minimum R 2.0</td><td class="num">34</td><td><span class="tag hb">To HB</span></td><td>Taught as a map: step 5 (R, minimum 2.0) worked fully here; steps 1 to 4 named, each with the chapter that teaches it (price discovery Ch 2 and 10, IV Ch 6, the stop Ch 14)</td><td>2</td></tr>
+ <tr><td>What is not in that decision process</td><td class="num">34</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>2</td></tr>
+ <tr><td colspan="5"><b>Principle #3: Story vs. Price</b></td></tr>
+ <tr><td>The secret; the story does not matter; never in a trade long enough</td><td class="num">34</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>3a</td></tr>
+ <tr><td>A hypothesized path; no math, no probability</td><td class="num">35</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>3a</td></tr>
+ <tr><td>The battery company; three years later</td><td class="num">35</td><td><span class="tag hb">To HB</span></td><td>Told in the course, fresh words, his asides kept as asides. The one story for Principle #3. (WB Judgment Call 2 also uses a battery company: the course's exercises do not)</td><td>3a</td></tr>
+ <tr><td>Fundamentals have a place, filtered; "going down... a good reason"</td><td class="num">35</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>3a</td></tr>
+ <tr><td>Where it trades, how long, how the market reacted, is it doing what it said</td><td class="num">35</td><td><span class="tag">Thin</span></td><td>Taught: his four things that matter more than the story become a card</td><td>3a</td></tr>
+ <tr><td>Hundreds of due diligences; every one a great story</td><td class="num">35</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>3a</td></tr>
+ <tr><td>Drilling deeper: whose story wins?</td><td class="num">36</td><td><span class="tag nc">Not covered</span></td><td>Taught: "No one else has to agree" is the step from story to price</td><td>3a</td></tr>
+ <tr><td>The industry sells stories at your expense</td><td class="num">36</td><td><span class="tag nc">Not covered</span></td><td>One line in his voice, no competitor named (CLAUDE.md)</td><td>3a</td></tr>
+ <tr><td>Price data: the $EOSE close, $11.17 on 29 Sept 2025; the universal data point</td><td class="num">36</td><td><span class="tag ok">Taught</span></td><td>Moves into its own chart walk-through</td><td>3b</td></tr>
+ <tr><td>Garbage in, garbage out; data the most participants use</td><td class="num">37</td><td><span class="tag">Thin</span></td><td>Taught on the $EOSE chart</td><td>3b</td></tr>
+ <tr><td>Bots and algos trigger off price; measuring differently; "You just said PRICE"</td><td class="num">37</td><td><span class="tag ok">Taught</span></td><td>Keep, closes 3b</td><td>3b</td></tr>
+ <tr><td colspan="5"><b>Principle #4: Stops, Targets, and Timeframes</b></td></tr>
+ <tr><td>No stop, target, timeframe: gambling; more time spent on a vacation</td><td class="num">37</td><td><span class="tag ok">Taught</span></td><td>Keep; add the vacation line</td><td>4a</td></tr>
+ <tr><td>The trip; Speedbumps</td><td class="num">38</td><td><span class="tag hb">To HB</span></td><td>Taught, the one story for Principle #4. Speedbumps named only; the 4% rule is WB and later chapters</td><td>4a</td></tr>
+ <tr><td>"Unyielding": the framework is not optional</td><td class="num">38</td><td><span class="tag nc">Not covered</span></td><td>One line</td><td>4a</td></tr>
+ <tr><td>Step 1 PROTECT CAPITAL: kick me out; hours at your job</td><td class="num">38</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>4a</td></tr>
+ <tr><td>Step 2 the stop; 20% needs 25%, 50% needs 100%</td><td class="num">38</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>4a</td></tr>
+ <tr><td>Step 3 the target; one standard deviation; R; no Sharpe ratio</td><td class="num">39</td><td><span class="tag">Thin</span></td><td>Taught: 1SD named as his target method and sent forward (computed in Module 3, Ch 8); "Keep it simple"</td><td>4a</td></tr>
+ <tr><td>Step 4 the timeframe: the window capital is at risk; average hold 12 to 17 days; input 5 to 14 days</td><td class="num">39</td><td><span class="tag">Thin</span></td><td>Taught, with his figures and the page; the 5 to 14 day input tied to the 1SD</td><td>4b</td></tr>
+ <tr><td>The 3-day timeframe on stops</td><td class="num">39</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>4b</td></tr>
+ <tr><td>Double it; no option under thirty days; options lose value with time</td><td class="num">40</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>4b</td></tr>
+ <tr><td>Step 5 binary events: earnings, news, macro data, FOMC, OPEX, holidays</td><td class="num">40</td><td><span class="tag ok">Taught</span></td><td>Keep</td><td>4b</td></tr>
+ <tr><td>Step 6 index trends: SPY; in trend over counter-trend</td><td class="num">40</td><td><span class="tag ok">Taught</span></td><td>Keep; add the long and short cases as he gives them</td><td>4b</td></tr>
+ <tr><td>Thinking moves to data points; "providing me liquidity"</td><td class="num">40</td><td><span class="tag">Thin</span></td><td>Closing line of 4b</td><td>4b</td></tr>
+ <tr><td colspan="5"><b>Summary and Key Takeaways</b></td></tr>
+ <tr><td>Summary (one swap; a story cannot be measured; $SOH)</td><td class="num">41</td><td><span class="tag ok">Taught</span></td><td>Recap</td><td>Recap</td></tr>
+ <tr><td>Key Takeaways 1 to 9</td><td class="num">41</td><td><span class="tag ok">Taught</span></td><td>Recap, verbatim (they count toward the word for word share)</td><td>Recap</td></tr></table>`],
+
+["Skills: five",
+ `<ol>
+ <li><b>Make the switch.</b> Name the feeling in the moment and pick the process move (KT 1, 2; pp. 28 to 30).</li>
+ <li><b>Sit on your hands.</b> Know when nothing fits and do nothing (KT 3, 5; pp. 29 to 30).</li>
+ <li><b>Price over story.</b> Sort what goes into the decision from what does not (KT 4; pp. 34 to 37).</li>
+ <li><b>Work the R-Value.</b> Estimated gain over estimated loss, minimum 2.0; skip below it (pp. 32, 34, 39).</li>
+ <li><b>Frame the trade before entry.</b> Stop, target, timeframe doubled, binary events, the index; any step can throw the trade out (KT 6 to 9; pp. 37 to 40).</li></ol>
+ <p>Now there are three skills; this splits "the process" into 1 and 2, and "stop, target, timeframe" into 4 and 5. The test and Before You Begin follow the five.</p>`],
+
+["Learn parts, tied to the scripts",
+ `<p>Every part has the same shape as now: a prequestion, the video, cards under "Read it", one visual, a check with Insider info, then the HB pointer with a task. Minutes include all of it.</p>
+ <table><tr><th>#</th><th>Part and script</th><th>HB pp.</th><th>The video carries</th><th>Cards, visual, check</th><th>Pointer and task</th><th>Min</th></tr>
+ <tr><td>1a</td><td><b>The switch</b><br>P1, first half (reworked)</td><td class="num">28 to 30</td><td>Knowing vs doing, #1 killer, gut feel vs bias, never zero, the checklist and the one question, sample size of one, fear, euphoria and FOMO in real time</td><td>Cards: A sample size of one; Stimulus, or data?; What it means in real time (kept). Visual: the switch diagram (kept). Check: the friend's good feeling (kept) plus one on revenge trading</td><td>p. 30, What It Means in Real Time: "Pick the one of his three you would fail first. Write its if-then." Feeds the Commitment</td><td class="num">5</td></tr>
+ <tr><td>1b</td><td><b>Repetition and $SOH</b><br>P1b, new split from P1</td><td class="num">29 to 31</td><td>Success is the plan followed; the two kinds of trader; micro-decisions; $SOH; week #5 told in full; the first five years in one line</td><td>Cards: Wait for your pitch: $SOH (kept); Micro-decisions (new). Visual: Two traders, same trades (moved here from 1a). Check: a slow week, which move is the job?</td><td>p. 30: "Find the input he says he cannot measure. Name one in your own market this month."</td><td class="num">5</td></tr>
+ <tr><td>2</td><td><b>Probability, not hope</b><br>P2 (reworked)</td><td class="num">31 to 34</td><td>The loose approach and blame; support-seeking and agreeable indicators; confirmation bias and the repeat question; the road map; the five questions and four results; the litmus test; the five-step map with R worked</td><td>Cards: Confirmation bias, A road map, Every single trade (kept); The five questions (new). Visual: the interactive R-Value card (the model, 20 Nov). Check: the litmus test on a Stock XYZ idea; the R check (kept)</td><td>p. 32: "Match his five questions to the four results they produce."</td><td class="num">7</td></tr>
+ <tr><td>3a</td><td><b>The story does not matter</b><br>P3, first half (reworked)</td><td class="num">34 to 36</td><td>The secret; hypothesized path; the battery company told in full; fundamentals filtered; his four things that matter more; due diligences; whose story wins; the industry's stories</td><td>Cards: The story does not matter (kept); The battery company (rewritten as the course's telling); What matters more (new). Visual: story path against price path (new diagram). Check: CEO interview, five lower closes (kept)</td><td>pp. 35 to 36: "Read his battery company. Mark every line that is story and every line that is price."</td><td class="num">5</td></tr>
+ <tr><td>3b</td><td><b>Walk-through: the $EOSE close</b><br>New script, chart walk-through (decided 5 Nov: walk-throughs start from $EOSE)</td><td class="num">36 to 37</td><td>Stop and predict on the book's $EOSE chart: where did it close, what can be argued, what cannot; garbage in; bots and algos; "You just said PRICE, didn't you?"</td><td>Card: The one data point nobody can argue with (kept). Visual: the $EOSE chart, range fixed to 5 to 12. Check: two traders read the same chart, which statement is the data?</td><td>p. 36: "Find the close on the book's chart. Write the one sentence about it nobody can argue with."</td><td class="num">4</td></tr>
+ <tr><td>4a</td><td><b>The stop and the target</b><br>P4 (reworked)</td><td class="num">37 to 39</td><td>Gambling; the vacation; the trip and Speedbumps told; unyielding; steps 1 to 3: hours at your job, the stop, loss recovery, the target, 1SD named, R, no Sharpe</td><td>Cards: Planning the trip, The six logic steps, Know how much you could lose, Estimate the possible gain (kept). Visual: loss recovery (kept). Check: put the six steps in order (kept)</td><td>p. 38, step 1: "Work out the hours at your job behind your next trade's money."</td><td class="num">6</td></tr>
+ <tr><td>4b</td><td><b>The timeframe, events and the index</b><br>P4b (reworked)</td><td class="num">39 to 40</td><td>Step 4: the window at risk, his 12 to 17 day average hold, the 5 to 14 day input, the 3-day stop, double it, thirty days; step 5 the list; step 6 SPY, long and short; the worked idea (kept); the closing lines</td><td>Cards: Establish the timeframe (kept); Two lists, one process (kept, Av still to check it). Visual: the window on a calendar with the events on it (new). Check: a doubled window with earnings on a given day, in or out?</td><td>p. 40, step 5: "List the binary events in the next thirty days on any stock you follow."</td><td class="num">6</td></tr></table>
+ <p>Learn total <b>38 minutes</b>. Video: 7 scripts at about 250 to 330 words, about 2 to 2.5 minutes each, about <b>15 minutes</b> in all, every clip well under 6 minutes.</p>`],
+
+["What changes in the scripts",
+ `<ul>
+ <li><b>P1 splits into P1 and P1b</b>, as P4 was split on 5 Nov. P1 is at 379 words against the build's 390 cap, with no room left for gut feel vs bias or the high-volatility defaults. P1b carries week #5, which moves from the book into the script.</li>
+ <li><b>P2:</b> the car told in his voice in place of "I'm not going to retell"; the five questions as the HB lists them, p. 32 (closes conflict 2 of 5 Nov); "open your Handbook to the five steps" becomes the five-step map, step 5 worked, steps 1 to 4 sent forward to their chapters.</li>
+ <li><b>P3:</b> the battery company told in place of "read the battery company"; whose story wins added; the $EOSE passage moves to the new walk-through.</li>
+ <li><b>New, $EOSE walk-through:</b> stop and predict on the book's chart (voice placement 2). Prices only as the book gives them: the close, $11.17 on 29 Sept 2025, p. 36.</li>
+ <li><b>P4:</b> the trip and Speedbumps told in place of the pointer; 1SD named and sent to Ch 8.</li>
+ <li><b>P4b:</b> his average hold and the 5 to 14 day input (p. 39); "Read steps four to six" becomes the pointer and task.</li>
+ <li><b>Every script:</b> the "keep" lists shrink to rules, definitions and signature lines; the closing line of each stays verbatim. The build's checks stay (full words, a Handbook pointer, a Your turn, 150 to 390 words).</li>
+ <li><b>Video rebuilds:</b> P1 and P3 are built in the new player and would be rebuilt. That waits on your Ch 1 video review, Whisper and the transition choice, as now.</li></ul>`],
+
+["Practice: five exercises and six judgement scenarios",
+ `<table><tr><th>#</th><th>Exercise</th><th>Skill</th><th>What the student decides</th><th>Source</th><th>Min</th></tr>
+ <tr><td>E1</td><td><b>The switch</b> (kept, pool deepened)</td><td>1</td><td>The process move in a moment. Pool grown to 3 times the 5 shown, adding revenge trading and "all in" (p. 29)</td><td>Pool</td><td class="num">2</td></tr>
+ <tr><td>E2</td><td><b>The feed</b> (kept)</td><td>3</td><td>What goes into the decision and what is dropped</td><td>Pool</td><td class="num">2</td></tr>
+ <tr><td>E3</td><td><b>R desk</b> (new, built from the interactive R-Value card)</td><td>4</td><td>Faded: first compute R and call pass or fail at 2.0; then, with the loss given, set the smallest target gain that clears; then a clean item with no help</td><td>Generated, no 13</td><td class="num">3</td></tr>
+ <tr><td>E4</td><td><b>The window</b> (new)</td><td>5</td><td>On a Stock XYZ calendar: double the thesis timeframe, place the 3-day stop day, then judge each binary event inside the window</td><td>Generated, placeholders</td><td class="num">2</td></tr>
+ <tr><td>E5</td><td><b>Trade plan builder</b> (kept, three stages)</td><td>4, 5</td><td>The six steps in order; the first failing step names the kick-out</td><td>Generated</td><td class="num">3</td></tr></table>
+ <p><b>Judgement scenarios</b> (new; graded on process, the decision before any outcome is shown, a why for every wrong option with HB line and page). Each is set to stay clear of the WB's two Judgment Calls (the 12% earnings spike, the battery company stock) and its Boss in Practice (the five-week dry spell):</p>
+ <ol>
+ <li>A slow market, two weeks, nothing fits; a friend posts a win. (Skill 2, pp. 29 to 30)</li>
+ <li>The day after your best trade, the next setup "looks even better". (Skill 1, p. 30)</li>
+ <li>A setup with R 2.4; the reason you found it was a forum thread. (Skills 3, 4, pp. 33 to 34)</li>
+ <li>R 2.1, a ten-day doubled window, FOMC on day four. (Skill 5, p. 40)</li>
+ <li>A short setup while SPY rallies, and no reason it can move counter-trend. (Skill 5, p. 40)</li>
+ <li>Day three, the trade has gone nowhere, and the story is still good. (Skills 3, 5, p. 39)</li></ol>
+ <p>Practice total <b>12 minutes</b> plus scenarios <b>5 minutes</b>. Ch 1 practice still uses no generated price charts (17 Oct); the only chart in Ch 1 stays the $EOSE book chart.</p>`],
+
+["Proof and close",
+ `<table><tr><th>Part</th><th>Full depth</th><th>Min</th></tr>
+ <tr><td>Before You Begin</td><td>The five skills; the gut question (kept) plus a Sure or Guess on two of the five skills, answered again at the end</td><td class="num">2</td></tr>
+ <tr><td>Recap</td><td>The HB Summary and the nine Key Takeaways. "The book has more" goes; in its place, "the same chapter in the book, pp. 28 to 41"</td><td class="num">2</td></tr>
+ <tr><td>Chapter drill</td><td>Story or price?, Trading or gambling?, Double it, Loss recovery (kept); 80% gate</td><td class="num">3</td></tr>
+ <tr><td>Chapter test</td><td>20 items: 5 Recall, 8 Apply, 7 Judge; new items for skills 2, 4 and 5. Judge pool grows from 15 to 21 (3 times the slots)</td><td class="num">6</td></tr>
+ <tr><td>Return to Before You Begin</td><td>First answer beside the answer now, for the gut question and the Sure or Guess items (in our own form, not the WB's rewrite of "I know a trade is a good idea when")</td><td class="num">1</td></tr>
+ <tr><td>Self-check</td><td>The student's own record from this chapter: the parts answered "Sure" and got wrong. Not the WB's last-ten-trades audit</td><td class="num">1</td></tr>
+ <tr><td>Playbook card</td><td>New (OUTLINE full: "plus a playbook card"): the six steps and the 2.0 gate on one card, kept on the deck and the pre-trade page</td><td class="num">1</td></tr>
+ <tr><td>Commitment</td><td>One rule and one if-then (kept); takes the if-then from 1a's task if written</td><td class="num">2</td></tr></table>`],
+
+["Minutes",
+ `<table><tr><th>Block</th><th>Min</th></tr>
+ <tr><td>Before You Begin</td><td class="num">2</td></tr>
+ <tr><td>Learn, 7 parts</td><td class="num">38</td></tr>
+ <tr><td>Recap and drill</td><td class="num">5</td></tr>
+ <tr><td>Practice and scenarios</td><td class="num">17</td></tr>
+ <tr><td>Test, return, self-check, card, Commitment</td><td class="num">11</td></tr>
+ <tr><td><b>Total</b></td><td class="num"><b>about 73</b></td></tr></table>
+ <p class="ask"><b>That is over the 60 ceiling.</b> To land at about 58: Learn 38 to 32 (prequestions on 4 parts, not 7; checks one each), practice 17 to 13 (E1 and E2 at 4 items each; scenarios 4, with the other two going to the Module 1 judgement set, which the standard asks for anyway: 5 to 10 a module), test 6 to 5, and the self-check folded into Return to Before You Begin. My recommendation is that cut. Pilot timing sets the real figure.</p>
+ <p>Video at about 15 of 58 minutes is about a quarter. The research suggests a third to a half of a chapter, and the standard says to cut rather than pad. I would not add video to reach a share.</p>`],
+
+["Word for word",
+ `<p>Aim 5 to 10% of the chapter's course text, ceiling 20%, counted with <code>hb_coverage.py</code>. Spent only on:</p>
+ <ul>
+ <li><b>Rules and definitions:</b> the gambling line (p. 37), R-Value as reward-to-risk with minimum 2.0 (p. 34), "Whatever timeframe you come up with for your thesis, DOUBLE IT" (p. 40), "Your first goal should be to not take the trade" (p. 38), the loss recovery pairs (p. 38), confirmation bias (p. 32).</li>
+ <li><b>Signature lines:</b> "Price pays. Stories do not." / "The ability to read price pays you. Stories do not." (pp. 28, 35); "Trading is not about doing something every day..." (p. 30); "Every trade. Every day." (p. 33); "You just said PRICE, didn't you?" (p. 37); "Truth be told, I hate it." (p. 30); "There are always other trades." (p. 30).</li>
+ <li><b>The recap:</b> the nine Key Takeaways (p. 41). They are long, so they alone are about 3 to 4% of a 58-minute chapter's text.</li></ul>
+ <p>Everything else is fresh, and each quoted line is marked as the book's with its page, as now.</p>`],
+
+["Your decisions",
+ `<ol>
+ <li><b>Decided (Av, 20 Nov): yes, within 60 minutes.</b> <b>Split P1 into P1 and P1b</b> (a seventh Learn part; lesson shape, so asking). Recommended: yes, same as the P4 split.</li>
+ <li><b>Decided (Av, 20 Nov): yes, as a separate $EOSE case study outside the chapter, linked from Learn 3a.</b> <b>Add the $EOSE chart walk-through as its own Learn part (3b).</b> Recommended: yes; it starts the walk-throughs you set on 5 Nov.</li>
+ <li><b>Decided (Av, 20 Nov): yes.</b> <b>Stories told in the course:</b> week #5 (P1), the car (P2), the battery company (P3), the trip (P4), one a principle; the first five years as one line. Recommended: yes.</li>
+ <li><b>Decided (Av, 20 Nov): yes.</b> <b>Five skills</b> in place of three (section 3). Recommended: yes.</li>
+ <li><b>Decided (Av, 20 Nov): yes, within 60 minutes.</b> <b>New pieces:</b> R desk, The window, six scenarios, a playbook card, Self-check. Recommended: all, with the cut in section 8.</li>
+ <li><b>Decided (Av, 20 Nov): 60 minutes at most, so the cut in section 8; pieces such as the $EOSE walk-through can be pulled out of the chapter as separate pieces.</b> <b>Length:</b> about 58 minutes after the cut (section 8), or keep all at about 73 and split Ch 1 over two sittings. Recommended: the cut.</li>
+ <li><b>Decided (Av, 20 Nov): yes.</b> <b>His average hold (12 to 17 days, p. 39)</b> stated as his history, with the page, beside the "about two weeks" already in P4b. Recommended: yes; it is the book's own figure and not a promise.</li></ol>
+ <p><b>Carried, unchanged:</b> which earnings rule governs (the boss; the builder still clears all three); the "Two lists, one process" card check (yours); the Ch 1 wrong option lines (yours, 89 lines; the new items get theirs once these are settled). Also: <code>/course/dev/standard.html</code> still says "active companion" and intro depth, to update with this.</p>
+ <p><b>Order once marked up:</b> scripts first (P1, P1b, P2, P3, walk-through, P4, P4b) for your read, then the content and cards, then the exercises, then the checks (standard, word for word, books win), then the videos, which wait on your Ch 1 video review, Whisper and the transition choice.</p>`],
+];
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const st = document.getElementById("st");
+let DB = { notes: {} }, t = null;
+const save = () => { st.textContent = "Saving"; clearTimeout(t); t = setTimeout(() => {
+  DB.saved = new Date().toISOString();
+  fetch("/dev-save/ch01-plan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(DB) })
+    .then(r => { st.textContent = r.ok ? "Saved" : "Not saved: restart the server"; }).catch(() => { st.textContent = "Not saved: server down"; });
+}, 500); };
+fetch("edits/ch01-plan.json").then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+  if (d) DB = d; DB.notes = DB.notes || {};
+  const host = document.getElementById("host");
+  SECS.forEach(([title, html], k) => {
+    const key = "s" + (k + 1), sec = el("section", "sec"), main = el("div"), h2 = el("h2");
+    h2.append(el("span", "n", String(k + 1)), title);
+    const body = el("div"); body.innerHTML = html;
+    main.append(h2, body);
+    const box = el("div", "notes"), ta = el("textarea");
+    ta.placeholder = "Agree, change, or a question"; ta.value = (DB.notes[key] || "").replace(title + ": ", "");
+    ta.oninput = () => { if (ta.value.trim()) DB.notes[key] = title + ": " + ta.value; else delete DB.notes[key]; save(); };
+    box.append(el("div", "label", "Notes"), ta);
+    sec.append(main, box); host.append(sec);
+  });
+});
+</script>
+</body>
+</html>
